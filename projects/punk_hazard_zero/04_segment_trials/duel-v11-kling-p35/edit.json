@@ -1,0 +1,411 @@
+{
+  "sha256": "6663d1a076dae107a4a3cdb27f5630b583e8fef561e9817919f71069b09a2507",
+  "file": "PunkHazard-V11-Kling45-review.mp4",
+  "width": 848,
+  "height": 480,
+  "seconds": 525,
+  "frames": 12600,
+  "fps": 24,
+  "audio": false,
+  "subtitles": [
+    "zho",
+    "jpn"
+  ],
+  "lines": 66,
+  "chapters": [
+    {
+      "n": 1,
+      "at": 0,
+      "stop": 45,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 2,
+      "at": 45,
+      "stop": 90,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 3,
+      "at": 90,
+      "stop": 135,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 4,
+      "at": 135,
+      "stop": 180,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 5,
+      "at": 180,
+      "stop": 225,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 6,
+      "at": 225,
+      "stop": 270,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 7,
+      "at": 270,
+      "stop": 315,
+      "label": "静态分镜"
+    },
+    {
+      "n": 8,
+      "at": 315,
+      "stop": 360,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 9,
+      "at": 360,
+      "stop": 405,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 10,
+      "at": 405,
+      "stop": 450,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 11,
+      "at": 450,
+      "stop": 490,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 12,
+      "at": 490,
+      "stop": 525,
+      "label": "可灵新回片"
+    }
+  ],
+  "decoded_frames": 12600,
+  "shots": [
+    {
+      "start": 0,
+      "stop": 45,
+      "source": "04_segment_trials/duel-v11-kling-p35/S01.mp4",
+      "kind": "new",
+      "id": "S01"
+    },
+    {
+      "start": 45,
+      "stop": 90,
+      "source": "04_segment_trials/duel-v11-kling-p35/S02.mp4",
+      "kind": "new",
+      "id": "S02"
+    },
+    {
+      "start": 90,
+      "stop": 135,
+      "source": "04_segment_trials/duel-v11-kling-p35/S03.mp4",
+      "kind": "new",
+      "id": "S03"
+    },
+    {
+      "start": 135,
+      "stop": 180,
+      "source": "04_segment_trials/duel-v11-kling-p35/S04.mp4",
+      "kind": "new",
+      "id": "S04"
+    },
+    {
+      "start": 180,
+      "stop": 225,
+      "source": "04_segment_trials/duel-v11-kling-p35/S05.mp4",
+      "kind": "new",
+      "id": "S05"
+    },
+    {
+      "start": 225,
+      "stop": 270,
+      "source": "04_segment_trials/duel-v11-kling-p35/S06.mp4",
+      "kind": "new",
+      "id": "S06"
+    },
+    {
+      "start": 270,
+      "stop": 271.5,
+      "source": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 271.5,
+      "stop": 273,
+      "source": "06_panels/storyboard_v05_03/F08a2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 273,
+      "stop": 276,
+      "source": "06_panels/storyboard_v05_03/F08a3_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 276,
+      "stop": 279,
+      "source": "06_panels/storyboard_v03_02/Q08a2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 279,
+      "stop": 282,
+      "source": "06_panels/storyboard_v05_03/F08b2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 282,
+      "stop": 284,
+      "source": "06_panels/storyboard_v05_03/F08b3_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 284,
+      "stop": 285.5,
+      "source": "06_panels/duel_v07/inlet.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 285.5,
+      "stop": 289,
+      "source": "06_panels/storyboard_v05_03/F08b4_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 289,
+      "stop": 291,
+      "source": "06_panels/storyboard_v03_02/Q08b4_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 291,
+      "stop": 293,
+      "source": "06_panels/storyboard_v05_03/F09a1_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 293,
+      "stop": 295,
+      "source": "06_panels/storyboard_v05_03/F09a3_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 295,
+      "stop": 298,
+      "source": "06_panels/storyboard_v05_03/F09a4_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 298,
+      "stop": 301,
+      "source": "06_panels/storyboard_v03_02/Q09a1_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 301,
+      "stop": 304,
+      "source": "06_panels/storyboard_v05_03/F09b2_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 304,
+      "stop": 305.5,
+      "source": "06_panels/storyboard_v05_03/F09b1_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 305.5,
+      "stop": 308,
+      "source": "06_panels/storyboard_v05_03/F09b3_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 308,
+      "stop": 310.25,
+      "source": "06_panels/storyboard_v05_03/F09b4_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 310.25,
+      "stop": 311.5,
+      "source": "06_panels/storyboard_v05_03/F10a2_D10.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 311.5,
+      "stop": 313,
+      "source": "06_panels/storyboard_v05_03/F10a3_D10.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 313,
+      "stop": 315,
+      "source": "06_panels/duel_v07/pillar.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 315,
+      "stop": 360,
+      "source": "04_segment_trials/duel-v11-kling-p35/S08.mp4",
+      "kind": "new",
+      "id": "S08"
+    },
+    {
+      "start": 360,
+      "stop": 405,
+      "source": "04_segment_trials/duel-v11-kling-p35/S09.mp4",
+      "kind": "new",
+      "id": "S09"
+    },
+    {
+      "start": 405,
+      "stop": 450,
+      "source": "04_segment_trials/duel-v11-kling-p35/S10.mp4",
+      "kind": "new",
+      "id": "S10"
+    },
+    {
+      "start": 450,
+      "stop": 490,
+      "source": "04_segment_trials/duel-v11-kling-p35/S11.mp4",
+      "kind": "new",
+      "id": "S11"
+    },
+    {
+      "start": 490,
+      "stop": 525,
+      "source": "04_segment_trials/duel-v11-kling-p35/S12.mp4",
+      "kind": "new",
+      "id": "S12"
+    }
+  ],
+  "boundaries": [
+    {
+      "at": 45,
+      "before": "S02",
+      "luma_change": 1.21,
+      "min_luma": 114.24
+    },
+    {
+      "at": 90,
+      "before": "S03",
+      "luma_change": 9.11,
+      "min_luma": 116.31
+    },
+    {
+      "at": 135,
+      "before": "S04",
+      "luma_change": 12.91,
+      "min_luma": 94.77
+    },
+    {
+      "at": 180,
+      "before": "S05",
+      "luma_change": 9.97,
+      "min_luma": 90.87
+    },
+    {
+      "at": 225,
+      "before": "S06",
+      "luma_change": 1.82,
+      "min_luma": 120.65
+    },
+    {
+      "at": 270,
+      "before": "S07",
+      "luma_change": 11.17,
+      "min_luma": 108.85
+    },
+    {
+      "at": 315,
+      "before": "S08",
+      "luma_change": 5.68,
+      "min_luma": 77.91
+    },
+    {
+      "at": 360,
+      "before": "S09",
+      "luma_change": 1.82,
+      "min_luma": 123.35
+    },
+    {
+      "at": 405,
+      "before": "S10",
+      "luma_change": 1.82,
+      "min_luma": 116.79
+    },
+    {
+      "at": 450,
+      "before": "S11",
+      "luma_change": 8.46,
+      "min_luma": 94.46
+    },
+    {
+      "at": 490,
+      "before": "S12",
+      "luma_change": 1.96,
+      "min_luma": 102.76
+    }
+  ],
+  "dark": [
+    [
+      5250,
+      5255,
+      6
+    ],
+    [
+      9965,
+      9965,
+      1
+    ],
+    [
+      9967,
+      9967,
+      1
+    ],
+    [
+      9969,
+      9969,
+      1
+    ]
+  ],
+  "long_hold": [
+    [
+      9697,
+      9718,
+      22
+    ],
+    [
+      12122,
+      12139,
+      18
+    ]
+  ]
+}

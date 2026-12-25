@@ -1,0 +1,116 @@
+{
+  "current_step": "project_charter",
+  "steps": {
+    "project_charter": {
+      "status": "in_progress",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "script_beats": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "character_bible": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "voice_premix": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "animatic_layout": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "keyframe_production": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "motion_and_sandbox": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "audio_mastering": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "typography_subtitles": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "final_delivery_qa": {
+      "status": "pending",
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    }
+  },
+  "updated_at": "2026-12-21T18:06:14+08:00"
+}

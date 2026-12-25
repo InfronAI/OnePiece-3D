@@ -1,0 +1,47 @@
+#btn-manage-project {flex:none;padding:7px 8px;gap:5px}
+#btn-manage-project:disabled,.dtab:disabled {opacity:.45;cursor:default}
+#project-manager {width:min(460px,94vw)}
+#project-manager form {padding:22px}
+#project-manager header,#project-manager footer {display:flex;align-items:center;gap:10px}
+#project-manager header {justify-content:space-between}
+#project-manager h2 {font-size:17px;margin:0}
+#project-manager label {display:block;color:var(--text-2);margin-top:18px;font-size:13px}
+#project-manager input {display:block;width:100%;font-size:15px;margin-top:7px;padding:10px 12px}
+#project-manager input,.bin-tools input[type=search] {color:var(--text);background:var(--bg);border:1px solid var(--border-hi);border-radius:8px}
+#project-manager input:focus,.bin-tools input:focus {outline:1px solid var(--accent)}
+#project-manager p {line-height:1.75;color:var(--text-2);font-size:14px;overflow-wrap:anywhere}
+#project-manager footer {justify-content:flex-end;margin-top:24px}
+#project-manager [data-delete] {margin-right:auto}
+.project-danger {color:#ff9797;border-color:transparent;background:none}
+.project-danger:hover {background:var(--danger-soft)}
+.project-danger.confirm {background:#bd414b;color:white}
+.project-error {font-size:13px;color:var(--danger);margin-top:10px}
+#ops-drawer {width:min(490px,97vw)}
+#ops-drawer [hidden] {display:none}
+#drawer-proj-title {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ops-drawer .dtab {display:flex;align-items:center;justify-content:center;flex:1;white-space:nowrap;padding:8px 4px;color:var(--text-2)}
+#ops-drawer .dtab.active {color:var(--accent);background:var(--accent-soft)}
+#ops-drawer .tab-count {color:inherit}
+.bin-hint,.bin-empty {font-size:13px;line-height:1.7;color:var(--text-2);margin:0 0 10px}
+.bin-empty {padding:20px 0;text-align:center;border:1px dashed var(--border-hi);border-radius:10px;margin-top:12px}
+.bin-tools,.bin-tools label,.bin-item {display:flex;align-items:center;gap:10px;font-size:13px}
+.bin-tools {position:sticky;top:-16px;background:var(--rail-bg);padding:12px 0;z-index:1}
+.bin-tools label {white-space:nowrap;gap:5px;cursor:pointer}
+.bin-tools input[type=search] {flex:1;min-width:0;width:100%;padding:8px 9px;font:inherit}
+#drawer-body input[type=checkbox] {width:15px;height:15px;flex:none;margin:0;accent-color:var(--accent);cursor:pointer}
+#drawer-body .btn {flex:none;font-size:12px;padding:7px 10px}
+#drawer-body .btn:disabled {opacity:.5;cursor:default}
+.bin-item {padding:12px 0;border-top:1px solid var(--border)}
+.bin-thumb {display:grid;place-items:center;overflow:hidden;flex:none;width:84px;height:54px;border-radius:6px;background:var(--surface-2);color:var(--text-2);font-size:12px}
+.bin-thumb img {width:100%;height:100%;object-fit:cover;min-height:0}
+.bin-info {flex:1;min-width:0;overflow-wrap:anywhere}
+.bin-info b {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.5;font-weight:550}
+.bin-info small,#drawer-body .list-card small {color:var(--text-2);font-size:12px;display:block;margin-top:4px;overflow-wrap:anywhere}
+.bin-history summary {cursor:pointer;padding:14px 0 10px;font-size:14px;font-weight:600}
+@media(max-width:740px){
+  #btn-manage-project span {display:none}
+  .project-switcher {gap:4px}
+  #ops-drawer .drawer-tabs,#drawer-body {padding-inline:12px}
+  .bin-item,.bin-tools {gap:7px}
+  .bin-thumb {width:60px;height:46px}
+}

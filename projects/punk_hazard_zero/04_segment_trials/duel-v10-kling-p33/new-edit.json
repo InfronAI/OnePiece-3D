@@ -1,0 +1,168 @@
+{
+  "sha256": "1b3116d746889baa45057ef9b90305ed89d003defbe4c5fa13894281231836df",
+  "file": "PunkHazard-V10-Kling45-new.mp4",
+  "width": 848,
+  "height": 480,
+  "seconds": 310,
+  "frames": 7440,
+  "fps": 24,
+  "audio": false,
+  "subtitles": [
+    "zho",
+    "jpn"
+  ],
+  "lines": 35,
+  "chapters": [
+    {
+      "n": 2,
+      "at": 0,
+      "stop": 45,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 3,
+      "at": 45,
+      "stop": 90,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 4,
+      "at": 90,
+      "stop": 135,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 6,
+      "at": 135,
+      "stop": 180,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 8,
+      "at": 180,
+      "stop": 225,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 10,
+      "at": 225,
+      "stop": 270,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 11,
+      "at": 270,
+      "stop": 310,
+      "label": "可灵新回片"
+    }
+  ],
+  "decoded_frames": 7440,
+  "shots": [
+    {
+      "start": 0,
+      "stop": 45,
+      "source": "04_segment_trials/duel-v10-kling-p33/S02.mp4",
+      "kind": "new",
+      "id": "S02"
+    },
+    {
+      "start": 45,
+      "stop": 90,
+      "source": "04_segment_trials/duel-v10-kling-p33/S03.mp4",
+      "kind": "new",
+      "id": "S03"
+    },
+    {
+      "start": 90,
+      "stop": 135,
+      "source": "04_segment_trials/duel-v10-kling-p33/S04.mp4",
+      "kind": "new",
+      "id": "S04"
+    },
+    {
+      "start": 135,
+      "stop": 180,
+      "source": "04_segment_trials/duel-v10-kling-p33/S06.mp4",
+      "kind": "new",
+      "id": "S06"
+    },
+    {
+      "start": 180,
+      "stop": 225,
+      "source": "04_segment_trials/duel-v10-kling-p33/S08.mp4",
+      "kind": "new",
+      "id": "S08"
+    },
+    {
+      "start": 225,
+      "stop": 270,
+      "source": "04_segment_trials/duel-v10-kling-p33/S10.mp4",
+      "kind": "new",
+      "id": "S10"
+    },
+    {
+      "start": 270,
+      "stop": 310,
+      "source": "04_segment_trials/duel-v10-kling-p33/S11.mp4",
+      "kind": "new",
+      "id": "S11"
+    }
+  ],
+  "boundaries": [
+    {
+      "at": 45,
+      "before": "S03",
+      "luma_change": 10.4,
+      "min_luma": 119.19
+    },
+    {
+      "at": 90,
+      "before": "S04",
+      "luma_change": 11.17,
+      "min_luma": 96.12
+    },
+    {
+      "at": 135,
+      "before": "S06",
+      "luma_change": 64.49,
+      "min_luma": 86.94
+    },
+    {
+      "at": 180,
+      "before": "S08",
+      "luma_change": 56.73,
+      "min_luma": 78.06
+    },
+    {
+      "at": 225,
+      "before": "S10",
+      "luma_change": 60.73,
+      "min_luma": 93.22
+    },
+    {
+      "at": 270,
+      "before": "S11",
+      "luma_change": 1.56,
+      "min_luma": 93.53
+    }
+  ],
+  "dark": [
+    [
+      4417,
+      4417,
+      1
+    ]
+  ],
+  "long_hold": [
+    [
+      2946,
+      2970,
+      25
+    ],
+    [
+      3212,
+      3238,
+      27
+    ]
+  ]
+}

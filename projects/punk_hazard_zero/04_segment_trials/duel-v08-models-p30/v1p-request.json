@@ -1,0 +1,78 @@
+{
+  "segment": "S01",
+  "title": "港口送别",
+  "model": "vega/vega-1.5-pro/reference-to-video",
+  "docs": "https://infron.ai/models/vega/vega-1.5-pro/reference-to-video/api-reference",
+  "source_revision": 30,
+  "script_revision": 8,
+  "art_revision": 10,
+  "part": "v1p",
+  "start_seconds": 33,
+  "request_seconds": 5,
+  "payload_local": {
+    "model": "vega/vega-1.5-pro/reference-to-video",
+    "duration": 5,
+    "resolution": "480p",
+    "generate_audio": true,
+    "aspect_ratio": "16:9",
+    "image_urls": [
+      "04_segment_trials/duel-v08-models-p30/inputs/afdd104cc3bc2aab.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/30f9e69c43e91f1d.jpg"
+    ],
+    "prompt": "外港清晨，手绘二维赛璐璐动画，环境空镜，无人。图1参考系缆桩粗糙的锈迹与暖光，图2参考防波堤、灯塔与驶出港口的船。一个完整的送别镜头。极近前景左侧是一只锈红的铸铁系缆桩，表面一根金色湿麻纤维被晨风吹动，一滴水从上面滑下。0到1秒焦点停在水珠上，海面上有远处的虚焦轮船。1到3秒水珠坠落，轻轻向右移动摄影机，前景的桩擦过画面左缘，焦点交给右远方一艘白色双烟囱铁船。3到5秒停稳，白船朝右上方驶过防波堤缺口，船体越来越小，两道白尾流朝左下散开，在水面留下宽大的V形缺口。潮水依次拍过近岸的三根木桩。冷蓝的水面，金色云边，克制粗细线条，少量几何阴影。风声、轻浪和汽笛逐渐远去。画面中只见设施与一艘船，干净无文字。"
+  },
+  "submitted_jpeg": [
+    "04_segment_trials/duel-v08-models-p30/inputs/afdd104cc3bc2aab.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/30f9e69c43e91f1d.jpg"
+  ],
+  "jpeg_sha256": [
+    "dacbc7a4cda950e3812752665ab334f7493cc5518d608d6e67a24cc3fa4ddbd5",
+    "7bba44624a0206eb26ae06d992c278506d6b7b89ffc3f0e252ff840b6cfbf98b"
+  ],
+  "input_sha256": [
+    "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+    "30f9e69c43e91f1db6bdf37259eafd74137700e12f134efdb3d36a87fd5cb983"
+  ],
+  "prompt_sha256": "8e8457f00c52b67d32802238776e8f6d764b311e49c27d4981c3d4cb1f1163be",
+  "kind": "独立环境空镜，按项目原创场景制作，不含人物。",
+  "originals": [
+    "06_panels/storyboard_v05_03/F01a1_D01.png",
+    "canvas_media/PH_art06_X20_场景氛围.png"
+  ],
+  "format_note": "图片按顺序转为 JPEG，以 Base64 发送。记录以项目相对路径代替长数据串。没有输入视频或音轨。",
+  "result": {
+    "status": "completed",
+    "cost": "0.466",
+    "model": "vega/vega-1.5-pro/reference-to-video",
+    "usage": {
+      "completion_tokens": 0,
+      "duration": 5,
+      "generate_audio": true,
+      "resolution": "480p"
+    },
+    "served_model": "vega/vega-1.5-pro/reference-to-video",
+    "media": {
+      "video": {
+        "duration": "5.041667",
+        "codec_name": "h264",
+        "width": 854,
+        "height": 480,
+        "nb_frames": "121",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "pix_fmt": "yuv420p"
+      },
+      "audio": {
+        "duration": "5.056009",
+        "codec_name": "aac",
+        "nb_frames": "220",
+        "channels": 2,
+        "sample_rate": "44100",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000"
+      }
+    },
+    "file": "S01p-Vega-1.5-Pro-480p.mp4",
+    "sha256": "dedcadbcc0d0160565c5bc1d837e5c6876dcdecfd866e9566ba87a1294184d39"
+  }
+}

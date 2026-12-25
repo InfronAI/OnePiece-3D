@@ -1,0 +1,66 @@
+{
+  "stage_code": "STG-01",
+  "stage_id": "bible_assets",
+  "title": "资产与画风基准库",
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "item_count": 8,
+  "online_count": 8,
+  "entries": [
+    {
+      "name": "ref_both_538.jpg",
+      "source_rel": "build/ext/refs/ref_both_538.jpg",
+      "pipeline_rel": "pipeline/01_bible/visual_anchors/ref_both_538.jpg",
+      "exists": true,
+      "size_bytes": 236122
+    },
+    {
+      "name": "ref_kuzan_2348.jpg",
+      "source_rel": "build/ext/refs/ref_kuzan_2348.jpg",
+      "pipeline_rel": "pipeline/01_bible/visual_anchors/ref_kuzan_2348.jpg",
+      "exists": true,
+      "size_bytes": 104196
+    },
+    {
+      "name": "ref_akainu_2388.jpg",
+      "source_rel": "build/ext/refs/ref_akainu_2388.jpg",
+      "pipeline_rel": "pipeline/01_bible/visual_anchors/ref_akainu_2388.jpg",
+      "exists": true,
+      "size_bytes": 157851
+    },
+    {
+      "name": "ref_island_3150.jpg",
+      "source_rel": "build/ext/refs/ref_island_3150.jpg",
+      "pipeline_rel": "pipeline/01_bible/visual_anchors/ref_island_3150.jpg",
+      "exists": true,
+      "size_bytes": 250688
+    },
+    {
+      "name": "kf_kuzan_saber.jpg",
+      "source_rel": "build/kling_demo/refs/kf_kuzan_saber.jpg",
+      "pipeline_rel": "pipeline/01_bible/visual_anchors/kf_kuzan_saber.jpg",
+      "exists": true,
+      "size_bytes": 700607
+    },
+    {
+      "name": "kf_akainu_meigo.jpg",
+      "source_rel": "build/kling_demo/refs/kf_akainu_meigo.jpg",
+      "pipeline_rel": "pipeline/01_bible/visual_anchors/kf_akainu_meigo.jpg",
+      "exists": true,
+      "size_bytes": 663155
+    },
+    {
+      "name": "castbook.py",
+      "source_rel": "manga/studio/castbook.py",
+      "pipeline_rel": "pipeline/01_bible/voice_cast/castbook.py",
+      "exists": true,
+      "size_bytes": 3955
+    },
+    {
+      "name": "official_wav_pool",
+      "source_rel": "build/retake/cast",
+      "pipeline_rel": "pipeline/01_bible/voice_cast/official_wav_pool",
+      "exists": true,
+      "size_bytes": 0
+    }
+  ]
+}

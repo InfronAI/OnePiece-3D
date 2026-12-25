@@ -1,0 +1,52 @@
+{
+  "stage_code": "STG-02",
+  "stage_id": "core_restore",
+  "title": "第二幕正片无痕精修（定版锁定）",
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "item_count": 6,
+  "online_count": 6,
+  "entries": [
+    {
+      "name": "picture_4x_restored.mp4",
+      "source_rel": "build/v4/picture.mp4",
+      "pipeline_rel": "pipeline/02_core_master/picture_4x_restored.mp4",
+      "exists": true,
+      "size_bytes": 283279310
+    },
+    {
+      "name": "audio_official_master.wav",
+      "source_rel": "out/Strait_JP_v4.wav",
+      "pipeline_rel": "pipeline/02_core_master/audio_official_master.wav",
+      "exists": true,
+      "size_bytes": 21844964
+    },
+    {
+      "name": "Strait_OP_JP.mp4",
+      "source_rel": "out/Strait_OP_JP.mp4",
+      "pipeline_rel": "pipeline/02_core_master/Strait_OP_JP.mp4",
+      "exists": true,
+      "size_bytes": 290772466
+    },
+    {
+      "name": "Strait_OP_JP_HEVC.mp4",
+      "source_rel": "out/Strait_OP_JP_HEVC.mp4",
+      "pipeline_rel": "pipeline/02_core_master/Strait_OP_JP_HEVC.mp4",
+      "exists": true,
+      "size_bytes": 176434776
+    },
+    {
+      "name": "Strait_OP-audit.json",
+      "source_rel": "out/Strait_OP-audit.json",
+      "pipeline_rel": "pipeline/02_core_master/Strait_OP-audit.json",
+      "exists": true,
+      "size_bytes": 1696
+    },
+    {
+      "name": "source_reference_BV1MBmdzrEgv.mp4",
+      "source_rel": "reference/BV1MBmdzrEgv.mp4",
+      "pipeline_rel": "pipeline/02_core_master/source_reference_BV1MBmdzrEgv.mp4",
+      "exists": true,
+      "size_bytes": 47214131
+    }
+  ]
+}

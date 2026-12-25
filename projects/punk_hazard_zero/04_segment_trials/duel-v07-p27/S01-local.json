@@ -1,0 +1,84 @@
+{
+  "script_revision": 7,
+  "source_revision": 27,
+  "segment": "S01",
+  "type": "local_project_video_edit",
+  "file": "S01-V09.2-local-45s.mp4",
+  "output_sha256": "1745b7143c721d8bae60602c4a40342d3e3e93028a2718d22d82bf750d02e4e4",
+  "media": {
+    "video": {
+      "duration": "45.000000",
+      "codec_name": "h264",
+      "width": 800,
+      "height": 448,
+      "nb_frames": "1080",
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "pix_fmt": "yuv420p"
+    },
+    "audio": {
+      "duration": "45.000000",
+      "codec_name": "aac",
+      "nb_frames": "1939",
+      "channels": 2,
+      "sample_rate": "44100",
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000"
+    }
+  },
+  "inputs": [
+    {
+      "rel": "04_segment_trials/S01-v09/V09.1-S01-rescue-480p.mp4",
+      "sha256": "a223e7d809ad5734ee5b4a239de962e672801e6b2a8fefc1754cf72413243098"
+    },
+    {
+      "rel": "04_segment_trials/S01-v05/V05-Kling45-S01-rescue-480p.mp4",
+      "sha256": "899683d027d61cb266a906f3fc8fdb2de2427ac28d70003274918a68774e9147"
+    }
+  ],
+  "edit_frames_24fps_exclusive_end": [
+    [
+      0,
+      0,
+      32,
+      32,
+      ""
+    ],
+    [
+      1,
+      31,
+      59,
+      28,
+      "crop=704:394:96:38"
+    ],
+    [
+      0,
+      60,
+      438,
+      378,
+      ""
+    ],
+    [
+      0,
+      438,
+      446,
+      12,
+      ""
+    ],
+    [
+      0,
+      456,
+      466,
+      16,
+      "crop=478:268:194:46"
+    ],
+    [
+      0,
+      466,
+      1080,
+      614,
+      ""
+    ]
+  ],
+  "description": "本地试剪 V09.2。采用 V09.1 原声音轨与大部分画面，补入 V05 船上收缆反打。去掉断绳落冰后看似独立绳圈的十帧，留时间给绳丝崩断和手套推结的近景。按剧本边界输出 1080 帧。云端 S01 本次未出片。"
+}

@@ -1,0 +1,24 @@
+{
+  "plan_key": "b7660f81aaa61788dbabae8eaab6cbba82d8ff178cf2a650b1efeec41a73f7f1",
+  "label": "松手 · 开场 5 秒 A/B",
+  "scene": "D01",
+  "seconds": 5,
+  "planned_seconds": 16,
+  "submitted": 15,
+  "completed": 12,
+  "billed": "5.1644",
+  "reserved": "6.00",
+  "approved": false,
+  "outputs": {
+    "sd2-B.mp4": "d2a78e44aef742d5cbcad78eab2fde0bc7a9f300390f2d5a1ea4595bf71613a4",
+    "sd2-A1.mp4": "f115de68b9dce284c26f581380ebccc0b37ebfde0ccdff47e8f4f2a9af278964",
+    "k45.mp4": "1aa8851cd4e7982eb704876a85eb007d8f0e5cb5d473f1b503ab0e758903bc80",
+    "k40.mp4": "e64deb57689d54c3417acf587e163c2f490471e10334a88a836fdbca08bb6db8",
+    "k45-B.mp4": "afa294e815bb848bb84fe3337278b16a8e629b6d67c259fad4cc8231899da70b",
+    "k45-A.mp4": "a9162260d66f6aac16b50af09f2d29a1019a7bc3de030097dc70f9f78719a35f",
+    "k40-B.mp4": "4f690c12987d3390887c90ff122daea6ec0d6224db34d932a02b8b238f8c0974",
+    "k40-A.mp4": "8ba7578fd911bf4ae24a48a0d9262ad98c6e540fad87a2dd6b21c6c2584025a9",
+    "mix.mp4": "1e592522c19f0810db1df184cd4afe5757c857da8f9a04a4489287b28400a3dc",
+    "archive.mp4": "fc6ba9130f94ab19dbe6488925b1649042377cfb9ddbce2803ba5a7f07acf634"
+  }
+}

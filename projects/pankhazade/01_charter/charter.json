@@ -1,0 +1,15 @@
+{
+  "slug": "pankhazade",
+  "title": "庞克哈扎德 - 10日之战",
+  "track": "Track A (0->1 From-Scratch Industrial Pipeline)",
+  "preset_id": "toei_cel_2d_sakuga",
+  "style_route": "东映 2D 全彩赛璐璐高燃快剪（60fps）",
+  "fps": 60,
+  "audio_mode": "battle_bgm_sfx_and_move_shouts",
+  "human_scale_normalization": false,
+  "target_duration_s": 180,
+  "budget_cap_usd": 25,
+  "created_at": "2026-12-21T18:06:14+08:00",
+  "stages_count": 10,
+  "premise": ""
+}

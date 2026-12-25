@@ -1,0 +1,906 @@
+{
+  "plan": "trial_v06_04",
+  "revision": 6,
+  "art_revision": 9,
+  "stage": "镜头试拍",
+  "project": "punk_hazard_zero",
+  "total_usd": "9.5323",
+  "reserved_unsettled_usd": "2.10",
+  "authorized_batch_cap_usd": "20",
+  "jobs": [
+    {
+      "profile": "seedance",
+      "label": "Seedance 2.0",
+      "segment": "D01-01",
+      "model": "bytedance/seedance-2.0/reference-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.0/reference-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 1,
+          "caption": "断的是细丝",
+          "code": "F01a1",
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "role": "剧情第1格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "@图片1"
+        },
+        {
+          "number": 2,
+          "caption": "船在走，人没走",
+          "code": "F01a2",
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "role": "剧情第2格，段内1.4秒",
+          "slot": "{{image_2}}",
+          "tag": "@图片2"
+        },
+        {
+          "number": 3,
+          "caption": "活扣收紧",
+          "code": "F01a3",
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "role": "剧情第3格，段内3秒",
+          "slot": "{{image_3}}",
+          "tag": "@图片3"
+        },
+        {
+          "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "who": "水兵",
+          "caption": "M01 歪帽新兵",
+          "role": "仅参考水兵造型",
+          "slot": "{{image_4}}",
+          "tag": "@图片4"
+        },
+        {
+          "rel": "canvas_media/PH_art06_X17_场景氛围.png",
+          "who": "美术",
+          "caption": "X17 外港俯瞰",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_5}}",
+          "tag": "@图片5"
+        },
+        {
+          "rel": "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+          "who": "美术",
+          "caption": "T2 跨海研究所",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_6}}",
+          "tag": "@图片6"
+        }
+      ],
+      "input_sha256": [
+        "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+        "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+        "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+        "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c",
+        "b6bcdefe11797593c8230fefdd4b8ba0f6c9b2e14123d8d623979fd44248b590",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a"
+      ],
+      "payload_local": {
+        "model": "bytedance/seedance-2.0/reference-to-video",
+        "duration": "5",
+        "resolution": "720p",
+        "image_urls": [
+          "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "canvas_media/PH_art06_X17_场景氛围.png",
+          "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png"
+        ],
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 610001,
+        "prompt": "《海贼王》庞克哈萨德篇，手绘赛璐璐电影质感，硬边分层暗面，粗细墨线随动作变化。外景 · 庞克哈萨德，研究所外港 · 第一日清晨。蓝灰冷晨，海面斜光从画左擦亮白帽和金穗，脸背光侧保留清晰轮廓。\n@图片1 断的是细丝，剧情第1格，段内0秒\n@图片2 船在走，人没走，剧情第2格，段内1.4秒\n@图片3 活扣收紧，剧情第3格，段内3秒\n@图片4 M01 歪帽新兵，仅参考水兵造型\n@图片5 X17 外港俯瞰，只参考空间、光色及笔触\n@图片6 T2 跨海研究所，只参考空间、光色及笔触\n黑发新兵，白帽微歪，蓝领白衫，绳圈勒右腕。未入镜者不补画，衣物变化以本段动作和分镜为准。\n运镜与衔接　85mm 微距从背光的水珠起，沿绳急退到船尾，跟水兵视线倾斜至舷下。保留左岸右船，红印只在右腕。暗场由剪辑压入。\n按本段相对秒数依次表演\n0秒　黑场里先响了一声，很轻，像有人咬断了线。晨光从锈红色缆桩背后漏过来。湿麻绳拧紧，一根沾着水珠的细丝突然弹直，水珠留在原处。\n1.4秒　沿着绳子急拉开。左边是研究所的跨海拱管，右边，最后一艘军舰正把栈桥甩在身后。船尾一个歪戴白帽的黑发水兵还在解最后一圈活扣。\n3秒　他想抽手，绳圈已经勒住右腕。眼前一晃，甲板立了起来。他左掌拍住舷沿，指甲刮过一道白漆。舷外，水和铁壁之间只剩一条窄缝。\n只说以下日语，按顺序，角色名不念。水兵「待ってください！」\n声音　先干响后起引擎，呼救被风截短，最后听见指甲刮漆。无字幕、无画面文字，无配乐。有效动作在5秒结束。"
+      },
+      "params": {
+        "duration": "5",
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 610001
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "failed",
+      "cost_usd": null,
+      "reason": "平台提示输出可能涉及版权限制，未返回视频。",
+      "reserved_usd": "2.10"
+    },
+    {
+      "profile": "seedance",
+      "label": "Seedance 2.0",
+      "segment": "D16-02",
+      "model": "bytedance/seedance-2.0/reference-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.0/reference-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 157,
+          "caption": "船又回来了",
+          "code": "F16b1",
+          "rel": "06_panels/storyboard_v05_03/F16b1_D16.png",
+          "role": "剧情第157格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "@图片1"
+        },
+        {
+          "number": 158,
+          "caption": "漂回来的栏杆",
+          "code": "F16b2",
+          "rel": "06_panels/storyboard_v05_03/F16b2_D16.png",
+          "role": "剧情第158格，段内1.5秒",
+          "slot": "{{image_2}}",
+          "tag": "@图片2"
+        },
+        {
+          "number": 159,
+          "caption": "袖口",
+          "code": "F16b3",
+          "rel": "06_panels/storyboard_v05_03/F16b3_D16.png",
+          "role": "剧情第159格，段内2.8秒",
+          "slot": "{{image_3}}",
+          "tag": "@图片3"
+        },
+        {
+          "number": 160,
+          "caption": "最后一圈涟漪",
+          "code": "F16b4",
+          "rel": "06_panels/storyboard_v05_03/F16b4_D16.png",
+          "role": "剧情第160格，段内3.9秒",
+          "slot": "{{image_4}}",
+          "tag": "@图片4"
+        },
+        {
+          "rel": "canvas_media/PH_art06_X23_场景氛围.png",
+          "who": "美术",
+          "caption": "X23 冰火潮界",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_5}}",
+          "tag": "@图片5"
+        },
+        {
+          "rel": "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+          "who": "美术",
+          "caption": "W2 十日后的白昼",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_6}}",
+          "tag": "@图片6"
+        },
+        {
+          "rel": "canvas_media/PH_art06_X24_场景氛围.png",
+          "who": "美术",
+          "caption": "X24 潮线上的残骸",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_7}}",
+          "tag": "@图片7"
+        }
+      ],
+      "input_sha256": [
+        "8f64e78c614a569877e91e982514a5631db84a48e299706fb247032b2c4f8286",
+        "38f8a03de1b162ed4e6c497c0ec945e41cc7a8fbe0188470cc66553d4a5496fc",
+        "5e32f85497fc8961301e19eb4a8ad8b7ccbcae4da82390181ac2756b6079fbe9",
+        "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd",
+        "8707d68aeeb9cf33046e9cd7bb2df03387a1ca33599cfcc0690d7b6f2b65e365",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9",
+        "520b1a4e052e7f3fefa9ea41bd40976c5389d93500839aae4804d233878f2a45"
+      ],
+      "payload_local": {
+        "model": "bytedance/seedance-2.0/reference-to-video",
+        "duration": "5",
+        "resolution": "720p",
+        "image_urls": [
+          "06_panels/storyboard_v05_03/F16b1_D16.png",
+          "06_panels/storyboard_v05_03/F16b2_D16.png",
+          "06_panels/storyboard_v05_03/F16b3_D16.png",
+          "06_panels/storyboard_v05_03/F16b4_D16.png",
+          "canvas_media/PH_art06_X23_场景氛围.png",
+          "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+          "canvas_media/PH_art06_X24_场景氛围.png"
+        ],
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 610054,
+        "prompt": "《海贼王》庞克哈萨德篇，手绘赛璐璐电影质感，硬边分层暗面，粗细墨线随动作变化。外景 · 断桥与外海 · 白昼。高亮白昼，海面银色反光，红蓝余色逐渐褪去。\n@图片1 船又回来了，剧情第157格，段内0秒\n@图片2 漂回来的栏杆，剧情第158格，段内1.5秒\n@图片3 袖口，剧情第159格，段内2.8秒\n@图片4 最后一圈涟漪，剧情第160格，段内3.9秒\n@图片5 X23 冰火潮界，只参考空间、光色及笔触\n@图片6 W2 十日后的白昼，只参考空间、光色及笔触\n@图片7 X24 潮线上的残骸，只参考空间、光色及笔触\n\n运镜与衔接　匹配白光到冰山，顺艇首浪返回断栏。紫翻领褶子在水里抹平，两只空袖口碰一次后分开，停在小涟漪上，剪辑切黑。\n按本段相对秒数依次表演\n0秒　借这片白切到冰山。救生艇绕过山脚，一道白色尾流向岸边划来。开场那道拱管只剩半边。艇首压下一道浪。\n1.5秒　顺着浪往岸上去。断掉的栏杆横漂在浅水里，两件大衣还挂在上面。紫色翻领上，那道没抹平的褶子浸了水，慢慢松开。\n2.8秒　两只空袖子在水里各打了半个转。浪从栏杆下面穿过去，把两只袖口轻轻推到一起。碰了一下，分开。\n3.9秒　画面只剩两只袖口之间一圈很小的水纹。切黑。一声水响。\n全段无人说话，保留动作和环境声。\n声音　远处发动机渐弱，近处只有一下水响，尾黑不加对白。无字幕、无画面文字，无配乐。有效动作在4.5秒结束。末尾再留0.5秒环境余量，只延续水、风或衣角，不加下一动作。"
+      },
+      "params": {
+        "duration": "5",
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 610054
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.7623",
+      "sha256": "0ecc564bf3c1e9e8008d138c906867a1949e1e526333b2461ea548dcb506c0a1",
+      "file": "screen_tests/0ecc564bf3c1e9e8008d138c906867a1.mp4",
+      "actual_seconds": 5.041667,
+      "format": "1280 × 720",
+      "review": "白场接冰崖，艇浪带到断栏，两只空袖口轻碰再分开。水纹留在两袖之间，发动机声让位给水滴，收得很静。"
+    },
+    {
+      "profile": "kling",
+      "label": "可灵 4.0",
+      "segment": "D01-01",
+      "model": "kling/kling-4.0/image-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 1,
+          "caption": "断的是细丝",
+          "code": "F01a1",
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "role": "剧情第1格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "首帧"
+        },
+        {
+          "number": 2,
+          "caption": "船在走，人没走",
+          "code": "F01a2",
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "role": "剧情第2格，段内1.4秒",
+          "slot": "{{image_2}}",
+          "tag": "中间帧 1"
+        },
+        {
+          "number": 3,
+          "caption": "活扣收紧",
+          "code": "F01a3",
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "role": "剧情第3格，段内3秒",
+          "slot": "{{image_3}}",
+          "tag": "尾帧"
+        }
+      ],
+      "input_sha256": [
+        "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+        "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+        "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0"
+      ],
+      "payload_local": {
+        "model": "kling/kling-4.0/image-to-video",
+        "duration": 5,
+        "resolution": "720p",
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "dynamic_range": "sdr",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "image_urls": [
+          "06_panels/storyboard_v05_03/F01a2_D01.png"
+        ],
+        "prompt": "依次经过给定关键帧，镜位变化用干净切镜，人物不融化变形。《海贼王》庞克哈萨德篇，手绘赛璐璐电影质感，硬边分层暗面，粗细墨线随动作变化。蓝灰冷晨，海面斜光从画左擦亮白帽和金穗，脸背光侧保留清晰轮廓。\n85mm 微距从背光的水珠起，沿绳急退到船尾，跟水兵视线倾斜至舷下。保留左岸右船，红印只在右腕。暗场由剪辑压入。\n首帧 · 0秒　断的是细丝。黑场里先响了一声，很轻，像有人咬断了线。晨光从锈红色缆桩背后漏过来。湿麻绳拧紧，一根沾着水珠的细丝突然弹直，水珠留在原处。\n中间帧 1 · 1.4秒　船在走，人没走。沿着绳子急拉开。左边是研究所的跨海拱管，右边，最后一艘军舰正把栈桥甩在身后。船尾一个歪戴白帽的黑发水兵还在解最后一圈活扣。\n尾帧 · 3秒　活扣收紧。他想抽手，绳圈已经勒住右腕。眼前一晃，甲板立了起来。他左掌拍住舷沿，指甲刮过一道白漆。舷外，水和铁壁之间只剩一条窄缝。\n只说以下日语，按顺序，角色名不念。水兵「待ってください！」先干响后起引擎，呼救被风截短，最后听见指甲刮漆。无字幕、无画面文字，无配乐。有效动作在5秒结束。"
+      },
+      "params": {
+        "duration": 5,
+        "resolution": "720p",
+        "dynamic_range": "sdr"
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.785",
+      "sha256": "6a83a2a2c2cf393aaff9186d11504dd2b5553daaf43ee7be2b9aa71d607baf42",
+      "file": "screen_tests/6a83a2a2c2cf393aaff9186d11504dd2.mp4",
+      "actual_seconds": 5.041667,
+      "format": "1280 × 716",
+      "review": "水兵喊出日语对白，手从抓绳到撑住船舷的动作连贯。约 3 秒时左腕多出一道红痕，需注意左右手连续性。"
+    },
+    {
+      "profile": "kling",
+      "label": "可灵 4.0",
+      "segment": "D16-02",
+      "model": "kling/kling-4.0/image-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 157,
+          "caption": "船又回来了",
+          "code": "F16b1",
+          "rel": "06_panels/storyboard_v05_03/F16b1_D16.png",
+          "role": "剧情第157格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "首帧"
+        },
+        {
+          "number": 158,
+          "caption": "漂回来的栏杆",
+          "code": "F16b2",
+          "rel": "06_panels/storyboard_v05_03/F16b2_D16.png",
+          "role": "剧情第158格，段内1.5秒",
+          "slot": "{{image_2}}",
+          "tag": "中间帧 1"
+        },
+        {
+          "number": 159,
+          "caption": "袖口",
+          "code": "F16b3",
+          "rel": "06_panels/storyboard_v05_03/F16b3_D16.png",
+          "role": "剧情第159格，段内2.8秒",
+          "slot": "{{image_3}}",
+          "tag": "中间帧 2"
+        },
+        {
+          "number": 160,
+          "caption": "最后一圈涟漪",
+          "code": "F16b4",
+          "rel": "06_panels/storyboard_v05_03/F16b4_D16.png",
+          "role": "剧情第160格，段内3.9秒",
+          "slot": "{{image_4}}",
+          "tag": "尾帧"
+        }
+      ],
+      "input_sha256": [
+        "8f64e78c614a569877e91e982514a5631db84a48e299706fb247032b2c4f8286",
+        "38f8a03de1b162ed4e6c497c0ec945e41cc7a8fbe0188470cc66553d4a5496fc",
+        "5e32f85497fc8961301e19eb4a8ad8b7ccbcae4da82390181ac2756b6079fbe9",
+        "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd"
+      ],
+      "payload_local": {
+        "model": "kling/kling-4.0/image-to-video",
+        "duration": 5,
+        "resolution": "720p",
+        "start_image_url": "06_panels/storyboard_v05_03/F16b1_D16.png",
+        "dynamic_range": "sdr",
+        "end_image_url": "06_panels/storyboard_v05_03/F16b4_D16.png",
+        "image_urls": [
+          "06_panels/storyboard_v05_03/F16b2_D16.png",
+          "06_panels/storyboard_v05_03/F16b3_D16.png"
+        ],
+        "prompt": "依次经过给定关键帧，镜位变化用干净切镜，人物不融化变形。《海贼王》庞克哈萨德篇，手绘赛璐璐电影质感，硬边分层暗面，粗细墨线随动作变化。高亮白昼，海面银色反光，红蓝余色逐渐褪去。\n匹配白光到冰山，顺艇首浪返回断栏。紫翻领褶子在水里抹平，两只空袖口碰一次后分开，停在小涟漪上，剪辑切黑。\n首帧 · 0秒　船又回来了。借这片白切到冰山。救生艇绕过山脚，一道白色尾流向岸边划来。开场那道拱管只剩半边。艇首压下一道浪。\n中间帧 1 · 1.5秒　漂回来的栏杆。顺着浪往岸上去。断掉的栏杆横漂在浅水里，两件大衣还挂在上面。紫色翻领上，那道没抹平的褶子浸了水，慢慢松开。\n中间帧 2 · 2.8秒　袖口。两只空袖子在水里各打了半个转。浪从栏杆下面穿过去，把两只袖口轻轻推到一起。碰了一下，分开。\n尾帧 · 3.9秒　最后一圈涟漪。画面只剩两只袖口之间一圈很小的水纹。切黑。一声水响。\n全段无人说话，保留动作和环境声。远处发动机渐弱，近处只有一下水响，尾黑不加对白。无字幕、无画面文字，无配乐。有效动作在4.5秒结束。末尾再留0.5秒环境余量，只延续水、风或衣角，不加下一动作。"
+      },
+      "params": {
+        "duration": 5,
+        "resolution": "720p",
+        "dynamic_range": "sdr"
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.785",
+      "sha256": "8fa6167231be4c69706c913424abead7769c39cd852e32e24dff028d92883de5",
+      "file": "screen_tests/8fa6167231be4c69706c913424abead7.mp4",
+      "actual_seconds": 5.041667,
+      "format": "1280 × 716",
+      "review": "浪撞上断栏后，袖口相碰并抬离水面，水滴落下的动作很清楚。抬起的幅度较大，水声也偏重。"
+    },
+    {
+      "profile": "horse",
+      "label": "HappyHorse 1.1",
+      "segment": "D01-01",
+      "model": "happyhorse/happyhorse1.1/reference-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/happyhorse/happyhorse1.1/reference-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "who": "水兵",
+          "caption": "M01 歪帽新兵",
+          "role": "仅参考水兵造型",
+          "slot": "{{image_1}}",
+          "tag": "character1"
+        },
+        {
+          "number": 1,
+          "caption": "断的是细丝",
+          "code": "F01a1",
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "role": "剧情第1格，段内0秒",
+          "slot": "{{image_2}}",
+          "tag": "参考图2"
+        },
+        {
+          "number": 2,
+          "caption": "船在走，人没走",
+          "code": "F01a2",
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "role": "剧情第2格，段内1.4秒",
+          "slot": "{{image_3}}",
+          "tag": "参考图3"
+        },
+        {
+          "number": 3,
+          "caption": "活扣收紧",
+          "code": "F01a3",
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "role": "剧情第3格，段内3秒",
+          "slot": "{{image_4}}",
+          "tag": "参考图4"
+        },
+        {
+          "rel": "canvas_media/PH_art06_X17_场景氛围.png",
+          "who": "美术",
+          "caption": "X17 外港俯瞰",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_5}}",
+          "tag": "参考图5"
+        },
+        {
+          "rel": "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+          "who": "美术",
+          "caption": "T2 跨海研究所",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_6}}",
+          "tag": "参考图6"
+        }
+      ],
+      "input_sha256": [
+        "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c",
+        "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+        "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+        "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+        "b6bcdefe11797593c8230fefdd4b8ba0f6c9b2e14123d8d623979fd44248b590",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a"
+      ],
+      "payload_local": {
+        "model": "happyhorse/happyhorse1.1/reference-to-video",
+        "duration": 5,
+        "resolution": "720p",
+        "image_urls": [
+          "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "canvas_media/PH_art06_X17_场景氛围.png",
+          "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png"
+        ],
+        "aspect_ratio": "16:9",
+        "seed": 710001,
+        "n": 1,
+        "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。蓝灰冷晨，海面斜光从画左擦亮白帽和金穗，脸背光侧保留清晰轮廓。《海贼王》庞克哈萨德篇，手绘赛璐璐电影质感，硬边分层暗面，粗细墨线随动作变化。\ncharacter1 为黑发新兵，白帽微歪，蓝领白衫，绳圈勒右腕\n动作及空间参照　参考图2 断的是细丝、参考图3 船在走，人没走、参考图4 活扣收紧、参考图5 X17 外港俯瞰、参考图6 T2 跨海研究所。只让镜头中可见的说话人动嘴，听者用呼吸、眼神和握力回应。参考造型不新增出场人物。\n只说以下日语，按顺序，角色名不念。水兵「待ってください！」\n0秒　黑场里先响了一声，很轻，像有人咬断了线。晨光从锈红色缆桩背后漏过来。湿麻绳拧紧，一根沾着水珠的细丝突然弹直，水珠留在原处。\n1.4秒　沿着绳子急拉开。左边是研究所的跨海拱管，右边，最后一艘军舰正把栈桥甩在身后。船尾一个歪戴白帽的黑发水兵还在解最后一圈活扣。\n3秒　他想抽手，绳圈已经勒住右腕。眼前一晃，甲板立了起来。他左掌拍住舷沿，指甲刮过一道白漆。舷外，水和铁壁之间只剩一条窄缝。\n摄影　85mm 微距从背光的水珠起，沿绳急退到船尾，跟水兵视线倾斜至舷下。保留左岸右船，红印只在右腕。暗场由剪辑压入。\n声音　先干响后起引擎，呼救被风截短，最后听见指甲刮漆。无字幕、无画面文字，无配乐。有效动作在5秒结束。"
+      },
+      "params": {
+        "duration": 5,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "seed": 710001,
+        "n": 1
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.7",
+      "sha256": "9f192c1dd01719eec8a34f88e566daf5c3aa52496318353603f8b55bef0e9013",
+      "file": "screen_tests/9f192c1dd01719eec8a34f88e566daf5.mp4",
+      "actual_seconds": 5.041667,
+      "format": "1280 × 720",
+      "review": "缆桩、军舰和水兵的关系清楚，白帽与右腕都对得上。转到俯视后停留较久，末段主要是水在动。"
+    },
+    {
+      "profile": "horse",
+      "label": "HappyHorse 1.1",
+      "segment": "D16-02",
+      "model": "happyhorse/happyhorse1.1/reference-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/happyhorse/happyhorse1.1/reference-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 157,
+          "caption": "船又回来了",
+          "code": "F16b1",
+          "rel": "06_panels/storyboard_v05_03/F16b1_D16.png",
+          "role": "剧情第157格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "参考图1"
+        },
+        {
+          "number": 158,
+          "caption": "漂回来的栏杆",
+          "code": "F16b2",
+          "rel": "06_panels/storyboard_v05_03/F16b2_D16.png",
+          "role": "剧情第158格，段内1.5秒",
+          "slot": "{{image_2}}",
+          "tag": "参考图2"
+        },
+        {
+          "number": 159,
+          "caption": "袖口",
+          "code": "F16b3",
+          "rel": "06_panels/storyboard_v05_03/F16b3_D16.png",
+          "role": "剧情第159格，段内2.8秒",
+          "slot": "{{image_3}}",
+          "tag": "参考图3"
+        },
+        {
+          "number": 160,
+          "caption": "最后一圈涟漪",
+          "code": "F16b4",
+          "rel": "06_panels/storyboard_v05_03/F16b4_D16.png",
+          "role": "剧情第160格，段内3.9秒",
+          "slot": "{{image_4}}",
+          "tag": "参考图4"
+        },
+        {
+          "rel": "canvas_media/PH_art06_X23_场景氛围.png",
+          "who": "美术",
+          "caption": "X23 冰火潮界",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_5}}",
+          "tag": "参考图5"
+        },
+        {
+          "rel": "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+          "who": "美术",
+          "caption": "W2 十日后的白昼",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_6}}",
+          "tag": "参考图6"
+        },
+        {
+          "rel": "canvas_media/PH_art06_X24_场景氛围.png",
+          "who": "美术",
+          "caption": "X24 潮线上的残骸",
+          "role": "只参考空间、光色及笔触",
+          "slot": "{{image_7}}",
+          "tag": "参考图7"
+        }
+      ],
+      "input_sha256": [
+        "8f64e78c614a569877e91e982514a5631db84a48e299706fb247032b2c4f8286",
+        "38f8a03de1b162ed4e6c497c0ec945e41cc7a8fbe0188470cc66553d4a5496fc",
+        "5e32f85497fc8961301e19eb4a8ad8b7ccbcae4da82390181ac2756b6079fbe9",
+        "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd",
+        "8707d68aeeb9cf33046e9cd7bb2df03387a1ca33599cfcc0690d7b6f2b65e365",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9",
+        "520b1a4e052e7f3fefa9ea41bd40976c5389d93500839aae4804d233878f2a45"
+      ],
+      "payload_local": {
+        "model": "happyhorse/happyhorse1.1/reference-to-video",
+        "duration": 5,
+        "resolution": "720p",
+        "image_urls": [
+          "06_panels/storyboard_v05_03/F16b1_D16.png",
+          "06_panels/storyboard_v05_03/F16b2_D16.png",
+          "06_panels/storyboard_v05_03/F16b3_D16.png",
+          "06_panels/storyboard_v05_03/F16b4_D16.png",
+          "canvas_media/PH_art06_X23_场景氛围.png",
+          "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+          "canvas_media/PH_art06_X24_场景氛围.png"
+        ],
+        "aspect_ratio": "16:9",
+        "seed": 710054,
+        "n": 1,
+        "prompt": "外景 · 断桥与外海 · 白昼。高亮白昼，海面银色反光，红蓝余色逐渐褪去。《海贼王》庞克哈萨德篇，手绘赛璐璐电影质感，硬边分层暗面，粗细墨线随动作变化。\n\n动作及空间参照　参考图1 船又回来了、参考图2 漂回来的栏杆、参考图3 袖口、参考图4 最后一圈涟漪、参考图5 X23 冰火潮界、参考图6 W2 十日后的白昼、参考图7 X24 潮线上的残骸。只让镜头中可见的说话人动嘴，听者用呼吸、眼神和握力回应。参考造型不新增出场人物。\n全段无人说话，保留动作和环境声。\n0秒　借这片白切到冰山。救生艇绕过山脚，一道白色尾流向岸边划来。开场那道拱管只剩半边。艇首压下一道浪。\n1.5秒　顺着浪往岸上去。断掉的栏杆横漂在浅水里，两件大衣还挂在上面。紫色翻领上，那道没抹平的褶子浸了水，慢慢松开。\n2.8秒　两只空袖子在水里各打了半个转。浪从栏杆下面穿过去，把两只袖口轻轻推到一起。碰了一下，分开。\n3.9秒　画面只剩两只袖口之间一圈很小的水纹。切黑。一声水响。\n摄影　匹配白光到冰山，顺艇首浪返回断栏。紫翻领褶子在水里抹平，两只空袖口碰一次后分开，停在小涟漪上，剪辑切黑。\n声音　远处发动机渐弱，近处只有一下水响，尾黑不加对白。无字幕、无画面文字，无配乐。有效动作在4.5秒结束。末尾再留0.5秒环境余量，只延续水、风或衣角，不加下一动作。"
+      },
+      "params": {
+        "duration": 5,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "seed": 710054,
+        "n": 1
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.7",
+      "sha256": "79e057dc28de8043597037ddc833baa7bca871466182603bb24b1d85b1331094",
+      "file": "screen_tests/79e057dc28de8043597037ddc833baa7.mp4",
+      "actual_seconds": 5.041667,
+      "format": "1280 × 720",
+      "review": "两件大衣都保留在断栏上，袖口碰一次再分开。最后多了一小段黑底金色水纹，剪到海面那圈涟漪为止更贴剧本。"
+    },
+    {
+      "profile": "wan",
+      "label": "万相 3.0",
+      "segment": "D01-01",
+      "model": "wan/wan3.0/image-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/wan/wan3.0/image-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 1,
+          "caption": "断的是细丝",
+          "code": "F01a1",
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "role": "剧情第1格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "首帧"
+        },
+        {
+          "number": 3,
+          "caption": "活扣收紧",
+          "code": "F01a3",
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "role": "剧情第3格，段内3秒",
+          "slot": "{{image_2}}",
+          "tag": "尾帧"
+        }
+      ],
+      "input_sha256": [
+        "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+        "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0"
+      ],
+      "payload_local": {
+        "model": "wan/wan3.0/image-to-video",
+        "duration": 5,
+        "resolution": "720P",
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "seed": 910001,
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "prompt": "由「断的是细丝」起幅。最后稳在尾帧「活扣收紧」，动作按顺序演完，避免叠化。 《海贼王》庞克哈萨德篇，手绘赛璐璐电影质感，硬边分层暗面，粗细墨线随动作变化。外景 · 庞克哈萨德，研究所外港 · 第一日清晨。蓝灰冷晨，海面斜光从画左擦亮白帽和金穗，脸背光侧保留清晰轮廓。\n运动路径　85mm 微距从背光的水珠起，沿绳急退到船尾，跟水兵视线倾斜至舷下。保留左岸右船，红印只在右腕。暗场由剪辑压入。\n0秒　黑场里先响了一声，很轻，像有人咬断了线。晨光从锈红色缆桩背后漏过来。湿麻绳拧紧，一根沾着水珠的细丝突然弹直，水珠留在原处。\n1.4秒　沿着绳子急拉开。左边是研究所的跨海拱管，右边，最后一艘军舰正把栈桥甩在身后。船尾一个歪戴白帽的黑发水兵还在解最后一圈活扣。\n3秒　他想抽手，绳圈已经勒住右腕。眼前一晃，甲板立了起来。他左掌拍住舷沿，指甲刮过一道白漆。舷外，水和铁壁之间只剩一条窄缝。\n只说以下日语，按顺序，角色名不念。水兵「待ってください！」先干响后起引擎，呼救被风截短，最后听见指甲刮漆。无字幕、无画面文字，无配乐。有效动作在5秒结束。"
+      },
+      "params": {
+        "duration": 5,
+        "resolution": "720P",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "seed": 910001
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.5",
+      "sha256": "888b397637392a5a2f7cdc0e28c77e97924493bac7ff4b3c620c519b2ea4bc3a",
+      "file": "screen_tests/888b397637392a5a2f7cdc0e28c77e97.mp4",
+      "actual_seconds": 5.0,
+      "format": "1280 × 720",
+      "review": "人物喊出了日语对白，视线切到手腕与船舷的时机清晰。中景领巾变红，绳圈先套在栏杆上，再跳到手腕。"
+    },
+    {
+      "profile": "wan",
+      "label": "万相 3.0",
+      "segment": "D16-02",
+      "model": "wan/wan3.0/image-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/wan/wan3.0/image-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 157,
+          "caption": "船又回来了",
+          "code": "F16b1",
+          "rel": "06_panels/storyboard_v05_03/F16b1_D16.png",
+          "role": "剧情第157格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "首帧"
+        },
+        {
+          "number": 160,
+          "caption": "最后一圈涟漪",
+          "code": "F16b4",
+          "rel": "06_panels/storyboard_v05_03/F16b4_D16.png",
+          "role": "剧情第160格，段内3.9秒",
+          "slot": "{{image_2}}",
+          "tag": "尾帧"
+        }
+      ],
+      "input_sha256": [
+        "8f64e78c614a569877e91e982514a5631db84a48e299706fb247032b2c4f8286",
+        "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd"
+      ],
+      "payload_local": {
+        "model": "wan/wan3.0/image-to-video",
+        "duration": 5,
+        "resolution": "720P",
+        "start_image_url": "06_panels/storyboard_v05_03/F16b1_D16.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "seed": 910054,
+        "end_image_url": "06_panels/storyboard_v05_03/F16b4_D16.png",
+        "prompt": "由「船又回来了」起幅。最后稳在尾帧「最后一圈涟漪」，动作按顺序演完，避免叠化。 《海贼王》庞克哈萨德篇，手绘赛璐璐电影质感，硬边分层暗面，粗细墨线随动作变化。外景 · 断桥与外海 · 白昼。高亮白昼，海面银色反光，红蓝余色逐渐褪去。\n运动路径　匹配白光到冰山，顺艇首浪返回断栏。紫翻领褶子在水里抹平，两只空袖口碰一次后分开，停在小涟漪上，剪辑切黑。\n0秒　借这片白切到冰山。救生艇绕过山脚，一道白色尾流向岸边划来。开场那道拱管只剩半边。艇首压下一道浪。\n1.5秒　顺着浪往岸上去。断掉的栏杆横漂在浅水里，两件大衣还挂在上面。紫色翻领上，那道没抹平的褶子浸了水，慢慢松开。\n2.8秒　两只空袖子在水里各打了半个转。浪从栏杆下面穿过去，把两只袖口轻轻推到一起。碰了一下，分开。\n3.9秒　画面只剩两只袖口之间一圈很小的水纹。切黑。一声水响。\n全段无人说话，保留动作和环境声。远处发动机渐弱，近处只有一下水响，尾黑不加对白。无字幕、无画面文字，无配乐。有效动作在4.5秒结束。末尾再留0.5秒环境余量，只延续水、风或衣角，不加下一动作。"
+      },
+      "params": {
+        "duration": 5,
+        "resolution": "720P",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "seed": 910054
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.5",
+      "sha256": "ed9bf08a5dda004d4befbb00a7c5f856305bd1741843b949927d091d48f50494",
+      "file": "screen_tests/ed9bf08a5dda004d4befbb00a7c5f856.mp4",
+      "actual_seconds": 5.0,
+      "format": "1280 × 720",
+      "review": "救生艇的浪和末尾袖口的接触很清楚。中景栏杆上只挂着一件大衣，切近后才出现两件。"
+    },
+    {
+      "profile": "veo",
+      "label": "Veo 3.1",
+      "segment": "D01-01",
+      "model": "google/veo3.1/image-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/google/veo3.1/image-to-video/api-reference",
+      "request_seconds": 6,
+      "input_map": [
+        {
+          "number": 1,
+          "caption": "断的是细丝",
+          "code": "F01a1",
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "role": "剧情第1格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "首帧"
+        }
+      ],
+      "input_sha256": [
+        "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a"
+      ],
+      "payload_local": {
+        "model": "google/veo3.1/image-to-video",
+        "duration": "6s",
+        "resolution": "720p",
+        "image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "prompt": "Keep the source drawing and its hand-inked cel shading. Macro on the wet fiber snapping under load. Race back along the rope to the young sailor on the departing ship at right. Roll with his sudden fall until the far rail turns vertical. The loop cinches his right wrist and his left palm slips across white paint. Look down into the closing gap. the young sailor says in Japanese, 待ってください！ Sound cues only, no score or written text. 先干响后起引擎，呼救被风截短，最后听见指甲刮漆。 Keep only ambient motion for the final 1s after the 5s action."
+      },
+      "params": {
+        "duration": "6s",
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "1.92",
+      "sha256": "40b721a3288de3ce8fd50f8f62a24db2c4eed3a8122347736eb5807786245a5c",
+      "file": "screen_tests/40b721a3288de3ce8fd50f8f62a24db2.mp4",
+      "actual_seconds": 6.0,
+      "format": "1280 × 720",
+      "review": "顺绳拉开后直接拍到水兵落水，帽子消失，绳扣换了手。可以看运动速度，剧情提前了。"
+    },
+    {
+      "profile": "veo",
+      "label": "Veo 3.1",
+      "segment": "D16-02",
+      "model": "google/veo3.1/image-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/google/veo3.1/image-to-video/api-reference",
+      "request_seconds": 6,
+      "input_map": [
+        {
+          "number": 157,
+          "caption": "船又回来了",
+          "code": "F16b1",
+          "rel": "06_panels/storyboard_v05_03/F16b1_D16.png",
+          "role": "剧情第157格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "首帧"
+        }
+      ],
+      "input_sha256": [
+        "8f64e78c614a569877e91e982514a5631db84a48e299706fb247032b2c4f8286"
+      ],
+      "payload_local": {
+        "model": "google/veo3.1/image-to-video",
+        "duration": "6s",
+        "resolution": "720p",
+        "image_url": "06_panels/storyboard_v05_03/F16b1_D16.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "prompt": "Keep the source drawing and its hand-inked cel shading. Match white daylight to the ice cliff. Follow the rescue launch wake toward the drifting rail. A crease in purple lining releases in the water. Two empty cuffs turn, touch just once and part. Settle on the small ring between them, leaving the cut to black for the edit. No dialogue. Sound cues only, no score or written text. 远处发动机渐弱，近处只有一下水响，尾黑不加对白。 Keep only ambient motion for the final 1.5s after the 4.5s action."
+      },
+      "params": {
+        "duration": "6s",
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "1.92",
+      "sha256": "51a2b9407fed37060f53c35e388c4434a3229468076246c108e65d79c4bf4ba0",
+      "file": "screen_tests/51a2b9407fed37060f53c35e388c4434.mp4",
+      "actual_seconds": 6.0,
+      "format": "1280 × 720",
+      "review": "开头冰崖和水面的纵深很清楚。后半两只袖口脱离衣身，约 5.1 秒提前切黑。"
+    },
+    {
+      "profile": "h3",
+      "label": "MiniMax H3",
+      "segment": "D01-01",
+      "model": "minimax/minimax-h3/image-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/minimax/minimax-h3/image-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 1,
+          "caption": "断的是细丝",
+          "code": "F01a1",
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "role": "剧情第1格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "首帧"
+        },
+        {
+          "number": 3,
+          "caption": "活扣收紧",
+          "code": "F01a3",
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "role": "剧情第3格，段内3秒",
+          "slot": "{{image_2}}",
+          "tag": "尾帧"
+        }
+      ],
+      "input_sha256": [
+        "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+        "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0"
+      ],
+      "payload_local": {
+        "model": "minimax/minimax-h3/image-to-video",
+        "duration": 5,
+        "resolution": "768P",
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。蓝灰冷晨，海面斜光从画左擦亮白帽和金穗，脸背光侧保留清晰轮廓。黑发新兵，白帽微歪，蓝领白衫，绳圈勒右腕。未入镜者不补画，衣物变化以本段动作和分镜为准。表演依据　0s 断的是细丝 → 1.4s 船在走，人没走 → 3s 活扣收紧。85mm 微距从背光的水珠起，沿绳急退到船尾，跟水兵视线倾斜至舷下。保留左岸右船，红印只在右腕。暗场由剪辑压入。\nMacro on the wet fiber snapping under load. Race back along the rope to the young sailor on the departing ship at right. Roll with his sudden fall until the far rail turns vertical. The loop cinches his right wrist and his left palm slips across white paint. Look down into the closing gap.\n0秒　黑场里先响了一声，很轻，像有人咬断了线。晨光从锈红色缆桩背后漏过来。湿麻绳拧紧，一根沾着水珠的细丝突然弹直，水珠留在原处。\n1.4秒　沿着绳子急拉开。左边是研究所的跨海拱管，右边，最后一艘军舰正把栈桥甩在身后。船尾一个歪戴白帽的黑发水兵还在解最后一圈活扣。\n3秒　他想抽手，绳圈已经勒住右腕。眼前一晃，甲板立了起来。他左掌拍住舷沿，指甲刮过一道白漆。舷外，水和铁壁之间只剩一条窄缝。\n保持手绘赛璐璐外轮廓，台词口型克制，无字幕。有效动作在5秒结束。"
+      },
+      "params": {
+        "duration": 5,
+        "resolution": "768P"
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.48",
+      "sha256": "2aed14dcb56f094ea3b8c8ee75a831eedf30867adc387ca7394c20011ba9fcb6",
+      "file": "screen_tests/2aed14dcb56f094ea3b8c8ee75a831ee.mp4",
+      "actual_seconds": 5.166667,
+      "format": "1344 × 768",
+      "review": "沿绳低飞到船尾的速度感很强，右腕也接得上。人物正面一闪而过，没听到呼救，模型加入了配乐。"
+    },
+    {
+      "profile": "h3",
+      "label": "MiniMax H3",
+      "segment": "D16-02",
+      "model": "minimax/minimax-h3/image-to-video",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/minimax/minimax-h3/image-to-video/api-reference",
+      "request_seconds": 5,
+      "input_map": [
+        {
+          "number": 157,
+          "caption": "船又回来了",
+          "code": "F16b1",
+          "rel": "06_panels/storyboard_v05_03/F16b1_D16.png",
+          "role": "剧情第157格，段内0秒",
+          "slot": "{{image_1}}",
+          "tag": "首帧"
+        },
+        {
+          "number": 160,
+          "caption": "最后一圈涟漪",
+          "code": "F16b4",
+          "rel": "06_panels/storyboard_v05_03/F16b4_D16.png",
+          "role": "剧情第160格，段内3.9秒",
+          "slot": "{{image_2}}",
+          "tag": "尾帧"
+        }
+      ],
+      "input_sha256": [
+        "8f64e78c614a569877e91e982514a5631db84a48e299706fb247032b2c4f8286",
+        "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd"
+      ],
+      "payload_local": {
+        "model": "minimax/minimax-h3/image-to-video",
+        "duration": 5,
+        "resolution": "768P",
+        "start_image_url": "06_panels/storyboard_v05_03/F16b1_D16.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F16b4_D16.png",
+        "prompt": "外景 · 断桥与外海 · 白昼。高亮白昼，海面银色反光，红蓝余色逐渐褪去。表演依据　0s 船又回来了 → 1.5s 漂回来的栏杆 → 2.8s 袖口 → 3.9s 最后一圈涟漪。匹配白光到冰山，顺艇首浪返回断栏。紫翻领褶子在水里抹平，两只空袖口碰一次后分开，停在小涟漪上，剪辑切黑。\nMatch white daylight to the ice cliff. Follow the rescue launch wake toward the drifting rail. A crease in purple lining releases in the water. Two empty cuffs turn, touch just once and part. Settle on the small ring between them, leaving the cut to black for the edit.\n0秒　借这片白切到冰山。救生艇绕过山脚，一道白色尾流向岸边划来。开场那道拱管只剩半边。艇首压下一道浪。\n1.5秒　顺着浪往岸上去。断掉的栏杆横漂在浅水里，两件大衣还挂在上面。紫色翻领上，那道没抹平的褶子浸了水，慢慢松开。\n2.8秒　两只空袖子在水里各打了半个转。浪从栏杆下面穿过去，把两只袖口轻轻推到一起。碰了一下，分开。\n3.9秒　画面只剩两只袖口之间一圈很小的水纹。切黑。一声水响。\n保持手绘赛璐璐外轮廓，台词口型克制，无字幕。有效动作在4.5秒结束。末尾再留0.5秒环境余量，只延续水、风或衣角，不加下一动作。"
+      },
+      "params": {
+        "duration": 5,
+        "resolution": "768P"
+      },
+      "prompt_book_sha256": "fd34ec87890650251fde7a6b3cd6a707191de8d459ca9d464f25d5378d695050",
+      "status": "completed",
+      "cost_usd": "0.48",
+      "sha256": "7f27e7b3dc76b0859eae70073d360aee872709140e0f77e6d455f58b73ed6607",
+      "file": "screen_tests/7f27e7b3dc76b0859eae70073d360aee.mp4",
+      "actual_seconds": 5.166667,
+      "format": "1344 × 768",
+      "review": "浪头带到断栏，两件大衣的颜色与位置稳定。袖口靠近时短暂连在一起，分开后水纹留得足，音轨带有配乐。"
+    }
+  ]
+}

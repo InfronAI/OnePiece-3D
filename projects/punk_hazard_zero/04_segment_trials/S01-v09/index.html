@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最后一艘船 · V09.1 本地精修｜十日决斗</title>
+<style>
+#focus{border-color:#847154;color:#f3d19f;margin:2px 0}#focus[aria-pressed=true]{background:#483921;border-color:#d4a45e;color:#ffdfa4} #stage{max-width:1580px;margin:auto} nav button[data-key]{border-color:#5e503d} button{touch-action:manipulation}
+:root{color-scheme:dark;--text:#e9eef4;--muted:#a3b1c3;--line:#2b3744;--sea:#92e3d4}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(16px,3vw,38px);max-width:1850px;background:#0b1016;color:var(--text);font:15px/1.58 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif}
+header,nav,footer,.tools,figcaption{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{margin-bottom:16px}h1{font-size:clamp(22px,2vw,32px);letter-spacing:.5px;line-height:1.5;margin:2px 0;font-weight:600}
+small,figcaption,output,time{color:var(--muted);font-size:13px}b,strong{color:var(--sea)}.micro{font-size:12px;color:var(--sea);letter-spacing:2px}
+a{color:var(--sea);text-underline-offset:4px}
+button,select{font:inherit;background:#151f2a;border:1px solid var(--line);border-radius:7px;color:var(--text);cursor:pointer;padding:7px 14px}
+button:hover,select:hover{background:#223443}button[aria-pressed=true],#play{background:#153433;border-color:#468a83;color:#acf5e7}
+#stage{display:flex;gap:12px;justify-content:center;align-items:center}figure{flex:1;min-width:0;margin:0}
+#stage.single figure:first-child{display:none}#stage.single figure:last-child{max-width:min(100%,calc(100vh * 1.10),1080px)}
+video{display:block;width:100%;aspect-ratio:800/448;object-fit:contain;background:#05070a;border-radius:8px;cursor:pointer}
+figcaption{justify-content:space-between;margin:0 0 7px}figcaption b{color:var(--text);font-weight:500}
+#newtag b{color:var(--sea)}.tools{margin:12px 0 20px}.tools button,.tools select{padding:6px 12px}#seek{accent-color:var(--sea);margin:10px 0 0;width:100%;height:17px;cursor:pointer}
+output,time,.delta{font-variant-numeric:tabular-nums}#play{min-width:90px}#sound{margin-left:auto}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}nav button{display:flex;padding:10px 14px;gap:8px;align-items:center;justify-content:flex-start;text-align:left}
+article{margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:26px;border-top:1px solid var(--line);padding:18px 0 0}
+article p{margin:4px 0;color:#d5dee7}h2{font-size:15px;margin:0}footer{margin-top:22px;padding-top:17px;border-top:1px solid var(--line)}details{margin:12px 0}summary{cursor:pointer;color:var(--muted)}
+pre{font:15px/1.8 -apple-system,"PingFang SC",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7}
+@media(max-width:970px){nav{grid-template-columns:repeat(3,1fr)}.delta{font-size:12px}figcaption{gap:5px}}
+@media(max-width:720px){#stage{flex-direction:column}#stage.single figure:last-child{max-width:100%}figure{width:100%}nav{grid-template-columns:repeat(2,1fr)}article{grid-template-columns:1fr;gap:8px}
+.tools{gap:6px}.tools button,.tools select{padding:6px 10px}#sound{margin-left:0}output{width:100%}}
+#pair,#one{margin:2px 0}small span{color:var(--sea)}
+#stage figure{position:relative}#stage #na{position:absolute;left:0;right:0;top:50%;text-align:center;background:#0a1016e8;color:#d0dae0;padding:20px}
+button time{white-space:nowrap;letter-spacing:0;font:12px ui-monospace,monospace}
+#note{margin:10px 0 0;line-height:1.7}
+footer a{font-size:14px}
+:focus-visible{outline:2px solid #92e3d4;outline-offset:3px}
+details{margin-top:22px}summary{color:var(--sea);padding:8px 0}
+details p{color:#c2ceda}pre{background:#111a24;padding:16px;border-radius:8px}
+@media (max-width:500px){nav button{font-size:13px;padding:8px;gap:6px}nav button time{font-size:11px}.tools button,.tools select{font-size:14px}header{margin-bottom:12px}}
+#audit{margin-top:23px;padding-top:14px;border-top:1px solid var(--line);scroll-margin:16px}#audit h2{font-size:18px;margin-bottom:13px}.auditRow{display:grid;grid-template-columns:200px 80px 1fr 100px;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:9px 0}.auditRow button{text-align:left;padding:8px 12px}.auditRow .check{color:#f4c98b}.auditRow .fail{color:#f09d81}.auditRow .ok{color:#83dbbf}.auditRow a{font-size:13px}.auditRow span{font-size:14px}@media(max-width:760px){.auditRow{grid-template-columns:1fr 90px}.auditRow button{padding:7px;font-size:14px}.auditRow span:nth-child(3){grid-column:1/-1}}
+nav button[data-key="skill"] time{color:#f4c98b}.auditRow small{display:block;color:#93a6bc;margin-top:2px}.auditRow{grid-template-columns:204px 86px 1fr 98px}@media(max-width:760px){.auditRow{grid-template-columns:1fr 86px}}#counts{font-size:14px;color:#d2dbe9}
+#frames{margin:30px 0 8px}h3{font-size:15px;margin:16px 0 8px}.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.frames button{text-align:left;display:flex;flex-direction:column;padding:9px;gap:4px}.frames img{width:100%;height:auto;border-radius:4px}.frames time{color:#f5cc8c}.frames span{font-size:13px}
+@media(max-width:760px){.frames{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:450px){.frames{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div><div class="micro">十日决斗　/　S01　/　V09.1 本地精修</div><h1>松手 · 最后一艘船</h1>
+<small>项目素材本地重剪　·　 45.04 秒　·　480p 档　·　800 × 448　·　24 帧/秒</small></div>
+<div><a style="display:inline-block;margin-right:14px" href="#audit">本次复核 ↗</a> <a style="margin-right:14px" href="#frames">本版取帧 ↗</a><button id="focus" aria-pressed="false">循环看冻浪与破冰</button> <button id="one" aria-pressed="true">只看 V09.1</button> <button id="pair" aria-pressed="false">对照 V08.1</button></div></header><p style="color:#bdcddd;margin:6px 0 15px">V09 的可灵任务未通过平台风控，没有返回成片。当前播放 V09.1，沿用 V08.1 的时间线，补入 V04、V06、V07 素材和逐帧合成。　<a href="../../03_segments/frame-review-v09/index.html">查看七段首尾帧 ↗</a></p>
+<div id="stage" class="single">
+<figure><figcaption><b>V08.1　精修版</b><span class="delta" id="oldClock">旧版</span></figcaption><video id="a" muted playsinline preload="metadata" src="../S01-v08/V08.1-S01-rescue-480p.mp4" aria-label="V08.1 对照"></video><div hidden id="na">V08.1 无对应画面</div></figure>
+<figure><figcaption id="newtag"><b>V09.1　救援与卸力</b><span class="delta">本地合成 · 日语</span></figcaption><video id="b" playsinline preload="auto" src="V09.1-S01-rescue-480p.mp4" aria-label="V09.1 本地精修"></video></figure>
+</div>
+<input id="seek" type="range" min="0" max="1080" step="1" value="0" aria-label="播放位置">
+<div class="tools"><button id="play">▶ 播放</button><button id="prev" aria-label="上一帧">−1 帧</button><button id="next" aria-label="下一帧">+1 帧</button>
+<output id="clock"></output>
+<button id="sound" aria-pressed="false">静音</button>
+<select id="rate" aria-label="播放速度"><option value="1">原速</option><option value=".5">0.5 倍</option><option value=".25">0.25 倍</option></select>
+<button id="tight" aria-pressed="false">循环勒紧</button><button id="free" aria-pressed="false">循环解绳</button><button id="loop" aria-pressed="false">循环本段</button><button id="whole">从头播放</button>
+</div>
+<nav aria-label="按动作复核"></nav>
+<article aria-live="polite"><div><h2 id="label"></h2><p id="problem"></p></div><div><h2><strong>V09.1 实际画面</strong></h2><p id="fix"></p></div></article>
+<small id="note">金色时间标记覆盖起步、点水、接人和破冰。点击「循环看冻浪与破冰」可整段重放。左右方向键逐帧查看，空格暂停。对照模式按同一时间码定位 V08.1，段内按相同速度播放，声音只来自 V09.1。</small>
+<section id="audit"><h2>从绳圈到对峙 · 逐项复核</h2><small>点时间从对应画面播放。先看绳子怎么套上，接着看受力、卸力与脱离，最后核对验手。下方保留其他连续性问题。</small><p id="counts">18 项复核　·　4 处仍有改进空间　·　旧版保留</p><div class="auditRow"><button type="button" id="a-board" data-sec="2.5">02.50　收跳板</button><span class="ok">已核画面</span><span>沿用前次修好的跳板镜头，板端始终贴住船侧。<small>人先上船，跳板再以船端为轴翻起。</small></span><a href="?compare=1&amp;t=2.5">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-catch" data-sec="4.875">04.88　手穿松圈</button><span class="check">可再优化</span><span>修掉往下跑的毛结，补上同一股麻绳。水兵为什么伸手去捞，仍缺一眼绳盘滑落的交代。<small>保留了手穿圈的动作。若补拍，补一拍绳盘从肘下滑落，让伸手去捞的动机更明确。</small></span><a href="?compare=1&amp;t=4.875">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-load" data-sec="6.5">06.50　离岸收紧</button><span class="ok">已核画面</span><span>船继续向右，接八帧补绘。松弧上提，圈口缩小，切近景看布褶挤向中心。<small>让船的位移先于袖口挤压。</small></span><a href="?compare=1&amp;t=6.5">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-finger" data-sec="7.7083">07.71　撞栏呼救</button><span class="ok">已核画面</span><span>跳过手指与绳股互穿和脸部变形的几格，接撞栏后的喘息。<small>绳在手指后面，右臂被拉直，左手撑栏。</small></span><a href="?compare=1&amp;t=7.7083">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-wave" data-sec="8.3333">08.33　来浪</button><span class="ok">已核画面</span><span>在水兵身后的海面补入涌浪。左上角的白沫比指尖触水早出现。<small>救援前交代海面在变化。</small></span><a href="?compare=1&amp;t=8.3333">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-sprint" data-sec="9.375">09.38　双人起步</button><span class="ok">已核画面</span><span>改用 V07 同一套白裤的起跑和下梯，略去绳股挡脸的中段。起跑全景仍然很快。<small>岸桩后先沉肩，白裤下梯，红衣抢到边缘。</small></span><a href="?compare=1&amp;t=9.375">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-ice" data-sec="10.4167">10.42　触水与扩冰</button><span class="ok">已核画面</span><span>伸手时放慢，接触多停两帧。保留库赞在岸梯的全景，冰线再向画右扩开。<small>先看手指接触，冰才沿水面推进。</small></span><a href="?compare=1&amp;t=10.4167">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-tire" data-sec="11.9167">11.92　冰面托船</button><span class="ok">已核画面</span><span>沿冰面推向黑轮胎，浪尖随后在外侧竖起。画左的空梯已经移出构图。<small>以船尾轮胎为落点。</small></span><a href="?compare=1&amp;t=11.9167">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-relief" data-sec="12.6667">12.67　落脚托臂</button><span class="ok">已核画面</span><span>用低机位交代靴底贴冰和前膝弯曲，再切左手托起白袖。麻绳弯下来。<small>冰台稳定后再让人落脚、接手。</small></span><a href="?compare=1&amp;t=12.6667">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-threat" data-sec="13.4583">13.46　冰影与蓄力</button><span class="check">可再优化</span><span>冷影掠过帽檐，贴近右肘，看黑色外壳逐渐烧亮。抬眼的一拍仍偏快。<small>原有素材缺少冰沿从根部折断、人物抬眼的同框过程。现用阴影和拳头前的浪唇交代。</small></span><a href="?compare=1&amp;t=13.4583">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-impact" data-sec="14.625">14.62　岩浆截冰</button><span class="ok">已核画面</span><span>中心抵住冰沿，短闪之后看得到裂缝扩展。拉远露出飞散的冰块。<small>拳峰接触后停两帧，再放出冲击。</small></span><a href="?compare=1&amp;t=14.625">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-splash" data-sec="16.0833">16.08　落海收拳</button><span class="ok">已核画面</span><span>从冰块接海面水花。这个补镜移除了横穿天际的绳股，随后接回托手和余热。<small>看清碎冰离开白帽后落到水面。</small></span><a href="?compare=1&amp;t=16.0833">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-cut" data-sec="17.0833">17.08　攥断松绳</button><span class="ok">已核画面</span><span>保留黑手套与袖口之间的余弯，删去重新拉紧的动作，再切握拳和绳头落冰。<small>左手给支撑，右手捏断绳股。</small></span><a href="?compare=1&amp;t=17.0833">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-release" data-sec="19.0">19.00　滑过指尖</button><span class="check">可再优化</span><span>右手先接触滑结。换近景后绳圈从白袖沿手背下滑，绕过垂下的指尖，露出间隙再落下。<small>绳圈已经越过指尖。约 19.4 秒推结改用切近景，右手角度变化仍略快。</small></span><a href="?compare=1&amp;t=19.0">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-test" data-sec="20.5833">20.58　验手</button><span class="check">可再优化</span><span>小指伸开后托手下降。验手开始时下方手套与指尖仍有短暂重叠。<small>可见指尖打开，但开头仍被手套挡了一部分。单独确认小指的眼神尚缺。</small></span><a href="?compare=1&amp;t=20.5833">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-salute" data-sec="26.125">26.12　隔海还礼</button><span class="ok">已核画面</span><span>从水兵肩后交代敬礼对象，得到回应后再放手。<small>水兵望向两位大将。</small></span><a href="?compare=1&amp;t=26.125">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-voice" data-sec="28.3333">28.33　三天</button><span class="ok">已核画面</span><span>替换为 V07 的同句日语录音，「元帥」读作「げんすい」。其余对白保留。<small>说话人和读音都要清楚。</small></span><a href="?compare=1&amp;t=28.3333">同秒对照 ↗</a></div><div class="auditRow"><button type="button" id="a-look" data-sec="35.25">35.25　转向追问</button><span class="ok">已核画面</span><span>用 V04 的双人构图和正面反应镜头，按原日语停顿重排开口。视线转向画左。<small>库赞回头问话，额头保留绿色眼罩。</small></span><a href="?compare=1&amp;t=35.25">同秒对照 ↗</a></div><h2 id="frames">关键动作 · 本版取帧</h2><small>点击任意画面，播放器会停在这一帧。用左右键前后检查。帧号从 0 开始。</small><h3>手穿松圈</h3><div class="frames"><button data-proof="120" aria-label="暂停在第 120 帧"><img src="frames/f0120.jpg" loading="lazy" width="800" height="448" alt=""><time>5.00 秒　F0120</time><span>结在绳眼边缘</span></button><button data-proof="132" aria-label="暂停在第 132 帧"><img src="frames/f0132.jpg" loading="lazy" width="800" height="448" alt=""><time>5.50 秒　F0132</time><span>绳股仍连在圈根</span></button><button data-proof="146" aria-label="暂停在第 146 帧"><img src="frames/f0146.jpg" loading="lazy" width="800" height="448" alt=""><time>6.08 秒　F0146</time><span>手从圈里伸出</span></button></div><h3>离岸收紧</h3><div class="frames"><button data-proof="155" aria-label="暂停在第 155 帧"><img src="frames/f0155.jpg" loading="lazy" width="800" height="448" alt=""><time>6.46 秒　F0155</time><span>松圈垂下</span></button><button data-proof="162" aria-label="暂停在第 162 帧"><img src="frames/f0162.jpg" loading="lazy" width="800" height="448" alt=""><time>6.75 秒　F0162</time><span>船尾向右离开</span></button><button data-proof="165" aria-label="暂停在第 165 帧"><img src="frames/f0165.jpg" loading="lazy" width="800" height="448" alt=""><time>6.88 秒　F0165</time><span>回到同一个袖口</span></button><button data-proof="168" aria-label="暂停在第 168 帧"><img src="frames/f0168.jpg" loading="lazy" width="800" height="448" alt=""><time>7.00 秒　F0168</time><span>绳腹向上收</span></button><button data-proof="171" aria-label="暂停在第 171 帧"><img src="frames/f0171.jpg" loading="lazy" width="800" height="448" alt=""><time>7.12 秒　F0171</time><span>手指在绳前</span></button><button data-proof="175" aria-label="暂停在第 175 帧"><img src="frames/f0175.jpg" loading="lazy" width="800" height="448" alt=""><time>7.29 秒　F0175</time><span>袖子向内起褶</span></button></div><h3>来浪</h3><div class="frames"><button data-proof="204" aria-label="暂停在第 204 帧"><img src="frames/f0204.jpg" loading="lazy" width="800" height="448" alt=""><time>8.50 秒　F0204</time><span>水兵抬头</span></button><button data-proof="214" aria-label="暂停在第 214 帧"><img src="frames/f0214.jpg" loading="lazy" width="800" height="448" alt=""><time>8.92 秒　F0214</time><span>远处白沫入画</span></button><button data-proof="224" aria-label="暂停在第 224 帧"><img src="frames/f0224.jpg" loading="lazy" width="800" height="448" alt=""><time>9.33 秒　F0224</time><span>涌浪逼近</span></button></div><h3>双人起步</h3><div class="frames"><button data-proof="225" aria-label="暂停在第 225 帧"><img src="frames/f0225.jpg" loading="lazy" width="800" height="448" alt=""><time>9.38 秒　F0225</time><span>两人在岸桩边</span></button><button data-proof="238" aria-label="暂停在第 238 帧"><img src="frames/f0238.jpg" loading="lazy" width="800" height="448" alt=""><time>9.92 秒　F0238</time><span>白裤冲在前面</span></button><button data-proof="247" aria-label="暂停在第 247 帧"><img src="frames/f0247.jpg" loading="lazy" width="800" height="448" alt=""><time>10.29 秒　F0247</time><span>向岸梯翻下</span></button></div><h3>触水与扩冰</h3><div class="frames"><button data-proof="258" aria-label="暂停在第 258 帧"><img src="frames/f0258.jpg" loading="lazy" width="800" height="448" alt=""><time>10.75 秒　F0258</time><span>右手接近水面</span></button><button data-proof="263" aria-label="暂停在第 263 帧"><img src="frames/f0263.jpg" loading="lazy" width="800" height="448" alt=""><time>10.96 秒　F0263</time><span>指尖点水</span></button><button data-proof="273" aria-label="暂停在第 273 帧"><img src="frames/f0273.jpg" loading="lazy" width="800" height="448" alt=""><time>11.38 秒　F0273</time><span>冰从手边展开</span></button><button data-proof="276" aria-label="暂停在第 276 帧"><img src="frames/f0276.jpg" loading="lazy" width="800" height="448" alt=""><time>11.50 秒　F0276</time><span>人仍在梯上</span></button><button data-proof="282" aria-label="暂停在第 282 帧"><img src="frames/f0282.jpg" loading="lazy" width="800" height="448" alt=""><time>11.75 秒　F0282</time><span>冰面向右铺开</span></button><button data-proof="300" aria-label="暂停在第 300 帧"><img src="frames/f0300.jpg" loading="lazy" width="800" height="448" alt=""><time>12.50 秒　F0300</time><span>冰面抵达轮胎</span></button></div><h3>落脚托臂</h3><div class="frames"><button data-proof="307" aria-label="暂停在第 307 帧"><img src="frames/f0307.jpg" loading="lazy" width="800" height="448" alt=""><time>12.79 秒　F0307</time><span>靴底触冰</span></button><button data-proof="316" aria-label="暂停在第 316 帧"><img src="frames/f0316.jpg" loading="lazy" width="800" height="448" alt=""><time>13.17 秒　F0316</time><span>手套从下托住</span></button><button data-proof="322" aria-label="暂停在第 322 帧"><img src="frames/f0322.jpg" loading="lazy" width="800" height="448" alt=""><time>13.42 秒　F0322</time><span>绳腹下垂</span></button></div><h3>岩浆截冰</h3><div class="frames"><button data-proof="329" aria-label="暂停在第 329 帧"><img src="frames/f0329.jpg" loading="lazy" width="800" height="448" alt=""><time>13.71 秒　F0329</time><span>帽檐下的阴影</span></button><button data-proof="336" aria-label="暂停在第 336 帧"><img src="frames/f0336.jpg" loading="lazy" width="800" height="448" alt=""><time>14.00 秒　F0336</time><span>熔岩亮起</span></button><button data-proof="353" aria-label="暂停在第 353 帧"><img src="frames/f0353.jpg" loading="lazy" width="800" height="448" alt=""><time>14.71 秒　F0353</time><span>接触第一帧</span></button><button data-proof="354" aria-label="暂停在第 354 帧"><img src="frames/f0354.jpg" loading="lazy" width="800" height="448" alt=""><time>14.75 秒　F0354</time><span>接触第二帧</span></button><button data-proof="361" aria-label="暂停在第 361 帧"><img src="frames/f0361.jpg" loading="lazy" width="800" height="448" alt=""><time>15.04 秒　F0361</time><span>裂纹向外传</span></button><button data-proof="378" aria-label="暂停在第 378 帧"><img src="frames/f0378.jpg" loading="lazy" width="800" height="448" alt=""><time>15.75 秒　F0378</time><span>冰块离拳</span></button><button data-proof="389" aria-label="暂停在第 389 帧"><img src="frames/f0389.jpg" loading="lazy" width="800" height="448" alt=""><time>16.21 秒　F0389</time><span>碎冰下坠</span></button><button data-proof="396" aria-label="暂停在第 396 帧"><img src="frames/f0396.jpg" loading="lazy" width="800" height="448" alt=""><time>16.50 秒　F0396</time><span>水花溅起</span></button><button data-proof="403" aria-label="暂停在第 403 帧"><img src="frames/f0403.jpg" loading="lazy" width="800" height="448" alt=""><time>16.79 秒　F0403</time><span>余热收回</span></button></div><h3>攥断松绳</h3><div class="frames"><button data-proof="423" aria-label="暂停在第 423 帧"><img src="frames/f0423.jpg" loading="lazy" width="800" height="448" alt=""><time>17.62 秒　F0423</time><span>保留绳腹</span></button><button data-proof="438" aria-label="暂停在第 438 帧"><img src="frames/f0438.jpg" loading="lazy" width="800" height="448" alt=""><time>18.25 秒　F0438</time><span>纤维开始断开</span></button><button data-proof="447" aria-label="暂停在第 447 帧"><img src="frames/f0447.jpg" loading="lazy" width="800" height="448" alt=""><time>18.62 秒　F0447</time><span>断头落冰</span></button></div><h3>滑过指尖</h3><div class="frames"><button data-proof="460" aria-label="暂停在第 460 帧"><img src="frames/f0460.jpg" loading="lazy" width="800" height="448" alt=""><time>19.17 秒　F0460</time><span>黑手套接触绳结</span></button><button data-proof="466" aria-label="暂停在第 466 帧"><img src="frames/f0466.jpg" loading="lazy" width="800" height="448" alt=""><time>19.42 秒　F0466</time><span>松圈离开卷袖</span></button><button data-proof="471" aria-label="暂停在第 471 帧"><img src="frames/f0471.jpg" loading="lazy" width="800" height="448" alt=""><time>19.62 秒　F0471</time><span>沿腕骨滑下</span></button><button data-proof="477" aria-label="暂停在第 477 帧"><img src="frames/f0477.jpg" loading="lazy" width="800" height="448" alt=""><time>19.88 秒　F0477</time><span>前后两股绕过手掌</span></button><button data-proof="482" aria-label="暂停在第 482 帧"><img src="frames/f0482.jpg" loading="lazy" width="800" height="448" alt=""><time>20.08 秒　F0482</time><span>指尖还在圈内</span></button><button data-proof="486" aria-label="暂停在第 486 帧"><img src="frames/f0486.jpg" loading="lazy" width="800" height="448" alt=""><time>20.25 秒　F0486</time><span>指尖已完全脱离</span></button></div><h3>转向追问</h3><div class="frames"><button data-proof="802" aria-label="暂停在第 802 帧"><img src="frames/f0802.jpg" loading="lazy" width="800" height="448" alt=""><time>33.42 秒　F0802</time><span>远去的军舰</span></button><button data-proof="864" aria-label="暂停在第 864 帧"><img src="frames/f0864.jpg" loading="lazy" width="800" height="448" alt=""><time>36.00 秒　F0864</time><span>两人同框</span></button><button data-proof="940" aria-label="暂停在第 940 帧"><img src="frames/f0940.jpg" loading="lazy" width="800" height="448" alt=""><time>39.17 秒　F0940</time><span>额头的眼罩</span></button><button data-proof="992" aria-label="暂停在第 992 帧"><img src="frames/f0992.jpg" loading="lazy" width="800" height="448" alt=""><time>41.33 秒　F0992</time><span>看向画左</span></button><button data-proof="1020" aria-label="暂停在第 1020 帧"><img src="frames/f1020.jpg" loading="lazy" width="800" height="448" alt=""><time>42.50 秒　F1020</time><span>画右的反问</span></button><button data-proof="1080" aria-label="暂停在第 1080 帧"><img src="frames/f1080.jpg" loading="lazy" width="800" height="448" alt=""><time>45.00 秒　F1080</time><span>握拳收尾</span></button></div></section><footer><a href="../../03_segments/frame-review-v09/index.html">七段首尾帧 ↗</a><a href="edit.json">剪辑记录 ↗</a><a href="/?project=punk_hazard_zero&amp;step=segment_trials&amp;seq=1">项目试拍页 ↗</a>
+<a href="../S01-v08/action-review/index.html">V08.1 动作复盘 ↗</a><a href="../../03_segments/S01-v09/index.html">V09 提示词与参数 ↗</a>
+<a href="V09.1-S01-rescue-480p.mp4" target="_blank" rel="noopener">打开 V09.1 精修版 ↗</a>
+<a href="V09.1-S01-rescue-480p.mp4" download>下载 MP4</a>
+<a href="request.json" target="_blank" rel="noopener">模型回执 ↗</a></footer>
+<details id="parameters"><summary>查看 V09 可灵提交记录和完整 Prompt　·　风控未通过</summary>
+<p>剧本 V06，美术 V10，分段第 24 版。沿用首尾帧，重排救援动作与视线，元帅的日语读音改写为假名。实际图片输入为首尾两帧。可灵没有返回视频、用量或费用。以下提示词属于未出片的请求。<a href="../../03_segments/S01-v09/index.html">查看完整实拍稿</a>。</p>
+<a href="prompt.txt" download>下载本条提示词</a>
+<pre>《十日决斗》第一段《松手》，45秒完整手绘赛璐璐动画电影。沿指定首帧开场，在指定尾帧收束。庞克哈萨德外港，第一日清晨。最后一艘海军军舰奉命撤出决斗区。库赞和萨卡斯基即将争夺元帅，却在救同一个部下时默契得一句话都不用说。前半截一根湿麻绳牵动所有人，后半截刚才救人的手慢慢握成拳。
+
+画面始终遵守同一处空间。左侧低矮栈桥，尽头只有一根锈红系缆桩，紧挨一架入水的银灰铁梯。岸上两人起初离桩约六步。右边白色军舰，船尾两只黑轮胎，白栏、船载折叠跳板和深蓝水线固定在一起。船向画右离岸，同一机位能读出黑轮胎与岸桩距离先变大、停住、最后再变大。船尾深浸水中。防波堤缺口在远景。光从外海照来，曙色金边，硬朗墨线、大色块暗面、手绘海水和逐格飞沫，快速动作要有清楚起势、接触和余势。镜头稳定时看清手的前后遮挡，景别变化沿着动作方向。全段使用同一人物设定。
+
+成年收绳水兵，短黑发、白帽微歪、白色海军水手服、深蓝翻领和领巾，双侧白袖卷两折至前臂，五指正常。只有右前臂被绳套住，左手撑栏。青雉库赞是高瘦的海军大将，黑色卷发，绿色菱纹睡眠眼罩始终推在额头发际线，双眼和鼻梁裸露，紫衬衫、黄领带、白马甲、纯白长裤、黑鞋，赤手。赤犬萨卡斯基，宽肩、帽檐绿的白帽、方下颌、暗红双排扣西装、橙花领、左胸粉玫瑰、双手黑皮手套。两人都披白底金肩章大衣。赤犬左手始终保护水兵，右手负责出拳和解绳，分工清楚。三人平安。全片日语同期声，画外水手长只有声音。每句只说一次，九句台词匹配嘴型，干净画面，无画面文字、字幕或旁白。
+
+【0–2.5秒】一声湿麻纤维轻响。晨光里，锈桩的粗缆压住一根细黄麻引绳的岸端，水珠在震动。沿细绳拉开，余绳成弧，另一端越过画右白栏。镜头交代远处两位大将留岛，栏内的水兵还在看他们。远海一道深蓝涌浪正从防波堤缺口进港。
+水兵「あの二人……勝った方がげんすいに？」
+【2.5–4.8秒】最后一个卫兵快步踏上甲板，从收绳水兵身后走向船内。空跳板的船端一直铰接在船舷，岸端抬离黄垫，绕铰链翻起，贴紧船侧锁住，听见落锁。水手长打断水兵。短笛，船尾水下传来低沉轮机声，船缓缓向右离岸。
+水手长（画外）「決闘見物か！ 最後の船だ。綱を取れ！」
+【4.8–7.7秒】关键连续镜头，船舷外侧看白帽水兵。左手把最后一圈湿麻绳提过栏杆，右手本来在接下方的收绳盘。船一晃，沉重的绳盘突然滑落，右手反射性去捞，手掌从斜垂的松圈里擦过去，漏抓。左手松开扑向栏杆，大绳眼因自重落在右边卷袖上。此刻白袖和麻圈之间还有清楚的透光缝。全程只有一股细麻绳自画左下接到圈底的滑结，结始终挂在圈根。船继续向右，背景岸桩向左退，画左绳腹先被抽直，滑结贴着布面滑动，同机位看圈口逐寸缩小，透光缝消失，两边白布鼓起深褶。受力绳从卷袖下侧通向岸桩，和右手五指分开，保持绳子连续可见。绳鸣由低变尖。
+【7.7–9.4秒】紧接一记短促拉扯，右肘被扯直、右肩撞上栏沿，左掌拍住白栏，指尖死扣，白漆被刮掉一点。帽子歪了。他猛吸气，抬头喊停。轮机立刻降速，尾流减小，船在惯性中仅缓移最后一点。外海涌浪已高过舷窗。
+水兵「待ってください！」
+【9.4–10.6秒】岸桩在两人前方。库赞视线顺绳落到船底，萨卡斯基直盯水兵右肩。前者低身抢出，后者晚两帧一脚蹬地。两道白披风冲过湿桥，脚下积水这才炸开。贴地跟到同一根锈桩，白裤的青雉翻下岸梯，赤犬踏到桥边蓄势。
+【10.6–12.7秒】库赞左手抓住铁梯，鞋底抵横档，右手指尖轻触水面。先有一粒飞沫停住，水声骤然抽空。贴水面顺右跟拍，银白霜线从他指尖飞窜过尚在流动的蓝水，命中黑轮胎下方，在船尾向两边铺开。镜头拉宽，画左仍看得到他抓梯的手和紫袖。轮胎相对岸桩彻底停住，余浪打在低平厚冰台上。远处本来就卷来的浪顺着白色冻线自下而上凝固，翻卷的浪唇悬在白栏外侧。近处稳船的冰台和高处悬伸的浪唇清楚分开。
+【12.7–13.7秒】沿冰面接赤犬黑靴落地横刹，冰屑向两边掀开。重心压低，左掌从下托住白袖，朝岸送回半掌。绳腹垂下，水兵右肘回弯、肩膀落下、喘出一口气。头顶一声脆裂。
+【13.7–14.7秒】悬伸浪唇沿根部断开，巨大的冰沿向水兵白帽压下，阴影先扫过他的眼睛，他猛缩脖子。萨卡斯基瞳孔先向上，帽檐随之抬起。低角度同框看见下坠的冰、白帽和挡在中间的右肩。左掌稳稳托臂，双脚钉在厚冰上，右肘贴肋回收，拧腰、送肩。右臂从肘向前涌出沉重黑色岩壳，熔浆从裂缝亮到四个拳峰，热光扫过下颌。
+【14.7–16.2秒】迎着冰块下沿，岩浆巨拳自下向舷外斜上方挑起。侧面看清黑壳与蓝冰相抵，冰块被顶停，压住两帧，听见低沉重击。橙光沿撞点裂纹透进冰里，冰冠这才向外断开。短白闪，轰鸣和白汽跟上。拉开看到大冰块偏离白帽，越过舷外坠向远海，水花落在船外。船边低冰台稳固，左掌始终护住水兵。右拳收回，岩浆退尽还原黑手套。
+【16.2–19秒】左掌持续托着右前臂。右手从松垂的单股麻绳中段就地捏起一小截折弯，在冰面上方以握力攥断。手套和白袖之间始终留一段深垂的U形松绳。近景麻丝散开，岸侧断头落冰，袖侧短尾挂在圈根，清楚看到两端去向。
+【19–20.9秒】平视侧面，一镜看全水兵右手指尖到手肘。左掌托着肘下。赤犬右手只用拇食两指从下方推松滑结，放大套圈。水兵五指主动并拢，手臂缓慢往右抽。松圈一直竖着沿前臂向画左滑，越过腕骨、掌根、指节，最后越过中指尖。看见指尖和绳圈相隔两指宽的海水空隙，完整绳圈才在指尖左方垂落出画。白袖露净。
+【20.9–23.2秒】赤犬右掌在水兵手下方隔一掌宽示范，空隙里透出蓝海。水兵主动展开手指，小指迟半拍终于伸直。赤犬低头确认，松开左掌。
+萨卡斯基「指だ。動かしてみろ。」
+【23.2–26.1秒】赤犬先从冰台蹬回岸桩旁，双脚落地后库赞才从原来那架梯子上来，白长裤清晰。冰台从船侧松脱、碎开，轮机声恢复，军舰继续向右远离。水兵扶正帽檐，转向画左的两人，刚才被救的右手轻颤一下，稳稳敬礼。
+【26.1–28.3秒】从水兵右肩后看见岸上的两人。赤犬还礼，库赞抬起滴水的手。水兵看到回应才放下右手。
+【28.3–31.6秒】萨卡斯基看着黑手套指缝间几丝麻毛，偏头笑了一下，向身侧的人打趣。
+萨卡斯基「センゴクさんがげんすいに推したら、みっかも逃げたのう。」
+【31.6–33秒】库赞懒懒地笑，拇指折在掌心，四根手指清楚并排举起。
+库赞「よっかだよ。」
+【33–38秒】越过他的肩，四指落下，露出远去的军舰。汽笛拖远，笑意消失。留出半拍安静。双人侧背交代同一轴线，库赞在画右，转头向左看萨卡斯基，萨卡斯基在画左，仍面向右方远海。
+库赞「一つ聞く。答え次第で、おれが降りる。」
+【38–42.1秒】青雉侧脸望向画左。绿色睡眠眼罩仍在额头，双眼完全露出。说到避难船时眼角收紧，等着答复。风擦过衣领。
+库赞「オハラで避難船を沈めたな。学者がいるかもってだけで。」
+【42.1–45秒】切赤犬朝画右的侧脸。短暂沉默，仍望向下一座岛。说到下一座岛时黑手套才慢慢攥紧。最后一个音落下，留下海风，贴合指定尾帧。
+萨卡斯基「一人逃がせば、次の島はどうなるんじゃ。」</pre><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/storyboard_v05_03/F01a1_D01.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/storyboard_v05_03/F03a3_D03.png&quot;
+}</pre></details>
+<script>
+const $=id=>document.getElementById(id),a=$('a'),b=$('b'),seek=$('seek'),fps=24;
+const steps=[[0.0, 2.5, "岸桩与军舰", "先建立锈桩、湿麻绳和船的关系。", "从带水珠的细绳拉到船上最后一名卫兵，粗缆和细引绳同时可见。", 0.0], [2.5, 4.875, "收跳板", "人先上船，跳板再以船端为轴翻起。", "沿用前次修好的跳板镜头，板端始终贴住船侧。", 2.5], [4.875, 6.5, "手穿松圈", "先看见圈根，再看手掌伸入。", "修掉往下跑的毛结，补上同一股麻绳。水兵为什么伸手去捞，仍缺一眼绳盘滑落的交代。", 4.875], [6.5, 7.708333333333333, "离岸收紧", "让船的位移先于袖口挤压。", "船继续向右，接八帧补绘。松弧上提，圈口缩小，切近景看布褶挤向中心。", 6.5], [7.708333333333333, 8.333333333333334, "撞栏呼救", "绳在手指后面，右臂被拉直，左手撑栏。", "跳过手指与绳股互穿和脸部变形的几格，接撞栏后的喘息。", 7.708333333333333], [8.333333333333334, 9.375, "来浪", "救援前交代海面在变化。", "在水兵身后的海面补入涌浪。左上角的白沫比指尖触水早出现。", 8.333333333333334], [9.375, 10.416666666666666, "双人起步", "岸桩后先沉肩，白裤下梯，红衣抢到边缘。", "改用 V07 同一套白裤的起跑和下梯，略去绳股挡脸的中段。起跑全景仍然很快。", 9.375], [10.416666666666666, 11.916666666666666, "触水与扩冰", "先看手指接触，冰才沿水面推进。", "伸手时放慢，接触多停两帧。保留库赞在岸梯的全景，冰线再向画右扩开。", 10.416666666666666], [11.916666666666666, 12.666666666666666, "冰面托船", "以船尾轮胎为落点。", "沿冰面推向黑轮胎，浪尖随后在外侧竖起。画左的空梯已经移出构图。", 11.916666666666666], [12.666666666666666, 13.458333333333334, "落脚托臂", "冰台稳定后再让人落脚、接手。", "用低机位交代靴底贴冰和前膝弯曲，再切左手托起白袖。麻绳弯下来。", 12.666666666666666], [13.458333333333334, 14.625, "冰影与蓄力", "先给危险信号，再收肘、送肩。", "冷影掠过帽檐，贴近右肘，看黑色外壳逐渐烧亮。抬眼的一拍仍偏快。", 13.458333333333334], [14.625, 16.083333333333332, "岩浆截冰", "拳峰接触后停两帧，再放出冲击。", "中心抵住冰沿，短闪之后看得到裂缝扩展。拉远露出飞散的冰块。", 14.625], [16.083333333333332, 17.083333333333332, "落海收拳", "看清碎冰离开白帽后落到水面。", "从冰块接海面水花。这个补镜移除了横穿天际的绳股，随后接回托手和余热。", 16.083333333333332], [17.083333333333332, 19.0, "攥断松绳", "左手给支撑，右手捏断绳股。", "保留黑手套与袖口之间的余弯，删去重新拉紧的动作，再切握拳和绳头落冰。", 17.083333333333332], [19.0, 20.583333333333332, "滑过指尖", "托住前臂，解开绳圈，让圈越过手指。", "右手先接触滑结。换近景后绳圈从白袖沿手背下滑，绕过垂下的指尖，露出间隙再落下。", 19.0], [20.583333333333332, 23.208333333333332, "验手", "先让水兵自己展开手指，再卸去支撑。", "小指伸开后托手下降。验手开始时下方手套与指尖仍有短暂重叠。", 20.583333333333332], [23.208333333333332, 26.125, "回岸", "赤犬先回岸，库赞从原来的梯子上来。", "保留起跳、落地和船离岸的顺序，水面上的桨叶不入画。", 23.208333333333332], [26.125, 28.333333333333332, "隔海还礼", "水兵望向两位大将。", "从水兵肩后交代敬礼对象，得到回应后再放手。", 26.125], [28.333333333333332, 31.625, "三天", "说话人和读音都要清楚。", "替换为 V07 的同句日语录音，「元帥」读作「げんすい」。其余对白保留。", 28.333333333333332], [31.625, 33.0, "四天", "拇指折起，四指与台词对上。", "切近四指，避开额外的眼镜边缘，接手指落下露出船尾。", 31.625], [33.0, 35.25, "船驶远", "笑声落尽后，重新交代两人的方向。", "船在中央，库赞的背影在画右。下一镜赤犬的肩膀留在左侧。", 33.0], [35.25, 42.166666666666664, "转向追问", "库赞回头问话，额头保留绿色眼罩。", "用 V04 的双人构图和正面反应镜头，按原日语停顿重排开口。视线转向画左。", 35.25], [42.166666666666664, 45.041666666666664, "最后一拳", "让刚才托人的黑手套收成拳。", "赤犬面向画右回答。保留海面远岛与握拳，给第二段接风声。", 42.166666666666664]];
+let begin=9.375,stop=16.65,rangeButton="focus";
+let focusing=false;
+function setFocus(x){focusing=x;for(const id of ['focus','tight','free'])press($(id),x&&rangeButton===id);if(x){repeat=false;press($('loop'),false)}}
+
+let active=-1,repeat=false,paired=false,ready=false;
+const press=(el,val)=>el.setAttribute('aria-pressed',String(val));
+const time=t=>'00:'+t.toFixed(2).padStart(5,'0');
+const buttons=steps.map(([start,end,title],i)=>{const el=document.createElement('button');const mark=document.createElement('time');mark.textContent=time(start);el.append(mark,title);if(start>=begin&&start<stop)el.dataset.key="skill";el.onclick=()=>{setFocus(false);jump(start,true)};document.querySelector('nav').append(el);return el});
+const at=t=>Math.max(0,steps.findLastIndex(s=>s[0]<=t+.00001));
+function choose(i){active=i;buttons.forEach((el,k)=>press(el,i===k));$('label').textContent=steps[i][2]+'　·　动作要求';$('problem').textContent=steps[i][3];$('fix').textContent=steps[i][4]}
+function place(t){const n=Math.min(1080,Math.floor(t*fps+.001));seek.value=n;$('clock').textContent=time(t)+' / 00:45.04　·　F'+String(n).padStart(4,'0')}
+function oldpos(t,force=false){
+ if(!paired)return;
+ let k=steps[active],anchor=k[5];
+ $('na').hidden=anchor!=null;
+ if(anchor==null){a.pause();a.style.visibility='hidden';$('oldClock').textContent='无对应画面';return}
+ a.style.visibility='visible';
+ const pos=Math.min(Math.max(0,anchor+t-k[0]),(a.duration||45)-1/24);
+ if(force||(!a.seeking&&!b.seeking&&Math.abs(a.currentTime-pos)>.10))a.currentTime=pos;
+ if(a.readyState>0&&a.paused&&!b.paused&&!a.ended)a.play().catch(()=>{});
+ $('oldClock').textContent=time(a.currentTime)
+}
+function pause(){b.pause();a.pause();$('play').textContent='▶ 播放'}
+function jump(t,play){pause();t=Math.max(0,Math.min(1080/fps+.001,t));choose(at(t));b.currentTime=t;place(t);oldpos(t,true);if(play)start()}
+function start(){if(!ready||!b.paused)return;if(b.ended||b.currentTime>=45)jump(repeat?steps[active][0]:0,false);
+ b.play().then(()=>{oldpos(b.currentTime,true)}).catch(e=>{if(e.name!=='AbortError')pause()})}
+function tick(){
+ if(!b.paused){
+ let t=b.currentTime;
+ if(focusing&&t>=stop){jump(begin,true);requestAnimationFrame(tick);return}
+ if(repeat&&t>=steps[active][1]){t=steps[active][0];b.currentTime=t;oldpos(t,true)}
+ const i=at(t);if(i!==active&&!repeat){choose(i);oldpos(t,true)}else oldpos(t);
+ place(t)
+ }
+ requestAnimationFrame(tick)
+}
+function toggle(){if(b.paused)start();else{pause();place(b.currentTime);oldpos(b.currentTime,true)}}
+function pair(yes){paired=yes;$('stage').classList.toggle('single',!yes);press($('one'),!yes);press($('pair'),yes);if(yes)oldpos(b.currentTime,true);else a.pause()}
+function seekFrame(n){if(n/fps<begin||n/fps>=stop)setFocus(false);jump(Math.min(1080,Math.max(0,n))/fps+.001,false)}
+$('pair').onclick=()=>pair(true);$('one').onclick=()=>pair(false);a.onclick=b.onclick=$('play').onclick=toggle;
+$('prev').onclick=()=>seekFrame(Number(seek.value)-1);$('next').onclick=()=>seekFrame(Number(seek.value)+1);seek.oninput=()=>seekFrame(Number(seek.value));
+$('sound').onclick=()=>{b.muted=!b.muted;press($('sound'),b.muted);$('sound').textContent=b.muted?'打开声音':'静音'};
+for (const [key,l,r] of [['focus',9.375,16.65],['tight',4.875,8.64],['free',17.08,22.95]])$(key).onclick=()=>{let on=!focusing||rangeButton!==key;rangeButton=key;begin=l;stop=r;setFocus(on);if(on)jump(begin,true)};
+$('loop').onclick=()=>{setFocus(false);repeat=!repeat;press($('loop'),repeat);if(repeat)jump(steps[active][0],true)};
+$('rate').onchange=()=>{a.playbackRate=b.playbackRate=+$('rate').value};$('whole').onclick=()=>{setFocus(false);repeat=false;press($('loop'),false);jump(0,true)};
+b.onplay=()=>{$('play').textContent='Ⅱ 暂停'};
+b.onpause=()=>{a.pause();$('play').textContent='▶ 播放'};
+b.onended=()=>{if(repeat)jump(steps[active][0],true);else{pause();place(b.duration)}};
+document.addEventListener('keydown',e=>{if(e.target.closest('input,select,a,summary'))return;if(e.key===' '){e.preventDefault();toggle()}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seekFrame(+seek.value+(e.key==='ArrowRight'?1:-1))}});
+document.querySelectorAll('[data-sec]').forEach(el=>el.onclick=()=>{setFocus(false);repeat=false;press($('loop'),false);jump(+el.dataset.sec,true);$('stage').scrollIntoView({block:'start'})})
+document.querySelectorAll('[data-proof]').forEach(el=>el.onclick=()=>{setFocus(false);repeat=false;press($('loop'),false);seekFrame(+el.dataset.proof);$('stage').scrollIntoView({block:'start'})})
+function init(){if(!ready&&b.readyState){ready=true;const moment=Number(new URL(location).searchParams.get('t'));jump(Number.isFinite(moment)?moment:0,false);const params=new URL(location).searchParams;if(params.get('compare')==='1')pair(true);if(params.get('focus')==='1'){setFocus(true);jump(begin,false)}else if(params.get('range')==='free'||params.get('range')==='tight'){rangeButton=params.get('range');[begin,stop]=rangeButton==='free'?[17.08,22.95]:[4.875,8.64];setFocus(true);jump(begin,false)}tick();if(location.hash==='#frames')$('frames').scrollIntoView();if(location.hash==='#audit')$('audit').scrollIntoView();const block=document.getElementById(location.hash.slice(1));if(block&&block.dataset.sec){jump(+block.dataset.sec,false);block.scrollIntoView({block:'center'})}if(location.hash==='#parameters'){$('parameters').open=true;$('parameters').scrollIntoView()}}}
+a.onloadedmetadata=()=>{if(ready&&paired)oldpos(b.currentTime,true)};b.onloadedmetadata=init;init()
+</script></body></html>

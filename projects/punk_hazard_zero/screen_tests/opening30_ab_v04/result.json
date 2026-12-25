@@ -1,0 +1,31 @@
+{
+  "status": "unconfirmed",
+  "model": "bytedance/seedance-2.5/virtual-portrait-reference-to-video",
+  "seconds": 30,
+  "resolution": "720p",
+  "requested_at": "2026-12-23T14:26:32+08:00",
+  "submitted": 1,
+  "task_id_received": false,
+  "output_received": false,
+  "billed": null,
+  "reserved": "8.42",
+  "inputs": [
+    "F01a1",
+    "F02b2",
+    "M01",
+    "X01",
+    "X09"
+  ],
+  "prompt_sha256": "2fb3081ba949981145a1b3b744653bf49b9d80f9ef7cbb8c17cf59bb1c963648",
+  "request_sha256": "a1f2cc388d673ebcd5da201159eaa5a93a5017a63d504645dd4329c63d7dd7ad",
+  "reason": "HTTP 503 · 暂无可用供应商",
+  "generation_error": "No available providers for model",
+  "asset_upload": {
+    "active": 0,
+    "assets": 5,
+    "diagnostic_asset": "M01",
+    "code": "AccessDenied",
+    "action": "ark:CreateAssetGroup"
+  },
+  "docs": "https://infron.ai/models/bytedance/seedance-2.5/virtual-portrait-reference-to-video/api-reference"
+}

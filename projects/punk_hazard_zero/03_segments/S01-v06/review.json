@@ -1,0 +1,82 @@
+{
+  "based_on": "04_segment_trials/S01-v05/V05-Kling45-S01-rescue-480p.mp4",
+  "base_prompt_sha256": "a1bf0c6838f1a7a054915e22d8fd6c2090a7cb1a7ab3e5218f18f3836791b671",
+  "prompt_sha256": "e428a51773e9b0d50be405163a80440bf11f0cde071f73c7b2e2eaf785f525b4",
+  "notes": [
+    [
+      "09.3–10.6",
+      "出发时让视线先动",
+      "V05 用升格水滴占住前景，两人持续迎面跑，起步的瞬间很难辨认。",
+      "在水兵呼救的末尾就给两道视线。脚下蓄力、空桥、水花、追上到位的两人。水花滞后，给观众一个速度参照。",
+      "K01 · K08",
+      9.25
+    ],
+    [
+      "10.6–12.7",
+      "从一颗气泡到半艘船长的浪",
+      "V05 的五道白线在水下结束，远景的冰朝镜头生长。水面和船的受力点断开。",
+      "借第 462 话的点触和大面积冻结。小水冠先停，结冰边缘在同一侧向镜头里越过水缝，薄冰先裂，冰脊接力。以轮胎的位移和浪尖的形状判断船是否停稳。",
+      "K02 · K03",
+      10.55
+    ],
+    [
+      "12.7–13.7",
+      "让赤犬够得到人",
+      "上个全景里桥船相隔数步，下个近景里左手已经托住了水兵。",
+      "沿原方向看见落脚点。靴跟在冰台上刨出冰屑，身子稳住再接前臂。固定左手和救援位置。",
+      "K04",
+      12.8
+    ],
+    [
+      "13.7–16.0",
+      "冰冠先落，拳头迎上去",
+      "V05 写了向外挥拳和升起白汽，省掉了拳与冰接触的过程，拳头也失去了重量。",
+      "借第 463 话里先到的阴影、眼神和热熔质感。右肘贴身蓄力，先给黑壳再透出岩浆。拳、冰同框，顶停后才断裂，最后放出白汽。留下冰冠缺口交代结果。",
+      "K05 质感 · K06 拳路",
+      13.7
+    ],
+    [
+      "16.0–26.1",
+      "巨拳收成两指",
+      "托臂始终能看见，原先伸到远处岸桩的动作需要补足距离。",
+      "先复原黑手套，把白袖向岸送回。隔两掌捻断松绳，等小指伸直再退回桥上，青雉最后松冰。",
+      "K07",
+      16.0
+    ]
+  ],
+  "sources": [
+    [
+      "第 462 话 · 官方集目",
+      "https://one-piece.com/anime/462/index.html"
+    ],
+    [
+      "第 462 话 · 冻浪剧照",
+      "https://www.hellominju.com/2022/10/ONEPIECE462.html"
+    ],
+    [
+      "第 463 话 · 官方集目",
+      "https://one-piece.com/anime/463/index.html"
+    ],
+    [
+      "第 463 话 · 大喷火剧照",
+      "https://www.hellominju.com/2022/11/ONEPIECE463.html"
+    ]
+  ],
+  "local_art": [
+    "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+    "canvas_media/PH_art06_X01_人物造型.png",
+    "canvas_media/PH_art06_X09_人物造型.png",
+    "canvas_media/PH_art06_X18_场景氛围.png",
+    "canvas_media/PH_art07_K01_技能动效.png",
+    "canvas_media/PH_art07_K02_技能动效.png",
+    "canvas_media/PH_art07_K03_技能动效.png",
+    "canvas_media/PH_art07_K04_技能动效.png",
+    "canvas_media/PH_art07_K05_技能动效.png",
+    "canvas_media/PH_art07_K06_技能动效.png",
+    "canvas_media/PH_art07_K07_技能动效.png",
+    "canvas_media/PH_art07_K08_技能动效.png"
+  ],
+  "art_revision": 10,
+  "script_revision": 6,
+  "plan_revision": 17
+}

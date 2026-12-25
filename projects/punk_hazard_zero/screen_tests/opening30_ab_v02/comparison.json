@@ -1,0 +1,104 @@
+{
+  "plan_key": "b7660f81aaa61788dbabae8eaab6cbba82d8ff178cf2a650b1efeec41a73f7f1",
+  "label": "可灵 4.5 · 30 秒直出对照",
+  "stage": "short_shots",
+  "version": "02",
+  "model": "kling/kling-4.5-preview/image-to-video",
+  "requested_resolution": "1080p",
+  "requested_seconds": 30,
+  "submitted": 1,
+  "completed": 1,
+  "source": "build/infron/clips/ph-k45direct-01-opening.mp4",
+  "billed": "7.38",
+  "reserved": "0",
+  "original": {
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1924,
+      "height": 1076,
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "30.041667",
+      "nb_frames": "721"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "44100",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "30.022993",
+      "nb_frames": "1295"
+    },
+    "container_seconds": 30.041667,
+    "length": 30.041667,
+    "fps": 24.0,
+    "sha256": "5c1d6b3cafd33fc24c5e500087f900bc6a392c99e5d112ffee3596bcef1be547"
+  },
+  "baseline": {
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "30.000000",
+      "nb_frames": "720"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "30.000000",
+      "nb_frames": "1408"
+    },
+    "container_seconds": 30.0,
+    "length": 30.0,
+    "fps": 24.0,
+    "sha256": "9fdfe129ac7826619fba94cbb5e862d8f0ad66a36042017904f2ca5cb3e8f1fb"
+  },
+  "thumbs": [
+    1.68,
+    4.72,
+    6.39,
+    9.46,
+    13.15,
+    18.42,
+    22.43,
+    26.73,
+    29.33
+  ],
+  "approved": false,
+  "compare": {
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 620,
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "30.000000",
+      "nb_frames": "720"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "44100",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "30.000181",
+      "nb_frames": "1294"
+    },
+    "container_seconds": 30.000181,
+    "length": 30.0,
+    "fps": 24.0,
+    "sha256": "4f5abb7d44715dfbd1ae30312c0f890fa80cbe0a0a111a5de780d1f81f876a4c"
+  }
+}

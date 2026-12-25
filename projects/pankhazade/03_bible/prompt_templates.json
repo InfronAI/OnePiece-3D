@@ -1,0 +1,16 @@
+{
+  "preset_id": "toei_cel_2d_sakuga",
+  "preset_name": "东映 2D 全彩赛璐璐高燃快剪（60fps）",
+  "engines": [
+    "2D 赛璐璐关键帧基准锚点",
+    "Seedance / Kling O1 R2V 隔离沙箱多卡抽选（1.2–2.0s 峰值切片）",
+    "本地 Real-ESRGAN AnimeVideo-v3 4× 折叠超分 + 反色冲击帧"
+  ],
+  "iron_rules": [
+    "严格遵循「一镜一动 + 1.2–2.0s 极限快剪」，避开 2D AI 模型超 3 秒必崩脸的短板。",
+    "避免长段对白口型特写，以招式爆吼与重低音打击音效为主。",
+    "所有 AI 切片必须先在隔离沙箱过 20s A/B 盲测达标才允许晋级主线。"
+  ],
+  "character_bible_card": "2D hand-drawn Toei One Piece theatrical anime cel-shaded keyframe: thin crisp dark ink lineart, flat two-tone anime cel shading, dramatic overcast slate-blue sky, vivid glowing elemental VFX, ZERO 3D CGI, ZERO painterly airbrush, ZERO text or watermarks.",
+  "multishot_scene_updream": "2D hand-drawn Toei anime sakuga action cut (1.5s peak impact): [角色] lunges at high speed with expressive squash-and-stretch smear frames, whip-pan dynamic camera, razor-sharp cel outlines, explosive elemental shockwave and flying debris, zero 3D CGI, zero blur."
+}

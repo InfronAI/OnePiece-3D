@@ -1,0 +1,259 @@
+{
+  "sha256": "856d30eee4526c7b2b4422b6e71999608158683d9f5d22b1f09573164b98130e",
+  "file": "PunkHazard-V11-Kling45-new.mp4",
+  "width": 848,
+  "height": 480,
+  "seconds": 480,
+  "frames": 11520,
+  "fps": 24,
+  "audio": false,
+  "subtitles": [
+    "zho",
+    "jpn"
+  ],
+  "lines": 59,
+  "chapters": [
+    {
+      "n": 1,
+      "at": 0,
+      "stop": 45,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 2,
+      "at": 45,
+      "stop": 90,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 3,
+      "at": 90,
+      "stop": 135,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 4,
+      "at": 135,
+      "stop": 180,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 5,
+      "at": 180,
+      "stop": 225,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 6,
+      "at": 225,
+      "stop": 270,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 8,
+      "at": 270,
+      "stop": 315,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 9,
+      "at": 315,
+      "stop": 360,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 10,
+      "at": 360,
+      "stop": 405,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 11,
+      "at": 405,
+      "stop": 445,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 12,
+      "at": 445,
+      "stop": 480,
+      "label": "可灵新回片"
+    }
+  ],
+  "decoded_frames": 11520,
+  "shots": [
+    {
+      "start": 0,
+      "stop": 45,
+      "source": "04_segment_trials/duel-v11-kling-p35/S01.mp4",
+      "kind": "new",
+      "id": "S01"
+    },
+    {
+      "start": 45,
+      "stop": 90,
+      "source": "04_segment_trials/duel-v11-kling-p35/S02.mp4",
+      "kind": "new",
+      "id": "S02"
+    },
+    {
+      "start": 90,
+      "stop": 135,
+      "source": "04_segment_trials/duel-v11-kling-p35/S03.mp4",
+      "kind": "new",
+      "id": "S03"
+    },
+    {
+      "start": 135,
+      "stop": 180,
+      "source": "04_segment_trials/duel-v11-kling-p35/S04.mp4",
+      "kind": "new",
+      "id": "S04"
+    },
+    {
+      "start": 180,
+      "stop": 225,
+      "source": "04_segment_trials/duel-v11-kling-p35/S05.mp4",
+      "kind": "new",
+      "id": "S05"
+    },
+    {
+      "start": 225,
+      "stop": 270,
+      "source": "04_segment_trials/duel-v11-kling-p35/S06.mp4",
+      "kind": "new",
+      "id": "S06"
+    },
+    {
+      "start": 270,
+      "stop": 315,
+      "source": "04_segment_trials/duel-v11-kling-p35/S08.mp4",
+      "kind": "new",
+      "id": "S08"
+    },
+    {
+      "start": 315,
+      "stop": 360,
+      "source": "04_segment_trials/duel-v11-kling-p35/S09.mp4",
+      "kind": "new",
+      "id": "S09"
+    },
+    {
+      "start": 360,
+      "stop": 405,
+      "source": "04_segment_trials/duel-v11-kling-p35/S10.mp4",
+      "kind": "new",
+      "id": "S10"
+    },
+    {
+      "start": 405,
+      "stop": 445,
+      "source": "04_segment_trials/duel-v11-kling-p35/S11.mp4",
+      "kind": "new",
+      "id": "S11"
+    },
+    {
+      "start": 445,
+      "stop": 480,
+      "source": "04_segment_trials/duel-v11-kling-p35/S12.mp4",
+      "kind": "new",
+      "id": "S12"
+    }
+  ],
+  "boundaries": [
+    {
+      "at": 45,
+      "before": "S02",
+      "luma_change": 1.21,
+      "min_luma": 114.24
+    },
+    {
+      "at": 90,
+      "before": "S03",
+      "luma_change": 9.11,
+      "min_luma": 116.31
+    },
+    {
+      "at": 135,
+      "before": "S04",
+      "luma_change": 12.91,
+      "min_luma": 94.77
+    },
+    {
+      "at": 180,
+      "before": "S05",
+      "luma_change": 9.97,
+      "min_luma": 90.87
+    },
+    {
+      "at": 225,
+      "before": "S06",
+      "luma_change": 1.82,
+      "min_luma": 120.65
+    },
+    {
+      "at": 270,
+      "before": "S08",
+      "luma_change": 57.05,
+      "min_luma": 77.91
+    },
+    {
+      "at": 315,
+      "before": "S09",
+      "luma_change": 1.82,
+      "min_luma": 123.35
+    },
+    {
+      "at": 360,
+      "before": "S10",
+      "luma_change": 1.82,
+      "min_luma": 116.79
+    },
+    {
+      "at": 405,
+      "before": "S11",
+      "luma_change": 8.46,
+      "min_luma": 94.46
+    },
+    {
+      "at": 445,
+      "before": "S12",
+      "luma_change": 1.96,
+      "min_luma": 102.76
+    }
+  ],
+  "dark": [
+    [
+      5250,
+      5255,
+      6
+    ],
+    [
+      8885,
+      8885,
+      1
+    ],
+    [
+      8887,
+      8887,
+      1
+    ],
+    [
+      8889,
+      8889,
+      1
+    ]
+  ],
+  "long_hold": [
+    [
+      8617,
+      8638,
+      22
+    ],
+    [
+      11042,
+      11059,
+      18
+    ]
+  ]
+}

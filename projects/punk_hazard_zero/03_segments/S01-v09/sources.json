@@ -1,0 +1,70 @@
+{
+  "art": 10,
+  "script": 6,
+  "revision": 24,
+  "previous_take": "04_segment_trials/S01-v08/V08.1-S01-rescue-480p.mp4",
+  "previous_sha256": "6970a78df7fed642391f1c5519d08a91ffb5ff95d3a86e2f842c7a193b150b4f",
+  "audits": [
+    {
+      "rel": "04_segment_trials/S01-v08/rope-review/index.html",
+      "sha256": "34641415ba93e0e70aecbf065ef5693b98ff5c08cfe023ad0da81faf2bd017b7"
+    },
+    {
+      "rel": "04_segment_trials/S01-v08/rope-review/more.html",
+      "sha256": "245ab0b486451811e9820c701930e27748e6bdbee28d44ac787d2318334de57a"
+    },
+    {
+      "rel": "04_segment_trials/S01-v08/action-review/index.html",
+      "sha256": "a532342c8ac27b30c07b1366e7380594378333d85e90b18a4294d0ac0b9ead7d"
+    }
+  ],
+  "prompt_sha256": "d53ce2fe11335fc832811b7c545a68baa98cc74b466329be1e708f5d43d4caeb",
+  "refs": [
+    "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+    "canvas_media/PH_art06_X01_人物造型.png",
+    "canvas_media/PH_art06_X09_人物造型.png",
+    "canvas_media/PH_art06_X18_场景氛围.png",
+    "canvas_media/PH_art07_K01_技能动效.png",
+    "canvas_media/PH_art07_K02_技能动效.png",
+    "canvas_media/PH_art07_K03_技能动效.png",
+    "canvas_media/PH_art07_K04_技能动效.png",
+    "canvas_media/PH_art07_K05_技能动效.png",
+    "canvas_media/PH_art07_K06_技能动效.png",
+    "canvas_media/PH_art07_K07_技能动效.png",
+    "canvas_media/PH_art07_K08_技能动效.png"
+  ],
+  "reference_usage": "项目参考片本机对照造型、动作和能力。只发送首尾两张项目分镜与提示词。",
+  "local_reference": "reference/BV1MBmdzrEgv.mp4",
+  "checklist": [
+    "锈桩的粗缆压住",
+    "一道深蓝涌浪",
+    "贴紧船侧锁住",
+    "右手反射性去捞",
+    "透光缝消失",
+    "右肘被扯直",
+    "轮机立刻降速",
+    "视线顺绳",
+    "白裤的青雉",
+    "飞沫停住",
+    "轮胎相对岸桩彻底停住",
+    "黑靴落地横刹",
+    "绳腹垂下",
+    "阴影先扫过",
+    "瞳孔先向上",
+    "黑色岩壳",
+    "压住两帧",
+    "大冰块偏离白帽",
+    "U形松绳",
+    "中指尖",
+    "相隔两指宽",
+    "小指迟半拍",
+    "松开左掌",
+    "才从原来那架梯子上来",
+    "稳稳敬礼",
+    "四根手指",
+    "笑意消失",
+    "青雉侧脸望向画左",
+    "赤犬朝画右",
+    "慢慢攥紧"
+  ]
+}

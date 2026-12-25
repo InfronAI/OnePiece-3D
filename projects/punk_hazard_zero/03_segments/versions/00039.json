@@ -1,0 +1,1561 @@
+{
+  "version": 1,
+  "revision": 39,
+  "source": "02e75d8cc35139b7b6cbe0506c8e39e775aee13aa3c43d4921961d7441a971de",
+  "script": 12,
+  "art": 11,
+  "audio_mode": "sfx_only",
+  "rows": [
+    {
+      "end": 11,
+      "title": "封锁港离岸 · 勒腕求救",
+      "goal": "护航舰驶离PH-006废弃封锁港，卡桩细引绳勒紧年轻水兵右腕。",
+      "direction": "背景锁定羊角骷髅警戒海门与半球穹顶遗迹。水兵穿普通白水兵服与蓝领巾在白栏内，麻绳单圈收紧拽肩撞栏。双大将披纯白金扣正义大衣在栈桥待发。",
+      "landing": "水兵右臂被绷直黄麻绳拽向船舷外，双大将大衣掀起起步。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [
+        {
+          "rel": "screen_tests/opening30_ab_v02/direct.mp4",
+          "label": "旧版 30 秒 · 可灵 4.5 · 开场整段直出",
+          "model": "kling/kling-4.5-preview/image-to-video",
+          "duration": 30.042,
+          "history": true
+        },
+        {
+          "rel": "screen_tests/short21_v02/clean.mp4",
+          "label": "旧版 30 秒 · 开场对照 · 21 个短镜拼接",
+          "model": "",
+          "duration": 30.0,
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v01/可灵 4.5 · 整段直出 · 480p.mp4",
+          "duration": 45.042,
+          "label": "V01 · 可灵 4.5 · 480p · 修订前",
+          "history": true,
+          "model": "kling/kling-4.5-preview/image-to-video",
+          "review": [
+            {
+              "at": 1.3,
+              "title": "抓绳",
+              "issue": "水兵先握绳，镜头切到撑舷的手，缺少绳扣收紧和重心被拽走的瞬间。",
+              "change": "把右腕绳圈与左掌拍栏留在同一幅中景里。让左掌先滑过一寸再扣紧，水兵的挣扎就有了着力点。"
+            },
+            {
+              "at": 4.5,
+              "title": "触水",
+              "issue": "镜头贴着手部往下移，青雉几乎悬空，靴子和赤犬叠在一起。",
+              "change": "青雉落膝在低阶，左手扣住栏杆，右肩下沉。以侧面中全景拍到肩、肘、手和支撑膝。"
+            },
+            {
+              "at": 6.8,
+              "title": "接力",
+              "issue": "船已经离开栈桥，几乎没有减速，赤犬却直接够到水兵。",
+              "change": "船先沿岸平移。冰咬住船体，浪仍向前，绳子一垂，赤犬才在上层迈步。"
+            },
+            {
+              "at": 8.0,
+              "title": "断绳",
+              "issue": "热光离手腕过近，断绳在切换远景时扫过披风。",
+              "change": "左手托臂，右手隔两掌握绳。侧面机位一直守到长绳落在桩脚，短绳仍垂在腕下。"
+            },
+            {
+              "at": 10.5,
+              "title": "解扣",
+              "issue": "水兵张手时绳扣还在，切到帽子后绳扣消失。",
+              "change": "镜头先看清拇指挑扣、短绳落地、斜勒痕出现，再拍四指先伸、小指落后半拍。"
+            },
+            {
+              "at": 14.5,
+              "title": "脱险",
+              "issue": "还带着绳扣的手突然伸向帽子，水兵刚刚脱险的害怕没有延续下来。",
+              "change": "被松开后先把右手护在胸前。试弯小指，肩才松，左手仍扣着栏杆。"
+            },
+            {
+              "at": 16.0,
+              "title": "找人",
+              "issue": "低头闭眼，压住帽檐，脸前的水迹像一缕烟。这个停顿看不出他为什么要敬礼。",
+              "change": "帽子留在原处。青雉撤手，薄冰碎响，船轻震。他稳住身体，循声望向青雉，再和赤犬对上视线。"
+            },
+            {
+              "at": 18.0,
+              "title": "向谁敬礼",
+              "issue": "两名救援者出现在水兵背后，水兵却对着镜头举手。",
+              "change": "固定在水兵身后的船尾。右前景是后脑和右肩，左中景是岸上的两人。转肩朝岸、敬礼、点头回应、放下手，礼毕再切。"
+            },
+            {
+              "at": 24.0,
+              "title": "造型",
+              "issue": "青雉起身后眼罩、领带和白披风不见，后面还要接两人解肩扣。",
+              "change": "额头绿色眼罩、黄领带、白马甲和双肩大衣全程保留。手举到胸前，拇指收起，四指答话。"
+            },
+            {
+              "at": 30.5,
+              "title": "转场",
+              "issue": "赤犬的后脑一度挡住青雉的嘴，空绳镜头缺少明确的视线来源。",
+              "change": "借汽笛切桩脚焦绳，转向远处军舰，再回到同侧的青雉。他放下玩笑，第一次把目光从船转向同伴。"
+            },
+            {
+              "at": 38.0,
+              "title": "换人说话",
+              "issue": "青雉说出了赤犬反问的后半句。赤犬在最后才开口，句子被截断。",
+              "change": "青雉单人近景说到 40.5 秒。焦麻落下，留半秒风声。赤犬独自入画说到 44.3 秒，再由小指带动握拳。"
+            }
+          ]
+        },
+        {
+          "rel": "04_segment_trials/S01-v02/V02 · 可灵 4.5 · 480p · 救援精修.mp4",
+          "duration": 45.042,
+          "label": "V02 · 可灵 4.5 · 480p · 救援精修",
+          "history": true,
+          "review": [
+            {
+              "at": 1.3,
+              "title": "绳扣收紧",
+              "issue": "水兵往前迈了一大步，身体还直着，右腕被拖走的危险感偏弱。",
+              "change": "让腰腹先撞栏，左手在白漆上滑过一寸再抓牢，交代他为什么会往下看。"
+            },
+            {
+              "at": 4.5,
+              "title": "船岸距离",
+              "issue": "俯身触水时，青雉与船之间能看见一整片海。下一镜赤犬已经伸手够到水兵。",
+              "change": "俯拍黑轮胎夹在钢桥和船壁之间的窄缝，沿轮胎上摇带回白栏杆。"
+            },
+            {
+              "at": 6.7,
+              "title": "接住水兵",
+              "issue": "切镜时船和栈桥换了边。浪花还没落，赤犬已经托住手臂。",
+              "change": "让轮胎停转、浪打袖口、绳子变松。赤犬看见松量再伸手。"
+            },
+            {
+              "at": 8.6,
+              "title": "断缆",
+              "issue": "右手的热光贴近桩头，落地的绳头很快又绕成一圈。",
+              "change": "把腕扣、热源和桩脚分开。长端往岸上弹，短端垂在腕下。"
+            },
+            {
+              "at": 13.0,
+              "title": "验伤",
+              "issue": "手掌几乎一次摊开。观众没来得及看清赤犬在等哪根手指。",
+              "change": "在蜷住的小指上停半拍。它一伸直，托着腕子的手才松。"
+            },
+            {
+              "at": 15.5,
+              "title": "离岸",
+              "issue": "水兵把手护到胸前很自然，下一切冰还粘着船，两人却已退到远处。",
+              "change": "让冰先裂、船再动。水兵抓稳，转身找人。保留他面向岸边敬礼的方向。"
+            },
+            {
+              "at": 18.4,
+              "title": "回应",
+              "issue": "礼的方向正确，青雉能看出抬了手。赤犬在远处近乎静止，点头难辨。",
+              "change": "接水兵的视线切同方向双人近景。赤犬用黑手套碰白帽的绿檐，青雉抬手，水兵看见回礼才放手。"
+            },
+            {
+              "at": 24.0,
+              "title": "四天",
+              "issue": "青雉说出天数之后手指才逐根打开，视线容易停留在手上。",
+              "change": "把四指和“四天”放在同一拍，说完收手，重心回到赤犬的反问。"
+            },
+            {
+              "at": 31.1,
+              "title": "另一艘船",
+              "issue": "焦绳、远船和汽笛已经连上，值得保留。",
+              "change": "让青雉视线先离开同伴，汽笛压住笑声，再问奥哈拉的事。"
+            },
+            {
+              "at": 36.2,
+              "title": "对视",
+              "issue": "青雉的眼罩滑到一只眼上，提问时视线短暂上飘。",
+              "change": "眼罩留在发际，目光从船移向赤犬。保留完整答句和握拳的收尾。"
+            }
+          ]
+        },
+        {
+          "rel": "04_segment_trials/S01-v03/V03 · 可灵 4.5 · 480p · 贴舷与回礼.mp4",
+          "duration": 45.042,
+          "label": "V03 · 可灵 4.5 · 480p · 贴舷与回礼",
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v03.1/V03.1 · 贴舷与回礼 · 手势精修.mp4",
+          "duration": 45.042,
+          "label": "V03.1 · 贴舷与回礼 · 手势精修",
+          "history": true,
+          "review": [
+            {
+              "at": 1.33,
+              "title": "离岸方向",
+              "issue": "以桥角为基准，1.33 秒至 4.50 秒，船舷离桥角的画面距离从约 85 像素缩到 44 像素。",
+              "change": "镜头不跟船走，固定锈桩和桥角。白栏与轮胎先离开桥角，再拉直绳腹。"
+            },
+            {
+              "at": 1.67,
+              "title": "腕扣与身体",
+              "issue": "右腕和船舷一起走，绳子绷紧的原因看不清。",
+              "change": "绳扣先吃力，脚下的甲板继续向外，肩膀和腰才扑向栏杆。"
+            },
+            {
+              "at": 4.83,
+              "title": "触水制动",
+              "issue": "两根指尖看起来直接点在钢板上。",
+              "change": "让浪爬上船壳，水线盖到指尖，冻结沿水面接上岸侧钢梁。"
+            },
+            {
+              "at": 8.65,
+              "title": "断缆前卸力",
+              "issue": "刚冻住船，绳还绷直就切断，绳头又弹到桩顶。",
+              "change": "黑手套先向桩边送回手腕，让绳垂下一弧。亮红后切到腕扣和落下的短绳。"
+            },
+            {
+              "at": 16.15,
+              "title": "岸上回礼",
+              "issue": "水兵敬礼方向正确。栈桥末端被海面包围，看着像漂离了码头。",
+              "change": "在人物背后接回岸侧铁梯，保留水兵朝向两人敬礼和两人的回礼。"
+            }
+          ]
+        },
+        {
+          "rel": "04_segment_trials/S01-v03.2/V03.2 · 离岸与救援 · 受力修订.mp4",
+          "label": "V03.2 · 离岸与救援 · 受力修订",
+          "duration": 45.042,
+          "origin": "V03.1 本地修订 · 沿用原声 · 未重新调用模型",
+          "review_page": "03_segments/S01-v03.2/index.html",
+          "review": [
+            {
+              "at": 1.33,
+              "title": "离岸方向",
+              "issue": "以桥角为基准，1.33 秒至 4.50 秒，船舷离桥角的画面距离从约 85 像素缩到 44 像素。",
+              "change": "镜头不跟船走，固定锈桩和桥角。白栏与轮胎先离开桥角，再拉直绳腹。"
+            },
+            {
+              "at": 1.67,
+              "title": "腕扣与身体",
+              "issue": "右腕和船舷一起走，绳子绷紧的原因看不清。",
+              "change": "绳扣先吃力，脚下的甲板继续向外，肩膀和腰才扑向栏杆。"
+            },
+            {
+              "at": 4.83,
+              "title": "触水制动",
+              "issue": "两根指尖看起来直接点在钢板上。",
+              "change": "让浪爬上船壳，水线盖到指尖，冻结沿水面接上岸侧钢梁。"
+            },
+            {
+              "at": 8.65,
+              "title": "断缆前卸力",
+              "issue": "刚冻住船，绳还绷直就切断，绳头又弹到桩顶。",
+              "change": "黑手套先向桩边送回手腕，让绳垂下一弧。亮红后切到腕扣和落下的短绳。"
+            },
+            {
+              "at": 16.15,
+              "title": "岸上回礼",
+              "issue": "水兵敬礼方向正确。栈桥末端被海面包围，看着像漂离了码头。",
+              "change": "在人物背后接回岸侧铁梯，保留水兵朝向两人敬礼和两人的回礼。"
+            }
+          ],
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v04/V04-Kling45-S01-480p.mp4",
+          "duration": 45.042,
+          "label": "V04 · 可灵 4.5 · 480p · 离岸救援",
+          "origin": "可灵 4.5 Preview · 一次生成 · 含原声 · 2.97 美元",
+          "review_page": "03_segments/S01-v04/index.html",
+          "history": true,
+          "review": [
+            {
+              "at": 0.0,
+              "title": "最后一艘船",
+              "issue": "原片从岸桩直接切到收紧的绳子，水兵为什么留下收绳、船为什么离岸都没讲清。",
+              "change": "护兵退回，跳板抬起。水兵望向留岛决斗的两人，水手长催他收绳。"
+            },
+            {
+              "at": 1.3,
+              "title": "伸手捞绳",
+              "issue": "看到水兵时，绳子已在腕上。",
+              "change": "先见裸腕，再见余绳滑出白栏、右手捞空、绳股交叉。引擎推船向外，绳腹拉平才勒腕。"
+            },
+            {
+              "at": 4.58,
+              "title": "两人的反应",
+              "issue": "原片直接切到库赞俯身触水，看不清两人怎么察觉危险、赶到桥头。",
+              "change": "赤犬看见手指打滑，青雉看见水缝扩大。一滴水未落，两人一上一下冲到船边。冰脊抵船，熔岩拳把断冰打向外海。"
+            },
+            {
+              "at": 8.7,
+              "title": "右腕上的绳子",
+              "issue": "有几帧绳圈像金属手铐，松绳向上拱。",
+              "change": "托臂卸力，细绳垂下。熔岩收至指尖，烧断后沿焦黑毛边抽出软绳，腕上只有斜红印。"
+            }
+          ]
+        },
+        {
+          "rel": "04_segment_trials/S01-v05/V05-Kling45-S01-rescue-480p.mp4",
+          "duration": 45.042,
+          "label": "V05 · 可灵 4.5 · 480p · 最后一艘船 · 救援版",
+          "origin": "V05 救援版 · 详见复核页实际提示词 · 可灵 4.5 Preview 整段直出 · 2.97 美元",
+          "review_page": "04_segment_trials/S01-v05/index.html",
+          "review": [
+            {
+              "at": 6.5,
+              "title": "松圈怎么挂上袖口",
+              "issue": "能看见水兵伸手，约 7 秒麻绳突然翻成两圈。",
+              "change": "让松圈先落进画面，掌心穿过，再沿小臂滑到卷袖。"
+            },
+            {
+              "at": 11.75,
+              "title": "桥头到船舷的距离",
+              "issue": "全景里船已离岸，13 秒后赤犬在桥上伸手就够到了。",
+              "change": "补一个侧面全身镜头，让赤犬踏上青雉结出的冰台，降低重心再托臂。"
+            },
+            {
+              "at": 21.65,
+              "title": "小指的反应",
+              "issue": "赤犬摊掌后，水兵小指单独伸开的动作不够清楚。",
+              "change": "留住水兵的手半拍，再切到敬礼时五指并紧的画面。"
+            }
+          ],
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v06/V06-Kling45-S01-ice-magma-480p.mp4",
+          "duration": 45.042,
+          "label": "V06 · 可灵 4.5 · 480p · 冻浪与截冰",
+          "origin": "V06 冻浪与截冰 · 45 秒 · 剧本 V06 · 美术 V10 · 可灵 4.5 Preview 整段直出 · 2.97 美元",
+          "review_page": "04_segment_trials/S01-v06/index.html",
+          "review": [
+            {
+              "at": 15.68,
+              "title": "麻绳与肩线",
+              "issue": "麻绳叠在帽檐和肩膀上，容易看成穿过身体。",
+              "change": "让绳腹压在前景腰线以下，两人从上方接手。"
+            },
+            {
+              "at": 17.02,
+              "title": "拳峰与冰冠",
+              "issue": "拳形和击中反馈清楚，浪头变成实心冰的过程短。",
+              "change": "在拳头动之前给冻结的切面和压下来的蓝色阴影。"
+            },
+            {
+              "at": 19.36,
+              "title": "第二次冲刺",
+              "issue": "19.5 秒赤犬突然回到起点，再跑过一次冰面。",
+              "change": "V06.1 用半速落冰特写覆盖重复起步。"
+            },
+            {
+              "at": 22.05,
+              "title": "断点过近",
+              "issue": "红光就在手腕旁，少了一段隔开的麻绳。",
+              "change": "让捻绳位置和卷袖在同一侧景中相距两掌。"
+            },
+            {
+              "at": 31.46,
+              "title": "四天手势",
+              "issue": "纠正天数时比成了 OK。",
+              "change": "V06.1 沿用 V05 四指镜头，对齐本次的原声。"
+            }
+          ],
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v06/V06.1-Kling45-S01-continuity-480p.mp4",
+          "duration": 45.0,
+          "label": "V06.1 · 45 秒 · 连贯性校剪",
+          "origin": "本地校剪 · V06 直出原声 · 局部放大落冰，四指画面来自 V05 · 无额外生成费用",
+          "review_page": "04_segment_trials/S01-v06/continuity.html",
+          "review": [
+            {
+              "at": 1.75,
+              "title": "优先修正 · 跳板没接船，人还没撤完就收板",
+              "issue": "拉远后，斜板的右端停在船外。最后一名卫兵朝画左的栈桥方向走，板面随即向岸边翻起。没有交代他回到船上，板也没有落在船上的收纳架。这里即使理解成岸上跳板，撤船路线仍然断了。",
+              "change": "采用船载跳板。右端钢铰链固定在船尾白栏开口下，左端落在码头垫板上。卫兵从画左走向画右，双脚跨进白栏，水兵确认桥面清空。绞索收紧，左端离岸，整块板绕右轴贴到船舷，锁销扣上，船才起动。"
+            },
+            {
+              "at": 7.833,
+              "title": "优先修正 · 引绳拉直后还在变长",
+              "issue": "离岸方向正确。固定侧景里，岸桩右缘到袖口的水平投影约从 360 增至 490 像素。绳子已经接近拉直，未见岸桩放绳，水兵却能保持相近姿势随船再走一大截。这个数值只比较画面距离，不代表麻绳的材料伸长率。",
+              "change": "把呼救提前到绳腹还悬成弧线时。水兵膝盖弯下，左掌抵栏，右肩被带向画左。船员立刻收油。最后一点余绳绷直的同一拍，冰脊受压、船尾减速。停住后绳长保持稳定。"
+            },
+            {
+              "at": 9.292,
+              "title": "需要交代 · 船尾推进与尾流的关系不清",
+              "issue": "船尾轴旁的叶片状构件露在浪花上方，船却稳定加速。远景中无法确认它究竟是舵还是推进器，容易让人读成桨在水面上空转。",
+              "change": "用船壳轮廓遮住水下推进机构。启动只拍船尾下方冒出的白沫，收油时白沫变弱，惯性留到冰面接住船尾。"
+            },
+            {
+              "at": 13.208,
+              "title": "需要交代 · 冰冠为什么需要打碎，铺垫不足",
+              "issue": "触水结冰和击中后的碎块都能看到。中间缺少一块硬冰从浪墙上断开、向船尾下坠的动作。第一眼容易把上勾拳理解成打浪，救援动机变弱。",
+              "change": "先让白沫停住，出现硬棱和贯穿裂口。上缘向船尾倒，阴影压到水兵与帽檐。赤犬抬眼后才上勾，将冰块向舷外顶开。保留原片拳峰压白和碎冰落海的节奏。"
+            },
+            {
+              "at": 15.083,
+              "title": "优先修正 · 水兵扶栏的左臂反复换袖子",
+              "issue": "看扶住栏杆的左臂。赤犬接手时这侧露着肩膀，断绳近景变回白袖，敬礼前又露出肩膀。过程中没有换衣动作。套绳的右袖因此也容易认错。",
+              "change": "固定同一名成年缆手。两边白袖都卷在前臂，卷边各两折，蓝领巾和歪白帽不变。左手扶栏，右袖挂绳，解开后才用右手敬礼。"
+            },
+            {
+              "at": 15.208,
+              "title": "需要交代 · 绳线扫过赤犬的帽檐和肩章",
+              "issue": "冲入时麻绳几乎贴着帽檐，通过肩章后又与前臂重叠。画面缺少稳定的遮挡边界。可以确认有视觉重叠，单靠这个角度无法断定绳子穿过身体。",
+              "change": "把相机移到麻绳侧前方，绳线始终在前景下方。赤犬从绳后沿平行路线接近，左掌从袖口下托起前臂。让绳与脸、肩和拳路留出可见空隙。"
+            },
+            {
+              "at": 21.375,
+              "title": "需要交代 · 断点压在手边，卸力过程被切掉",
+              "issue": "全景出现了松弛，但切近后看不到松绳弧线，断点投影靠近水兵手指，红光又铺上赤犬的袖子。画面不足以判断实际距离，也看不清两指如何捻断。",
+              "change": "在同一个侧面中近景里，先托臂向岸送回，露出垂下的绳腹。把岸侧一截松绳提离衣物，断点与白袖之间保留两掌可见净空。焦红只留在麻纤维上。"
+            },
+            {
+              "at": 22.542,
+              "title": "优先修正 · 绳圈从平伸的前臂下方直接掉落",
+              "issue": "断后有一段像闭合的长圈挂在袖上。23.92 秒到 24.00 秒，水兵的手掌仍平伸，绳股从白袖上方跳到臂下，看不到断头绕开前臂或手从圈中退出。黑手套恰好遮住了解脱位置。",
+              "change": "将麻绳写成开口的 U 形弯。赤犬先把焦断的短头从袖边向外挑开，水兵顺势把前臂抽回。两股绳分开垂下，露出完整白袖，再摊掌试指。岸侧断头留在冰面。"
+            },
+            {
+              "at": 24.208,
+              "title": "需要交代 · 返回岸边时冰台的支撑不连续",
+              "issue": "近景是高出水面的厚冰台，返程远景里台面高度突变，水花和披风遮住两次落脚。能看到赤犬回岸，但观众很难确认他踏的是原来的冰台、薄冰还是水面。",
+              "change": "保留同一块有斜裂纹的高冰台。先拍赤犬脚掌蹬冰、冰屑后飞，双靴踏上栈桥后，库赞才离梯。接着台面断开、下沉，船侧解除支撑再开船。"
+            },
+            {
+              "at": 33.208,
+              "title": "表演建议 · 四指之后的表情与声音略有错位",
+              "issue": "四指和敬礼方向都对了。青雉的追问已经入声，远船插入镜头还保留着笑意，回到双人镜头才逐渐收住。这里属于表演取舍，不计作物理穿帮。",
+              "change": "保留四指纠正天数。手指落出画面后，先收笑、停一拍，再问奥哈拉。若保留提前入声，让这一句先落在远船上，避免给出不合拍的嘴部近景。"
+            }
+          ],
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v07/V07-Kling45-S01-departure-480p.mp4",
+          "duration": 45.042,
+          "label": "V07 · 可灵 4.5 · 480p · 撤船与救援",
+          "origin": "V07 撤船与救援 · 45 秒 · 剧本 V06 · 美术 V10 · 可灵 4.5 Preview 整段直出 · 2.97 美元",
+          "review_page": "04_segment_trials/S01-v07/index.html",
+          "review": [
+            {
+              "at": 1.75,
+              "title": "螺旋桨露出水面",
+              "issue": "停靠、出港和返岸全景都能看到部分桨叶在水面以上。",
+              "change": "用吃水线遮住整套推进器，靠尾流、水花和轮机声交代开船。"
+            },
+            {
+              "at": 7,
+              "title": "绳圈的来向",
+              "issue": "直绳在手边迅速翻成绳圈，远景又在冰台形成前已拉直。",
+              "change": "收绳前先露出余圈，手伸进圈后再被带动。让锈桩、船尾和弧形绳腹在同一镜头停稳。"
+            },
+            {
+              "at": 18.83,
+              "title": "断绳离手腕太近",
+              "issue": "19 秒火光直接覆盖腕背，随后手套与袖口间才拉开距离。",
+              "change": "先把岸侧松弯移到冰坡前，以冰面作背景，手腕和断点之间留出清楚的空隙。"
+            },
+            {
+              "at": 20.3,
+              "title": "松绳与验手顺序",
+              "issue": "检查手指时断绳仍搭在袖口，22.83 秒后才滑落。",
+              "change": "先让短头在画面内越过掌缘，露出整圈白袖，再开口让水兵张手。"
+            }
+          ],
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v08/V08-Kling45-S01-rope-480p.mp4",
+          "duration": 45.042,
+          "label": "V08 · 可灵 4.5 · 480p · 绳圈与受力",
+          "origin": "V08 绳圈与受力 · 45 秒 · 剧本 V06 · 美术 V10 · 可灵 4.5 Preview 整段直出 · 2.97 美元",
+          "review_page": "04_segment_trials/S01-v08/index.html",
+          "review": [
+            {
+              "at": 1.542,
+              "title": "船尾吃水",
+              "issue": "停泊、冻浪前和再次离港时，能看见水面以上的金色桨叶。",
+              "change": "复查船尾每次入画时的水线。"
+            },
+            {
+              "at": 3.792,
+              "title": "跳板铰链",
+              "issue": "板端从铰接处错开，悬空翻转后垂挂船外。",
+              "change": "先让卫兵上甲板，再让跳板保持铰接并贴船收起。"
+            },
+            {
+              "at": 5.792,
+              "title": "绳股连续",
+              "issue": "140 帧附近绳股脱开，约 6.9 秒手臂外又冒出一个圈。",
+              "change": "手穿入时，绳眼必须始终连在同一根绳上。"
+            },
+            {
+              "at": 6.5,
+              "title": "离岸收绳",
+              "issue": "镜头停在近景，水面翻白，但没有固定参照看船的位移。",
+              "change": "给观众看到船与岸桩的距离增大、绳腹变浅。"
+            },
+            {
+              "at": 9.625,
+              "title": "冲刺路线",
+              "issue": "绳股横过两个人头部，赤犬跃起早于冰坡成形。",
+              "change": "保留两条路线，看清起步和青雉触水的先后。"
+            },
+            {
+              "at": 13.167,
+              "title": "托臂卸力",
+              "issue": "左掌托住后绳腹下垂。17.7 秒右手拉开断点时，绳股再次短暂拉直，手腕是否完全卸力还看不清。",
+              "change": "应让手套至袖口的绳段始终留一点余弯。"
+            },
+            {
+              "at": 19.458,
+              "title": "滑脱路径",
+              "issue": "绳圈撑开后从黑手套前落下，手掌遮住了绳子越过水兵指尖的瞬间。",
+              "change": "保持指尖和绳眼同时可见，消除遮挡。"
+            }
+          ],
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v08/V08.1-S01-rescue-480p.mp4",
+          "duration": 45.042,
+          "label": "V08.1 · 绳圈与受力 · 本地精修",
+          "origin": "V08 原声与救援画面 · V07 收板与离岸 · V06 起跑 · 补绘 16 帧绳股 · 本地剪辑 0 美元",
+          "review": [
+            {
+              "at": 13.167,
+              "title": "托臂卸力",
+              "issue": "左掌托住后绳腹下垂。17.7 秒右手拉开断点时，绳股再次短暂拉直，手腕是否完全卸力还看不清。",
+              "change": "应让手套至袖口的绳段始终留一点余弯。"
+            },
+            {
+              "at": 19.458,
+              "title": "滑脱路径",
+              "issue": "绳圈撑开后从黑手套前落下，手掌遮住了绳子越过水兵指尖的瞬间。",
+              "change": "保持指尖和绳眼同时可见，消除遮挡。"
+            }
+          ],
+          "review_page": "04_segment_trials/S01-v08/continuity.html",
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v09/V09.1-S01-rescue-480p.mp4",
+          "duration": 45.042,
+          "label": "V09.1 · 本地精修 · 勒绳、冻浪与救援",
+          "origin": "V08.1 重剪，补入 V04、V06、V07 镜头与日语同期声，逐帧合成绳圈和浪头。V09 可灵请求未出片，本版为本地合成。",
+          "review_page": "04_segment_trials/S01-v09/index.html",
+          "review": [
+            {
+              "at": 4.875,
+              "title": "手穿松圈",
+              "issue": "保留了手穿圈的动作。若补拍，补一拍绳盘从肘下滑落，让伸手去捞的动机更明确。",
+              "change": "修掉往下跑的毛结，补上同一股麻绳。水兵为什么伸手去捞，仍缺一眼绳盘滑落的交代。"
+            },
+            {
+              "at": 13.4583,
+              "title": "冰影与蓄力",
+              "issue": "原有素材缺少冰沿从根部折断、人物抬眼的同框过程。现用阴影和拳头前的浪唇交代。",
+              "change": "冷影掠过帽檐，贴近右肘，看黑色外壳逐渐烧亮。抬眼的一拍仍偏快。"
+            },
+            {
+              "at": 19.0,
+              "title": "滑过指尖",
+              "issue": "绳圈已经越过指尖。约 19.4 秒推结改用切近景，右手角度变化仍略快。",
+              "change": "右手先接触滑结。换近景后绳圈从白袖沿手背下滑，绕过垂下的指尖，露出间隙再落下。"
+            },
+            {
+              "at": 20.5833,
+              "title": "验手",
+              "issue": "可见指尖打开，但开头仍被手套挡了一部分。单独确认小指的眼神尚缺。",
+              "change": "小指伸开后托手下降。验手开始时下方手套与指尖仍有短暂重叠。"
+            }
+          ],
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/duel-v07-p27/S01-V09.2-local-45s.mp4",
+          "label": "V09.2 · 收绳反打 · 本地试剪",
+          "duration": 45.0,
+          "origin": "可灵本次未出片。本版为项目 V09.1 与 V05 本地试剪，原有日语同期声。",
+          "review": [
+            {
+              "at": 1.32,
+              "title": "收绳反打",
+              "issue": "看水兵看向岸上两人，手里已有一圈待收的引绳。",
+              "change": "补入项目 V05 中的反打。仍欠绳盘从手边滑下的特写。"
+            },
+            {
+              "at": 5.35,
+              "title": "收紧",
+              "issue": "手伸入绳眼，切过船岸距离，再看套圈收紧。",
+              "change": "沿用 V09.1 的绳结与白袖。"
+            },
+            {
+              "at": 18.08,
+              "title": "断绳与退圈",
+              "issue": "绳股崩断后直接切推结。手套遮挡处的角度还会变化。",
+              "change": "去掉落冰后形似新圈的十帧，贴近手指，保留完整退圈。"
+            },
+            {
+              "at": 42.08,
+              "title": "萨卡斯基的回答",
+              "issue": "从赤犬侧脸拉回握拳的共同画面，最后一个字落在接点前。",
+              "change": "以第 1080 帧结束，留下一段接住握拳。"
+            }
+          ],
+          "review_page": "04_segment_trials/duel-v08-p28/S01.html",
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/duel-v08-models-p30/S01-HappyWan-Prime-480p.mp4",
+          "duration": 45.042,
+          "label": "HappyWan Prime · 原片",
+          "origin": "剧本 V08 · HappyWan Prime · 480p · 单次生成，保留原生声音。通过「同步对照与逐帧复核」查看实际输入、参数和 Vega 空镜。",
+          "review_page": "04_segment_trials/duel-v08-models-p30/h1.html",
+          "review": [
+            {
+              "at": 1.75,
+              "title": "水兵换了位置",
+              "issue": "水兵先在船栏内，切镜后像在码头上。跳板已经上翻，另一个人的脚还在上面。",
+              "change": "把水兵一直留在船栏内，确认最后一个人踏稳后再收跳板。"
+            },
+            {
+              "at": 5.8,
+              "title": "绳圈从哪里来",
+              "issue": "右手伸入后，单股绳在约 7 秒变成多道绕臂的圈。",
+              "change": "让手臂穿过一个清晰的滑圈，保持单股绳和同一条结。"
+            },
+            {
+              "at": 10.3,
+              "title": "从指尖到船底",
+              "issue": "青雉、手臂和冰线同框，冻结前沿向船尾扩散。",
+              "change": "保留指尖到海面的运动方向。"
+            },
+            {
+              "at": 13.35,
+              "title": "岩拳托冰",
+              "issue": "白帽上方的蓝冰和黑壳岩拳很清楚。检查站位时注意船栏的位置。",
+              "change": "把白帽、下落的冰沿和支撑面留在一个画面。"
+            },
+            {
+              "at": 18.45,
+              "title": "解绳跳接",
+              "issue": "捏断后仍有多圈，约 19 秒切到一圈滑出，松结过程省略。",
+              "change": "补足松结与抽手之间的连续动作。"
+            },
+            {
+              "at": 24.3,
+              "title": "转向敬礼",
+              "issue": "新兵面向两人。观察从冰台到岸边时人物脚下的支点。",
+              "change": "先让两人站回岸上再还礼。"
+            },
+            {
+              "at": 32,
+              "title": "四天",
+              "issue": "看青雉抬手，再顺着远去的军舰看他如何收起笑容。",
+              "change": "保留这个表情和动作对照。"
+            }
+          ],
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/duel-v11-kling-p35/S01.mp4",
+          "duration": 45.042,
+          "label": "V11 · 可灵 4.5 · S01 新试拍",
+          "origin": "剧情分段 P35 · 整段直出 45 秒 · 480p · 无声画面 · USD 2.97 · 打开同步对照可看全片、中日字幕和提交记录。",
+          "review_page": "04_segment_trials/duel-v11-kling-p35/S01.html",
+          "history": true
+        }
+      ],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 24,
+      "title": "冻浪刹船 · 铁血断绳",
+      "goal": "青雉指尖冻海刹船，赤犬轰碎坠冰并捏断麻绳，以严厉军纪训斥新兵。",
+      "direction": "保持三米大将修长比例与披肩正义大衣（双臂不入大衣袖）。库赞扣岸梯指尖冻出连接船尾与栈桥的厚蓝冰台；赤犬踏冰托肘卸力，右拳黑壳熔岩轰飞折断冰檐，指尖捏断麻绳后冷峻训话。",
+      "landing": "断绳滑落冰台，赤犬冷峻俯视新兵，水兵脱险握栏。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v07/deck.png",
+      "closing": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 34,
+      "title": "新兵敬礼 · 躲了四天",
+      "goal": "护航舰重新起航，新兵庄重敬礼，两位大将在栈桥并肩谈起元帅推举。",
+      "direction": "先由船尾越肩看栈桥双大将回礼。切双人中近景：赤犬戴清晰MARINE白帽拍去手套灰烬；青雉额头推着纯深绿无格纹眼罩（无墨镜），竖四指带松田优作式散漫笑意回答。",
+      "landing": "库赞放下四指，笑意渐收望向远方白尾流。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 45,
+      "title": "奥哈拉避难船之问",
+      "goal": "库赞收起散漫直问奥哈拉避难船炮击旧事，赤犬毫不退让。",
+      "direction": "生锈巨型跨海输液管拱门为背景。侧面双人近景对视：库赞半耷睡眼转冷发问；赤犬菅原文太式方颚紧绷、眉心川字纹压低，冷硬反问下一座岛怎么办。",
+      "landing": "两人目光如刀交锋，海门外军舰汽笛渐远。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "closing": "06_panels/duel_v12/kuzan_unmasked_pier.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 56,
+      "title": "摘罩挂衣 · 栈桥决裂",
+      "goal": "赤犬直言仍会开炮，库赞摘下眼罩并将正义大衣挂上锈钩，正式决裂。",
+      "direction": "严格锁定库赞摘下绿眼罩后的细密贴骨黑爆炸卷发（严禁变直发！）。两人先后解下纯白金扣正义大衣与MARINE白帽挂上栈桥铁钩，此后全片免冠无大衣。",
+      "landing": "两件纯白袖口正义大衣并排挂在铁钩迎风飘动，赤犬左臂微拦等待军舰出堤。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v12/kuzan_unmasked_pier.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 65,
+      "title": "军舰出堤 · 分赴两岸",
+      "goal": "护航舰彻底驶出警戒海门，两人瞬间向跨海管桥左右两岸疾驰拉开两公里战线。",
+      "direction": "军舰隐没于外堤后，脚下钢桥震裂，一白一红两道修长身影反向极速冲出，拉升至全海湾大远景定格两岸对峙。",
+      "landing": "左岸库赞寒气凝结，右岸萨卡斯基熔岩映红废墟。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v12/kuzan_unmasked_pier.png",
+      "closing": "06_panels/duel_v08/bridge-wide.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 77,
+      "title": "流星火山 × 双棘矛 · 掀海",
+      "goal": "赤犬流星火山漫天陨石火雨压顶，库赞双棘矛凌空截击，赤犬第三拳轰爆海床掀起滔天海啸。",
+      "direction": "流星火山必须表现为黑烟遮天、数十颗黑壳炽热熔岩巨拳陨石倾斜砸落；双棘矛破空刺穿前排陨石；海底鼓爆掀百米海啸连同锈沉船盖向左岸。",
+      "landing": "百米巨浪裹挟海底沉船遮天蔽日压向跨海桥上的库赞。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v08/bridge-wide.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 90,
+      "title": "冰河时代 × 大喷火 · 海在头顶",
+      "goal": "库赞单手将压顶巨浪与沉船冰封成悬空冰海穹顶，赤犬大喷火擎天巨拳硬托冰天。",
+      "direction": "先给库赞按住浪峰白霜瞬息封锁整片天空与倒悬沉船，再接右岸赤犬街区级黑壳熔岩巨拳自下而上轰抵冰穹底面，极低仰拍收在尾图。",
+      "landing": "干涸港底极低仰拍：左上冰穹冻着倒悬沉船，右上熔岩巨拳撑天，裂纹蔓延。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v08/bridge-wide.png",
+      "closing": "06_panels/duel_v11/sea.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 99,
+      "title": "犬啮红莲 · 冰穹追猎",
+      "goal": "赤犬沿擎天岩臂突进，熔岩巨拳化作犬啮红莲恶犬巨首咬碎冰脊，库赞化冰从下方反袭。",
+      "direction": "由冰海穹顶下的熔岩巨拳张开延伸为黑岩裂隙熔岩犬首（无四足，非火龙），一口咬碎冰分身，冰晶在犬颌下方重组出库赞冷笑真身与探出的右掌，精准衔接尾图。",
+      "landing": "库赞真身在熔岩犬颌下方凝结探手，细密黑卷发在热风中后掠。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png"
+      ],
+      "opening": "06_panels/duel_v11/sea.png",
+      "closing": "06_panels/duel_v11/pursuit.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 109,
+      "title": "寒霜逆封 · 断腕坠港",
+      "goal": "寒霜顺岩浆犬颈逆封赤犬右腕，赤犬果断元素化断腕脱身，冻硬的冰犬巨首轰然坠砸港底。",
+      "direction": "白霜沿熔岩犬背急速爬至赤犬手腕；赤犬右臂化浆脱开冰壳凌空翻身，双腿喷射熔流横移回右岸，巨大冰雕犬首砸裂下方旧船坞。",
+      "landing": "赤犬落回右岸斜坡凝回右腕，抬头锁定冰穹裂口处的库赞。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v11/pursuit.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 122,
+      "title": "层冰偏转 · 冰层火山群",
+      "goal": "库赞掀起多层斜冰盾偏转重拳，赤犬引爆潜入冰层夹层的岩浆脉络，将冰穹炸成连环喷发火山群。",
+      "direction": "透明层冰内部潜伏暗红岩浆脉络亮起并向上连环喷发（严禁画放射红激光贴图），冲天火柱轰碎冰穹中央与半截冻船。",
+      "landing": "冰穹在连环火柱中崩塌，库赞穿过高空云层擦去脸颊血痕。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v11/pursuit.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 135,
+      "title": "暮月交替 · 坠弹断桥",
+      "goal": "光影由夕阳推入冷月，冰穹融塌海水回灌，月光下熔岩陨石砸断跨海桥中段。",
+      "direction": "宏观海湾延时推进：残阳熄灭、冷月升起，燃烧陨石削断跨海钢桥，桥断口正下方海底亮起沸腾火山圆口，自然衔接尾图。",
+      "landing": "夜空冷月下第一枚坠弹砸断跨桥，下方正对海底喷火圆口。",
+      "refs": [
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v08/bridge-wide.png",
+      "closing": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 146,
+      "title": "断梁夹击 · 霸气双矛破围",
+      "goal": "冷月下库赞遭天上陨石与海底火柱上下夹击，以缠绕武装色黑光的冰矛破开火雨突围。",
+      "direction": "库赞无帽无大衣（严禁长回白色披风！），修身白马甲被热浪掀动，双手掷出缠绕漆黑武装色光泽的冰矛劈开火柱，化霜穿出陨石夹缝。",
+      "landing": "库赞化霜掠出火雨，漫天陨石砸入海湾激起蒸汽白环。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 157,
+      "title": "海水倒退 · 活火山拔海而起",
+      "goal": "海湾海水急速倒退露出黑礁巨锚，海底熔岩顶起地层，一座新生活火山拔海而起。",
+      "direction": "拍清海水退潮露出黑色礁床与生锈铁锚（严禁画温度计或标尺！），海底岩层隆起长出喷发活火山，免冠赤犬傲立火山口巅峰，山腰环绕浓密白雾带。",
+      "landing": "新生火山刺破夜云喷发金红岩浆，赤犬立于峰顶俯视云雾。",
+      "refs": [
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 168,
+      "title": "雾凝冰球 × 冥狗穿壁",
+      "goal": "库赞合掌将环山浓雾冻结成巨型冰球，赤犬以缠绕霸气黑雷的冥狗岩浆巨爪轰穿厚冰壁直逼咽喉。",
+      "direction": "冥狗必须表现为整条右前臂化作翻涌暗红粘稠岩浆巨爪并缠绕黑红霸气闪电破冰突刺（严禁画光滑红尖锥）；库赞侧首断发避开，探出冰壁的熔爪极寒凝黑折断。",
+      "landing": "破壁而出的焦黑熔岩利爪在库赞颈侧折断，透明球壳彻底闭合。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v07/ice-shell.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 180,
+      "title": "封山巨球 · 球底暗裂",
+      "goal": "镜头拉远至海湾外，整座喷发活火山连同岩浆喷泉被完整封入城市级透明蓝冰巨球，细红裂纹向球底蔓延。",
+      "direction": "从近处冰晶急速拉远展现封住整座活火山的巨型多切面蓝冰球奇观，内部凝固的橙红岩浆如玻璃烛火，一道橙红细裂纹延伸至球底基岩。",
+      "landing": "左下方冰尖立着渺小库赞背影，巨型冰球底部亮起橙红裂纹。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_05_punk_hazard_facility.png"
+      ],
+      "opening": "06_panels/duel_v07/ice-shell.png",
+      "closing": "06_panels/duel_v11/caldera.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 190,
+      "title": "掏山推球 · 霸气冰军刀",
+      "goal": "赤犬自地下掏空山根推动整颗火山冰球轰隆滚来，库赞拔冻草凝出无护手霸气冰军刀迎面疾冲。",
+      "direction": "库赞无大衣无眼罩，贴骨黑爆炸卷发清晰；冰军刀为冻草凝成的无护手不规则半透明蓝冰晶刃（严禁画金属护手西洋剑），刀锋缠绕漆黑武装色与黑红闪电。",
+      "landing": "库赞手持黑红闪电环绕的冰军刀迎面切向滚来的巨型冰球与熔岩巨爪。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png"
+      ],
+      "opening": "06_panels/duel_v11/caldera.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 200,
+      "title": "一刀剖山 · 黑雨吞暮",
+      "goal": "霸气冰军刀硬撼熔岩巨爪后顺主裂缝贯通山顶，将整颗冰球连山劈成两半滚落山谷。",
+      "direction": "黑红霸气闪电炸裂，刀锋顺冰球裂缝一气冲顶，冰球连同火山分作左右两瓣擦着库赞身侧轰然滚入两侧山谷，尘浪与黑雨吞没第二日黄昏。",
+      "landing": "两半火山冰球砸入山谷扬起蔽日尘云，暴雨倾盆而下。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png"
+      ],
+      "opening": "06_panels/duel_v11/caldera.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 212,
+      "title": "暴雉嘴 × 犬啮红莲 · 高空咬翼",
+      "goal": "第三夜暴雨中库赞挥出遮天半透明冰晶巨雉俯冲，赤犬引火山岩浆化巨型恶犬腾空咬住左冰翼。",
+      "direction": "暴雉嘴为脱手飞出的纯粹半透明棱角蓝冰巨鸟（无真实白羽毛，不长在人背上）；犬啮红莲为火山山脊拱起的黑岩熔浆犬首，高空狠狠咬住巨雉左翼，自然衔接尾图。",
+      "landing": "雷雨夜空之上，黑岩熔浆巨犬恶狠狠咬碎冰晶巨雉一侧宽翼，另一翼自下勾住犬颌。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png"
+      ],
+      "opening": "06_panels/duel_v08/bridge-wide.png",
+      "closing": "06_panels/duel_v11/wing.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 225,
+      "title": "断翼撬颌 · 劈山成峡",
+      "goal": "冰晶巨雉借坠势以右翼卡死犬颌、冰喙贯喉，万钧坠力将中央山脉劈开，海水倒灌形成新海峡。",
+      "direction": "从高空双兽绞合下坠砸入山谷，冲击波将中央山脊向两侧撕裂，破晓时分南北外海汹涌灌入裂谷，左冰崖右火岸隔海峡对峙，收在尾图。",
+      "landing": "第四日破晓，海水灌入中央新海峡，库赞与赤犬分立左右断崖。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_06_split_island_lake.png"
+      ],
+      "opening": "06_panels/duel_v11/wing.png",
+      "closing": "06_panels/duel_v07/inlet.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 236,
+      "title": "踏浪冰桥 · 海峡霸气硬碰",
+      "goal": "库赞踏浪凝桥疾渡海峡，赤犬自水下熔流暴起，霸气重拳与双冰矛凌空硬撼。",
+      "direction": "海面一步生冰桥、水下红光紧追；赤犬破水冲出，缠绕黑红霸气闪电的熔岩重拳与双冰矛正面硬碰，气浪压陷海面，赤犬借冰瀑反冲贴身肩撞库赞。",
+      "landing": "赤犬燃烧的宽肩裹挟黑红闪电将库赞重重轰入西岸冰崖。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v07/inlet.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 247,
+      "title": "冰崖剥离 · 横扫东岸",
+      "goal": "库赞半身嵌在冰崖凹槽内左脚跟碾冰发力，整面百米冰崖剥离横扫，将赤犬轰回东岸焦岩。",
+      "direction": "拍清库赞整个上半身嵌在冰崖裂口中眼神冷冽（严禁画单独镶在岩石里的怪物眼球！），左鞋跟向后擦冰发力，百米冰崖整块扇飞格挡的赤犬。",
+      "landing": "雪粉散落，东岸赤犬放下熔岩护臂，目光锁定西岸冰面那道左鞋跟擦痕。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v07/inlet.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 259,
+      "title": "黄漆标桩 · 三声攻防规律",
+      "goal": "第五至七日以同一半截黄漆标桩对切：每次冰刀交击、左鞋跟擦地后必掀锯齿冰川，赤犬暗引熔脉潜渡。",
+      "direction": "用同一生锈黄漆标桩交代五至七日地貌累积。拍清无护手冰军刀劈击、库赞左鞋跟后擦半步、海峡掀起锯齿状蓝色冰川尖峰（严禁画鲨鱼白牙岩石！）；赤犬黑手套按黑砂引水下熔脉潜行。",
+      "landing": "第七日水下暗红熔脉在冷黑岩壳掩护下悄然潜过海峡底部。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png"
+      ],
+      "opening": "06_panels/duel_v07/inlet.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 270,
+      "title": "第八日破招 · 力竭共赴断墩",
+      "goal": "第八日赤犬听准左鞋跟擦地声提前闪开冰川；第九日黄昏两人衣衫残破，各自拖步走向仅存的桥墩阴影。",
+      "direction": "赤犬凝神听见左鞋跟擦冰瞬间侧身避空；转入第九日暮色，左暴雪右火山灰夹逼，战损累累的两人从相反方向缓慢走向混凝土断墩，衔接尾图。",
+      "landing": "冰火分界处的混凝土断墩下，两人背靠两侧石壁滑坐喘息。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v07/inlet.png",
+      "closing": "06_panels/duel_v12/day9_pillar_shade.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 291,
+      "title": "第九日暮 · 同一片阴凉",
+      "goal": "第九日黄昏两人隔着混凝土断墩背靠背歇息，为半寸阴凉拌嘴，喘息声渐渐落入同一节拍。",
+      "direction": "全程免冠、无大衣、库赞绝对无绿头巾！混凝土断墩居中隔开左雪右火，库赞擦嘴角血迹嫌热往阴影蹭，赤犬闭目冷声回应，镜头缓拉展现左白右红全岛奇观与同频呼吸。",
+      "landing": "暮色渐深，断墩两侧的库赞与萨卡斯基胸膛起伏完全同步。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_06_split_island_lake.png"
+      ],
+      "opening": "06_panels/duel_v12/day9_pillar_shade.png",
+      "closing": "06_panels/duel_v12/day9_pillar_shade.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 303,
+      "title": "反问奥哈拉 · 冻住萨乌罗的手",
+      "goal": "深夜断墩两侧，赤犬反问当年是谁冻住了救人的萨乌罗，库赞看着满是伤痕的右掌坦然认下。",
+      "direction": "冷月夜色，固定侧面双人隔墙构图。赤犬沉声发问；库赞停下叩膝手指，摊开带伤与薄霜的右掌低声答「是我」，赤犬追问再遇屠魔令如何处置。",
+      "landing": "库赞凝视自己的右掌，缓缓收拢五指望向海门外深蓝海面。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/day9_pillar_shade.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 315,
+      "title": "各自的正义 · 起身赴末柱",
+      "goal": "库赞回答会让军舰压下炮口开船去追，因此必须由自己执掌元帅命令；两人同时起身走向末根圆柱蓄力。",
+      "direction": "库赞按石墩挺立近三米修长身躯说出决意，另一侧赤犬同时站起。两人快步走向前方完整混凝土圆柱两侧矮身蓄力，右冰拳与左岩拳亮起霸气黑光，衔接尾图。",
+      "landing": "两人隔圆柱矮身相对，库赞右冰拳、赤犬左熔岩拳蓄满武装色霸气。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/day9_pillar_shade.png",
+      "closing": "06_panels/duel_v07/pillar.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 325,
+      "title": "破柱对拳 · 环岛百米立海",
+      "goal": "霸气冰拳与大喷火隔柱全力相撞！粗大黑红闪电横贯夜空，桥柱化粉，冲击波震得环岛海水掀起百米立墙。",
+      "direction": "拳头击穿混凝土柱心正面硬碰，爆发粗大黑红色武装色闪电（严禁停格卡死或黑屏），桥柱粉碎，气浪横扫全岛震起百米高环形巨浪。",
+      "landing": "双拳贴面硬撼，黑红霸气闪电炸裂，背景百米环岛海浪直立如墙。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v07/pillar.png",
+      "closing": "06_panels/duel_v11/punch.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 336,
+      "title": "冰冻时刻 · 右肩重度灼伤",
+      "goal": "库赞贴身发动冰冻时刻将百米环海巨浪冻成冰环；赤犬左肘化浆脱困，反手熔岩重击灼伤库赞整个右肩臂！",
+      "direction": "严格对齐正史战损：库赞贴身冰封环岛水墙，赤犬左肘化沸腾岩浆挣脱，一记滚烫熔岩重爪狠狠烧穿库赞右侧脖颈、右肩至整条右臂（绝非细红激光线！），库赞化雪后撤。",
+      "landing": "库赞右肩袖烧毁留下大面积焦黑灼伤，环形冰壁外冷热狂风开始旋转。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v11/punch.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 348,
+      "title": "冰雉折翼 · 风暴中心对轰",
+      "goal": "冰火龙卷风墙内，库赞挥出的冰晶巨雉灵巧收折左翼避开火雨并掀起冰轨，与赤犬冲天熔岩火柱在岛心对撞。",
+      "direction": "严格分离库赞人体与冰晶巨雉投射体（严禁在库赞背上长白色羽毛翅膀！）。高空半透明冰晶巨雉收左翼避过岩弹后振翼掀冰轨，与赤犬朝天轰出的巨型熔岩柱在岛心正面轰撞。",
+      "landing": "极寒风暴与冲天熔岩火柱在岛屿正中心炸开直贯万米黑云的气浪。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v11/wing.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 360,
+      "title": "轰出中央正圆湖与垂直风眼",
+      "goal": "终极冲击波在岛心轰出正圆形中央裂谷湖并撕开万米云墙风眼，破晓金光落入死寂湖心浅滩。",
+      "direction": "高空俯冲穿入左雪右灰旋转双色云墙，岛心呈现正圆形中央裂谷湖（对齐OP19官方地图），晨光直照湖心浅滩，两人隔三步俯身剧烈喘息，收在尾图。",
+      "landing": "第十日破晓，巨大双色风暴眼正下方，两人隔三步浅水俯身喘息。",
+      "refs": [
+        "canvas_media/PH_v12_canon_06_split_island_lake.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v11/wing.png",
+      "closing": "06_panels/duel_v11/eye.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 370,
+      "title": "冰壁折影 · 霸气冰刀逼近",
+      "goal": "第十日晨汗滴未落两人瞬步交锋，库赞借冰壁折影掩护贴冰突入，左脚跟后擦发力挥出霸气冰军刀。",
+      "direction": "赤犬熔岩犬撞碎冰壁残影；库赞真身贴冰滑入内圈，左鞋跟向后擦冰稳住支点，右手无护手半透明冰军刀缠绕漆黑武装色与黑红闪电斜斩赤犬右侧肩颈。",
+      "landing": "库赞霸气冰军刀锋芒直劈赤犬右肩颈，赤犬不闪不避拧身反击。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png"
+      ],
+      "opening": "06_panels/duel_v11/eye.png",
+      "closing": "06_panels/duel_v12/haki_saber_right_ear.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 381,
+      "title": "右耳缺角 × 冥狗引爆海底三脉",
+      "goal": "赤犬硬吃一刀被斩伤右肩颈并削去右耳一角、左襟裂露樱花刺青，同时以冥狗岩浆巨爪擦灼库赞右肩并贯入海床熔脉！",
+      "direction": "100%还原正史战损且保持大将威严（严禁赤犬趴地贴耳！）：冰刀斩裂赤犬右肩颈并削去右耳一角，撕裂左襟露粉红樱花刺青；赤犬站立旋身挥出翻涌冥狗岩浆巨爪擦伤库赞右肩后狠狠轰入浅滩海底三脉交点。",
+      "landing": "赤犬染血目光死死锁定库赞左脚，海底三道暗红熔脉同时亮起。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png"
+      ],
+      "opening": "06_panels/duel_v12/haki_saber_right_ear.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 393,
+      "title": "冰冻时光胶囊 · 深层暗渠狂奔",
+      "goal": "库赞双掌按水发动冰冻时光胶囊冻住表层熔流，但深层岩浆暗渠借旧冰脊掩护从北侧四路包抄而来。",
+      "direction": "库赞双掌拍入浅水白霜急扩冻黑表皮，但冰层深处赤红岩浆暗渠依旧高速奔涌，四道熔岩大河从北侧弧形合围。",
+      "landing": "四周冰滩下方红光鼓胀，库赞抬头察觉退路被封。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_06_split_island_lake.png"
+      ],
+      "opening": "06_panels/duel_v12/haki_saber_right_ear.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 405,
+      "title": "平流层俯瞰 · 五道熔河合围整座岛",
+      "goal": "万米高空垂直俯瞰左冰右火与中央正圆湖全岛地貌：五条天然弯曲熔岩大河在中央浅滩库赞左脚后方合拢。",
+      "direction": "拉升至平流层全岛俯视（对齐OP19左冰山右火山与中央圆湖）：北侧四条弯曲熔岩河道与南口逆包而上的第五条熔岩河形成天然地理合围（纯自然熔岩河流，绝无人体手掌皮肤），衔接尾图。",
+      "landing": "全岛俯瞰西白东黑，五条炽亮熔岩河道在中央浅滩白点后方合围。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_06_split_island_lake.png"
+      ],
+      "opening": "06_panels/duel_v11/eye.png",
+      "closing": "06_panels/duel_v11/palm.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 416,
+      "title": "熔脉锁左踝 · 倒灌冰球断腿",
+      "goal": "五道海底熔脉破冰冲出，赤犬武装色左手锁死库赞左脚踝，右拳熔岩灌满护身冰球底部重创库赞左小腿！",
+      "direction": "浅滩破冰白汽中赤犬漆黑武装色左手扣死库赞左踝；库赞凝旋转厚冰球卸力，赤犬熔岩巨拳贴球五指张开将狂暴岩浆灌入球底轰向库赞左小腿，圆环白汽席卷圆湖，一只焦黑皮鞋翻飞落水。",
+      "landing": "震天蒸汽白环扩散，断裂烧焦的黑皮鞋落入远滩浅水。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v11/palm.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 427,
+      "title": "折腿落滩 · 右跟暗钉冰砂",
+      "goal": "白雾散开，库赞摔在黑砂浅滩上，右肩臂焦黑、左膝以下白裤管空瘪折平覆霜；免冠赤犬大步逼近。",
+      "direction": "库赞左膝以下必须表现为干净空瘪折起并覆满白霜的裤管（严禁画融化水母触手状裤腿！）；免冠带右颈右耳伤痕的赤犬威严逼近，库赞仅存的右鞋跟悄悄钉入冰砂。",
+      "landing": "免冠赤犬俯身逼近，库赞右手握拳贴肋，右脚跟钉死冰砂。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/final_inch_standoff.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 439,
+      "title": "贴身擒襟 · 右脚扣冰川终极冰拳",
+      "goal": "库赞暴起贴身攥住赤犬西装前襟，以右鞋跟扣住连通西岸冰川群的冰根，轰出凝聚全身霸气的终极冰拳！",
+      "direction": "严格保持两人贴身极近距离搏斗（严禁将橙色花领拉长成跨海长带，严禁库赞手上凭空戴黑手套或扯下胸花！）。库赞徒手左掌紧抓赤犬前襟拉近至咫尺，右脚跟擦冰借西岸冰山推力，缠绕黑红霸气闪电的右冰拳狠砸赤犬护臂与下颌。",
+      "landing": "贴身冰拳伴随黑红霸气闪电重击赤犬下颌，白色冲击波冲天而起。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/haki_saber_right_ear.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 450,
+      "title": "拳风豁云 · 双雄翻落浅滩",
+      "goal": "白色拳风自中央风眼将漫天灰云劈开至天际，朝阳洒满大海，两人被反震力掀翻在交界浅水中。",
+      "direction": "先看外海视角白色寒流冲击波豁开整片阴云透出金阳，回切浅滩两人松手翻落水中：免冠赤犬单手杵地稳住高大身躯咳血，库赞仰面躺倒右拳冰甲碎落。",
+      "landing": "晨光洒在中央圆湖浅滩，赤犬单手撑地，库赞仰卧冰水边。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/final_inch_standoff.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 466,
+      "title": "强撑跨立 · 冥狗停在眉前一寸",
+      "goal": "免冠赤犬钢铁意志跨立站起（绝不双膝跪地），库赞掌心薄冰碎散，赤犬致命冥狗轰落却硬生生刹在库赞眉心上方一寸！",
+      "direction": "赤犬全程免冠短黑发、右颈右耳带伤，双腿稳健跨立俯视仰卧库赞；库赞指间一寸薄冰碎成水，赤犬燃起暗红冥狗重拳砸下，在距眉心一寸处咬牙强行刹停，拳风余波将后方远山峰顶直接削平。",
+      "landing": "冒着白汽的黑壳熔岩巨拳悬停在库赞眉心上方一寸，后方远山峰顶崩塌。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/final_inch_standoff.png",
+      "closing": "06_panels/duel_v12/final_inch_standoff.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 478,
+      "title": "六秒对视 · 坦然认输",
+      "goal": "悬停眉前一寸的熔岩拳映红库赞平静的脸，六秒屏息对视后库赞松开五指坦然认输。",
+      "direction": "极近景特写对峙：远处削断的火山岩滑落，近处免冠赤犬颤抖却稳如磐石的熔岩拳停在眉前一寸，库赞平静直视同僚双眼，右手松开落水说出认输。",
+      "landing": "库赞说完是我输了，眉心上方的熔岩红光开始消退。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/final_inch_standoff.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 490,
+      "title": "熄拳留命 · 三十年同僚余情",
+      "goal": "赤犬右拳熔岩熄灭剥落，挺直脊背收拳侧身，冷声道出胜负已分、海军不需要多一具大将尸体。",
+      "direction": "免冠赤犬始终挺拔站立绝不跪地！右拳熔壳碎落水中，他缓缓收拳侧过半身，左手按住露出一角粉樱花刺青的破损胸襟冷硬答话，走向岸边玄武岩。",
+      "landing": "免冠赤犬扶住岸边平整焦黑玄武岩取出防水盒，库赞倚靠左侧冰岸。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/final_inch_standoff.png",
+      "closing": "06_panels/duel_v12/denden_standing_order.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 500,
+      "title": "生物蜗牛电话虫 · 元帅首道命令",
+      "goal": "免冠赤犬扶石站立，拿起连接生物蜗牛电话虫背壳的小听筒，下达派救生艇与军医进港的首道元帅命令。",
+      "direction": "必须清晰呈现海贼王生物蜗牛电话虫（螺旋背壳放平石上，竖起两根蜗牛眼柄，蜗牛嘴巴随赤犬说话同步威严张合，背壳连着黑色小听筒，严禁画粘眼珠的塑料电话！）。",
+      "landing": "生物蜗牛电话虫嘴巴张合传出命令，切往外海护航军舰通信室。",
+      "refs": [
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png"
+      ],
+      "opening": "06_panels/duel_v12/denden_standing_order.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 510,
+      "title": "新兵接线 · 备两副担架",
+      "goal": "护航舰上穿普通白色水兵服的年轻水兵立正询问担架数量，赤犬瞥过断腿库赞，沉声命备两副担架。",
+      "direction": "年轻水兵严格身穿普通白色水兵服与深蓝领巾（严禁穿大将金肩章正义大衣！不拍纸面写字特写防乱码！）。切回浅滩免冠赤犬对着生物蜗牛电话虫沉声说出「两副」，军医提药箱奔向小艇。",
+      "landing": "免冠赤犬挂断生物蜗牛电话虫小听筒，身后冰岸传来清脆结冰声。",
+      "refs": [
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png"
+      ],
+      "opening": "06_panels/duel_v12/denden_standing_order.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    },
+    {
+      "end": 525,
+      "title": "寒冰义肢 · 留衣踏海独行",
+      "goal": "库赞在左膝断处凝出晶莹深蓝寒冰左腿义肢昂然站起，辞去海军，留下纯白袖口正义大衣独自踏海远行。",
+      "direction": "库赞单手按空瘪左膝，深蓝透明冰晶急速塑形为棱角分明的寒冰左腿义肢（氷の義足）撑起三米修长身躯！赤犬背对不拦。拉至灿烂正午大远景：右前景锈栏挂着纯白金扣袖口正义大衣，中景医疗小艇驶入冰火海峡，左远方库赞踩寒冰义肢在蔚蓝海面冻出冰辙挥手远去。",
+      "landing": "锈栏孤悬纯白袖口正义大衣，医疗艇入港，库赞踏寒冰义肢独行于蔚蓝新世界大海。",
+      "refs": [
+        "canvas_media/PH_v12_canon_01_kuzan_model.png",
+        "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+        "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+        "canvas_media/PH_v12_canon_04_props_denden_saber.png",
+        "canvas_media/PH_v12_canon_06_split_island_lake.png"
+      ],
+      "opening": "06_panels/duel_v12/denden_standing_order.png",
+      "closing": "06_panels/duel_v12/ice_leg_solitary_departure.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null,
+      "model": "bytedance/seedance-2.5/reference-to-video"
+    }
+  ],
+  "approved": [
+    "segments"
+  ],
+  "style": "海贼王官方剧场版二维手绘赛璐璐动画（对标《One Piece Film Z》与石谷惠剧场级作画），粗细分明富有弹性的G笔黑色墨线、干净利落的2至3层硬边赛璐璐阴影色块与手绘水彩质感背景，严禁3D写实CG或美漫碎排线。严格保留尾田荣一郎9.5头身三米级海军大将修长比例（拒绝真人等身比例归一化）：库赞（青雉）身高298cm极修长下肢，松田优作式半耷睡眼与偏厚嘴唇骨相，紧贴头骨的细密黑色爆炸卷发（脱眼罩后严禁变直发），深藏青高领衬衫、白条纹修身马甲、黄领带、白长裤；萨卡斯基（赤犬）身高306cm宽肩长腿，菅原文太式方颚深额纹与下撇嘴，决斗期无胡须，暗红双排扣西装、橙色扶桑花领衬衫、粉胸花与黑皮手套。正义大衣披肩双臂不入袖，挂衣后全程免冠无大衣。用固定环境物交代距离、接触支点与惯性，决定性交锋缠绕漆黑武装色硬化与黑红霸气闪电；左侧冰川、右侧火山与岛心正圆裂谷湖地貌逐场累积永不复位。",
+  "final": "",
+  "updated_at": "2026-12-24T16:25:37+08:00"
+}

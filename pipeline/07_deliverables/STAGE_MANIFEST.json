@@ -1,0 +1,52 @@
+{
+  "stage_code": "STG-07",
+  "stage_id": "final_master",
+  "title": "60fps 全片合成封装与出厂终审",
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "item_count": 6,
+  "online_count": 6,
+  "entries": [
+    {
+      "name": "Strait_OP_Extended_JP.mp4",
+      "source_rel": "out/Strait_OP_Extended_JP.mp4",
+      "pipeline_rel": "pipeline/07_deliverables/Strait_OP_Extended_JP.mp4",
+      "exists": true,
+      "size_bytes": 638999062
+    },
+    {
+      "name": "Strait_OP_Extended_JP_HEVC.mp4",
+      "source_rel": "out/Strait_OP_Extended_JP_HEVC.mp4",
+      "pipeline_rel": "pipeline/07_deliverables/Strait_OP_Extended_JP_HEVC.mp4",
+      "exists": true,
+      "size_bytes": 329639260
+    },
+    {
+      "name": "strait-op-ext-poster.jpg",
+      "source_rel": "out/strait-op-ext-poster.jpg",
+      "pipeline_rel": "pipeline/07_deliverables/strait-op-ext-poster.jpg",
+      "exists": true,
+      "size_bytes": 720329
+    },
+    {
+      "name": "strait-op-ext-board.jpg",
+      "source_rel": "out/strait-op-ext-board.jpg",
+      "pipeline_rel": "pipeline/07_deliverables/strait-op-ext-board.jpg",
+      "exists": true,
+      "size_bytes": 817157
+    },
+    {
+      "name": "Strait_OP_Extended-audit.json",
+      "source_rel": "out/Strait_OP_Extended-audit.json",
+      "pipeline_rel": "pipeline/07_deliverables/Strait_OP_Extended-audit.json",
+      "exists": true,
+      "size_bytes": 1011
+    },
+    {
+      "name": "观看.html",
+      "source_rel": "观看.html",
+      "pipeline_rel": "pipeline/07_deliverables/观看.html",
+      "exists": true,
+      "size_bytes": 11624
+    }
+  ]
+}

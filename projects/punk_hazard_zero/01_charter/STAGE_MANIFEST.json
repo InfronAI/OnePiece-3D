@@ -1,0 +1,8 @@
+{
+  "stage_code": "A-01",
+  "stage_id": "project_charter",
+  "title": "美术参考",
+  "preset_id": "dark_3d_cg_24fps",
+  "qa_gate": "确认画布所选美术参考可用。",
+  "created_at": "2026-12-21T18:16:28+08:00"
+}

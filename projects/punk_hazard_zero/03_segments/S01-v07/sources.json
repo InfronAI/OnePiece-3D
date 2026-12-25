@@ -1,0 +1,23 @@
+{
+  "art": 10,
+  "script": 6,
+  "revision": 20,
+  "previous_take": "04_segment_trials/S01-v06/V06.1-Kling45-S01-continuity-480p.mp4",
+  "audit": "04_segment_trials/S01-v06/continuity-audit/index.html",
+  "revision_sha256": "3f0c2b1637ec700056d52c94ece49f2ea52e99cfcfa451bfad626bc7c3e0f4d2",
+  "prompt_sha256": "8c933a3fab57b8b52ef4afbcde9171b492b30a62478b78f6a403f7ba84e699c5",
+  "refs": [
+    "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+    "canvas_media/PH_art06_X01_人物造型.png",
+    "canvas_media/PH_art06_X09_人物造型.png",
+    "canvas_media/PH_art06_X18_场景氛围.png",
+    "canvas_media/PH_art07_K01_技能动效.png",
+    "canvas_media/PH_art07_K02_技能动效.png",
+    "canvas_media/PH_art07_K03_技能动效.png",
+    "canvas_media/PH_art07_K04_技能动效.png",
+    "canvas_media/PH_art07_K05_技能动效.png",
+    "canvas_media/PH_art07_K06_技能动效.png",
+    "canvas_media/PH_art07_K07_技能动效.png",
+    "canvas_media/PH_art07_K08_技能动效.png"
+  ]
+}

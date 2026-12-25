@@ -1,0 +1,703 @@
+{
+  "screenplay": "十日决斗",
+  "script_revision": 3,
+  "style_revision": 7,
+  "script_sha256": "9c1e1d20953b603b65e75c0369446ba1275d400b10208e66e504392066593aff",
+  "style_sha256": "f73e1e52411f4e6b768ff6416338f25dca6f2d0f75aa4fbf73514894faae3b98",
+  "description": "分镜候选。时码为场内建议位置。inputs 为初次生成的美术参考。correction 记录后续对单图的连续性修正。内置工具未返回底层模型版本和随机种子。",
+  "shots": [
+    {
+      "code": "K01",
+      "title": "K01 两人救一人",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "9ee8ae20bd38422bafb6d32f6ed12ad9",
+        "262b7445e3534d348d507791745fca7e"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. Sakazuki/Akainu, broad middle aged, strong chiselled square jaw, very short black crew cut, burgundy double-breasted suit over red orange-floral open collar; 3. pre-duel industrial port: oxidized arched riveted pipes, seawall and receding port buildings.\nDay one morning. Tense rescue, the two admirals are still partners. A steep overhead medium shot over the rail of the last warship where it meets the pier. Big foreground lower LEFT: a frightened young adult deckhand in plain white sailor cap and white naval blouse, seen over his shoulder. His outstretched forearm has a thick tight wet tan hawser wrapped around his cuff. The key focal point at center is the taut rope snapping apart in a little flare of orange fraying fibers where Sakazuki, on screen right, has gripped and melted THROUGH it a safe distance beyond the sailor's wrist. Sakazuki leans in from the pier with crisp white naval cap, his face intent on saving the young man. On left behind the line of rope, see Kuzan crouched at the pier edge, fingertips down in turquoise harbor water; spreading fingers of translucent ice have just caught the hull and stilled the wake. Visible green padded sleep mask pushed onto his forehead. Both officers still have their loose white admiral coats with gold epaulettes draped over shoulders. Bright cool sea bouncing light. Clear difference in scale, exactly 3 men. No fight, no gore. Use one strong diagonal built from wrist to rope to stern. The two men's concern must be readable.",
+      "script_revision": 3,
+      "scene": "D01",
+      "scene_title": "松手",
+      "scene_range": "00:00–00:16",
+      "suggested_time": "00:09",
+      "shot_scale": "高位中近景",
+      "board_order": 1,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "水兵的手腕绞进缆绳，库赞封住船尾，萨卡斯基熔断绳索。",
+      "note": "00:09 · D01 · 高位中近景\n水兵的手腕绞进缆绳，库赞封住船尾，萨卡斯基熔断绳索。",
+      "created": "2026-12-22T04:49:18+00:00",
+      "completed": "2026-12-22T04:49:18+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K01_D01_两人救一人.png",
+      "sha256": "0769daad0b967d83282ca993cb6887cc6082aba0be2b6817f346bd5e557c985d",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html"
+    },
+    {
+      "code": "K02",
+      "title": "K02 那只手停住了",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "9ee8ae20bd38422bafb6d32f6ed12ad9",
+        "262b7445e3534d348d507791745fca7e"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. Sakazuki/Akainu, broad middle aged, strong chiselled square jaw, very short black crew cut, burgundy double-breasted suit over red orange-floral open collar; 3. pre-duel industrial port: oxidized arched riveted pipes, seawall and receding port buildings.\nDay one, early morning on an empty iron pier. A quiet dramatic TWO-SHOT, restrained 65mm lens, across the railing looking diagonally down the quay. Kuzan nearer on screen LEFT in three-quarter profile, eyes turned sharply to Sakazuki as he quietly asks the impossible question. Quilted pale mint sleep mask pushed up on his forehead; purple shirt, narrow gold necktie, white sleeveless waistcoat. Sakazuki on screen RIGHT, strong weathered face beneath white Marine cap, his gaze still fixed straight ahead at the sea, reluctant to answer. His open red floral collar above fitted crimson suit and pink lapel rose. Crucial physical event: both already TOOK OFF the big admiral coats; they wear no capes. Two empty white admiral coats with gold fringe are draped over a rusty pipe handrail across the bottom of frame; Sakazuki's hand pauses clasping the loose white collar of Kuzan's slipping coat. Wind lifts a flap of white fabric. In the luminous sliver of sea between the men one tiny grey warship sails away with a clean white wake. Pale gold rim light in a cool sea-green morning. No weapons or effects. Tension held in the downturned eyes, quiet and space between faces.",
+      "script_revision": 3,
+      "scene": "D03",
+      "scene_title": "还会开炮吗",
+      "scene_range": "00:38–00:55",
+      "suggested_time": "00:53",
+      "shot_scale": "双人近景",
+      "board_order": 2,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "库赞追问避难船，萨卡斯基替他扶住大衣的手停在领口。",
+      "note": "00:53 · D03 · 双人近景\n库赞追问避难船，萨卡斯基替他扶住大衣的手停在领口。",
+      "created": "2026-12-22T04:50:00+00:00",
+      "completed": "2026-12-22T04:50:00+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K02_D03_那只手停住了.png",
+      "sha256": "30274c3b04de3ee5d726ed438a1d9ae27036d44b50b84051385a532b9cc7128f",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html"
+    },
+    {
+      "code": "K02B",
+      "title": "K02B 各退一步",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "input_sha256": [
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "input_node_ids": [
+        "37d46594acec4510a383f85fff0ef784",
+        "262b7445e3534d348d507791745fca7e",
+        "685630821321474aa17bcbd1d97caf4c"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan and Sakazuki visual identities and costume designs with clean athletic inking only, disregard poses, hats and any sound effects; 2. pre-duel industrial port: oxidized arched riveted pipes, seawall and receding port buildings; 3. ice translucency, dark-crust magma and white pinpoint light only.\nThe exact instant talk turns into a duel. First day, on the deserted rain-wet industrial steel pier shortly after sunrise. WIDE full figure side-on composition; permit HALF the frame for the silence and distance between them. Natural emotional tension before the first blow. TWO MEN turned to face one another, just backed off one long pace each. Low static camera parallel to the metal railing. Far LEFT facing RIGHT: lanky tan Kuzan, short curly black hair and green quilted sleep mask ON FOREHEAD, purple shirt, narrow gold necktie, sleeveless fitted white waistcoat, white trousers and black loafers. One leg lazily sweeps the water on the bridge between them so a tiny sharp crest of just-freezing blue water skims out from his toe. Far RIGHT facing LEFT: stockier Sakazuki, white Marine cap, double-breasted dark red suit and red floral collar, pink lapel rose, tense jaw. His clenched right fist lowered by his hip glows faintly ember red, a curl of white steam off the puddle by one of his shoes. Still standing, no lunging. Both full figures from head to toe. No capes worn. In the empty central space BETWEEN THEM hang two empty white naval justice coats with gold epaulettes over the rail. Strong wind pulling the coats in the same direction. Turquoise sea extends to horizon, industrial pipework arches recede on the sides, small departing warship has just disappeared, only a white wake cutting across the dark water. Low morning sun on steel. The drama is in the distance. No sword yet, no explosions. Both gazes locked on each other. No sound effect lettering.",
+      "script_revision": 3,
+      "scene": "D04",
+      "scene_title": "输的人退出",
+      "scene_range": "00:55–01:13",
+      "suggested_time": "01:04",
+      "shot_scale": "侧面全景",
+      "board_order": 3,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "“输的人退出。”两人各自退开，赤犬握紧右拳，青雉脚尖刚刚扫过积水。",
+      "note": "01:04 · D04 · 侧面全景\n“输的人退出。”两人各自退开，赤犬握紧右拳，青雉脚尖刚刚扫过积水。",
+      "created": "2026-12-22T04:59:20+00:00",
+      "completed": "2026-12-22T05:01:20+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K02B_D04_各退一步.png",
+      "sha256": "8eea74f4487e425d9dce4cc33b42cd3d857afe523fb3f8499a83c28af0a6c455",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html",
+      "correction": {
+        "api": "image_gen.imagegen",
+        "model": null,
+        "params": {
+          "transparent_background": false
+        },
+        "inputs": [
+          "storyboard_history/v03_01/K02B_before.png"
+        ],
+        "input_sha256": [
+          "cac9bda07cbf79c57292f2a04e698a754af5b353e8727f2e35be9149f58a38e3"
+        ],
+        "prompt": "Use case: precise-object-edit. Edit the one supplied storyboard image. Maintain this exact wide shot of the two men with their coats on the railing. Make very localized continuity fixes. The man on the right in the red suit has two clenched hands. Remove the orange glow around the hand at screen RIGHT. Put the ember-red glow around his opposite fist, the one at screen LEFT next to the gap between the two men. Both hands should be bare, one normal tan, one red-hot. Leave his white hat and its little MARINE patch in place. It has stopped raining: gently clean away the thin straight rain streaks in the air, leave the wet reflective metal floor. The coat on the railing closer to the red suit should have a dark burgundy cuff lining instead of navy. Retain the original full-bleed landscape framing and dimensions, exact beautiful hand-inked Japanese cel rendering, colours, backgrounds, light, expressions and positions of all figures, every contact point and limb. No lettering or added elements. Everything outside the specified small area must stay the same.",
+        "completed": "2026-12-22T05:01:20+00:00"
+      }
+    },
+    {
+      "code": "K03",
+      "title": "K03 抢进半步",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "9ee8ae20bd38422bafb6d32f6ed12ad9",
+        "262b7445e3534d348d507791745fca7e",
+        "685630821321474aa17bcbd1d97caf4c"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. Sakazuki/Akainu, broad middle aged, strong chiselled square jaw, very short black crew cut, burgundy double-breasted suit over red orange-floral open collar; 3. pre-duel industrial port: oxidized arched riveted pipes, seawall and receding port buildings; 4. ice translucency, dark-crust magma and white pinpoint light only.\nDay one, first exchange on wet steel pier. Clearly staged full-body wide action illustration, low lateral camera just above the riveted deck, energetic foreshortening. Kuzan darts from LEFT to RIGHT, folded very low at the waist UNDER the path of a swinging punch, curly hair nearly grazed by the heat. No eye mask, no admiral coats on anyone; fitted purple sleeves, white waistcoat and white trousers, dark loafers. Sakazuki in a crimson tailored suit and white naval cap, down in a powerful deeply crouched stance on screen RIGHT facing left; his LEFT palm is planted flat on the ground for support. The hero detail low center: Kuzan plants one black loafer squarely ON TOP of Sakazuki's grounded supporting hand, a tiny frost burst there pins it to the metal. High above Kuzan, Sakazuki's other arm, his right fist transformed to long streaking cracked molten orange and black volcanic rock, swings powerfully OVER Kuzan's ducked head toward empty space on left. Strong opposing diagonals. Both faces legible, in profile; separate silhouettes, exactly two fighters. Stray scorched curls and just a few ice chips. Hint of the port's steel arches receding behind the figures. No blast hiding the action, no lava anywhere except the moving fist, no blade yet.",
+      "script_revision": 3,
+      "scene": "D05",
+      "scene_title": "抢进半步",
+      "scene_range": "01:13–01:28",
+      "suggested_time": "01:18",
+      "shot_scale": "贴地侧向全景",
+      "board_order": 4,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "库赞踩住左掌，压肩沉腰，熔岩拳刚擦过他的卷发。",
+      "note": "01:18 · D05 · 贴地侧向全景\n库赞踩住左掌，压肩沉腰，熔岩拳刚擦过他的卷发。",
+      "created": "2026-12-22T04:50:53+00:00",
+      "completed": "2026-12-22T04:51:57+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K03_D05_抢进半步.png",
+      "sha256": "6f38fa47108c780844f0ed9234bc65c30c231bd986ada650ed9072a80bd6b73a",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html",
+      "correction": {
+        "api": "image_gen.imagegen",
+        "model": null,
+        "params": {
+          "transparent_background": false
+        },
+        "inputs": [
+          "storyboard_history/v03_01/K03_before.png"
+        ],
+        "input_sha256": [
+          "ffcddeb4c3ce53eb68b71dd5a6a0ed4147badc15101718a99c3dbef12a191755"
+        ],
+        "prompt": "Use case: precise-object-edit. Edit the one supplied storyboard image. Only remove the mint-green quilted sleep goggles AND their strap from the forehead of the curly black haired man on the left. Paint a clean completely BARE tan forehead instead, with natural black curly hairline above. Leave both his eyebrows and eyes unchanged. Do not replace the goggles with any headwear. He lost them in the preceding scene. Preserve the other man's white Marine cap. Retain the original full-bleed landscape framing and dimensions, exact beautiful hand-inked Japanese cel rendering, colours, backgrounds, light, expressions and positions of all figures, every contact point and limb. No lettering or added elements. Everything outside the specified small area must stay the same.",
+        "completed": "2026-12-22T04:51:57+00:00"
+      }
+    },
+    {
+      "code": "K04",
+      "title": "K04 只差一滴水",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "262b7445e3534d348d507791745fca7e",
+        "685630821321474aa17bcbd1d97caf4c"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. pre-duel industrial port: oxidized arched riveted pipes, seawall and receding port buildings; 3. ice translucency, dark-crust magma and white pinpoint light only.\nOnly Kuzan appears. A precarious split instant of silence. Place the camera at sea level, tilted up toward the underside of a collapsing industrial pier. Extreme forced perspective: KUZAN FALLS HEADFIRST, upside down across the frame on a diagonal from upper right, his body visibly inverted and both feet far above his head. His foreshortened outstretched arm in vivid purple shirt reaches toward camera. The index fingertip of this one outstretched hand touches a SINGLE airborne sea droplet just above the rising surface of a wave in the lower-left third. This tiny contact is the focal point. A delicate six-point ice crystal starts branching off the droplet; sunlight refracts in it. His inverted face behind his hand, curly black hair streaming upwards relative to fall, focused eyes tracking the droplet. He has lost his mask and coat, wearing a white fitted waistcoat, purple shirt, white pants, black shoes. Jagged broken riveted iron girders and bolts tumbling down behind him out of a cracked sunlit sky; curved pipes further back. A thin curving waterline and watery reflection at bottom. Sea-green, ultramarine, white. Intimate vertigo, clean silhouette; no magma, no second person, no sword, no flame, no sprawling ice field yet.",
+      "script_revision": 3,
+      "scene": "D06",
+      "scene_title": "桥底",
+      "scene_range": "01:28–01:50",
+      "suggested_time": "01:35",
+      "shot_scale": "水线仰拍",
+      "board_order": 5,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "栈桥翻面，倒坠的库赞用一根指尖碰到浪花，冰从水珠开始生长。",
+      "note": "01:35 · D06 · 水线仰拍\n栈桥翻面，倒坠的库赞用一根指尖碰到浪花，冰从水珠开始生长。",
+      "created": "2026-12-22T04:49:33+00:00",
+      "completed": "2026-12-22T04:49:33+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K04_D06_只差一滴水.png",
+      "sha256": "912504539d96a038e1a32298189f742115d97b6400a5f9039118030868a54a18",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html"
+    },
+    {
+      "code": "K05",
+      "title": "K05 同一片阴凉",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "9ee8ae20bd38422bafb6d32f6ed12ad9",
+        "262b7445e3534d348d507791745fca7e",
+        "80602fdc59994ee89bb6edee47827fce"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. Sakazuki/Akainu, broad middle aged, strong chiselled square jaw, very short black crew cut, burgundy double-breasted suit over red orange-floral open collar; 3. pre-duel industrial port: oxidized arched riveted pipes, seawall and receding port buildings; 4. overcast sun on the post-duel black sand, sea foam and ice floes; ignore floating clothes.\nEnd of day nine. Lyrical horizontal symmetrical wide shot, eye level, lots of breathing room. Center is ONE squat, battered concrete bridge pier with rusted rebar and an old metal band. Show two exhausted men sitting on the ground back-to-back ON OPPOSITE SIDES OF THE SAME PILLAR separated by solid concrete, never touching. Both full body in profile. On the LEFT, long-legged Kuzan faces left, shoulders collapsed in a purple shirt with a burnt shoulder, white waistcoat and torn dirty white trousers. Both legs still intact. A torn scrap of green quilted sleeping mask droops over ONE eye, faint exasperated half-smile. On RIGHT, Sakazuki in a rumpled, singed red suit and loose orange floral collar, short buzzcut visible, head sunk against concrete, knees bent, looking down at an open scraped human palm. Both hatless, both have lost their capes. No fire fists, no combat. The narrow violet shade just covers them. A very visible line of bright wind-blown snow and blue ice is a single arm's length from Kuzan's shoe; he is sitting on the warm black rock side anyway. Rust-orange embers, distant volcanic haze on right, remnants of collapsed viaduct crossing horizon. The last honey sunlight, fading into cool shade. World-ending destruction behind a very human moment of shared fatigue.",
+      "script_revision": 3,
+      "scene": "D08",
+      "scene_title": "同一片阴凉",
+      "scene_range": "02:12–02:36",
+      "suggested_time": "02:28",
+      "shot_scale": "平视对称远景",
+      "board_order": 6,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "断桥两侧，两人各自坐倒。库赞用破眼罩遮住一只眼，谁也不想再挪。",
+      "note": "02:28 · D08 · 平视对称远景\n断桥两侧，两人各自坐倒。库赞用破眼罩遮住一只眼，谁也不想再挪。",
+      "created": "2026-12-22T04:50:22+00:00",
+      "completed": "2026-12-22T04:50:22+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K05_D08_同一片阴凉.png",
+      "sha256": "3ca4f099fb98a54d5895168f93222a5a2405dae156dc4191e5862cfa61cc4215",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html"
+    },
+    {
+      "code": "K06",
+      "title": "K06 拳在桥墩里相撞",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "9ee8ae20bd38422bafb6d32f6ed12ad9",
+        "262b7445e3534d348d507791745fca7e",
+        "685630821321474aa17bcbd1d97caf4c"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. Sakazuki/Akainu, broad middle aged, strong chiselled square jaw, very short black crew cut, burgundy double-breasted suit over red orange-floral open collar; 3. pre-duel industrial port: oxidized arched riveted pipes, seawall and receding port buildings; 4. ice translucency, dark-crust magma and white pinpoint light only.\nDay nine sunset, break the truce. Horizontal wide perfectly side-on landscape composition. Two opposed powerful silhouettes in profile. LEFT Kuzan in battered white waistcoat, ripped purple sleeves and white trousers, curly black hair streaming; RIGHT Sakazuki in worn dark-crimson suit with orange floral open collar, black buzzcut. Both hatless, NO mask and NO white capes. Each fighter has just driven one fist at the same height into the OPPOSITE sides of a single battered concrete bridge pier between them. Their straight punching arms converge left-to-right and right-to-left into a tiny fierce white-hot glint exposed inside the disintegrating pillar. Left blue ice, right black-crusted magma fist. The central pillar is EXPLODING OUTWARDS into a ring of sharply inked concrete blocks and twisted rebar leaving a hole between upper and lower sections. One dark metal rivet is tossed upward in sharp silhouette against a bright vertical sliver of sky exactly above the contact. Dramatic scale change beyond, the distant island ridge splits down its center to reveal incoming sea. Tiny clouds split by shock in a copper late sky, cold spray on left, steam on right. Still grounded muscular stances, forward weight, slanted backs, long trailing legs. Ice and embers used sparingly, all action readable at thumbnail scale. No third figure.",
+      "script_revision": 3,
+      "scene": "D10",
+      "scene_title": "海从中间来",
+      "scene_range": "02:56–03:15",
+      "suggested_time": "03:02",
+      "shot_scale": "正侧面大远景",
+      "board_order": 7,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "两个人从两侧同时打穿桥墩，中心的铆钉被震到半空，远处山体错开。",
+      "note": "03:02 · D10 · 正侧面大远景\n两个人从两侧同时打穿桥墩，中心的铆钉被震到半空，远处山体错开。",
+      "created": "2026-12-22T04:51:13+00:00",
+      "completed": "2026-12-22T04:51:13+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K06_D10_拳在桥墩里相撞.png",
+      "sha256": "9bddf6d8c3adee1058efc1fc8097e8689fc9c0d3f0011484341657113ee3d868",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html"
+    },
+    {
+      "code": "K06B",
+      "title": "K06B 同一道弧",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "input_sha256": [
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "input_node_ids": [
+        "37d46594acec4510a383f85fff0ef784",
+        "685630821321474aa17bcbd1d97caf4c",
+        "80602fdc59994ee89bb6edee47827fce"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan and Sakazuki visual identities and costume designs with clean athletic inking only, disregard poses, hats and any sound effects; 2. ice translucency, dark-crust magma and white pinpoint light only; 3. overcast sun on the post-duel black sand, sea foam and ice floes; ignore floating clothes.\nEarly dawn of day ten on an ice-covered shallow tidal flat under the collapsed viaduct. A narrative detective detail before the last exchange. Dramatic over-the-shoulder high-angle downward POV: on the far RIGHT EDGE only a cropped piece of the weathered Sakazuki's hatless buzz-cut head and profile, one keen downcast eye, ear and a frayed dark red/orange floral collar and shoulder. He has just noticed the clue on the ice. Most of the frame is the surface viewed from above. The unmistakable clue: exactly THREE matching sooty black sole imprints from the SAME LEFT MEN'S DRESS SHOE stamped IN A ROW on pale bluish transparent ice, all pointing in parallel to the upper left. Three single detailed prints spaced apart, not pairs, not a walking trail. Behind each of the three heels a strongly visible identical short curved sickle-shaped scrape sweeps out to one side in a pale arc, from a dance-like pivot, showing the exact same move was repeated. Under each bootprint, glimpses of a faint charred splayed handprint. The three arcs are the focal point. Edge of a thin ripple of retreating seawater with white foam, hairline cracks, little stones and slanted amber morning light make it look real and tactile. Only on the opposite upper edge, a blurred sliver of Kuzan's tattered white pant cuffs and two black loafers standing still. Restrained, natural cinematic insert. No flames, no blade, no diagrams, no graphic arrows or dotted lines, no superimposed marks, absolutely no lettering or numbers.",
+      "script_revision": 3,
+      "scene": "D11",
+      "scene_title": "最后三步",
+      "scene_range": "03:15–03:33",
+      "suggested_time": "03:18",
+      "shot_scale": "越肩俯拍",
+      "board_order": 8,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "潮水退去，三个左脚印后跟的弧线一模一样。萨卡斯基终于看懂了他的落脚习惯。",
+      "note": "03:18 · D11 · 越肩俯拍\n潮水退去，三个左脚印后跟的弧线一模一样。萨卡斯基终于看懂了他的落脚习惯。",
+      "created": "2026-12-22T04:57:19+00:00",
+      "completed": "2026-12-22T04:57:19+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K06B_D11_同一道弧.png",
+      "sha256": "c8bc1ccf0aa3fe968ba011b2e1473f2af646d4607e4e7b83413acf2f5c7be264",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html"
+    },
+    {
+      "code": "K07",
+      "title": "K07 五指合拢",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "input_sha256": [
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "input_node_ids": [
+        "685630821321474aa17bcbd1d97caf4c",
+        "80602fdc59994ee89bb6edee47827fce"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. ice translucency, dark-crust magma and white pinpoint light only; 2. overcast sun on the post-duel black sand, sea foam and ice floes; ignore floating clothes.\nDay ten. A single dynamic DETAIL INSERT; ultra close view from just BELOW the surface of very clear, shallow water at the edge of a thin ice floe. Show only ONE trousered lower leg descending diagonally from upper left, and one grabbing hand coming from lower right. No faces or full bodies. The left foot of Kuzan in a worn black leather dress shoe and wet torn WHITE trouser cuff twists heel outward in the shallows; the hand of Sakazuki is already CLOSING tightly around that ankle from below through the broken ice, the thumb on the near face of the ankle, the four distinct curled fingers gripping from the other side. The big hand is dark, charcoal basalt veined with molten orange hairline cracks, visible at the end of one torn burgundy sleeve. Emphasize the unexpected grip, the leather shoe and grasping fingers clearly distinguishable. Coral-red hot fissures shine through fractured sheet ice below the sole, individual blue transparent shards lifted by the catch, a few silvery bubbles. Cold dawn through the top of the water, black sand below, satisfying contrast and tension. No gore, no injury yet, no blade, no other limbs. Let the trapped ankle read in silhouette.",
+      "script_revision": 3,
+      "scene": "D12",
+      "scene_title": "空掉的半拍",
+      "scene_range": "03:33–03:49",
+      "suggested_time": "03:46",
+      "shot_scale": "冰下特写",
+      "board_order": 9,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "库赞照旧外拧脚跟，水下的熔岩五指从冰隙扣住了他的脚踝。",
+      "note": "03:46 · D12 · 冰下特写\n库赞照旧外拧脚跟，水下的熔岩五指从冰隙扣住了他的脚踝。",
+      "created": "2026-12-22T04:50:26+00:00",
+      "completed": "2026-12-22T04:57:33+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K07_D12_五指合拢.png",
+      "sha256": "1f4ef6e923400658ef240084aa5fc063704e0ba08e3ddee0db10345b3801e8b9",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html",
+      "correction": {
+        "api": "image_gen.imagegen",
+        "model": null,
+        "params": {
+          "transparent_background": false
+        },
+        "inputs": [
+          "storyboard_history/v03_01/K07_before.png"
+        ],
+        "input_sha256": [
+          "623f3542fc5d696eb16a8d44dea27f850c5b496e43727cfe3984223032a1a58f"
+        ],
+        "prompt": "Use case: precise-object-edit. Edit the one supplied storyboard image. Minor costume continuity fix to the single dark leather shoe only. This is a simple black, slip-on penny loafer with a wide strap across the instep. Replace the laces and eyelets with a smooth black leather loafer saddle strap; keep the original same black dress shoe silhouette, size, angle, shine and heel. Do not change the fingers grabbing the ankle, or the water or the viewpoint. Retain the original full-bleed landscape framing and dimensions, exact beautiful hand-inked Japanese cel rendering, colours, backgrounds, light, expressions and positions of all figures, every contact point and limb. No lettering or added elements. Everything outside the specified small area must stay the same.",
+        "completed": "2026-12-22T04:57:33+00:00"
+      }
+    },
+    {
+      "code": "K08",
+      "title": "K08 一掌宽的反击",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "9ee8ae20bd38422bafb6d32f6ed12ad9",
+        "685630821321474aa17bcbd1d97caf4c"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. Sakazuki/Akainu, broad middle aged, strong chiselled square jaw, very short black crew cut, burgundy double-breasted suit over red orange-floral open collar; 3. ice translucency, dark-crust magma and white pinpoint light only.\nDay ten at dawn on a shallow tidal flat. Tight waist-up 28mm upward diagonal dramatic counterpunch. Against all odds exhausted fallen Kuzan suddenly pulls himself UP from the lower LEFT, looking up furiously, and lands one tiny powerful ice uppercut squarely UNDER the jaw of the much bigger Sakazuki at upper RIGHT who was bent over him. Precisely show the two distinct actions by Kuzan: his LEFT bare hand fisted into the red and orange floral lapel of Sakazuki's jacket, dragging down on the rumpled cloth, while his RIGHT ice-sheathed clenched fist pops UP from below into Sakazuki's chin. Jaw snapping up, a spray of sweat and crystalline ice flecks in a short vertical fan catching sunlight, very little space between them. Kuzan's right shirt shoulder burned away, remnants of his white vest and purple shirt filthy and torn; no mask. Sakazuki has short black crew-cut hair visible, NO CAP, a split eyebrow, weary features, battered crimson suit. No admiral coats, no weapons or flame, no extra fists. Foreshortened, sharp eyes, deliberately off-balance. Only sky, thin horizon of wrecked bridge and collapsing splash behind them. Non-graphic; no blood. Explosive ice detail surrounded by clear negative space.",
+      "script_revision": 3,
+      "scene": "D13",
+      "scene_title": "还有一拳",
+      "scene_range": "03:49–04:07",
+      "suggested_time": "04:02",
+      "shot_scale": "仰角近景",
+      "board_order": 10,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "库赞借花领把自己拉起，右拳从下方只走一掌宽，正中萨卡斯基的下颌。",
+      "note": "04:02 · D13 · 仰角近景\n库赞借花领把自己拉起，右拳从下方只走一掌宽，正中萨卡斯基的下颌。",
+      "created": "2026-12-22T04:49:54+00:00",
+      "completed": "2026-12-22T04:52:29+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K08_D13_一掌宽的反击.png",
+      "sha256": "a9403ede969d8758bec545dfc3cbee077b45ab335acb307e48e5ac677bb2945d",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html",
+      "correction": {
+        "api": "image_gen.imagegen",
+        "model": null,
+        "params": {
+          "transparent_background": false
+        },
+        "inputs": [
+          "storyboard_history/v03_01/K08_before.png"
+        ],
+        "input_sha256": [
+          "08f9ec482d84211ec5a169d744eddcc470127b6a89875aa0d47b732558b98db0"
+        ],
+        "prompt": "Use case: precise-object-edit. Edit the one supplied storyboard image. Only remove the mint-green quilted sleep goggles AND their strap from the forehead of the curly black haired man on the left. Paint a clean completely BARE tan forehead instead, with natural black curly hairline above. Leave both his eyebrows and eyes unchanged. Do not replace the goggles with any headwear. He lost them in the preceding scene.  Retain the original full-bleed landscape framing and dimensions, exact beautiful hand-inked Japanese cel rendering, colours, backgrounds, light, expressions and positions of all figures, every contact point and limb. No lettering or added elements. Everything outside the specified small area must stay the same.",
+        "completed": "2026-12-22T04:52:29+00:00"
+      }
+    },
+    {
+      "code": "K09",
+      "title": "K09 等他说完",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "9ee8ae20bd38422bafb6d32f6ed12ad9",
+        "685630821321474aa17bcbd1d97caf4c",
+        "80602fdc59994ee89bb6edee47827fce"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. Sakazuki/Akainu, broad middle aged, strong chiselled square jaw, very short black crew cut, burgundy double-breasted suit over red orange-floral open collar; 3. ice translucency, dark-crust magma and white pinpoint light only; 4. overcast sun on the post-duel black sand, sea foam and ice floes; ignore floating clothes.\nDay ten. The withheld final punch. A moving, incredibly quiet WATERLINE EXTREME CLOSE UP in profile on the weathered face of exhausted KUZAN, lying flat on his back in a few centimeters of sea water. Face fills the wide frame on a diagonal. His wet black curls spread into icy shallow water on the LEFT edge; head tipped back, nose points upward, his battered cheek toward us, mouth just parted in defeat. One open brown eye gazes up and catches the tiny bright orange reflection of Sakazuki's unseen lava fist above. Warm red light falls across the brow and upper cheek, but the rising sun turns his jaw and wet lavender collar a cool pale blue. On the sand just beyond his temple, Sakazuki's supporting LEFT hand rests palm-down, streaks of black ash on its human fingers, red torn sleeve entering the image from above and ripples between the fingers. Keep the OTHER, threatening raised fist completely outside frame. Only Kuzan's face is visible; his mask and outer coat gone, wet torn purple shirt near neck, dust and fine scratches. Restrained thin focus, a few flakes of black cooled rock dropping softly into the foreground, expanding quiet ripples. Neither blood nor fireball, no magic beams. Feel the six seconds of held breath.",
+      "script_revision": 3,
+      "scene": "D14",
+      "scene_title": "收拳",
+      "scene_range": "04:07–04:31",
+      "suggested_time": "04:16",
+      "shot_scale": "浅滩极近景",
+      "board_order": 11,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "库赞认输，倒映在他眼中的红光暗下去，萨卡斯基没有打出最后一拳。",
+      "note": "04:16 · D14 · 浅滩极近景\n库赞认输，倒映在他眼中的红光暗下去，萨卡斯基没有打出最后一拳。",
+      "created": "2026-12-22T04:49:53+00:00",
+      "completed": "2026-12-22T04:49:53+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K09_D14_等他说完.png",
+      "sha256": "030c8f40bd8151532638e9fbcdca7a8051566d862091e8d36170fba08b326cff",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html"
+    },
+    {
+      "code": "K10",
+      "title": "K10 两副担架",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 imagegen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "input_node_ids": [
+        "5410d1e4a5e94c70a8a756e12e1b458c",
+        "9ee8ae20bd38422bafb6d32f6ed12ad9",
+        "80602fdc59994ee89bb6edee47827fce"
+      ],
+      "input_usage": "仅借鉴角色造型、色彩、材质和画风",
+      "prompt": "Use case: illustration-story. Deliver one finished original full-bleed 16:9 LANDSCAPE colour storyboard illustration for the graphic story \"Ten Day Duel\" set on Punk Hazard, One Piece. Single image only. Draw a completely new scene from the description. Treat the attached reference pictures solely as a design/style bible: borrow character likeness, ink weight and palette when relevant, NEVER their framing, lettering, poses or specific events. Use a refined traditional hand-drawn Japanese cel aesthetic: decisive black variable-width nib lines, clean flats with two cut shadow tones and little rakes of hatching at the jaw, translucent painted atmosphere and textured gouache environments. Recognizable mature character faces, elegant stylised anatomy, clear silhouettes, kinetic but precise. Sensitively art directed like a theatrical animation artbook colour plate. No CG plastic, no photorealism, no painterly skin rendering, no montage, frame borders or black bars. Absolutely no typography, manga sound glyphs, subtitles, dialogue, graphic labels, signature or watermark. Only the existing Marine cap patch when applicable.\nReferences in order (visual language only): 1. Kuzan/Aokiji, lean tall adult with tan skin, defined long face, close black curls, light chin stubble, purple shirt, white waistcoat; 2. Sakazuki/Akainu, broad middle aged, strong chiselled square jaw, very short black crew cut, burgundy double-breasted suit over red orange-floral open collar; 3. overcast sun on the post-duel black sand, sea foam and ice floes; ignore floating clothes.\nDay ten. Gentle wry comradely ending in full clear morning light, a waist-up two-shot from just above shallow water, visually rhyme with the opening rescue. Only two battered men close together, unable to stand. Kuzan (on LEFT) is half-reclining on one elbow, wet black curls, one corner of mouth lifted in a dry little smile as he speaks. White waistcoat torn over soaked purple shirt, exposed right shoulder. Sakazuki (on RIGHT) kneels leaning down wearily in his torn red suit and orange floral collar, square jaw, short black crew cut, reluctant sidelong glance. NO hats or sleep mask, NO admiral capes, no powers. THE FOCAL POINT at bottom center between the two faces is a single small, very clearly drawn One Piece Den Den Mushi living snail telephone, a small beige snail with eyes raised on two stalks and a blue spiral shell with a dial, resting on Sakazuki's palm. One small vintage dark telephone receiver attached to this snail by one coiled cord. Kuzan has just swung that receiver toward HIS OWN mouth with a lightly frosted hand to ask for two stretchers, while Sakazuki watches him. Express care through comic timing and looks exchanged. Aqua ripples and slivers of ice drifting past black rock and distant ruins, a single tiny rescue launch far on the sunlit horizon. Sun glints, tender and very still. Frame cuts off below chest. No injuries shown except fatigue, a few scrapes. No speech bubbles.",
+      "script_revision": 3,
+      "scene": "D15",
+      "scene_title": "两副担架",
+      "scene_range": "04:31–04:49",
+      "suggested_time": "04:45",
+      "shot_scale": "水面双人中景",
+      "board_order": 12,
+      "medium": "手绘赛璐璐",
+      "asset_kind": "剧情分镜候选",
+      "asset_category": "画面",
+      "description": "电话虫卡在两人之间，库赞把听筒掰向自己，坚持让救援艇带两副担架。",
+      "note": "04:45 · D15 · 水面双人中景\n电话虫卡在两人之间，库赞把听筒掰向自己，坚持让救援艇带两副担架。",
+      "created": "2026-12-22T04:51:42+00:00",
+      "completed": "2026-12-22T04:51:42+00:00",
+      "status": "ready",
+      "output": "06_panels/storyboard_v03_01/K10_D15_两副担架.png",
+      "sha256": "c10aa9d6d2d6be06a40b94007c7a74a856b84052c2f3832411076303e823ecc9",
+      "size": [
+        1672,
+        941
+      ],
+      "collection": "06_panels/storyboard_v03_01/index.html"
+    }
+  ]
+}

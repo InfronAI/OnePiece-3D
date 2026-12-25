@@ -1,0 +1,70 @@
+{
+  "mode": "1.2-2.2s Peak-Action Golden Slice Edit + v7 Action FX",
+  "slices": [
+    {
+      "cut": "C01",
+      "source": "S05_ice_vs_magma_clash.mp4",
+      "in_s": 0.4,
+      "dur_s": 1.6,
+      "ramp": "accelerate",
+      "whip_out": "right"
+    },
+    {
+      "cut": "C02",
+      "source": "S05v2_C02_kuzan_fisheye_fist.mp4",
+      "in_s": 0.6,
+      "dur_s": 1.7,
+      "ramp": "burst",
+      "whip_out": "right"
+    },
+    {
+      "cut": "C03",
+      "source": "S05v2_C03_chest_impact_guard.mp4",
+      "in_s": 0.5,
+      "dur_s": 1.9,
+      "hit_stop_at": 0.85,
+      "flash": "bw_invert",
+      "whip_out": "left"
+    },
+    {
+      "cut": "C04",
+      "source": "S05v2_C04_akainu_giant_fist.mp4",
+      "in_s": 0.5,
+      "dur_s": 1.7,
+      "ramp": "burst",
+      "whip_out": "left"
+    },
+    {
+      "cut": "C05",
+      "source": "S05v2_C05_kuzan_aerial_saber.mp4",
+      "in_s": 0.4,
+      "dur_s": 1.8,
+      "ramp": "accelerate"
+    },
+    {
+      "cut": "C06",
+      "source": "S06_ice_saber_vs_meigo.mp4",
+      "in_s": 1.8,
+      "dur_s": 2.0,
+      "hit_stop_at": 0.9,
+      "flash": "bw_invert"
+    },
+    {
+      "cut": "C07",
+      "source": "S05v2_C07_kuzan_knockback.mp4",
+      "in_s": 0.5,
+      "dur_s": 2.1,
+      "hit_stop_at": 0.8,
+      "flash": "bw_invert",
+      "whip_out": "right"
+    },
+    {
+      "cut": "C08",
+      "source": "S05_ice_vs_magma_clash.mp4",
+      "in_s": 2.8,
+      "dur_s": 2.1,
+      "hit_stop_at": 0.65,
+      "flash": "solar_burst"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "stage_code": "STG-03",
+  "stage_id": "manga_panels",
+  "title": "尾田风 Jump 漫画原画池（17 镜）",
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "item_count": 18,
+  "online_count": 18,
+  "entries": [
+    {
+      "name": "m01_sengoku_resign.png",
+      "source_rel": "build/manga_ext/panels/m01_sengoku_resign.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m01_sengoku_resign.png",
+      "exists": true,
+      "size_bytes": 5155842
+    },
+    {
+      "name": "m02_gov_clash.png",
+      "source_rel": "build/manga_ext/panels/m02_gov_clash.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m02_gov_clash.png",
+      "exists": true,
+      "size_bytes": 5905754
+    },
+    {
+      "name": "m03_warships_sail.png",
+      "source_rel": "build/manga_ext/panels/m03_warships_sail.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m03_warships_sail.png",
+      "exists": true,
+      "size_bytes": 5431529
+    },
+    {
+      "name": "m04_island_standoff.png",
+      "source_rel": "build/manga_ext/panels/m04_island_standoff.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m04_island_standoff.png",
+      "exists": true,
+      "size_bytes": 5503621
+    },
+    {
+      "name": "m05_akainu_fury.png",
+      "source_rel": "build/manga_ext/panels/m05_akainu_fury.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m05_akainu_fury.png",
+      "exists": true,
+      "size_bytes": 6174035
+    },
+    {
+      "name": "m06_kuzan_gaze.png",
+      "source_rel": "build/manga_ext/panels/m06_kuzan_gaze.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m06_kuzan_gaze.png",
+      "exists": true,
+      "size_bytes": 5349654
+    },
+    {
+      "name": "m07_kuzan_freeze.png",
+      "source_rel": "build/manga_ext/panels/m07_kuzan_freeze.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m07_kuzan_freeze.png",
+      "exists": true,
+      "size_bytes": 6019880
+    },
+    {
+      "name": "m08_akainu_erupt.png",
+      "source_rel": "build/manga_ext/panels/m08_akainu_erupt.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m08_akainu_erupt.png",
+      "exists": true,
+      "size_bytes": 5521536
+    },
+    {
+      "name": "m09_manga_shatter.png",
+      "source_rel": "build/manga_ext/panels/m09_manga_shatter.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m09_manga_shatter.png",
+      "exists": true,
+      "size_bytes": 5861421
+    },
+    {
+      "name": "m10_split_island.png",
+      "source_rel": "build/manga_ext/panels/m10_split_island.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m10_split_island.png",
+      "exists": true,
+      "size_bytes": 6061419
+    },
+    {
+      "name": "m11_worn_faces.png",
+      "source_rel": "build/manga_ext/panels/m11_worn_faces.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m11_worn_faces.png",
+      "exists": true,
+      "size_bytes": 5232362
+    },
+    {
+      "name": "m12_final_meigo.png",
+      "source_rel": "build/manga_ext/panels/m12_final_meigo.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m12_final_meigo.png",
+      "exists": true,
+      "size_bytes": 5756782
+    },
+    {
+      "name": "m13_kuzan_falls_leg.png",
+      "source_rel": "build/manga_ext/panels/m13_kuzan_falls_leg.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m13_kuzan_falls_leg.png",
+      "exists": true,
+      "size_bytes": 5876073
+    },
+    {
+      "name": "m14_akainu_spares.png",
+      "source_rel": "build/manga_ext/panels/m14_akainu_spares.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m14_akainu_spares.png",
+      "exists": true,
+      "size_bytes": 5359060
+    },
+    {
+      "name": "m15_ice_prosthesis.png",
+      "source_rel": "build/manga_ext/panels/m15_ice_prosthesis.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m15_ice_prosthesis.png",
+      "exists": true,
+      "size_bytes": 5346155
+    },
+    {
+      "name": "m16a_fleet_admiral.png",
+      "source_rel": "build/manga_ext/panels/m16a_fleet_admiral.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m16a_fleet_admiral.png",
+      "exists": true,
+      "size_bytes": 5585456
+    },
+    {
+      "name": "m16b_kuzan_walks.png",
+      "source_rel": "build/manga_ext/panels/m16b_kuzan_walks.png",
+      "pipeline_rel": "pipeline/03_storyboard_panels/panels/m16b_kuzan_walks.png",
+      "exists": true,
+      "size_bytes": 5102880
+    },
+    {
+      "name": "contact_sheet_17.jpg",
+      "source_rel": "build/manga_ext/audit/manga_panels_17.jpg",
+      "pipeline_rel": "pipeline/03_storyboard_panels/contact_sheet_17.jpg",
+      "exists": true,
+      "size_bytes": 886323
+    }
+  ]
+}

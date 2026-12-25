@@ -1,0 +1,319 @@
+{
+  "stage": "short_shots",
+  "title": "外港 · 松手",
+  "version": "01",
+  "method": "内置 imagegen 绘制连续动作，24 fps 本地逐帧合成",
+  "fps": 24,
+  "frames": 302,
+  "seconds": 12.583333,
+  "upstream": "V06-01",
+  "video_api_submissions": 0,
+  "art_sheets": 10,
+  "voice": "项目日语试配 L01",
+  "changes": "采用原创匿名救援者。手部和绳索特写，按原剧本节拍剪辑。",
+  "video": "preview.mp4",
+  "sha256": "926d20d226582e9d6c270666150130787c9d3c084a1c07276b0591a307328a28",
+  "clips": [
+    {
+      "id": "D01-01",
+      "index": 1,
+      "title": "细丝弹直",
+      "in_frame": 0,
+      "out_frame": 34,
+      "sound": "一声干响先于画面",
+      "timecode": "00:00.0–00:01.4",
+      "boards": [
+        1
+      ],
+      "exposures": [
+        6,
+        5,
+        4,
+        3,
+        3,
+        2,
+        3,
+        3,
+        5
+      ],
+      "sheet": "art/D01-01.png",
+      "duration_seconds": 1.416667,
+      "sha256": "e8ae7cdd5e803055c92c9ed6309c7c8b0b4d1d18dec3a4a7fdafe9b73206f2da",
+      "video": "shots/D01-01.mp4",
+      "thumb": "shots/D01-01.jpg",
+      "sheet_sha256": "3804dd660f57947547f836fad09503bebebc1bc252ae6a0995c006e756ae7932",
+      "prompt_key": "D01-01"
+    },
+    {
+      "id": "D01-02",
+      "index": 2,
+      "title": "最后一扣",
+      "in_frame": 34,
+      "out_frame": 72,
+      "sound": "引擎逼近，呼救切入",
+      "timecode": "00:01.4–00:03.0",
+      "boards": [
+        2
+      ],
+      "exposures": [
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        5
+      ],
+      "sheet": "art/D01-02.png",
+      "duration_seconds": 1.583333,
+      "sha256": "905539562a3751876364652b66dc4413848a47df51815a7f8d70a7b688dd51dc",
+      "video": "shots/D01-02.mp4",
+      "thumb": "shots/D01-02.jpg",
+      "sheet_sha256": "b13ed431bb8575c99fffb9b484cdfbb390a6c45b7e6413d846bc9d95644eaa98",
+      "prompt_key": "D01-02"
+    },
+    {
+      "id": "D01-03",
+      "index": 3,
+      "title": "右腕被勒",
+      "in_frame": 72,
+      "out_frame": 96,
+      "sound": "绳股绞紧",
+      "timecode": "00:03.0–00:04.0",
+      "boards": [
+        3
+      ],
+      "exposures": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "sheet": "art/D01-03.png",
+      "duration_seconds": 1.0,
+      "sha256": "aa34bf41c28e6a0ea64ad2773a4c138cde58728faa65b7a6d40de0bb575fdb7c",
+      "video": "shots/D01-03.mp4",
+      "thumb": "shots/D01-03.jpg",
+      "sheet_sha256": "81db218d59abbe123025a9dc1b6d112506ddb82eb1d08dc3bcab8f6455865fb0",
+      "prompt_key": "D01-03"
+    },
+    {
+      "id": "D01-04",
+      "index": 4,
+      "title": "左掌刮漆",
+      "in_frame": 96,
+      "out_frame": 120,
+      "sound": "刮漆盖过引擎",
+      "timecode": "00:04.0–00:05.0",
+      "boards": [
+        3
+      ],
+      "exposures": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "sheet": "art/D01-04.png",
+      "duration_seconds": 1.0,
+      "sha256": "0126e03765d97f9a0f1c72e6614d17a6e64976cda2ddb8b4190c289045110668",
+      "video": "shots/D01-04.mp4",
+      "thumb": "shots/D01-04.jpg",
+      "sheet_sha256": "4521b596ae78b36a3ab94d06e0d6a0cb77b4a7a691dea6287567e03e7a2b9b5b",
+      "prompt_key": "D01-04"
+    },
+    {
+      "id": "D01-05",
+      "index": 5,
+      "title": "指尖入海",
+      "in_frame": 120,
+      "out_frame": 156,
+      "sound": "水声突然抽空",
+      "timecode": "00:05.0–00:06.5",
+      "boards": [
+        4
+      ],
+      "exposures": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        8
+      ],
+      "sheet": "art/D01-05.png",
+      "duration_seconds": 1.5,
+      "sha256": "46bff974d4029f00ffe97412d7f7cc6b2927f4952e3e71993fa405c3ae1e06b7",
+      "video": "shots/D01-05.mp4",
+      "thumb": "shots/D01-05.jpg",
+      "sheet_sha256": "af8571a2ad641e43aceaa896cadaaa755604351f9f433215f381fc6dc1cceeba",
+      "prompt_key": "D01-05"
+    },
+    {
+      "id": "D01-06",
+      "index": 6,
+      "title": "浪脊刹船",
+      "in_frame": 156,
+      "out_frame": 180,
+      "sound": "船底低鸣",
+      "timecode": "00:06.5–00:07.5",
+      "boards": [
+        5
+      ],
+      "exposures": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        6
+      ],
+      "sheet": "art/D01-06.png",
+      "duration_seconds": 1.0,
+      "sha256": "04033d946e8c2f48ff47ccebd6cb9244679871d4cd22abb01cf692a05b218c56",
+      "video": "shots/D01-06.mp4",
+      "thumb": "shots/D01-06.jpg",
+      "sheet_sha256": "78eb43b9402e5ee4381bb27f7e03c2bc289044f6929ed8fe7789f9f1dd3b82d9",
+      "prompt_key": "D01-06"
+    },
+    {
+      "id": "D01-07",
+      "index": 7,
+      "title": "隔腕一掌",
+      "in_frame": 180,
+      "out_frame": 204,
+      "sound": "皮革攥紧",
+      "timecode": "00:07.5–00:08.5",
+      "boards": [
+        5
+      ],
+      "exposures": [
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "sheet": "art/D01-07.png",
+      "duration_seconds": 1.0,
+      "sha256": "6177bd2db22b20b6de41e4edab53add5d1e6c7ef219379e498561127a25b3dad",
+      "video": "shots/D01-07.mp4",
+      "thumb": "shots/D01-07.jpg",
+      "sheet_sha256": "0867282bb35e6787471b9776b26a74832e4eb07684d6d6351b8d3ee030eec07b",
+      "prompt_key": "D01-07"
+    },
+    {
+      "id": "D01-08",
+      "index": 8,
+      "title": "断绳",
+      "in_frame": 204,
+      "out_frame": 233,
+      "sound": "焦麻一声嗤",
+      "timecode": "00:08.5–00:09.7",
+      "boards": [
+        6
+      ],
+      "exposures": [
+        5,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        6
+      ],
+      "sheet": "art/D01-08.png",
+      "duration_seconds": 1.208333,
+      "sha256": "a576324addb6dc66e1d6c652ecd1f9afe621f8971a380d0b4526ff0667064ba1",
+      "video": "shots/D01-08.mp4",
+      "thumb": "shots/D01-08.jpg",
+      "sheet_sha256": "4dc2123e653ca88a9cbf209d52e7e8c542d172ed24b6f4c612494ec264e5e95f",
+      "prompt_key": "D01-08"
+    },
+    {
+      "id": "D01-09",
+      "index": 9,
+      "title": "挡住回抽",
+      "in_frame": 233,
+      "out_frame": 264,
+      "sound": "水兵喘息",
+      "timecode": "00:09.7–00:11.0",
+      "boards": [
+        6
+      ],
+      "exposures": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        4,
+        5,
+        8
+      ],
+      "sheet": "art/D01-09.png",
+      "duration_seconds": 1.291667,
+      "sha256": "c3b69881b44bc0b45a0a45cd1ca76d012b2559b5be45d4c95e059e930e6c3038",
+      "video": "shots/D01-09.mp4",
+      "thumb": "shots/D01-09.jpg",
+      "sheet_sha256": "24b5cbd656879cb486d0c0a97ec02d89c05514b0bae724eff10a9f6a50ed2c1e",
+      "prompt_key": "D01-09"
+    },
+    {
+      "id": "D01-10",
+      "index": 10,
+      "title": "挑开死结",
+      "in_frame": 264,
+      "out_frame": 302,
+      "sound": "麻绳轻磨",
+      "timecode": "00:11.0–00:12.6",
+      "boards": [
+        7
+      ],
+      "exposures": [
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        5,
+        7
+      ],
+      "sheet": "art/D01-10.png",
+      "duration_seconds": 1.583333,
+      "sha256": "b2791ef101558ac044bb536671fb314c691d646970a9edb54029becad61ceb0c",
+      "video": "shots/D01-10.mp4",
+      "thumb": "shots/D01-10.jpg",
+      "sheet_sha256": "2963b24bc6d5261b99d6f7e9e412488feb544f16c8c82259444ae2dd00ecb27b",
+      "prompt_key": "D01-10"
+    }
+  ],
+  "plan_key": "633c4560f881531bfd6bb896b9e9bc5e785a9a7fad9f17cff1bc2f076bdd6047"
+}

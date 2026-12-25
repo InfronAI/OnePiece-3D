@@ -1,0 +1,361 @@
+{
+  "engine": "内置 imagegen",
+  "source_files": [
+    "03_bible/01_kuzan_3dcg_bible.png",
+    "03_bible/02_akainu_3dcg_bible.png",
+    "03_bible/04_punk_hazard_3dcg_env.png",
+    "06_panels/S05_ice_vs_magma_clash.png"
+  ],
+  "entries": [
+    {
+      "code": "A1",
+      "title": "铅海军港",
+      "kind": "人物造型",
+      "medium": "写实战争片",
+      "fight": "近身拆招",
+      "logline": "从雨里听见一记重拳",
+      "beat": "6.0 秒压住 → 0.6 秒错身 → 2.4 秒看后果",
+      "material": "湿呢白披风、海盐、压旧的铜扣",
+      "land": "低机位的抛锚场，吊索把视线引向靠岸的船",
+      "palette": "铅灰绿、旧象牙白、低饱和铁锈红",
+      "inputs": [
+        0,
+        1
+      ],
+      "prompt": "Reimagine the TWO supplied individual character reference portraits into one coherent landscape 16:9 paired full-body costume concept plate of One Piece's two adult admirals ahead of their Punk Hazard duel. Left Kuzan/Aokiji from reference 1, right Sakazuki/Akainu from reference 2. Exactly two men, one of each on the same baseline. Keep identity cues, reinterpret shape language entirely. Leave a clear margin around both heads and around both pairs of shoes.\n\nNaturalistic live-action maritime war drama, austere 35 mm negative, rain-dark olive-grey, tarnished brass, bone whites, very restrained oxblood. Soft slate sky side light; heavy wet wool, oxidized steel, saltwater droplets, intimate realism, beautiful tonal depth. Any ice is clear cracked glacial glass and magma is dense dull iron seen through a few red seams.\n\nKuzan: long sinewy silhouette, wind-tossed wet curls and lifted teal sleep mask, worn off-white officer waistcoat over dark navy open-collar shirt, long salt-stained ivory wool admiral coat draped only at shoulders, simple gold cords. Sakazuki: powerful thick neck and jaw, black-visored white naval peaked cap, dark oxblood double-breasted suit over muted floral shirt and crushed pink rose, squarer heavy white justice coat, gloved left hand.\n\nAn intimate still from costume tests on the same wet pier; wind pushes both men's coat hems to screen-left, Kuzan looks aside in reluctant composure, a line of frozen rain caught along his cuff. Sakazuki silently braced, soot in the lapel, one warmed fist hanging LOW. Neutral standing poses, exceptionally clear face shapes, weathered olive skin, believable proportions.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_A1_铅海军港_人物造型.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "A2",
+      "title": "铅海军港",
+      "kind": "场景氛围",
+      "medium": "写实战争片",
+      "fight": "近身拆招",
+      "logline": "从雨里听见一记重拳",
+      "beat": "6.0 秒压住 → 0.6 秒错身 → 2.4 秒看后果",
+      "material": "湿呢白披风、海盐、压旧的铜扣",
+      "land": "低机位的抛锚场，吊索把视线引向靠岸的船",
+      "palette": "铅灰绿、旧象牙白、低饱和铁锈红",
+      "inputs": [
+        2
+      ],
+      "prompt": "Design one wide, deep 16:9 environment painting: reimagine the supplied reference of Punk Hazard in a completely different spatial composition. Use the reference only for volcanic, isolated maritime geography, not for rendering or camera angle. A full-bleed hero landscape with daring atmosphere and readable scale.\n\nNaturalistic live-action maritime war drama, austere 35 mm negative, rain-dark olive-grey, tarnished brass, bone whites, very restrained oxblood. Soft slate sky side light; heavy wet wool, oxidized steel, saltwater droplets, intimate realism, beautiful tonal depth. Any ice is clear cracked glacial glass and magma is dense dull iron seen through a few red seams.\n\nLow 28 mm view just above a puddle at the abandoned island naval coaling wharf before the duel. Tall wet timber mooring bollard and one enormous slack iron anchor chain in the immediate foreground, rusting lattice gantry reaching diagonally towards a distant tall-masted navy ship, layered volcanic headlands vanish in sea mist, a single pale shaft of light on empty rain-slick concrete. Long clear horizontal fighting ground and silent unease. No people.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_A2_铅海军港_场景氛围.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "A3",
+      "title": "铅海军港",
+      "kind": "打斗节奏",
+      "medium": "写实战争片",
+      "fight": "近身拆招",
+      "logline": "从雨里听见一记重拳",
+      "beat": "6.0 秒压住 → 0.6 秒错身 → 2.4 秒看后果",
+      "material": "湿呢白披风、海盐、压旧的铜扣",
+      "land": "低机位的抛锚场，吊索把视线引向靠岸的船",
+      "palette": "铅灰绿、旧象牙白、低饱和铁锈红",
+      "inputs": [
+        3
+      ],
+      "prompt": "Recompose the supplied clash image as a SINGLE static wide 16:9 layout of sequential storyboard illustrations, a visual exploration of fight rhythm for One Piece's Punk Hazard duel. Use source solely to identify Aokiji and Akainu, replace all composition and medium. No repeated frontal fist collision pose. Make this work like a silent comic with graceful legible sequential gutters.\n\nNaturalistic live-action maritime war drama, austere 35 mm negative, rain-dark olive-grey, tarnished brass, bone whites, very restrained oxblood. Soft slate sky side light; heavy wet wool, oxidized steel, saltwater droplets, intimate realism, beautiful tonal depth. Any ice is clear cracked glacial glass and magma is dense dull iron seen through a few red seams.\n\nKuzan: long sinewy silhouette, wind-tossed wet curls and lifted teal sleep mask, worn off-white officer waistcoat over dark navy open-collar shirt, long salt-stained ivory wool admiral coat draped only at shoulders, simple gold cords. Sakazuki: powerful thick neck and jaw, black-visored white naval peaked cap, dark oxblood double-breasted suit over muted floral shirt and crushed pink rose, squarer heavy white justice coat, gloved left hand.\n\nExactly THREE distinct adjacent frames, read LEFT to RIGHT. First wide panel: the two officers at opposite ends of a rain-slick industrial pier, seen in full silhouette, a massive suspended chain still between. Narrow second inset: brutal tight detail of an ice-coated palm diverting a low magma-coated fist sideways, droplets flung horizontally. Third wide: over the shoulder, they have passed each other by one step, a heavy bollard behind Kuzan is crushed and steaming, the rain suspended. Sparse and plausible close-quarters boxing, little graphic effects.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_A3_铅海军港_打斗节奏.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "B1",
+      "title": "雪原留白",
+      "kind": "人物造型",
+      "medium": "水墨武侠",
+      "fight": "一闪定胜负",
+      "logline": "把最快的一刀藏在两次静止之间",
+      "beat": "7.0 秒留白 → 0.25 秒拔刃 → 4.0 秒落雪",
+      "material": "靛墨麻布、朱砂内衬、纸纤维般的霜",
+      "land": "冰封盐湖只留一条能走的黑堤",
+      "palette": "纸白、烟墨、靛青和一笔朱砂",
+      "inputs": [
+        0,
+        1
+      ],
+      "prompt": "Reimagine the TWO supplied individual character reference portraits into one coherent landscape 16:9 paired full-body costume concept plate of One Piece's two adult admirals ahead of their Punk Hazard duel. Left Kuzan/Aokiji from reference 1, right Sakazuki/Akainu from reference 2. Exactly two men, one of each on the same baseline. Keep identity cues, reinterpret shape language entirely. Leave a clear margin around both heads and around both pairs of shoes.\n\nClassical East Asian ink and wash reinvented as a bold contemporary hand-brushed martial-arts illustration. Highly decisive dry-brush calligraphy of forms, capillary bleeds in ivory xuan paper, near-black and indigo ink, sparing vermilion mineral pigment. Strong atmospheric negative space, hypnotic spare edges, intricate expressive brushwork concentrated only at focal points. No simulated camera, absolutely no photographic 3D.\n\nKuzan: languid and impossibly slender, long windblown ink curls, slender teal sleeping mask pushed onto forehead, wide sleeve-less indigo wrap vest and a long paper-white admiral mantle riding on his shoulders. Sakazuki: blunt massive square shoulders in a white naval peaked cap with black visor, white triangular mantle, ink-black double-breasted tunic with burning vermilion lining and a single tiny red rose.\n\nTwo lone calligraphic standing figures on windblown blank paper snow, facing inwards. Long artfully brushed expressive mature faces, Kuzan's lapels and hair dissolving into mist like reeds; Sakazuki a motionless wedge with a dry ash brush hem. Feet and garment rhythm essential. White background, a single horizontal black stroke of shoreline. Real textile and embroidered uniforms translated inventively into ink.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_B1_雪原留白_人物造型.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "B2",
+      "title": "雪原留白",
+      "kind": "场景氛围",
+      "medium": "水墨武侠",
+      "fight": "一闪定胜负",
+      "logline": "把最快的一刀藏在两次静止之间",
+      "beat": "7.0 秒留白 → 0.25 秒拔刃 → 4.0 秒落雪",
+      "material": "靛墨麻布、朱砂内衬、纸纤维般的霜",
+      "land": "冰封盐湖只留一条能走的黑堤",
+      "palette": "纸白、烟墨、靛青和一笔朱砂",
+      "inputs": [
+        2
+      ],
+      "prompt": "Design one wide, deep 16:9 environment painting: reimagine the supplied reference of Punk Hazard in a completely different spatial composition. Use the reference only for volcanic, isolated maritime geography, not for rendering or camera angle. A full-bleed hero landscape with daring atmosphere and readable scale.\n\nClassical East Asian ink and wash reinvented as a bold contemporary hand-brushed martial-arts illustration. Highly decisive dry-brush calligraphy of forms, capillary bleeds in ivory xuan paper, near-black and indigo ink, sparing vermilion mineral pigment. Strong atmospheric negative space, hypnotic spare edges, intricate expressive brushwork concentrated only at focal points. No simulated camera, absolutely no photographic 3D.\n\nA frozen salt lagoon on the volcanic island seen almost at eye level in a whiteout. A narrow ink-black line of a submerged stone causeway runs through a vast milk-white empty lake, three skeletal pylons and a half-buried ship's mast, barely visible distant volcanic peaks dissolve in layered washes, one tiny vermilion ember reflected in ice. A single bold broken mass at the far left balances 60 percent unpainted paper, strong spatial illusion from fine foreground frozen ripples. No figures.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_B2_雪原留白_场景氛围.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "B3",
+      "title": "雪原留白",
+      "kind": "打斗节奏",
+      "medium": "水墨武侠",
+      "fight": "一闪定胜负",
+      "logline": "把最快的一刀藏在两次静止之间",
+      "beat": "7.0 秒留白 → 0.25 秒拔刃 → 4.0 秒落雪",
+      "material": "靛墨麻布、朱砂内衬、纸纤维般的霜",
+      "land": "冰封盐湖只留一条能走的黑堤",
+      "palette": "纸白、烟墨、靛青和一笔朱砂",
+      "inputs": [
+        3
+      ],
+      "prompt": "Recompose the supplied clash image as a SINGLE static wide 16:9 layout of sequential storyboard illustrations, a visual exploration of fight rhythm for One Piece's Punk Hazard duel. Use source solely to identify Aokiji and Akainu, replace all composition and medium. No repeated frontal fist collision pose. Make this work like a silent comic with graceful legible sequential gutters.\n\nClassical East Asian ink and wash reinvented as a bold contemporary hand-brushed martial-arts illustration. Highly decisive dry-brush calligraphy of forms, capillary bleeds in ivory xuan paper, near-black and indigo ink, sparing vermilion mineral pigment. Strong atmospheric negative space, hypnotic spare edges, intricate expressive brushwork concentrated only at focal points. No simulated camera, absolutely no photographic 3D.\n\nKuzan: languid and impossibly slender, long windblown ink curls, slender teal sleeping mask pushed onto forehead, wide sleeve-less indigo wrap vest and a long paper-white admiral mantle riding on his shoulders. Sakazuki: blunt massive square shoulders in a white naval peaked cap with black visor, white triangular mantle, ink-black double-breasted tunic with burning vermilion lining and a single tiny red rose.\n\nPrecisely THREE unequal vertical panels reading LEFT to RIGHT like a hand printed ink scroll on ivory. A broad near-empty lake with tiny still figures seen from afar standing on the causeway, a hairline frozen reflection. Very narrow center panel: a glacial sabre flick, slashing heavy black ink interrupted by one pin of vermilion magma. Final broad panel: both stood past one another in profile, the peak of a distant ink mountain slides one inch off its base. No gore, snowfall is falling again, lots of silence. Keep panels distinct.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_B3_雪原留白_打斗节奏.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "C1",
+      "title": "红炉疾走",
+      "kind": "人物造型",
+      "medium": "高饱和赛璐璐",
+      "fight": "追逐与连击",
+      "logline": "三次快切打断一次腾空",
+      "beat": "0.4 秒 × 3 → 1.6 秒凌空 → 0.3 秒反击",
+      "material": "几何剪裁、硬边阴影、撞色护腕",
+      "land": "废弃冶炼厂的轨道和竖井提供高低落差",
+      "palette": "钴蓝、柠檬黄、朱红与亮青",
+      "inputs": [
+        0,
+        1
+      ],
+      "prompt": "Reimagine the TWO supplied individual character reference portraits into one coherent landscape 16:9 paired full-body costume concept plate of One Piece's two adult admirals ahead of their Punk Hazard duel. Left Kuzan/Aokiji from reference 1, right Sakazuki/Akainu from reference 2. Exactly two men, one of each on the same baseline. Keep identity cues, reinterpret shape language entirely. Leave a clear margin around both heads and around both pairs of shoes.\n\nExtremely graphic theatrical Japanese hand-drawn 2D action cel art, thick expressive indigo contour, sharply designed angular silhouettes, flat saturated vermilion, cobalt shadow planes, electric cyan rim and safety yellow, hard midday sun, almost no gradients. Exaggerated perspective and precise clean silhouettes with analog cel dust, punchy and kinetic like beautiful hand-inked key art. Never photorealistic, no 3D.\n\nKuzan: lean, long limbs and springy asymmetrical blue-black curls, mint padded sleep mask on his forehead, sleeveless white tailored waistcoat over cobalt shirt, loosely knotted skinny pale tie, navy piping. Sakazuki: huge triangular upper body with blocky square face, raised white officer peaked cap with dark visor, red floral shirt, brilliant scarlet double-breasted suit, pink rose, black fists. Both have angular white military coats over shoulders, warm gold epaulettes.\n\nAt rest before the race, both standing, athletic full-body silhouettes readable at thumbnail size, slightly wide-angle looking up against bold flat industrial cobalt sky. Kuzan long loose and relaxed, Sakazuki squat and jaw thrust forward. Strong colored block shadows at their boots and exaggerated swing of the coat skirts. Keep the bright white silhouettes mostly separate.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_C1_红炉疾走_人物造型.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "C2",
+      "title": "红炉疾走",
+      "kind": "场景氛围",
+      "medium": "高饱和赛璐璐",
+      "fight": "追逐与连击",
+      "logline": "三次快切打断一次腾空",
+      "beat": "0.4 秒 × 3 → 1.6 秒凌空 → 0.3 秒反击",
+      "material": "几何剪裁、硬边阴影、撞色护腕",
+      "land": "废弃冶炼厂的轨道和竖井提供高低落差",
+      "palette": "钴蓝、柠檬黄、朱红与亮青",
+      "inputs": [
+        2
+      ],
+      "prompt": "Design one wide, deep 16:9 environment painting: reimagine the supplied reference of Punk Hazard in a completely different spatial composition. Use the reference only for volcanic, isolated maritime geography, not for rendering or camera angle. A full-bleed hero landscape with daring atmosphere and readable scale.\n\nExtremely graphic theatrical Japanese hand-drawn 2D action cel art, thick expressive indigo contour, sharply designed angular silhouettes, flat saturated vermilion, cobalt shadow planes, electric cyan rim and safety yellow, hard midday sun, almost no gradients. Exaggerated perspective and precise clean silhouettes with analog cel dust, punchy and kinetic like beautiful hand-inked key art. Never photorealistic, no 3D.\n\nOverhead one-point plunge down an abandoned coastal smelter on a volcanic island, an intricate but legible series of yellow gantries, tilted red ore rail carts and diagonal railway viaducts over a turquoise coolant abyss, distant flat blue ocean through open roof. Design an obvious route across three heights where a chase can happen. Hard triangular cast shadows. A few little hot cinders. No people.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_C2_红炉疾走_场景氛围.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "C3",
+      "title": "红炉疾走",
+      "kind": "打斗节奏",
+      "medium": "高饱和赛璐璐",
+      "fight": "追逐与连击",
+      "logline": "三次快切打断一次腾空",
+      "beat": "0.4 秒 × 3 → 1.6 秒凌空 → 0.3 秒反击",
+      "material": "几何剪裁、硬边阴影、撞色护腕",
+      "land": "废弃冶炼厂的轨道和竖井提供高低落差",
+      "palette": "钴蓝、柠檬黄、朱红与亮青",
+      "inputs": [
+        3
+      ],
+      "prompt": "Recompose the supplied clash image as a SINGLE static wide 16:9 layout of sequential storyboard illustrations, a visual exploration of fight rhythm for One Piece's Punk Hazard duel. Use source solely to identify Aokiji and Akainu, replace all composition and medium. No repeated frontal fist collision pose. Make this work like a silent comic with graceful legible sequential gutters.\n\nExtremely graphic theatrical Japanese hand-drawn 2D action cel art, thick expressive indigo contour, sharply designed angular silhouettes, flat saturated vermilion, cobalt shadow planes, electric cyan rim and safety yellow, hard midday sun, almost no gradients. Exaggerated perspective and precise clean silhouettes with analog cel dust, punchy and kinetic like beautiful hand-inked key art. Never photorealistic, no 3D.\n\nKuzan: lean, long limbs and springy asymmetrical blue-black curls, mint padded sleep mask on his forehead, sleeveless white tailored waistcoat over cobalt shirt, loosely knotted skinny pale tie, navy piping. Sakazuki: huge triangular upper body with blocky square face, raised white officer peaked cap with dark visor, red floral shirt, brilliant scarlet double-breasted suit, pink rose, black fists. Both have angular white military coats over shoulders, warm gold epaulettes.\n\nONE high-energy storyboard page, FOUR or FIVE bold unequal angular panels separated by strong white gutters, read LEFT to RIGHT. Match-cut on a quarry rail. Fleeting boot grinding ice along the rail at lower left, a sharp insert of a clenched heated fist, a whip-pan elbow dodge. The biggest central-right panel is a dramatically foreshortened full-body weightless vault by long-legged Kuzan over Sakazuki's blazing shoulder on a yellow gantry, then tiny final hard counter close-up as crumpled steel bursts. Keep each body anatomically clear and make panels visually discrete. No writing or sound effects lettering.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_C3_红炉疾走_打斗节奏.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "D1",
+      "title": "铜潜深井",
+      "kind": "人物造型",
+      "medium": "手工微缩奇幻",
+      "fight": "机关与地形博弈",
+      "logline": "像两只钟摆一问一答，最后一拍落空",
+      "beat": "1.3 秒 × 2 → 停一拍 → 1.3 秒 × 2",
+      "material": "手缝帆布、黄铜铆钉、铸铁搪瓷和海玻璃",
+      "land": "潮汐机房的圆闸与螺旋栈桥组成机关",
+      "palette": "孔雀绿、琥珀、氧化铜、深石油蓝",
+      "inputs": [
+        0,
+        1
+      ],
+      "prompt": "Reimagine the TWO supplied individual character reference portraits into one coherent landscape 16:9 paired full-body costume concept plate of One Piece's two adult admirals ahead of their Punk Hazard duel. Left Kuzan/Aokiji from reference 1, right Sakazuki/Akainu from reference 2. Exactly two men, one of each on the same baseline. Keep identity cues, reinterpret shape language entirely. Leave a clear margin around both heads and around both pairs of shoes.\n\nAn exquisite physical handcrafted miniature fantasy film set. Studio photographs of tactile artisan stop-motion puppet maquettes in an alternative maritime age, distinctive hand-carved faces, chunky silhouettes, visible tool marks, tiny stitches, enamel-painted wood, hammered brass, luminous turquoise sea glass, petrol-green verdigris, apricot lamp glow and soot. Delicate practical volumetric light from portholes, deep cool shadows, macro-lens shallow focus. Complex, dark, grown-up and soulful, never cute plastic toys, avoid realistic live actors.\n\nKuzan: tall narrow carved face, tousled dark curly wool hair, sea-glass sleep goggles on brow, navy pin-tucked shirt, off-white hand-sewn waistcoat, ivory canvas admiral coat and teal-leather gauntlet with a tiny crystal pressure valve. Sakazuki: hulking low center of gravity, chiseled square grim face, black-banded white officer cap with dark visor, claret riveted waistcoat, an enamel rose and a crusted furnace-glove with a glow in its vents. Both wear weathered white mantle coats with chunky frayed gold shoulder knots.\n\nTwo exceptionally detailed physical full length puppet models staged at the same scale atop a tide station's aged copper workbench. Both faces and boots sharp. Visible hand tailoring and designed asymmetry between needle-thin loose and broad stubborn. Miniature bolts on the deck, defocused riveted teal wall behind, one warm porthole as edge light. No pedestal or packaging.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_D1_铜潜深井_人物造型.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "D2",
+      "title": "铜潜深井",
+      "kind": "场景氛围",
+      "medium": "手工微缩奇幻",
+      "fight": "机关与地形博弈",
+      "logline": "像两只钟摆一问一答，最后一拍落空",
+      "beat": "1.3 秒 × 2 → 停一拍 → 1.3 秒 × 2",
+      "material": "手缝帆布、黄铜铆钉、铸铁搪瓷和海玻璃",
+      "land": "潮汐机房的圆闸与螺旋栈桥组成机关",
+      "palette": "孔雀绿、琥珀、氧化铜、深石油蓝",
+      "inputs": [
+        2
+      ],
+      "prompt": "Design one wide, deep 16:9 environment painting: reimagine the supplied reference of Punk Hazard in a completely different spatial composition. Use the reference only for volcanic, isolated maritime geography, not for rendering or camera angle. A full-bleed hero landscape with daring atmosphere and readable scale.\n\nAn exquisite physical handcrafted miniature fantasy film set. Studio photographs of tactile artisan stop-motion puppet maquettes in an alternative maritime age, distinctive hand-carved faces, chunky silhouettes, visible tool marks, tiny stitches, enamel-painted wood, hammered brass, luminous turquoise sea glass, petrol-green verdigris, apricot lamp glow and soot. Delicate practical volumetric light from portholes, deep cool shadows, macro-lens shallow focus. Complex, dark, grown-up and soulful, never cute plastic toys, avoid realistic live actors.\n\nAn extraordinary intricate cutaway-like view INSIDE a deserted cylindrical tidal pumping station hollowed into the rock below sea level. A gigantic circular brass sluice gate occupies the rear wall, interlocking cogs, turquoise deep sea through round windows, a suspended spiral catwalk and two opposing lever platforms above black water, thin rain leaking down through shafts. Practical amber emergency bulbs reflected in water. Lonely scale model set. No figures.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_D2_铜潜深井_场景氛围.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "D3",
+      "title": "铜潜深井",
+      "kind": "打斗节奏",
+      "medium": "手工微缩奇幻",
+      "fight": "机关与地形博弈",
+      "logline": "像两只钟摆一问一答，最后一拍落空",
+      "beat": "1.3 秒 × 2 → 停一拍 → 1.3 秒 × 2",
+      "material": "手缝帆布、黄铜铆钉、铸铁搪瓷和海玻璃",
+      "land": "潮汐机房的圆闸与螺旋栈桥组成机关",
+      "palette": "孔雀绿、琥珀、氧化铜、深石油蓝",
+      "inputs": [
+        3
+      ],
+      "prompt": "Recompose the supplied clash image as a SINGLE static wide 16:9 layout of sequential storyboard illustrations, a visual exploration of fight rhythm for One Piece's Punk Hazard duel. Use source solely to identify Aokiji and Akainu, replace all composition and medium. No repeated frontal fist collision pose. Make this work like a silent comic with graceful legible sequential gutters.\n\nAn exquisite physical handcrafted miniature fantasy film set. Studio photographs of tactile artisan stop-motion puppet maquettes in an alternative maritime age, distinctive hand-carved faces, chunky silhouettes, visible tool marks, tiny stitches, enamel-painted wood, hammered brass, luminous turquoise sea glass, petrol-green verdigris, apricot lamp glow and soot. Delicate practical volumetric light from portholes, deep cool shadows, macro-lens shallow focus. Complex, dark, grown-up and soulful, never cute plastic toys, avoid realistic live actors.\n\nKuzan: tall narrow carved face, tousled dark curly wool hair, sea-glass sleep goggles on brow, navy pin-tucked shirt, off-white hand-sewn waistcoat, ivory canvas admiral coat and teal-leather gauntlet with a tiny crystal pressure valve. Sakazuki: hulking low center of gravity, chiseled square grim face, black-banded white officer cap with dark visor, claret riveted waistcoat, an enamel rose and a crusted furnace-glove with a glow in its vents. Both wear weathered white mantle coats with chunky frayed gold shoulder knots.\n\nThree crisp sequential photographic miniature panels, a measured mechanical duel, visual cadence like a ticking clock. LEFT: lean Kuzan lightly touches a small brass valve and turquoise sea-glass frost races around a gear. MIDDLE: square Sakazuki jams a heavy copper lever down using his incandescent furnace gauntlet, a piston lurches. RIGHT: wide overhead, the swing bridge between them has rotated away, they are stranded facing each other separated by a deep round shaft. Engaging stagecraft and tangible mechanisms, fine articulated physical puppets.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_D3_铜潜深井_打斗节奏.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "E1",
+      "title": "黑日神话",
+      "kind": "人物造型",
+      "medium": "古典油画与金箔",
+      "fight": "以天灾对天灾",
+      "logline": "先让对手消失在天地里，再让冲击波吞掉地平线",
+      "beat": "4 秒仰望 → 5 秒蓄势 → 1 秒吞没 → 3 秒余烬",
+      "material": "骨白礼袍、黑曜石、磨损的金饰",
+      "land": "半沉没的环形火山口与断裂石柱群",
+      "palette": "烟紫、象牙白、月金、凝血红",
+      "inputs": [
+        0,
+        1
+      ],
+      "prompt": "Reimagine the TWO supplied individual character reference portraits into one coherent landscape 16:9 paired full-body costume concept plate of One Piece's two adult admirals ahead of their Punk Hazard duel. Left Kuzan/Aokiji from reference 1, right Sakazuki/Akainu from reference 2. Exactly two men, one of each on the same baseline. Keep identity cues, reinterpret shape language entirely. Leave a clear margin around both heads and around both pairs of shoes.\n\nMonumental dark romantic mythic oil painting made by hand, expressive dimensional impasto in the foreground layered over luminous transparent glazes, almost-black violet sky, muted plum, pale ivory, restrained molten gold leaf and garnet. Chiaroscuro with eerie rim light from a black solar eclipse; dramatic monumental scale and broad masses, antique tragic atmosphere. Make the work look like a real museum-scale painting with tactile oil ridges and imperfect edges, never like a digital fantasy game render.\n\nKuzan: austere elongated ascetic officer, dark wet ringlets and muted turquoise sleeping band on his brow, deep navy high collar, a long bone-white naval mantle with salt-crystal broken edges and slender fluted gold cords. Sakazuki: broad immovable figure, clean-shaven craggy jaw, black-visored ivory naval peaked cap with gold piping, garnet double-breasted ceremonial suit, lone silk rose, white heavy mantle with an obsidian lining. Both mature, human with mythic presence.\n\nFormal monumental double portrait of enemy admirals like tragic brothers before an eclipse, standing tall at subtly different angles to viewer. Kuzan in a column of silvery cold light, Sakazuki in a narrow amber reflection, negative dark space between. Finely painted faces, controlled ice and obsidian textures at the garment edges, no combat and no actual magic halos.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_E1_黑日神话_人物造型.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "E2",
+      "title": "黑日神话",
+      "kind": "场景氛围",
+      "medium": "古典油画与金箔",
+      "fight": "以天灾对天灾",
+      "logline": "先让对手消失在天地里，再让冲击波吞掉地平线",
+      "beat": "4 秒仰望 → 5 秒蓄势 → 1 秒吞没 → 3 秒余烬",
+      "material": "骨白礼袍、黑曜石、磨损的金饰",
+      "land": "半沉没的环形火山口与断裂石柱群",
+      "palette": "烟紫、象牙白、月金、凝血红",
+      "inputs": [],
+      "prompt": "A standalone 16:9 panoramic oil painting of an uninhabited oceanic volcanic island during a total solar eclipse. The dark sun has a paper-thin ring of gold leaf. Seen obliquely from a high headland, a circular caldera opens into a vast grape-violet sea. On one shore terraced hexagonal basalt pillars are covered in silver frost, on the other shore they glow softly with garnet reflections from a geothermal spring. Four large natural stone spires in the still water. An empty sailboat looks tiny in the distance. Sublime and silent, 19th century Romantic maritime painting, rich tactile impasto, chiaroscuro, deep shadow glazes, a restrained palette of plum, antique gold, ivory and warm red. Fine art with no people, no writing or graphic overlays. Edge-to-edge image.",
+      "output": "canvas_media/PH_art01_E2_黑日神话_场景氛围.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "E3",
+      "title": "黑日神话",
+      "kind": "打斗节奏",
+      "medium": "古典油画与金箔",
+      "fight": "以天灾对天灾",
+      "logline": "先让对手消失在天地里，再让冲击波吞掉地平线",
+      "beat": "4 秒仰望 → 5 秒蓄势 → 1 秒吞没 → 3 秒余烬",
+      "material": "骨白礼袍、黑曜石、磨损的金饰",
+      "land": "半沉没的环形火山口与断裂石柱群",
+      "palette": "烟紫、象牙白、月金、凝血红",
+      "inputs": [
+        3
+      ],
+      "prompt": "Recompose the supplied clash image as a SINGLE static wide 16:9 layout of sequential storyboard illustrations, a visual exploration of fight rhythm for One Piece's Punk Hazard duel. Use source solely to identify Aokiji and Akainu, replace all composition and medium. No repeated frontal fist collision pose. Make this work like a silent comic with graceful legible sequential gutters.\n\nMonumental dark romantic mythic oil painting made by hand, expressive dimensional impasto in the foreground layered over luminous transparent glazes, almost-black violet sky, muted plum, pale ivory, restrained molten gold leaf and garnet. Chiaroscuro with eerie rim light from a black solar eclipse; dramatic monumental scale and broad masses, antique tragic atmosphere. Make the work look like a real museum-scale painting with tactile oil ridges and imperfect edges, never like a digital fantasy game render.\n\nKuzan: austere elongated ascetic officer, dark wet ringlets and muted turquoise sleeping band on his brow, deep navy high collar, a long bone-white naval mantle with salt-crystal broken edges and slender fluted gold cords. Sakazuki: broad immovable figure, clean-shaven craggy jaw, black-visored ivory naval peaked cap with gold piping, garnet double-breasted ceremonial suit, lone silk rose, white heavy mantle with an obsidian lining. Both mature, human with mythic presence.\n\nA triptych of three consecutive panoramic horizontal panels stacked TOP to BOTTOM, no type. Scale progression. Top panel low view from behind two tiny admiral silhouettes a huge distance apart on a rim under a black solar eclipse, a moment of hushed anticipation. Middle the ice shelf stands on end like a cathedral and a molten tidal wall curls from opposite shore, pure suspense. Bottom an impossibly vast horizon of gold steam rolls over the cliffs, swallowing both forces, leaving one boat in dark foreground. A battle of landscapes, avoid giant floating faces or any boxing pose.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_E3_黑日神话_打斗节奏.png",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    },
+    {
+      "code": "N1",
+      "title": "铅海军港 · 雨夜",
+      "kind": "人物造型",
+      "inputs": [
+        0,
+        1
+      ],
+      "prompt": "Reimagine the TWO supplied individual character reference portraits into one coherent landscape 16:9 paired full-body costume concept plate of One Piece's two adult admirals ahead of their Punk Hazard duel. Left Kuzan/Aokiji from reference 1, right Sakazuki/Akainu from reference 2. Exactly two men, one of each on the same baseline. Keep identity cues, reinterpret shape language entirely. Leave a clear margin around both heads and around both pairs of shoes.\n\nNaturalistic live-action maritime war drama at midnight. Dark rain-drenched naval dock. A warm, low tungsten floodlight rakes across the scene from behind camera right, blue moonlight skims the edges of the ivory coats, wet ground reflects the two tall silhouettes. Rain streaks sparkle under a single crane lamp. Distant industrial structures fall off softly into deep navy, as in a beautifully developed 35 mm color negative. Preserve depth in the shadows and the shapes of the faces. No lightning or magical glow.\n\nKuzan: long sinewy silhouette, wind-tossed wet curls and lifted teal sleep mask, worn off-white officer waistcoat over dark navy open-collar shirt, long salt-stained ivory wool admiral coat draped only at shoulders, simple gold cords. Sakazuki: powerful thick neck and jaw, black-visored white naval peaked cap, dark oxblood double-breasted suit over muted floral shirt and crushed pink rose, squarer heavy white justice coat, gloved left hand.\n\nNew costume variation: before the duel, in heavy weather. Kuzan has rolled his cuffs to the elbow, teal goggles pushed up, and wears a narrow blue scarf pulled sideways by wind. An edged frost texture runs over one glove. Sakazuki wears a storm collar standing up behind his head and a single dark leather glove, his palm pressed over his own rose lapel. Both are standing still, staring at the same distant point with quiet tension. Believable anatomy, rain and weathered olive skin. Leave space between the two men and show both pairs of shoes.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "output": "canvas_media/PH_art01_A1_铅海军港_人物造型_v_7b9f1aa065b4.png",
+      "parent": "A1",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      }
+    }
+  ]
+}

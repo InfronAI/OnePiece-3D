@@ -1,0 +1,158 @@
+{
+  "source": "Local Qwen3-TTS. All anchors designed from text. Original fictional performances.",
+  "recordings": {
+    "fire-strait7": {
+      "sha256": "a0b982466d0e45227f0e51c92c1ace4271088f039276275bba519b846aff5b0f",
+      "sample_count": 397441,
+      "settings": {
+        "seed": 1620,
+        "text": "ふんっ！　やきつくせ！　ほのおのあめだ！　ぐっ……　くらいつけ、えんろう！　くだけちれっ！　ぶちぬけぇ！　かみくだけ……えんろう！　くっ、あまい！　これで、おわりだ！　はぁっ！",
+        "lang_code": "Japanese",
+        "temperature": 0.831,
+        "top_p": 0.95,
+        "top_k": 44,
+        "repetition_penalty": 1.51,
+        "max_tokens": 405,
+        "anchor_id": "s-port1"
+      }
+    },
+    "fire-strait3": {
+      "sha256": "f7054f0ceb45f83fc7ecafa892076a06b1b72c71e5dfb6281df9035ffa8afd76",
+      "sample_count": 316800,
+      "settings": {
+        "seed": 4417,
+        "text": "はあっ！　焼き尽くせっ！　ほのおのあめだ！　くらいつけ、えんろう！　砕け散れぇ！　ぶちぬけっ！　噛み砕け、えんろうッ！　あまい！　これで、おわりだあっ！！　はっ！　ぐっ！",
+        "lang_code": "Japanese",
+        "temperature": 0.865,
+        "top_p": 0.95,
+        "top_k": 44,
+        "repetition_penalty": 1.51,
+        "max_tokens": 462,
+        "anchor_id": "s-port1"
+      }
+    },
+    "ice-strait5": {
+      "sha256": "23373993c9092e3359b3e09333b4ba4fada9ca89c266f4f37278b2d73616a74a",
+      "sample_count": 407040,
+      "settings": {
+        "seed": 1111,
+        "text": "ふりそそげ、こおりのやり！ こおれ、うみよ！ つらぬけっ！ とじこめろ！ そらをさけ、しろがねのはやぶさ！ にがすかっ！ つらぬけぇっ！ もういちどだ、はやぶさ！ うみよ、こおれぇっ！",
+        "lang_code": "Japanese",
+        "temperature": 0.867,
+        "top_p": 0.95,
+        "top_k": 44,
+        "repetition_penalty": 1.51,
+        "max_tokens": 405,
+        "anchor_id": "k-room1"
+      }
+    },
+    "ice-strait6": {
+      "sha256": "22ffc4924d71973edd86172a616a9388037318d766ee7fdcc11bde5c8f84914f",
+      "sample_count": 414720,
+      "settings": {
+        "seed": 20221,
+        "text": "ふりそそげ……こおりのやり！　こおれ、海よっ！　つらぬけ！　とじこめろっ！　そらをさけ、しろがねのはやぶさぁ！　にがすかっ！　つらぬけぇっ！　もういちどだ！　はやぶさっ！　うみよ、こおれぇっ！！",
+        "lang_code": "Japanese",
+        "temperature": 0.82,
+        "top_p": 0.95,
+        "top_k": 44,
+        "repetition_penalty": 1.51,
+        "max_tokens": 405,
+        "anchor_id": "k-room1"
+      }
+    },
+    "ice-strait7": {
+      "sha256": "b7b66956ae70df42cdced33bbfc31eb9314472156fcbe9856201dca179a150e9",
+      "sample_count": 491521,
+      "settings": {
+        "seed": 620,
+        "text": "くっ……はあっ！　ふりそそげ、こおりのやりッ！　こおれ、うみよ！　ふっ！　つらぬけ！　とじこめろ！　そらをさけっ！　しろがねのはやぶさ！　にがすか！　ぐっ！　つらぬけ！　もう一度だ、はやぶさ！　うみよ、こおれ！　うわあっ！",
+        "lang_code": "Japanese",
+        "temperature": 0.831,
+        "top_p": 0.95,
+        "top_k": 44,
+        "repetition_penalty": 1.51,
+        "max_tokens": 405,
+        "anchor_id": "k-room1"
+      }
+    },
+    "ice-strait8": {
+      "sha256": "f26f1557c0641fb41099b2324c989c486ac326edfd94add416d9887e86541faa",
+      "sample_count": 458880,
+      "settings": {
+        "seed": 612,
+        "text": "おいおい。　ふりそそげ、こおりのやり。　こおれ、うみよ！　つらぬけ！　とじこめろ！　そらをさけ、しろがねのはやぶさっ！　にがすか。　つらぬけぇ！　もういちどだ、はやぶさ。　海よ……こおれ！",
+        "lang_code": "Japanese",
+        "temperature": 0.81,
+        "top_p": 0.95,
+        "top_k": 44,
+        "repetition_penalty": 1.51,
+        "max_tokens": 405,
+        "anchor_id": "k-port2"
+      }
+    },
+    "s01": {
+      "sha256": "a5cfd1eb6d0a6b28da65be43edf5f1d5d76c162325d423ac7e41b50bc3651c9a",
+      "sample_count": 11832,
+      "settings": {
+        "source": "s-storm3",
+        "in_sec": 0.011,
+        "out_sec": 0.504
+      }
+    },
+    "k01": {
+      "sha256": "fab14edffed17cc58d2115c5dd7b708d9071eecd165e9558bfe19b938d651f11",
+      "sample_count": 9360,
+      "settings": {
+        "source": "k-storm3",
+        "in_sec": 0.18,
+        "out_sec": 0.57
+      }
+    },
+    "s03": {
+      "sha256": "f630af42269280adcb91d7ee15c9e28e2a39ad4e0130c68c5df7f36df6a1484c",
+      "sample_count": 19440,
+      "settings": {
+        "source": "s-storm1",
+        "in_sec": 2.02,
+        "out_sec": 2.83
+      }
+    },
+    "k02": {
+      "sha256": "fe1625431741a6f53f1301664bd84f675dc77574cddd9335021ce3721d36be85",
+      "sample_count": 14376,
+      "settings": {
+        "source": "k-storm0",
+        "in_sec": 6.33,
+        "out_sec": 6.929
+      }
+    },
+    "s05": {
+      "sha256": "1a7fbf7cc252b2c45deb042127a840a6e7ba7d5dd53c42cd5f7079d839644b92",
+      "sample_count": 21576,
+      "settings": {
+        "source": "s-storm2",
+        "in_sec": 1.205,
+        "out_sec": 2.104
+      }
+    },
+    "k11": {
+      "sha256": "63afe88b406f97e6cf567c266d2f85fd0d95c76f53acdfb3ab7e313854cf69c5",
+      "sample_count": 21432,
+      "settings": {
+        "source": "k-port2",
+        "in_sec": 17.876,
+        "out_sec": 18.769
+      }
+    },
+    "k05": {
+      "sha256": "7f36687ba844bb4548f9391deea80f79121c4c926bc3f819ea1fc6805e073193",
+      "sample_count": 19344,
+      "settings": {
+        "source": "k-storm1",
+        "in_sec": 4.185,
+        "out_sec": 4.991
+      }
+    }
+  }
+}

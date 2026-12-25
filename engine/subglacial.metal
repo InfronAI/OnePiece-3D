@@ -1,0 +1,192 @@
+// Light refracts in two steps. The first changes the view of both
+// runners and the luminous stone. The second distorts the crack network,
+// which stays attached to the moving physical intersection on the sheet.
+float4 driftFace(RimePoint pt,Flow flow){
+    int kind=int(pt.drawing.y+.5),mat=int(pt.drawing.x+.5);
+    float f=pt.facet.w,t=(f-1131.)/60.;
+    float3 p=pt.impulse.xyz;
+    float3 n=pt.facet.xyz;
+    if(pt.drawing.z<0.)n=-n;
+    float l=dot(n,normalize(float3(-.413,.76,.564)));
+    float rim=1.-smoothstep(.041,.237,abs(pt.drawing.z));
+    if(kind==58){
+        float3 c=mat==15?float3(.031,.163,.317):float3(.434,.817,.973);
+        return float4(c,mat==15?.814:.732);
+    }
+    if(kind==59&&mat!=2){
+        float3 c=mix(float3(.086,.306,.614),float3(.591,.911,.973),saturate(.41+.461*l+.231*rim));
+        return float4(c,.533);
+    }
+    float3 w=p*float3(2.441,1.312,1.97)+float3(.043,1.713,-.931)*t;
+    float4 ore=billows(flow,w);
+    float4 melt=field(flow,w*3.117+.873*ore.zyx);
+    float4 grit=field(flow,w*7.327+1.17*melt.zyw);
+    float density=.613*ore.y+.31*melt.z+.161*grit.b;
+    float heat=.36+.116*l+.517*(density-.517)+.137*step(.67,density);
+    float line=1.-smoothstep(.014,.039,abs(.681*ore.x+.313*melt.w+.079*grit.r-.513));
+    float3 c=burn(heat+.173*line);
+    c+=float3(.146,.113,.049)*smoothstep(.344,.762,density);
+    c*=1.-float3(.273,.143,.114)*rim;
+    if(kind==59)c=mix(c,float3(1.,.739,.113),.459+.39*l);
+    return float4(c,kind==57?.273:.441);
+}
+float facetMargin(float2 p){
+    float2 ij=floor(p),fracp=fract(p);
+    float nearest=4.,next=4.;
+    for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){
+        float2 id=float2(float(i),float(j));
+        float k=dot(ij+id,float2(531.13,27.7));
+        float2 d=id+.19+.62*float2(random1(k),random1(k+2.813))-fracp;
+        float r=dot(d,d);
+        if(r<nearest){next=nearest;nearest=r;}
+        else next=min(next,r);
+    }
+    return sqrt(next)-sqrt(nearest);
+}
+float3 belowFloe(Image tint,Image surface,uint2 id,float2 uv,Flow flow,constant FlightCues& q){
+    float f=q.clock.x,t=(f-1131.)/60.;
+    float2 scale=float2(1.76111,1.);
+    float2 p=(uv-.5)*scale;
+    float3 eye=q.wind.xyz;
+    float focus=q.wind.w,st=sin(q.clock.y),ct=cos(q.clock.y);
+    float3 ray=float3(2.*p.x,st*focus-2.*p.y*ct,-ct*focus-2.*p.y*st);
+    float dist=min(33.,-eye.y/max(ray.y,.013));
+    float2 plane=(eye+dist*ray).xz;
+    float3 w=float3(p*float2(2.261,3.31)+float2(.397,-.571)*t,.417*t);
+    float4 veil=billows(flow,w);
+    float4 wind=field(flow,w*3.731+.89*veil.zxy);
+    float4 n=field(flow,w*11.317+.827*wind.xyz);
+    float mist=.613*veil.w+.31*wind.z+.129*n.y;
+    float depth=smoothstep(.547,.99,uv.y);
+    float2 floorUV=(plane+float2(.017,.317))*.329;
+    float3 v=float3(floorUV.x,1.073,floorUV.y);
+    float4 water=billows(flow,v+float3(0.,t*.041,t*.367));
+    float4 cloud=field(flow,v*3.817+.571*water.xyz);
+    float4 drift=field(flow,v*12.147+.714*cloud.yzw);
+    float4 fleck=field(flow,v*24.71+.712*drift.xyz);
+    float2 wobble=.297*(water.yx-.5)+.143*(cloud.zw-.5)+.113*(drift.xz-.5)+.053*(fleck.wy-.5);
+    float2 net=floorUV+wobble;
+    float d=facetMargin(net);
+    float density=.627*water.x+.246*cloud.y+.151*drift.z+.073*fleck.r;
+    float line=1.-smoothstep(.009,.038+.079*max(0.,density-.54),d);
+    float hi=step(.071,drift.w)*step(.493,density+.21*fleck.w);
+    float fracture=line*(.447+.543*hi)*(1.-.69*depth);
+    float origin=envelope(f,1168.,11.967);
+    float far=smoothstep(1155.,1160.,f)*(1.-smoothstep(1190.,1201.,f));
+    float close=smoothstep(1196.,1199.,f);
+    float pierce=smoothstep(1205.,1218.,f);
+    float shock=smoothstep(1211.,1218.,f);
+    float white=smoothstep(1223.,1230.,f);
+    float l=saturate(.316+.38*(.77-uv.y)+.921*(density-.52)+.571*(mist-.519));
+    float3 waterBlue=mix(float3(.011,.107,.359),float3(.127,.599,.857),l);
+    float sun=exp2(-5.67*dot(p-float2(.139,-.52),p-float2(.139,-.52)));
+    float shaft=saturate(.517+.231*sin(plane.x*1.731+3.13*water.g+.613*t)+.157*cloud.b);
+    waterBlue+=float3(.043,.231,.277)*sun*(.471+.631*shaft)*(.616+origin+.651*close);
+    waterBlue+=float3(.031,.084,.113)*smoothstep(.583,.731,density+.037*n.r);
+    waterBlue=mix(waterBlue,float3(.004,.077,.217),depth*.95);
+    float3 c=waterBlue;
+    float2 a=(uv-q.hand.xy)*scale,b=(uv-q.beak.xy)*scale;
+    float2 aL=a*float2(1.,1.47),bL=b*float2(1.,1.39);
+    float radiusA=max(.02,q.hand.z*q.clock.z);
+    float radiusB=max(.02,q.beak.z*q.clock.w);
+    float ra=length(aL)/radiusA,rb=length(bL)/radiusB;
+    float glowA=far*exp2(-.614*ra*ra);
+    float glowB=close*exp2(-.536*rb*rb);
+    float attack=smoothstep(1196.,1199.,f);
+    float2 offset=(wobble*.086+(veil.xy-.5)*.0171)*float2(.71,.41);
+    float2 at=uv+offset;
+    constexpr sampler taps(filter::linear,address::clamp_to_edge);
+    float4 body=surface.sample(taps,at);
+    float dark=smoothstep(.773,.921,body.a);
+    float mark=1.-smoothstep(.016,.067,abs(body.a-.732));
+    float heat=1.-smoothstep(.014,.083,abs(body.a-.273));
+    float rock=1.-smoothstep(.019,.097,abs(body.a-.441));
+    float blade=1.-smoothstep(.019,.083,abs(body.a-.533));
+    float blur=0.,hot=0.;
+    for(int i=0;i<15;i++){
+        float phi=2.399963*float(i);
+        float2 ray=float2(cos(phi),sin(phi))*sqrt(float(i)+.347);
+        float4 closest=surface.sample(taps,at+ray*.00134/scale);
+        blur+=smoothstep(.77,.917,closest.a)/15.;
+        float4 spot=surface.sample(taps,at+ray*.00916/scale);
+        hot+=saturate(1.-abs(spot.a-.273)*14.)/15.;
+    }
+    float shadow=.679*dark+.374*blur;
+    float3 person=mix(float3(.007,.031,.091),float3(.286,.526,.747),saturate(.81*luma(body.rgb)));
+    c=mix(c,person+waterBlue*.16,shadow*(.847-.46*depth));
+    c+=float3(.167,.371,.443)*mark;
+    float arrival=max(smoothstep(1152.,1160.,f)*(1.-smoothstep(1193.,1200.,f)),attack);
+    float strength=saturate(heat*.246+hot*.789);
+    float3 fire=mix(body.rgb,float3(1.,.331,.037),.483);
+    fire=mix(fire,float3(1.,.421,.131),.197+.144*density);
+    fire+=float3(.226,.189,.017)*step(.63,mist)*pierce;
+    float flame=glowA+glowB;
+    c+=float3(.072,.103,.079)*origin;
+    c+=float3(.217,.087,.009)*flame;
+    c=mix(c,fire,strength*arrival*(.717+.156*close+.1*pierce));
+    float3 crack=mix(float3(.431,.774,.936),float3(1.,.746,.29),saturate(.53*flame+.481*attack*hot));
+    c=mix(c,crack,fracture*(1.-.461*depth)*(.764-.217*hot));
+    c+=float3(.143,.084,.024)*strength*hot;
+    float2 r=(uv-q.centre.xy)*scale;
+    float up=smoothstep(1195.,1203.,f);
+    c+=float3(.041,.049,.039)*up*(1.-.441*hot);
+    c=mix(c,float3(.97,.117,.053),.369*pierce*(1.-.693*hot));
+    c+=float3(.056,.041,.011)*pierce;
+    float direct=0.;
+    if(f>1195.&&f<1211.)direct=envelope(f,1199.41,4.71);
+    c+=float3(.097,.091,.017)*direct*exp2(-2.741*dot(b,b));
+    c+=float3(.071,.167,.179)*direct*(1.-.871*hot)*sun;
+    float echo=envelope(f,1159.77,2.361)+.707*envelope(f,1198.37,1.417);
+    c+=float3(.097,.177,.184)*echo*sun;
+    float jolt=atan2(r.y,r.x);
+    float spoke=ink(jolt,7.,21.);
+    float ring=length(r)*(.986-.134*(n.x-.51));
+    float extent=1.-smoothstep(0.,.807,ring-.521*shock+.27*(mist-.497));
+    float plume=shock*extent;
+    float dt=(f-1211.)/60.;
+    float2 u=r*(1.131-.667*shock);
+    float3 pressure=float3(u*float2(7.371,8.317),dt*3.147);
+    float4 vaporA=billows(flow,pressure+float3(.51,.36,-4.32)*dt);
+    float4 vaporB=field(flow,pressure*4.17+1.071*vaporA.yzw+float3(-.83,.491,7.317)*dt);
+    float4 speck=field(flow,pressure*9.611+.811*vaporB.xzy+float3(.73,.41,2.441)*dt);
+    float cloudlet=.627*vaporA.w+.311*vaporB.r+.161*speck.x;
+    float pulse=smoothstep(.38,.741,cloudlet);
+    float falloff=1.-smoothstep(.091,.747,ring+.231*(cloudlet-.537));
+    float vortex=.53*spoke+.471*pulse;
+    float edge=ring-.177*vortex-.511*(cloudlet-.597)-.191*(wind.y-.531);
+    float shockfront=1.-smoothstep(.026,.293,abs(edge-.891*shock+.233));
+    c=mix(c,float3(1.,.137+.237*pulse,.014),plume*(.271+.713*pulse));
+    c+=float3(.237,.117,.026)*plume;
+    c+=float3(.171,.067,.014)*shockfront*shock;
+    c=mix(c,body.rgb,(.716*blade+.791*rock)*(.31+.69*shock));
+    float g=edge-.16*(mist-.571);
+    float core=(1.-smoothstep(.011,.162,g-.11*shock))*smoothstep(1212.,1219.,f);
+    float gold=core*(.41+.517*pulse);
+    c+=float3(.167,.073,.038)*shock*falloff*(.213+.79*spoke);
+    c=mix(c,float3(1.,.781,.071),shock*gold);
+    c+=float3(.19,.127,.073)*core*shock*pulse;
+    float3 steam=mix(float3(.329,.561,.804),float3(1.,.917,.933),saturate(.847+.637*(mist-.543)+.547*(cloudlet-.531)-.574*ring));
+    float vapor=smoothstep(1218.,1223.,f)*(1.-smoothstep(-.054,.171,g-.263*shock-.74*white));
+    float buff=smoothstep(1226.,1229.,f);
+    float heatFog=1.-buff;
+    float3 early=mix(steam,float3(1.,.794,.718),heatFog*.72);
+    c=mix(c,early,vapor);
+    c*=1.-float3(.119,.131,.024)*envelope(f,1221.84,6.371)*(1.-vapor*.81);
+    c+=float3(.071,.173,.217)*envelope(f,1222.14,.916)*falloff;
+    float front=smoothstep(1225.,1232.,f);
+    c+=float3(.069,.121,.137)*front*falloff*cloudlet;
+    float dust=smoothstep(1228.,1237.,f);
+    float whirl=.617*vaporB.y+.329*vaporA.z+.117*speck.r;
+    float3 puff=mix(float3(.399,.636,.856),float3(.961,.927,.956),smoothstep(.37,.763,whirl));
+    float travel=clamp((f-1228.)*.113,0.,1.);
+    float open=smoothstep(.071,.237,ring-travel-.367*(mist-.631));
+    c=mix(c,puff,dust*(.317+.237*open));
+    c+=float3(.039,.071,.073)*dust*pulse*(1.-open);
+    c*=1.-float3(.079,.089,.061)*dust;
+    c+=float3(.084,.143,.213)*envelope(f,1160.41,1.373)*smoothstep(.269,.814,mist);
+    c+=float3(.046,.067,.094)*envelope(f,1198.67,1.26)*pulse;
+    c+=float3(.03,.02,.021)*envelope(f,1131.,.43);
+    c+=float3(.041,.116,.11)*envelope(f,1186.41,7.769)*sun;
+    c+=.046*(readCel(tint,float2(.183,.172)+.143*veil.xy,2.39)-float3(.239,.391,.516));
+    return c;
+}

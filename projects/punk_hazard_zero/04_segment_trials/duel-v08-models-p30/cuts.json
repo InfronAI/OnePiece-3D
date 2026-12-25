@@ -1,0 +1,90 @@
+{
+  "h1": {
+    "file": "S01-HappyWan-Prime-480p.mp4",
+    "media": {
+      "video": {
+        "duration": "45.041667",
+        "codec_name": "h264",
+        "width": 854,
+        "height": 480,
+        "nb_frames": "1081",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "pix_fmt": "yuv420p"
+      },
+      "audio": {
+        "duration": "45.041000",
+        "codec_name": "aac",
+        "nb_frames": "2113",
+        "channels": 2,
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000"
+      }
+    },
+    "sha256": "ef3a2678bb885a22098488243e8df3551e210902238bb47cd815eff782c6b9aa",
+    "parts": [
+      "h1"
+    ],
+    "seconds": 45
+  },
+  "h2": {
+    "file": "S02-HappyWan-Prime-480p.mp4",
+    "media": {
+      "video": {
+        "duration": "45.041667",
+        "codec_name": "h264",
+        "width": 854,
+        "height": 480,
+        "nb_frames": "1081",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "pix_fmt": "yuv420p"
+      },
+      "audio": {
+        "duration": "45.041000",
+        "codec_name": "aac",
+        "nb_frames": "2113",
+        "channels": 2,
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000"
+      }
+    },
+    "sha256": "28eb1d74d4706dfd0455889075916ebd926ae730f3a4b0c69f44bc3572318b6a",
+    "parts": [
+      "h2"
+    ],
+    "seconds": 45
+  },
+  "h0": {
+    "file": "HappyWan-Prime-S01-S02-90s.mp4",
+    "media": {
+      "video": {
+        "duration": "90.000000",
+        "codec_name": "h264",
+        "width": 854,
+        "height": 480,
+        "nb_frames": "2160",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "pix_fmt": "yuv420p"
+      },
+      "audio": {
+        "duration": "90.000000",
+        "codec_name": "aac",
+        "nb_frames": "4220",
+        "channels": 2,
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000"
+      }
+    },
+    "sha256": "5d09daa70d6d32f0fc06034a1ac4668ac59a38e2f9f816b7ce0077710101f759",
+    "parts": [
+      "h1",
+      "h2"
+    ],
+    "seconds": 90
+  }
+}

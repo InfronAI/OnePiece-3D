@@ -1,0 +1,264 @@
+{
+  "master": {
+    "file": "Strait_JP_v3.mp4",
+    "bytes": 323323701,
+    "sha256": "e3fe4dec126ac6101476a373e04633e79fbc944860c180d94ff411b2816953bb",
+    "video": {
+      "codec_name": "h264",
+      "width": 1902,
+      "height": 1080,
+      "time_base": "1/16000",
+      "duration_ts": 1213600,
+      "nb_frames": "4551",
+      "r_frame_rate": "60/1"
+    },
+    "video_payload": "SHA256=06456937e16e88ebc009259941bda25bc6f5c4756380f0890069351fb04e35c5",
+    "seconds": 75.85,
+    "codec_tags": [
+      "jpn",
+      "zxx",
+      "jpn",
+      "jpn",
+      "zho",
+      "jpn"
+    ],
+    "samples": 3640800,
+    "cues": 17,
+    "efforts": 7,
+    "subtitle_counts": [
+      17,
+      17
+    ],
+    "legacy_dubs_unchanged": true,
+    "audio": {
+      "LUFS": -14.1,
+      "LRA": 3.5,
+      "dBTP": -1.7
+    },
+    "correlations": [
+      0.999648,
+      0.999358
+    ],
+    "minimum_cue_correlation": 0.9989,
+    "pictures": {
+      "tail_start": 4314,
+      "tail_frames": 237,
+      "sampled_luma_peak_tail": 0,
+      "motion": [
+        {
+          "first": 25,
+          "stop": 101,
+          "unchanged": 0,
+          "median_abs_change": 5.5541
+        },
+        {
+          "first": 568,
+          "stop": 638,
+          "unchanged": 0,
+          "median_abs_change": 12.7647
+        },
+        {
+          "first": 638,
+          "stop": 712,
+          "unchanged": 0,
+          "median_abs_change": 8.8035
+        },
+        {
+          "first": 1488,
+          "stop": 1577,
+          "unchanged": 0,
+          "median_abs_change": 13.7762
+        },
+        {
+          "first": 2191,
+          "stop": 2281,
+          "unchanged": 0,
+          "median_abs_change": 13.3229
+        },
+        {
+          "first": 2372,
+          "stop": 2448,
+          "unchanged": 0,
+          "median_abs_change": 14.2978
+        },
+        {
+          "first": 2756,
+          "stop": 2825,
+          "unchanged": 0,
+          "median_abs_change": 7.1105
+        },
+        {
+          "first": 2825,
+          "stop": 2904,
+          "unchanged": 0,
+          "median_abs_change": 12.7362
+        },
+        {
+          "first": 2904,
+          "stop": 3066,
+          "unchanged": 0,
+          "median_abs_change": 12.0015
+        }
+      ]
+    }
+  },
+  "compact": {
+    "file": "Strait_JP_v3_HEVC.mp4",
+    "bytes": 61383202,
+    "sha256": "20cc82dd1a44a5029d44240606a1b42b4c4d56dbb0711999c4e22ec7fa904900",
+    "video": {
+      "codec_name": "hevc",
+      "width": 1902,
+      "height": 1080,
+      "time_base": "1/16000",
+      "duration_ts": 1213600,
+      "nb_frames": "4551",
+      "r_frame_rate": "60/1"
+    },
+    "video_payload": "SHA256=0a82349acfc690013fec2215241a9b2f7cd1b36dde8e74cc7376ec86aa3cc5a9",
+    "seconds": 75.85,
+    "codec_tags": [
+      "jpn",
+      "zxx",
+      "jpn",
+      "jpn",
+      "zho",
+      "jpn"
+    ],
+    "samples": 3640800,
+    "cues": 17,
+    "efforts": 7,
+    "subtitle_counts": [
+      17,
+      17
+    ],
+    "legacy_dubs_unchanged": true,
+    "audio": {
+      "LUFS": -14.1,
+      "LRA": 3.5,
+      "dBTP": -1.7
+    },
+    "correlations": [
+      0.999648,
+      0.999358
+    ],
+    "minimum_cue_correlation": 0.9989,
+    "pictures": {
+      "tail_start": 4314,
+      "tail_frames": 237,
+      "sampled_luma_peak_tail": 0,
+      "motion": [
+        {
+          "first": 25,
+          "stop": 101,
+          "unchanged": 0,
+          "median_abs_change": 5.3857
+        },
+        {
+          "first": 568,
+          "stop": 638,
+          "unchanged": 0,
+          "median_abs_change": 12.6063
+        },
+        {
+          "first": 638,
+          "stop": 712,
+          "unchanged": 0,
+          "median_abs_change": 8.5941
+        },
+        {
+          "first": 1488,
+          "stop": 1577,
+          "unchanged": 0,
+          "median_abs_change": 13.6332
+        },
+        {
+          "first": 2191,
+          "stop": 2281,
+          "unchanged": 0,
+          "median_abs_change": 13.1665
+        },
+        {
+          "first": 2372,
+          "stop": 2448,
+          "unchanged": 0,
+          "median_abs_change": 14.2454
+        },
+        {
+          "first": 2756,
+          "stop": 2825,
+          "unchanged": 0,
+          "median_abs_change": 6.9147
+        },
+        {
+          "first": 2825,
+          "stop": 2904,
+          "unchanged": 0,
+          "median_abs_change": 12.6633
+        },
+        {
+          "first": 2904,
+          "stop": 3066,
+          "unchanged": 0,
+          "median_abs_change": 11.9609
+        }
+      ]
+    }
+  },
+  "mix": {
+    "rate": 48000,
+    "frames": 4551,
+    "samples": 3640800,
+    "per_frame": 800,
+    "gain_db": 0,
+    "mechanical_marks": 138,
+    "layers": 574,
+    "accent": {
+      "LUFS": -30.8,
+      "LRA": 17.3,
+      "dBTP": -8.2
+    },
+    "score": {
+      "LUFS": -14.3,
+      "LRA": 3.6,
+      "dBTP": -1.8
+    },
+    "jp": {
+      "LUFS": -14.1,
+      "LRA": 3.5,
+      "dBTP": -1.6
+    },
+    "dBFS": {
+      "grasp": {
+        "v2": -15.69,
+        "v3": -16.03,
+        "foley": -35.92
+      },
+      "collar": {
+        "v2": -15.13,
+        "v3": -15.59,
+        "foley": -29.38
+      },
+      "counter": {
+        "v2": -15.19,
+        "v3": -15.62,
+        "foley": -30.82
+      },
+      "ice": {
+        "v2": -17.33,
+        "v3": -17.68,
+        "foley": -32.26
+      },
+      "chase": {
+        "v2": -15.22,
+        "v3": -15.89,
+        "foley": -32.84
+      },
+      "wall": {
+        "v2": -14.19,
+        "v3": -14.32,
+        "foley": -33.72
+      }
+    }
+  }
+}

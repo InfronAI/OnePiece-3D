@@ -1,0 +1,1540 @@
+{
+  "round": 4,
+  "project": "punk_hazard_zero",
+  "providers": [
+    "Infron",
+    "imagegen"
+  ],
+  "canvas_revision": 18,
+  "reference_ids": [
+    "OP01",
+    "OP02",
+    "OP03",
+    "OP04",
+    "OP05",
+    "OP06",
+    "OP07",
+    "OP09",
+    "OP10",
+    "OP11",
+    "OP12"
+  ],
+  "entries": [
+    {
+      "code": "R1",
+      "title": "青雉 · 解下披风",
+      "refs": [
+        "OP02",
+        "OP01",
+        "OP05"
+      ],
+      "medium": "暗黑 3D · 风衣",
+      "note": "看冷光下卷发、眼罩和刚离开肩膀的白披风。",
+      "engine": "imagegen",
+      "prompt": "Create a new single still image, landscape 16:9, full-bleed concept art for the dark Punk Hazard project. Use the supplied images as visual references for a fresh composition. No panel layout, lettering beyond any uniform insignia, captions, signature, border or watermark. High-end dark stylized cinematic 3D CG. Sculpted mature features, grounded proportions still unmistakably One Piece, physically believable fabric and light, subtle 35mm emulsion, beautiful control of deep blacks and selective saturation, large unified value shapes. Reference 1 fixes Aokiji/Kuzan's admiral-era design: long angular brown face, languid narrow eyes, real dense shoulder-length black curls, quilted pale green sleeping mask pushed onto his forehead, midnight violet shirt, ice-white fitted waistcoat and narrow yellow tie. Reference 2 supplies only his gold-fringed white dress coat on the right. Reference 3 supplies cool rim lighting only. Isolated three-quarter thigh portrait of this one lean, towering adult man on a silent black volcanic quay. His left hand has just removed the heavy coat from one shoulder, the white lining catches a sudden salt wind sweeping away into the right foreground like a great wing. His head is turned sharply back toward the viewer, gaze hooded, face clearly visible in a slit of light. His other arm hangs loose with just two fingers beginning to frost. Cool turquoise reflected sea light from below, peach light on one jaw edge, remote weather siren in fog. Lyrical tension, very tactile. No spectacles, beanie, fur, sword or other people.",
+      "group": "青雉的造型",
+      "kind": "人物造型",
+      "inputs": [
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+        "canvas_media/official_OP05_ac8bc271530862689e92.png"
+      ],
+      "input_sha256": [
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "543adf775b754a44943aeaedfc1ca7c702db15256474b6b4b72a59d91e9eb4c5",
+        "ac8bc271530862689e922f24cf6a9200be5d32af78dd2303f49033e876d001c1"
+      ],
+      "input_node_ids": [
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "f6378b086930400084a7394bcfee2f20",
+        "1cbee5ee802541b8b75f173f831d7de2"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/474/index.html",
+        "https://one-piece.com/anime/68048/"
+      ],
+      "parent": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "label": "内置 imagegen",
+      "provider": "imagegen",
+      "model": null,
+      "api": "image_gen.imagegen",
+      "params": {
+        "transparent_background": false
+      },
+      "status": "ready",
+      "output": "canvas_media/PH_art04_R1_青雉 · 解下披风_人物造型.png",
+      "size": [
+        1672,
+        941
+      ],
+      "completed": "2026-12-22T01:08:12+00:00",
+      "sha256": "a5a5e1dc6b863448d7d788478a0097847b8bae4423d2e565a2423238781d4b51",
+      "original": "exec-08629937-e7d4-43cc-9f0e-e51b6fc59d94.png",
+      "from_tool": "image_gen.imagegen",
+      "model_note": "内置工具未返回底层模型编号",
+      "paths_relative_to": "project",
+      "source_time": "2026-12-22T01:05:09+00:00",
+      "tool_inputs": {
+        "referenced_image_paths": [
+          "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+          "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+          "canvas_media/official_OP05_ac8bc271530862689e92.png"
+        ]
+      },
+      "asset_category": "人物",
+      "phase": "大将时期"
+    },
+    {
+      "code": "R2",
+      "title": "刀锋掠过",
+      "refs": [
+        "OP02",
+        "OP11"
+      ],
+      "medium": "手绘赛璐璐",
+      "note": "刀锋横过侧脸，薄冰的亮边和眼神形成两条斜线。",
+      "engine": "banana",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. Japanese theatrical anime art with articulate variable-width ink lines, crisp two-value cel shadows, graphic silhouettes and richly hand-painted background art. Admiral Kuzan alone. Image 1 fixes the pre-duel costume, curly black hair, long tan face, mint green quilted sleep mask on forehead, violet shirt and white waistcoat with narrow gold tie, and his clear slender ice saber. Image 2 ONLY informs the close profile of the curly-haired man at left. Omit the other man and straw hat. Reframe in a new tight horizontal close-up looking up slightly: the almost horizontal ice saber crosses the bottom of the image at the level of his lips as he calmly sights along its edge at something off-frame right. Refraction inside the blade splits one dark iris into a double image. A white breath drifts across the distant ocean. Single sharp golden sliver of sunlight in an otherwise sea-green overcast scene. Luminous confident line work, no extra weapons. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "青雉的造型",
+      "kind": "人物造型",
+      "inputs": [
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP11_73a50d0c5fe8c365feb5.jpg"
+      ],
+      "input_sha256": [
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "73a50d0c5fe8c365feb53956bb2d5b2ace8efab2bca81473e7734171ab58dfd3"
+      ],
+      "input_node_ids": [
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "4bfa87ced6644d3b9f27ced836403e34"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/228/index.html"
+      ],
+      "parent": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "label": "Nano Banana Pro",
+      "provider": "Infron",
+      "model": "google/nano-banana-pro/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:05:59+00:00",
+      "request_id": "202612220106022636776805JHdlTiw",
+      "output": "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-22T01:06:26+00:00",
+      "sha256": "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/image-to-image",
+      "cost_usd": "0.112603",
+      "asset_category": "人物",
+      "phase": "大将时期"
+    },
+    {
+      "code": "R3",
+      "title": "下雪之前",
+      "refs": [
+        "OP02",
+        "OP01"
+      ],
+      "medium": "水墨与留白",
+      "note": "白衣与雪空融在一起，脚边的一圈水纹勾出重心。",
+      "engine": "seedream",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A high-end painterly visual development masterwork with carefully edited forms and visibly handcrafted pigment. Use reference 1 for the slim dark-skinned, curly-haired young-looking middle-aged admiral Kuzan with green sleep mask above his brows, violet shirt and white suit, and the rightmost figure in reference 2 for his long gold-fringed white officer coat only. One tall man standing full length in the left third, his head bowed into the salt wind, both hands in trousers pockets, pitched slightly forward. His long white officer coat lifts in a single brushstroke above a nearly blank shoreline. His reflection on calm water breaks into tiny ice petals. Reinterpret as an ink wash master drawing with gray ink, a few strokes of blue lacquer and pale raw paper. Empty open water takes up most of the right. No props, lettering, other figures or seals. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "青雉的造型",
+      "kind": "人物造型",
+      "inputs": [
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP01_543adf775b754a44943a.jpg"
+      ],
+      "input_sha256": [
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "543adf775b754a44943aeaedfc1ca7c702db15256474b6b4b72a59d91e9eb4c5"
+      ],
+      "input_node_ids": [
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "f6378b086930400084a7394bcfee2f20"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/474/index.html"
+      ],
+      "parent": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "label": "Seedream 4.5",
+      "provider": "Infron",
+      "model": "bytedance/seedream-4.5/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:08:13+00:00",
+      "request_id": "2026122201081783150362oBSOCxRC",
+      "output": "canvas_media/PH_art04_R3_下雪之前_人物造型.jpg",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-22T01:09:06+00:00",
+      "sha256": "d87dff01790083b9b0c8c71a204b5112e5873f102f6d073b6f76fac0f7dea8f3",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/image-to-image",
+      "cost_usd": "0.04",
+      "asset_category": "人物",
+      "phase": "大将时期"
+    },
+    {
+      "code": "R4",
+      "title": "北海旅客",
+      "refs": [
+        "OP06",
+        "OP04",
+        "OP05"
+      ],
+      "medium": "木雕与羊毛",
+      "note": "离队后的圆镜、毛领和旧行李箱，把人物从战场带回码头。",
+      "engine": "gpt",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A boldly art-directed physical interpretation, extraordinary tactile detail and control of light. Use image 1 for the post-duel Kuzan costume from head to boots. Image 2 for round amber glasses, long face and coal-black curls. Image 3 gives the silhouette and cool light only. A handcrafted Japanese carved wooden character maquette of this tall lone middle-aged sea wanderer at a model dock, seen from a gentle high angle. Exquisitely hand-sewn green wool coat draped on his shoulders with actual russet shearling trim, blue knitted cap and purple cravat. He rests crookedly on the edge of a battered shipping trunk among model boat ropes, long booted legs in view, looks out into the empty fog. Glass lenses catch pale morning sun. A very tactile miniature portrait with photographed shadows and a shallow focus background, no visible base, no other people. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "青雉的造型",
+      "kind": "人物造型",
+      "inputs": [
+        "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg",
+        "canvas_media/official_OP04_72c32f86ad1689890115.png",
+        "canvas_media/official_OP05_ac8bc271530862689e92.png"
+      ],
+      "input_sha256": [
+        "4f961fb47b5bdd49719d2b132fc3f775837d73372a7dd0a21a31e32855d6a8a8",
+        "72c32f86ad1689890115e3606e8a9ccf73fde7c126be09bcfa531e82929e61a7",
+        "ac8bc271530862689e922f24cf6a9200be5d32af78dd2303f49033e876d001c1"
+      ],
+      "input_node_ids": [
+        "03c2723d33cb49b79da3a891b70a63f3",
+        "ff28d759a5aa4a2fa147098e1a5738eb",
+        "1cbee5ee802541b8b75f173f831d7de2"
+      ],
+      "input_urls": [
+        "https://one-piece.com/character/kuzan/index.html",
+        "https://one-piece.com/anime/68212/",
+        "https://one-piece.com/anime/68048/"
+      ],
+      "parent": "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg",
+      "label": "GPT Image 2",
+      "provider": "Infron",
+      "model": "openai/gpt-image-2/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:08:18+00:00",
+      "request_id": "20261222010822221114485T4yTIOxh",
+      "output": "canvas_media/PH_art04_R4_北海旅客_人物造型.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-22T01:09:09+00:00",
+      "sha256": "ac3173ba706217973b7f48c38fc75ab784e97796e65d1396046c44c067a6b2f5",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/image-to-image",
+      "cost_usd": "0.053375",
+      "asset_category": "人物",
+      "phase": "离队之后"
+    },
+    {
+      "code": "S1",
+      "title": "赤犬 · 熔光入夜",
+      "refs": [
+        "OP03",
+        "OP12",
+        "OP07"
+      ],
+      "medium": "暗黑 3D · 雨夜",
+      "note": "帽檐压住眼睛，雪茄的火光托起下颌和花纹领口。",
+      "engine": "imagegen",
+      "prompt": "Create a new single still image, landscape 16:9, full-bleed concept art for the dark Punk Hazard project. Use the supplied images as visual references for a fresh composition. No panel layout, lettering beyond any uniform insignia, captions, signature, border or watermark. High-end dark stylized cinematic 3D CG. Sculpted mature features, grounded proportions still unmistakably One Piece, physically believable fabric and light, subtle 35mm emulsion, beautiful control of deep blacks and selective saturation, large unified value shapes. Reference 1 sets Sakazuki/Akainu's admiral-era deep crimson double-breasted suit, hibiscus collar, pink lapel rose and white cape with gold epaulettes. Reference 2 fixes his pre-duel facial proportions and cap. Reference 3 only supplies the hard glare of the eyes and clenched cigar, omit its later facial scars. Just one broad, thick-necked man in his fifties. Intimate left-facing three-quarter chest portrait from a little below his collar, weighted toward the right of the frame. He has stopped dead on a wet deserted pier. His white cap with a green panel shades both eyes, and he quietly bites a half-spent cigar. The last warm ember illuminates a jaw muscle, the textured red lapels and a single half-singed rose. His pupils are a degree colder than the rain, copper glow from a magma fissure out of view under his chin. Far behind, a small lonely line of naval signal lights vanishes into midnight teal. Fine visible drops on the cap, warm smoke ribbon. No oversized flame or other person.",
+      "group": "赤犬的造型",
+      "kind": "人物造型",
+      "inputs": [
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP12_346a59de6c31a4d46103.jpg",
+        "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg"
+      ],
+      "input_sha256": [
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "346a59de6c31a4d46103036af81b798000a99807b973e26095ccfdf5284c3902",
+        "ec8a9d746b3af13a7e892764d10828c36dd2e99159dc307624d5131792e6d3ec"
+      ],
+      "input_node_ids": [
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "1c12850eb0844e4b922211bea14cbf58",
+        "1ea849f2d9cb4cb48e13db31c22d0093"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/484/index.html",
+        "https://one-piece.com/anime/o5029/"
+      ],
+      "parent": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "label": "内置 imagegen",
+      "provider": "imagegen",
+      "model": null,
+      "api": "image_gen.imagegen",
+      "params": {
+        "transparent_background": false
+      },
+      "status": "ready",
+      "output": "canvas_media/PH_art04_S1_赤犬 · 熔光入夜_人物造型.png",
+      "size": [
+        1672,
+        941
+      ],
+      "completed": "2026-12-22T01:08:12+00:00",
+      "sha256": "050b54a5b7cdec44ffe6635cc99bc10b849823bbd577ce858ae182faeb660c1e",
+      "original": "exec-ec702d87-10ce-4644-96ec-378e2961cefb.png",
+      "from_tool": "image_gen.imagegen",
+      "model_note": "内置工具未返回底层模型编号",
+      "paths_relative_to": "project",
+      "source_time": "2026-12-22T01:05:53+00:00",
+      "tool_inputs": {
+        "referenced_image_paths": [
+          "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+          "canvas_media/official_OP12_346a59de6c31a4d46103.jpg",
+          "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg"
+        ]
+      },
+      "asset_category": "人物",
+      "phase": "决斗前造型"
+    },
+    {
+      "code": "S2",
+      "title": "岩拳将落",
+      "refs": [
+        "OP03",
+        "OP01",
+        "OP07"
+      ],
+      "medium": "赛璐璐重击",
+      "note": "看熔岩拳绕过肩头的弧线，和支地的另一只手怎样呼应。",
+      "engine": "banana",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. Japanese theatrical anime art with articulate variable-width ink lines, crisp two-value cel shadows, graphic silhouettes and richly hand-painted background art. Image 1 is the original magma and red floral suit design for Admiral Sakazuki. Image 2 supplies only the central red-suited officer with white gold-trim cape and broad stance. Image 3 supplies the hard almond eyes below a white cap, ignore the older scar and stubble. Only this square-jawed mature man appears. Render the new image from a steep high angle over his front shoulder as he winds up a heavy downward punch. His raised right forearm and clenched fist form one enormous curve of bright orange molten basalt high behind his back, the left fist closed below the belt, both boots planted far apart on wet cobalt cobble. His cape streams violently towards us, with a single neat pink rose visible on his lapel. Use ink-black masses and tiny cinders. Entire action reads as one forceful spiral, with his face visible in the quiet center. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "赤犬的造型",
+      "kind": "人物造型",
+      "inputs": [
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+        "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg"
+      ],
+      "input_sha256": [
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "543adf775b754a44943aeaedfc1ca7c702db15256474b6b4b72a59d91e9eb4c5",
+        "ec8a9d746b3af13a7e892764d10828c36dd2e99159dc307624d5131792e6d3ec"
+      ],
+      "input_node_ids": [
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "f6378b086930400084a7394bcfee2f20",
+        "1ea849f2d9cb4cb48e13db31c22d0093"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/474/index.html",
+        "https://one-piece.com/anime/o5029/"
+      ],
+      "parent": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "label": "Nano Banana Pro",
+      "provider": "Infron",
+      "model": "google/nano-banana-pro/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:08:24+00:00",
+      "request_id": "20261222010827320660202g5506jr3",
+      "output": "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-22T01:08:51+00:00",
+      "sha256": "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/image-to-image",
+      "cost_usd": "0.114062",
+      "asset_category": "人物",
+      "phase": "决斗前造型"
+    },
+    {
+      "code": "S3",
+      "title": "窗边沉默",
+      "refs": [
+        "OP03",
+        "OP12"
+      ],
+      "medium": "烟色岩彩",
+      "note": "矿色窗景和硬朗侧脸并置，胡须和火光作为造型变体。",
+      "engine": "seedream",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A high-end painterly visual development masterwork with carefully edited forms and visibly handcrafted pigment. A somber mineral pigment portrait of just one seated adult admiral Sakazuki. Reference 1 gives the dark red double-breasted uniform and the white coat, reference 2 ONLY the face below the green-trimmed white cap of the man in the foreground, omit the figure behind him. A quiet framed study, he is alone at a warehouse window on a volcanic shore, silhouetted nose and massive jaw in left profile. His stern mouth is firmly closed, empty and completely unobstructed. Clean-shaven square jaw and short cropped dark hair. Hot ochre light etches his brow, rim of the cap, and a gold epaulet. One window mullion on the far left and a large rectangle of smoldering rust light behind his head. Soot-black shadow pools under his chin. Cinnabar and deep umber gouache in a few broad strokes, forest of old chimneys in the distance. Keep this a single quiet portrait. No flowers, roses, smoke near mouth, tobacco, scars or flames. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "赤犬的造型",
+      "kind": "人物造型",
+      "inputs": [
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP12_346a59de6c31a4d46103.jpg"
+      ],
+      "input_sha256": [
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "346a59de6c31a4d46103036af81b798000a99807b973e26095ccfdf5284c3902"
+      ],
+      "input_node_ids": [
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "1c12850eb0844e4b922211bea14cbf58"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/484/index.html"
+      ],
+      "parent": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "label": "Seedream 4.5",
+      "provider": "Infron",
+      "model": "bytedance/seedream-4.5/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:11:21+00:00",
+      "request_id": "20261222011123850792313JqCJaHic",
+      "output": "canvas_media/PH_art04_S3_窗边沉默_人物造型.jpg",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-22T01:12:08+00:00",
+      "sha256": "bda0aa05726479a29b6a0ca350e987e6c72b3a866333ffef1240cfd2816edea0",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/image-to-image",
+      "cost_usd": "0.04",
+      "asset_category": "人物",
+      "phase": "风格变体"
+    },
+    {
+      "code": "S4",
+      "title": "白色的重量",
+      "refs": [
+        "OP09",
+        "OP07"
+      ],
+      "medium": "舞台硬光",
+      "note": "元帅时期的白色西装、肩章和帽檐，单独作为造型对照。",
+      "engine": "gpt",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A boldly art-directed physical interpretation, extraordinary tactile detail and control of light. Image 1 is authoritative for the post-duel Fleet Admiral Sakazuki, including his double-breasted ivory suit, red open patterned collar, pink lapel rose, gold shoulder fringe on the white officer cape and white cap. Reference 2 defines stern facial planes, scar, cigar and deep set eyes. Whole body, broad powerful neck and shoulders, two black-gloved hands clasped behind his back. He stands like a solitary severe statue at the center of a cavernous white naval headquarters with a black mirror floor that catches his reflection. One blade of red light shines through a slitted window, tiny dust in haze. Photographed physical silk costume and brushed metal trim on a highly stylized three-dimensional character with an angular face. Bold brutalist fashion editorial composition. No other humans or reflections of other figures, no furniture. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "赤犬的造型",
+      "kind": "人物造型",
+      "inputs": [
+        "canvas_media/official_OP09_79158ea9cf7ce70bf743.png",
+        "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg"
+      ],
+      "input_sha256": [
+        "79158ea9cf7ce70bf7439b854c98061417ed73c316708da5a65c1f76d8442b88",
+        "ec8a9d746b3af13a7e892764d10828c36dd2e99159dc307624d5131792e6d3ec"
+      ],
+      "input_node_ids": [
+        "4241081731e24ef2af221b214908d0e8",
+        "1ea849f2d9cb4cb48e13db31c22d0093"
+      ],
+      "input_urls": [
+        "https://one-piece.com/character/Sakazuki/index.html",
+        "https://one-piece.com/anime/o5029/"
+      ],
+      "parent": "canvas_media/official_OP09_79158ea9cf7ce70bf743.png",
+      "label": "GPT Image 2",
+      "provider": "Infron",
+      "model": "openai/gpt-image-2/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:08:28+00:00",
+      "request_id": "20261222010831770898053KdAjGZXq",
+      "output": "canvas_media/PH_art04_S4_白色的重量_人物造型.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-22T01:09:12+00:00",
+      "sha256": "baa1b6ebbd3edc4fa2a89f30e39ffa674ed4c47dd72f7608103b3c6271a96c33",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/image-to-image",
+      "cost_usd": "0.048045",
+      "asset_category": "人物",
+      "phase": "元帅时期"
+    },
+    {
+      "code": "T1",
+      "title": "退潮时的决斗场",
+      "refs": [
+        "OP01",
+        "OP02",
+        "OP03"
+      ],
+      "medium": "暗黑 3D · 环湾",
+      "note": "从废弃栈桥看向环湾，白冰、黑沙和熔岩之间留出一片静水。",
+      "engine": "imagegen",
+      "prompt": "Create a new single still image, landscape 16:9, full-bleed concept art for the dark Punk Hazard project. Use the supplied images as visual references for a fresh composition. No panel layout, lettering beyond any uniform insignia, captions, signature, border or watermark. High-end dark stylized cinematic 3D CG. Sculpted mature features, grounded proportions still unmistakably One Piece, physically believable fabric and light, subtle 35mm emulsion, beautiful control of deep blacks and selective saturation, large unified value shapes. A completely unoccupied environment study. Reference 1 is only for coastal military masonry, riveted steel trusses and white water, 2 for the translucency and fracture planes of ice, 3 for the dark crust and luminous lava inside. Discard all figures and faces. Oblique view from a derelict lookout high over Punk Hazard, two converging breakwaters of black basalt form a horseshoe-shaped natural fighting ring around a mirror-smooth shallow tidal pool. Curving tide marks and tiny railings reveal enormous scale. A lone jagged ice shelf is advancing across one old seawall, the water reflects a few restrained rusty volcanic vents breaking through distant industrial pipes, an unusual S of ground-hugging white steam crosses the black beach. A broken ring of cloud lets one shaft of pearly morning light land on the EMPTY arena floor. Rich sea greens, ash, small hot reds, large negative space. One geographically convincing cohesive landscape. No people, no ships, no typography or emblems, no symmetrical two-color split screen.",
+      "group": "庞克哈萨德的空间",
+      "kind": "场景氛围",
+      "inputs": [
+        "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg"
+      ],
+      "input_sha256": [
+        "543adf775b754a44943aeaedfc1ca7c702db15256474b6b4b72a59d91e9eb4c5",
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767"
+      ],
+      "input_node_ids": [
+        "f6378b086930400084a7394bcfee2f20",
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "8992b37184a24752bb748ac6d4b9fb49"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/474/index.html",
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/463/index.html"
+      ],
+      "parent": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "label": "内置 imagegen",
+      "provider": "imagegen",
+      "model": null,
+      "api": "image_gen.imagegen",
+      "params": {
+        "transparent_background": false
+      },
+      "status": "ready",
+      "output": "canvas_media/PH_art04_T1_退潮时的决斗场_场景氛围.png",
+      "size": [
+        1672,
+        941
+      ],
+      "completed": "2026-12-22T01:08:12+00:00",
+      "sha256": "4c0ebf5cc31a88760f8e35a91a11d9e9f1b77c37f6e2018f4e5506930c163dcc",
+      "original": "exec-d2e199c2-3e4d-45af-8911-53376ea0fb0a.png",
+      "from_tool": "image_gen.imagegen",
+      "model_note": "内置工具未返回底层模型编号",
+      "paths_relative_to": "project",
+      "source_time": "2026-12-22T01:05:48+00:00",
+      "tool_inputs": {
+        "referenced_image_paths": [
+          "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+          "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+          "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg"
+        ]
+      },
+      "asset_category": "场景",
+      "phase": "概念地貌"
+    },
+    {
+      "code": "T2",
+      "title": "跨海研究所",
+      "refs": [
+        "OP01",
+        "OP03",
+        "OP02"
+      ],
+      "medium": "手绘背景",
+      "note": "用低机位对照码头的尺度、遮挡和可供交手的位置。",
+      "engine": "banana",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. Japanese theatrical anime art with articulate variable-width ink lines, crisp two-value cel shadows, graphic silhouettes and richly hand-painted background art. Paint a lush empty anime background plate. The brick sea wall, military truss platform and splashes of image 1 inspire the new architecture. Image 2 is only for the saturated color of magma and image 3 only for translucent ice. No people at all. Eye-level view down an empty causeway with a tiny guardhouse on radio masts, leading toward an abandoned research facility with a low circular dome hunkering beneath a smoldering purple mountain on Punk Hazard. Enormous riveted seawater intake pipes stoop across the composition like cathedral arches. Sunlit white ice fingers creep in from the bottom corner and blue water surges against one wall. A tiny line of hot coals is visible in the distance. Beautiful blocky machinery and teal, slate and apricot colors. Plenty of open road in front. No signage. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "庞克哈萨德的空间",
+      "kind": "场景氛围",
+      "inputs": [
+        "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg"
+      ],
+      "input_sha256": [
+        "543adf775b754a44943aeaedfc1ca7c702db15256474b6b4b72a59d91e9eb4c5",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc"
+      ],
+      "input_node_ids": [
+        "f6378b086930400084a7394bcfee2f20",
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "6f71a69302c241cbae03ff59fc8c2b4d"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/474/index.html",
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/227/index.html"
+      ],
+      "parent": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "label": "Nano Banana Pro",
+      "provider": "Infron",
+      "model": "google/nano-banana-pro/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:08:32+00:00",
+      "request_id": "20261222010835990560186dKJfvnyQ",
+      "output": "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-22T01:09:16+00:00",
+      "sha256": "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/image-to-image",
+      "cost_usd": "0.114",
+      "asset_category": "场景",
+      "phase": "概念地貌"
+    },
+    {
+      "code": "T3",
+      "title": "静海的裂口",
+      "refs": [
+        "OP02",
+        "OP03",
+        "OP05"
+      ],
+      "medium": "抽象地貌油画",
+      "note": "俯瞰冰壳围住的火山，把冷暖冲突缩成一条细裂缝。",
+      "engine": "seedream",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A high-end painterly visual development masterwork with carefully edited forms and visibly handcrafted pigment. Landscape only, utterly uninhabited. Image 1 for the taper of a shard and milky ice, 2 for blackened magma with yellow luminous seams, 3 for the nocturnal navy shadow. Translate these material qualities into terrain. A very high nearly perpendicular view of a remote volcanic island cut open by a thin serpentine channel of pearl-white steam. Huge blue-black glacier shelves like brush-cut jade, scored by a single winding vermilion fissure. Stray pieces of black rock in an otherwise untouched silver lagoon. Thick impasto paintings of geological forms using palette knives, patches of raw linen, Asian landscape restraint and abundant atmospheric space. One coherent terrain without characters, people, objects, weapons or buildings. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "庞克哈萨德的空间",
+      "kind": "场景氛围",
+      "inputs": [
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP05_ac8bc271530862689e92.png"
+      ],
+      "input_sha256": [
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "ac8bc271530862689e922f24cf6a9200be5d32af78dd2303f49033e876d001c1"
+      ],
+      "input_node_ids": [
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "1cbee5ee802541b8b75f173f831d7de2"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/68048/"
+      ],
+      "parent": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "label": "Seedream 4.5",
+      "provider": "Infron",
+      "model": "bytedance/seedream-4.5/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:08:37+00:00",
+      "request_id": "20261222010840256793597ltO6ZYfw",
+      "output": "canvas_media/PH_art04_T3_静海的裂口_场景氛围.jpg",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-22T01:09:35+00:00",
+      "sha256": "2a9fe31641875adb4a83e52f50ef654364dae4fb108eded9adb601cdb6017d58",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/image-to-image",
+      "cost_usd": "0.04",
+      "asset_category": "场景",
+      "phase": "概念地貌"
+    },
+    {
+      "code": "T4",
+      "title": "断桥与火山口",
+      "refs": [
+        "OP01",
+        "OP02",
+        "OP03"
+      ],
+      "medium": "手工电影模型",
+      "note": "断桥分开了两条接近路线，水面的亮度交代火山口的深度。",
+      "engine": "gpt",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A boldly art-directed physical interpretation, extraordinary tactile detail and control of light. An empty physical 1:120 scale miniature of volcanic Punk Hazard on a night shooting stage, photographed so that the landscape fills the entire frame without a plinth or studio in view. Reference 1 inspires the sea-fort stepped masonry and rusting skeletal steel towers, 2 the whitened fracture edges, 3 black flaking crusts above molten orange. Use only these surface and light clues, remove every person, hand and weapon. Bird’s-eye oblique view of a giant water-filled caldera crossed diagonally by a narrow elevated railway viaduct whose center span is missing. Slender signal pylons and tiny ladders give scale, a shelf of white crystalline salt eats into one abutment, slitted volcanic light under the opposite cliff. Real painted plaster and resin water, subtropical turquoise shoals under a stormy charcoal sky, hard tungsten grazing light. Beautiful empty space, no humans or lettering. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "庞克哈萨德的空间",
+      "kind": "场景氛围",
+      "inputs": [
+        "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg"
+      ],
+      "input_sha256": [
+        "543adf775b754a44943aeaedfc1ca7c702db15256474b6b4b72a59d91e9eb4c5",
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767"
+      ],
+      "input_node_ids": [
+        "f6378b086930400084a7394bcfee2f20",
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "8992b37184a24752bb748ac6d4b9fb49"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/474/index.html",
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/463/index.html"
+      ],
+      "parent": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "label": "GPT Image 2",
+      "provider": "Infron",
+      "model": "openai/gpt-image-2/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:06:06+00:00",
+      "request_id": "20261222010609456128258eHU1sF9v",
+      "output": "canvas_media/PH_art04_T4_沙盘里的火山口_场景氛围.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-22T01:06:59+00:00",
+      "sha256": "ee18045dcbd2b69dc3c0cb47159453142a4f085a9adc0ef157bf4b5a8d137303",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/image-to-image",
+      "cost_usd": "0.051035",
+      "asset_category": "场景",
+      "phase": "概念地貌"
+    },
+    {
+      "code": "U1",
+      "title": "肘距之内",
+      "refs": [
+        "OP02",
+        "OP03",
+        "OP10"
+      ],
+      "medium": "暗黑 3D · 近身",
+      "note": "用两人之间的一拳距离，判断紧张感和受力。",
+      "engine": "imagegen",
+      "prompt": "Create a new single still image, landscape 16:9, full-bleed concept art for the dark Punk Hazard project. Use the supplied images as visual references for a fresh composition. No panel layout, lettering beyond any uniform insignia, captions, signature, border or watermark. High-end dark stylized cinematic 3D CG. Sculpted mature features, grounded proportions still unmistakably One Piece, physically believable fabric and light, subtle 35mm emulsion, beautiful control of deep blacks and selective saturation, large unified value shapes. A fresh imagined encounter between TWO adult rivals only. Reference 1 fixes Kuzan's angular tan face, shoulder-length black curls, green patterned sleep mask on forehead, purple shirt with white waistcoat; reference 2 fixes Sakazuki's stern square jaw, white green-trim marine cap, red floral collar and crimson suit. Reference 3 gives ONLY proximity of the profiles and the sliver of almost white backlight between them; do not use its white-haired opponent, round glasses or later outfits. A single tense oblique close-up at chest height with 65mm perspective on the volcanic island, in the split second of a grounded boxing parry. On the left a lean tall Kuzan is braced behind his diagonally raised frost-plated forearm; on the right stockier Sakazuki drives his clenched basalt-coated fist against it below their eye lines. Both faces unobscured, fierce eyes locked, brows nearly meeting. Weight bearing, convincing connected shoulders, bent elbows and clearly readable contact, one small plume of high pressure steam. Clothing wet, hand-sized shards of clear glacial ice, very sparse orange pinpricks. No other character, giant explosion or injury.",
+      "group": "交锋与节奏",
+      "kind": "打斗节奏",
+      "inputs": [
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP10_d6fa6e66164a91b39062.png"
+      ],
+      "input_sha256": [
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "d6fa6e66164a91b39062e5ea09cc7e1c8fbf8690625509015e3249279e891cc3"
+      ],
+      "input_node_ids": [
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "343ae05fb2b44ac586216dc180405b78"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/69144/"
+      ],
+      "parent": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "label": "内置 imagegen",
+      "provider": "imagegen",
+      "model": null,
+      "api": "image_gen.imagegen",
+      "params": {
+        "transparent_background": false
+      },
+      "status": "ready",
+      "output": "canvas_media/PH_art04_U1_肘距之内_打斗节奏.png",
+      "size": [
+        1672,
+        941
+      ],
+      "completed": "2026-12-22T01:08:12+00:00",
+      "sha256": "b608dc1ba65112d6dde1dfe8b291a27e6bbb891f7502893d190ddfd6cb861e0b",
+      "original": "exec-b9084ac1-5156-4bbd-9396-50673f2ff738.png",
+      "from_tool": "image_gen.imagegen",
+      "model_note": "内置工具未返回底层模型编号",
+      "paths_relative_to": "project",
+      "source_time": "2026-12-22T01:06:36+00:00",
+      "tool_inputs": {
+        "referenced_image_paths": [
+          "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+          "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+          "canvas_media/official_OP10_d6fa6e66164a91b39062.png"
+        ]
+      },
+      "asset_category": "动作",
+      "phase": "交锋设想"
+    },
+    {
+      "code": "U2",
+      "title": "背向而过",
+      "refs": [
+        "OP02",
+        "OP03",
+        "OP11"
+      ],
+      "medium": "高速横移",
+      "note": "错身时两张脸朝向相反，冰刀与熔岩划出交错的轨迹。",
+      "engine": "banana",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. Japanese theatrical anime art with articulate variable-width ink lines, crisp two-value cel shadows, graphic silhouettes and richly hand-painted background art. Two adult rivals only: use image 1 for pre-duel Kuzan, black curly hair, green sleep mask on forehead, white vest, purple sleeves and a short glassy ice blade. Image 2 is pre-duel Sakazuki with square jaw, white naval cap and crimson floral suit, lava fist. Reference 3 is ONLY for two faces moving past one another. Exclude straw hat, red vest, youngster or any other character. A NEW razor fast passing exchange on a rain-soaked causeway, both men in side profile, waist-up almost back to back at center, Kuzan continues left and Akainu moves right. The sleeves almost brush. One narrow white blue line cuts under their arms and a red-hot arc curves the other way. A bright white background is slashed by a few oblique black speed marks. Clarity of silhouette, pure cel shapes. Nothing covers the two distinct faces. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "交锋与节奏",
+      "kind": "打斗节奏",
+      "inputs": [
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP11_73a50d0c5fe8c365feb5.jpg"
+      ],
+      "input_sha256": [
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "73a50d0c5fe8c365feb53956bb2d5b2ace8efab2bca81473e7734171ab58dfd3"
+      ],
+      "input_node_ids": [
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "4bfa87ced6644d3b9f27ced836403e34"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/228/index.html"
+      ],
+      "parent": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "label": "Nano Banana Pro",
+      "provider": "Infron",
+      "model": "google/nano-banana-pro/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:08:54+00:00",
+      "request_id": "20261222010857761034447MxHSmmcU",
+      "output": "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-22T01:09:19+00:00",
+      "sha256": "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/image-to-image",
+      "cost_usd": "0.114496",
+      "asset_category": "动作",
+      "phase": "交锋设想"
+    },
+    {
+      "code": "U3",
+      "title": "不肯先动",
+      "refs": [
+        "OP01",
+        "OP02",
+        "OP03"
+      ],
+      "medium": "雪原长停顿",
+      "note": "用远景把对峙拉长，后方悬起的一道巨浪预示冲击。",
+      "engine": "seedream",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A high-end painterly visual development masterwork with carefully edited forms and visibly handcrafted pigment. Image 1 for the proportions of only the center Admiral Sakazuki and right Admiral Kuzan, both with long white cloaks. Image 2 confirms the curly-haired slim man’s ice-white outfit and icy breath; image 3 the muscular man’s crimson suit, white cap and magma. Ignore all other people. A meticulously minimalist distant panoramic lateral view at the instant BEFORE a duel: only two small standing figures in profile facing each other, widely separated at far ends of a flat volcanic causeway, Kuzan on left and Sakazuki on right. A single wave suspended behind them rises into a great curling wall of blue-black ice with a few dots of hot red vapor. Slate sky and quiet gray-white water in a horizontal band. Dry-brush Japanese hand-laid mineral color, purposeful negative space, dark paper edges, one long silent held breath. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "交锋与节奏",
+      "kind": "打斗节奏",
+      "inputs": [
+        "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg"
+      ],
+      "input_sha256": [
+        "543adf775b754a44943aeaedfc1ca7c702db15256474b6b4b72a59d91e9eb4c5",
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767"
+      ],
+      "input_node_ids": [
+        "f6378b086930400084a7394bcfee2f20",
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "8992b37184a24752bb748ac6d4b9fb49"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/474/index.html",
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/463/index.html"
+      ],
+      "parent": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "label": "Seedream 4.5",
+      "provider": "Infron",
+      "model": "bytedance/seedream-4.5/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:09:19+00:00",
+      "request_id": "20261222010922523688924dciWCl2A",
+      "output": "canvas_media/PH_art04_U3_不肯先动_打斗节奏.jpg",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-22T01:10:08+00:00",
+      "sha256": "d771a5d94bd4dc15ef1fd0f10808b76c1871e87dbb69f3088bab1686393ee879",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/image-to-image",
+      "cost_usd": "0.04",
+      "asset_category": "动作",
+      "phase": "交锋设想"
+    },
+    {
+      "code": "U4",
+      "title": "背后的寒意",
+      "refs": [
+        "OP12",
+        "OP03",
+        "OP02"
+      ],
+      "medium": "黑色电影",
+      "note": "以原图的前后景关系为起点，让青雉从背后暗处走近。",
+      "engine": "gpt",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A boldly art-directed physical interpretation, extraordinary tactile detail and control of light. Image 1 is an example of threatened foreground vs looming figure, exclude the old man with mustache and his polearm entirely. Image 2 supplies the precise character of Sakazuki, red hibiscus collar, broad jaw and white marine cap. Use image 3 for Kuzan, tall lean dark brown curly-haired man with green sleeping mask on forehead and violet sleeves. Depict JUST those two mature admirals in this new film noir composition: the front cap-wearing red-suited man sharply lit in three-quarter close profile in the far right foreground glances sideways, while the curly-haired man behind him steps out of an icy mist in the left midground under a fractured industrial gantry. They are the same natural height and on the same floor. A diamond-hard beam of light cuts the frost and two steel columns. Highly detailed black-and-white scratchboard illustration, textured silver strokes carved from black, selective vermilion ONLY in the floral collar. Unambiguous silhouettes. No beard, horns, staff or third person. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "交锋与节奏",
+      "kind": "打斗节奏",
+      "inputs": [
+        "canvas_media/official_OP12_346a59de6c31a4d46103.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg"
+      ],
+      "input_sha256": [
+        "346a59de6c31a4d46103036af81b798000a99807b973e26095ccfdf5284c3902",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc"
+      ],
+      "input_node_ids": [
+        "1c12850eb0844e4b922211bea14cbf58",
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "6f71a69302c241cbae03ff59fc8c2b4d"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/484/index.html",
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/227/index.html"
+      ],
+      "parent": "canvas_media/official_OP12_346a59de6c31a4d46103.jpg",
+      "label": "GPT Image 2",
+      "provider": "Infron",
+      "model": "openai/gpt-image-2/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:09:23+00:00",
+      "request_id": "20261222010926573315047iCnDI7ig",
+      "output": "canvas_media/PH_art04_U4_背后的寒意_打斗节奏.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-22T01:10:12+00:00",
+      "sha256": "032fb2775c83156d606b1c7d971720983771563021acb6b01023fd795e92a651",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/image-to-image",
+      "cost_usd": "0.051119",
+      "asset_category": "动作",
+      "phase": "交锋设想"
+    },
+    {
+      "code": "V1",
+      "title": "冰层里的玫瑰",
+      "refs": [
+        "OP03",
+        "OP02",
+        "OP09"
+      ],
+      "medium": "暗黑 3D · 微距",
+      "note": "从一滴融水看进玫瑰花心，金线和红呢料暗示它的主人。",
+      "engine": "imagegen",
+      "prompt": "Create a new single still image, landscape 16:9, full-bleed concept art for the dark Punk Hazard project. Use the supplied images as visual references for a fresh composition. No panel layout, lettering beyond any uniform insignia, captions, signature, border or watermark. High-end dark stylized cinematic 3D CG. Sculpted mature features, grounded proportions still unmistakably One Piece, physically believable fabric and light, subtle 35mm emulsion, beautiful control of deep blacks and selective saturation, large unified value shapes. A nearly abstract, exquisitely physical 100mm macro still life, after a confrontation. Reference 1 for the pink rose on a crimson lapel, reference 2 for the almost colorless blue ice, reference 3 only for the scalloped rose and gold epaulette fringe. No figures or hands. A single slightly battered pale-rose boutonnière lies pinned to a torn strip of dark claret worsted wool trapped at an angle within a slab of transparent glacial ice, among two gold bullion threads. A filament-thin ember glows below the ice. Under magnification, flowing meltwater carries one tiny bubble along a fissure until it bulges like a glass lens over an inner petal. Low grazing midnight blue light glints off chisel-straight fractures, almost black background, very measured coral accents, restrained depth of field. Focus on the petal folded inside the air bubble. The materials should feel touchable, still and tragic. No garments being worn, no person, no writing.",
+      "group": "能力与材质",
+      "kind": "道具细节",
+      "inputs": [
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP09_79158ea9cf7ce70bf743.png"
+      ],
+      "input_sha256": [
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "79158ea9cf7ce70bf7439b854c98061417ed73c316708da5a65c1f76d8442b88"
+      ],
+      "input_node_ids": [
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "4241081731e24ef2af221b214908d0e8"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/character/Sakazuki/index.html"
+      ],
+      "parent": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "label": "内置 imagegen",
+      "provider": "imagegen",
+      "model": null,
+      "api": "image_gen.imagegen",
+      "params": {
+        "transparent_background": false
+      },
+      "status": "ready",
+      "output": "canvas_media/PH_art04_V1_冻在玻璃里的花_道具细节.png",
+      "size": [
+        1672,
+        941
+      ],
+      "completed": "2026-12-22T01:08:30+00:00",
+      "sha256": "2ca50cd31beb0f09826474ca162f3ad2a2d12a3223b11fc4aa8c9b1290a9aaaa",
+      "original": "exec-093fd31a-31c8-4d90-b80f-0fb76c34e93e.png",
+      "from_tool": "image_gen.imagegen",
+      "model_note": "内置工具未返回底层模型编号",
+      "paths_relative_to": "project",
+      "source_time": "2026-12-22T01:07:46+00:00",
+      "tool_inputs": {
+        "referenced_image_paths": [
+          "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+          "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+          "canvas_media/official_OP09_79158ea9cf7ce70bf743.png"
+        ]
+      },
+      "asset_category": "画面",
+      "phase": "材质研究"
+    },
+    {
+      "code": "V2",
+      "title": "冰焰咬合",
+      "refs": [
+        "OP02",
+        "OP03"
+      ],
+      "medium": "双色冲击",
+      "note": "把动作压成一道窄缝，看冰刃和暗红拳面怎样相撞。",
+      "engine": "banana",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. Japanese theatrical anime art with articulate variable-width ink lines, crisp two-value cel shadows, graphic silhouettes and richly hand-painted background art. An extreme insert shot of exactly TWO natural elements colliding on a nearly black backdrop. The long clear angular ice saber of reference 1 meets the mass of a fist made entirely from black crusted magma with white-hot inner cracks from reference 2. Recompose the crystal edge on the upper left and one dense blistering knuckle on the lower right, only their tips touch. One loose circular pressure halo of white vapor curls from the contact, a few long triangular blue shards shear off and a dozen little gold hot droplets skid across the blade. No human skin, faces, faces in effects, lettering or limbs. Very graphic, rectilinear ice against liquid looping edges. The contact point is very small, brilliant and precise. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "能力与材质",
+      "kind": "道具细节",
+      "inputs": [
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg"
+      ],
+      "input_sha256": [
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767"
+      ],
+      "input_node_ids": [
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "8992b37184a24752bb748ac6d4b9fb49"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/463/index.html"
+      ],
+      "parent": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "label": "Nano Banana Pro",
+      "provider": "Infron",
+      "model": "google/nano-banana-pro/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:09:37+00:00",
+      "request_id": "202612220109407009856JBNHKuoK",
+      "output": "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-22T01:10:15+00:00",
+      "sha256": "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/image-to-image",
+      "cost_usd": "0.113118",
+      "asset_category": "动作",
+      "phase": "材质研究"
+    },
+    {
+      "code": "V3",
+      "title": "冰纹里的眼罩",
+      "refs": [
+        "OP02",
+        "OP11",
+        "OP03"
+      ],
+      "medium": "湿拓与矿彩",
+      "note": "眼罩被留在黑沙上，冰纹和烧焦的边缘交代刚才的交手。",
+      "engine": "seedream",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A high-end painterly visual development masterwork with carefully edited forms and visibly handcrafted pigment. An intimate still life on volcanic sand, no characters or faces. From images 1 and 2 preserve the small green-quilted, dark-blue edged sleep mask worn on the curly-haired man’s forehead, in its precise one-piece shape. From image 3 use the burnt orange edge of molten stone only. A single discarded fabric sleeping mask rests with its snapped strap on black, wet basalt at the edge of the tide. Delicate frost dendrites creep over the stitching, half charred on the dark side. A slash of burnt sienna surf reflection curves behind. Atmospheric turquoise mineral pigments with fine colored pencil hatching and dry salt on textured heavy indigo stock. Intimate asymmetrical framing. No glasses, metal equipment or head. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "能力与材质",
+      "kind": "道具细节",
+      "inputs": [
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+        "canvas_media/official_OP11_73a50d0c5fe8c365feb5.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg"
+      ],
+      "input_sha256": [
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc",
+        "73a50d0c5fe8c365feb53956bb2d5b2ace8efab2bca81473e7734171ab58dfd3",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767"
+      ],
+      "input_node_ids": [
+        "6f71a69302c241cbae03ff59fc8c2b4d",
+        "4bfa87ced6644d3b9f27ced836403e34",
+        "8992b37184a24752bb748ac6d4b9fb49"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/227/index.html",
+        "https://one-piece.com/anime/228/index.html",
+        "https://one-piece.com/anime/463/index.html"
+      ],
+      "parent": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "label": "Seedream 4.5",
+      "provider": "Infron",
+      "model": "bytedance/seedream-4.5/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:09:40+00:00",
+      "request_id": "20261222010943208420799sJ7SDWAJ",
+      "output": "canvas_media/PH_art04_V3_冰纹里的眼罩_道具细节.jpg",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-22T01:10:37+00:00",
+      "sha256": "94caa71157f99ee35a80f02641df20c90648f6832f1e1fdfd72c74ee19b18ac2",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/image-to-image",
+      "cost_usd": "0.04",
+      "asset_category": "画面",
+      "phase": "材质研究"
+    },
+    {
+      "code": "V4",
+      "title": "炭壳开裂",
+      "refs": [
+        "OP03",
+        "OP02"
+      ],
+      "medium": "微距熔岩",
+      "note": "沿红热岩缝看液态熔岩怎样结成黑色硬壳，比较冷暖的占比。",
+      "engine": "gpt",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A boldly art-directed physical interpretation, extraordinary tactile detail and control of light. Macro photograph of a practical special effects material sample. The incandescent orange mass inside jet-black flowing lava in reference 1 is the principal source. The blue glassy fracture at the tip of the saber from reference 2 inspires one little wedge of clear ice. Concentrate entirely on the split second that one heavy curling roll of basalt forms a flaking black shell against an ice sheet on a desolate beach. One tiny clear icicle caught within a steam plume is visible at the convergence. Grazing side view, hot orange light revealing layered matte black ropes of lava, fast brushed silver gas, undistorted frozen bubbles, inky bokeh. No landscape skyline, people, hand shapes or objects. Full macro beauty photograph. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "能力与材质",
+      "kind": "道具细节",
+      "inputs": [
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg"
+      ],
+      "input_sha256": [
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc"
+      ],
+      "input_node_ids": [
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "6f71a69302c241cbae03ff59fc8c2b4d"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/227/index.html"
+      ],
+      "parent": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "label": "GPT Image 2",
+      "provider": "Infron",
+      "model": "openai/gpt-image-2/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:09:44+00:00",
+      "request_id": "2026122201094666960458XrVQpkUV",
+      "output": "canvas_media/PH_art04_V4_炭壳开裂_道具细节.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-22T01:10:41+00:00",
+      "sha256": "0713e9f154025c7e7e53cdda70542bbf324680202d8ad80117d5632878e3e44f",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/image-to-image",
+      "cost_usd": "0.045521",
+      "asset_category": "画面",
+      "phase": "材质研究"
+    },
+    {
+      "code": "W1",
+      "title": "潮声退远",
+      "refs": [
+        "OP06",
+        "OP04",
+        "OP05"
+      ],
+      "medium": "暗黑 3D · 蓝调",
+      "note": "用回头的角度和镜片里最后一线暖光，试一个安静结尾。",
+      "engine": "imagegen",
+      "prompt": "Create a new single still image, landscape 16:9, full-bleed concept art for the dark Punk Hazard project. Use the supplied images as visual references for a fresh composition. No panel layout, lettering beyond any uniform insignia, captions, signature, border or watermark. High-end dark stylized cinematic 3D CG. Sculpted mature features, grounded proportions still unmistakably One Piece, physically believable fabric and light, subtle 35mm emulsion, beautiful control of deep blacks and selective saturation, large unified value shapes. References 1, 2 and 3 guide only the post-duel Kuzan's full costume and silhouette, facial design with round amber lens reflections, and restrained cold rim light, respectively. His blue beanie, curly black hair, dark green overcoat with a dark fur collar, pale open shirt, loose purple scarf and boots must remain recognizable. Build a new contemplative wide still, seen from low behind and three-quarters at blue hour, the lone, tall and lean Kuzan occupies the left third on the end of a sheet of newly formed ice on an ink-dark ocean, body facing away, head turned enough to catch the last ember of a distant burning island in one round lens. Shoulders sag under the heavy wool. A trail of tide-filled footprints behind him, a thin vein of luminous clear ice curling out under his front boot, tiny horizon. His proportions and stance are grounded. A hush after the storm, exquisite silver edge light and a vast indigo sky with one almost imperceptible band of orange. No ship or second person.",
+      "group": "决斗余波与光色",
+      "kind": "色彩氛围",
+      "inputs": [
+        "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg",
+        "canvas_media/official_OP04_72c32f86ad1689890115.png",
+        "canvas_media/official_OP05_ac8bc271530862689e92.png"
+      ],
+      "input_sha256": [
+        "4f961fb47b5bdd49719d2b132fc3f775837d73372a7dd0a21a31e32855d6a8a8",
+        "72c32f86ad1689890115e3606e8a9ccf73fde7c126be09bcfa531e82929e61a7",
+        "ac8bc271530862689e922f24cf6a9200be5d32af78dd2303f49033e876d001c1"
+      ],
+      "input_node_ids": [
+        "03c2723d33cb49b79da3a891b70a63f3",
+        "ff28d759a5aa4a2fa147098e1a5738eb",
+        "1cbee5ee802541b8b75f173f831d7de2"
+      ],
+      "input_urls": [
+        "https://one-piece.com/character/kuzan/index.html",
+        "https://one-piece.com/anime/68212/",
+        "https://one-piece.com/anime/68048/"
+      ],
+      "parent": "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg",
+      "label": "内置 imagegen",
+      "provider": "imagegen",
+      "model": null,
+      "api": "image_gen.imagegen",
+      "params": {
+        "transparent_background": false
+      },
+      "status": "ready",
+      "output": "canvas_media/PH_art04_W1_潮声退远_色彩氛围.png",
+      "size": [
+        1672,
+        941
+      ],
+      "completed": "2026-12-22T01:08:30+00:00",
+      "sha256": "76475597e6d1cc0fcb40c100bb43e27f913bbec09f7d0f5c9bc08f244f110133",
+      "original": "exec-6c343ed1-0740-4c32-bd28-77059cae2682.png",
+      "from_tool": "image_gen.imagegen",
+      "model_note": "内置工具未返回底层模型编号",
+      "paths_relative_to": "project",
+      "source_time": "2026-12-22T01:07:15+00:00",
+      "tool_inputs": {
+        "referenced_image_paths": [
+          "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg",
+          "canvas_media/official_OP04_72c32f86ad1689890115.png",
+          "canvas_media/official_OP05_ac8bc271530862689e92.png"
+        ]
+      },
+      "asset_category": "色彩",
+      "phase": "离队之后"
+    },
+    {
+      "code": "W2",
+      "title": "十日后的白昼",
+      "refs": [
+        "OP01",
+        "OP03",
+        "OP02"
+      ],
+      "medium": "明亮逆光",
+      "note": "用浪花和两件空披风收尾，试试强日光下的寂静。",
+      "engine": "banana",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. Japanese theatrical anime art with articulate variable-width ink lines, crisp two-value cel shadows, graphic silhouettes and richly hand-painted background art. Completely empty sunstruck harbor at the end of a ten-day duel. Use image 1 for the paired white officer coats with golden fringes and masonry seawall, image 2 for the warm red lining of one cape, 3 for sea-blue refraction through melting ice. Do not transfer any characters or faces. From a quiet overhead angle see two unoccupied, visibly different officer coats, one with dull maroon lining, one with indigo, lying abandoned far apart in separate shallow saltwater pools on a black sand beach with thin, brittle plates of ice. Cloth soaked heavy; a wedge of dazzling white sea foam is about to wash the blue one away. Almost too much midday brightness, pitted volcanic stone, a few brass buttons. Tender old anime art with painterly water reflections. Plain fabric backs with no ideograms or typography. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "决斗余波与光色",
+      "kind": "色彩氛围",
+      "inputs": [
+        "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg"
+      ],
+      "input_sha256": [
+        "543adf775b754a44943aeaedfc1ca7c702db15256474b6b4b72a59d91e9eb4c5",
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "cbeba09a40d1bdef0df88f31abc86aae4d1ca35cde56f66ee52c64bd03fa6fbc"
+      ],
+      "input_node_ids": [
+        "f6378b086930400084a7394bcfee2f20",
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "6f71a69302c241cbae03ff59fc8c2b4d"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/474/index.html",
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/227/index.html"
+      ],
+      "parent": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "label": "Nano Banana Pro",
+      "provider": "Infron",
+      "model": "google/nano-banana-pro/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:09:47+00:00",
+      "request_id": "20261222010949402556496hwZDgmyT",
+      "output": "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-22T01:10:20+00:00",
+      "sha256": "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/image-to-image",
+      "cost_usd": "0.114253",
+      "asset_category": "色彩",
+      "phase": "战后想象"
+    },
+    {
+      "code": "W3",
+      "title": "灰烬落在肩上",
+      "refs": [
+        "OP03",
+        "OP07"
+      ],
+      "medium": "厚涂与剪影",
+      "note": "让赤犬背向观者，海岸的一线红光和肩章压住画面。",
+      "engine": "seedream",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A high-end painterly visual development masterwork with carefully edited forms and visibly handcrafted pigment. Only one solitary human figure on a soot covered volcanic island hours after the duel, seen from the back. Reference 1 for the huge white officer cloak with gold fringe over red suit. Reference 2 for the cap shape only. A view down from just above the right shoulder of Admiral Sakazuki, who is sitting wearily facing AWAY from the viewer, head lowered, elbows resting on knees. His broad white cloaked shoulders and tight fitting white baseball cap seen FROM BEHIND fill the near bottom right. The remaining picture is a high-angle panorama of midnight-blue ash-covered rocks and freezing tide broken by a vivid thread of red magma. Milky flecks of ash, pale edges on thick cloth. Painterly matte impasto, colors of deep Prussian blue, pale lavender, touch of scarlet. The wind drives the falling ash out to sea. Everything above him is pure empty moody dark space. Just one man, no other silhouette or ship, no faces, no ghost shapes or characters in the sky, no words. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "决斗余波与光色",
+      "kind": "色彩氛围",
+      "inputs": [
+        "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+        "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg"
+      ],
+      "input_sha256": [
+        "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+        "ec8a9d746b3af13a7e892764d10828c36dd2e99159dc307624d5131792e6d3ec"
+      ],
+      "input_node_ids": [
+        "8992b37184a24752bb748ac6d4b9fb49",
+        "1ea849f2d9cb4cb48e13db31c22d0093"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/463/index.html",
+        "https://one-piece.com/anime/o5029/"
+      ],
+      "parent": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "label": "Seedream 4.5",
+      "provider": "Infron",
+      "model": "bytedance/seedream-4.5/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:12:24+00:00",
+      "request_id": "20261222011226951714554xrDVaDOY",
+      "output": "canvas_media/PH_art04_W3_灰烬落在肩上_色彩氛围.jpg",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-22T01:13:06+00:00",
+      "sha256": "171b8dbad2805ffda5601dfeafe61dd4c3a1ee3b7c39b7f58ef55a9f6319bc9d",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/image-to-image",
+      "cost_usd": "0.04",
+      "asset_category": "色彩",
+      "phase": "战后想象"
+    },
+    {
+      "code": "W4",
+      "title": "镜面里最后的火",
+      "refs": [
+        "OP04",
+        "OP05",
+        "OP06"
+      ],
+      "medium": "光学特写",
+      "note": "把脸藏进暗部，靠圆镜里的火光讲清离开的方向。",
+      "engine": "gpt",
+      "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A boldly art-directed physical interpretation, extraordinary tactile detail and control of light. Image 1 gives the exact face, amber circular spectacle lenses and beanie of post-duel Kuzan, image 2 sets the rim in deep blue, image 3 gives the correct dark green overcoat with deep fur collar. One lone curly-haired, middle-aged man, real-world materials over a highly stylized sculpted face. An extreme close up from three quarters behind his temple, curls and the very edge of his cheek in dark silhouette on the left. One round gold-tinted spectacle lens in sharp focus just left of center clearly mirrors the tiny burning shore of Punk Hazard across a black sea, a wisp of ash inside the reflection. Held in blue twilight, drifting ice crystals and frost along the wire frame. Photographed like a quiet high-contrast 1970s anamorphic optical insert. Lens attached naturally to his eyeglasses. No lettering or other person. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+      "group": "决斗余波与光色",
+      "kind": "色彩氛围",
+      "inputs": [
+        "canvas_media/official_OP04_72c32f86ad1689890115.png",
+        "canvas_media/official_OP05_ac8bc271530862689e92.png",
+        "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg"
+      ],
+      "input_sha256": [
+        "72c32f86ad1689890115e3606e8a9ccf73fde7c126be09bcfa531e82929e61a7",
+        "ac8bc271530862689e922f24cf6a9200be5d32af78dd2303f49033e876d001c1",
+        "4f961fb47b5bdd49719d2b132fc3f775837d73372a7dd0a21a31e32855d6a8a8"
+      ],
+      "input_node_ids": [
+        "ff28d759a5aa4a2fa147098e1a5738eb",
+        "1cbee5ee802541b8b75f173f831d7de2",
+        "03c2723d33cb49b79da3a891b70a63f3"
+      ],
+      "input_urls": [
+        "https://one-piece.com/anime/68212/",
+        "https://one-piece.com/anime/68048/",
+        "https://one-piece.com/character/kuzan/index.html"
+      ],
+      "parent": "canvas_media/official_OP04_72c32f86ad1689890115.png",
+      "label": "GPT Image 2",
+      "provider": "Infron",
+      "model": "openai/gpt-image-2/image-to-image",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        },
+        "n": 1,
+        "output_format": "png"
+      },
+      "status": "ready",
+      "created": "2026-12-22T01:10:25+00:00",
+      "request_id": "20261222011028242672186fnutRvTR",
+      "output": "canvas_media/PH_art04_W4_镜面里最后的火_色彩氛围.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-22T01:11:15+00:00",
+      "sha256": "6d41da6c24e56db8e82773e2b5bc6afdd4a52aad9a60c92ae15d3eccd7118c0c",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/image-to-image",
+      "cost_usd": "0.053435",
+      "asset_category": "色彩",
+      "phase": "离队之后"
+    }
+  ],
+  "infron_total_usd": "1.305062",
+  "excluded": [
+    {
+      "code": "S3",
+      "cost_usd": "0.04",
+      "reason": "领花重复，嘴边多出一朵玫瑰。",
+      "record": "outtakes/S3.json"
+    },
+    {
+      "code": "W3",
+      "cost_usd": "0.04",
+      "reason": "原图中的第三人轮廓进入云层，影响双人故事。",
+      "record": "outtakes/W3.json"
+    }
+  ]
+}

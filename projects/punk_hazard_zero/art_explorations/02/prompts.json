@@ -1,0 +1,422 @@
+{
+  "round": 2,
+  "provider": "Infron.ai",
+  "entries": [
+    {
+      "code": "F1",
+      "group": "冰的生长",
+      "title": "冰羽蔓延",
+      "kind": "能力特效",
+      "note": "沿甲板木纹横向生长，冰羽尖端先亮起来。",
+      "medium": "写实电影",
+      "engine": "seedream",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "bytedance/seedream-4.5/text-to-image",
+      "params": {
+        "size": "2K",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. Ground-level macro from the very surface of a storm-soaked naval pier. At the far left a single dark navy boot from a white-trousered officer is planted at the point of origin. Frost races across the wet boards to the right, forming crystal fern fronds, thousands of feathery facets at the leading edge of a frost wave just inches high. A lone droplet is caught half frozen, the rail and sea dissolve into bokeh. The ice is the hero and the source and direction of growth must be unmistakable.\n\nA cinematic, photoreal live action nautical epic. Physical practical effects, intimate wet textures, pale salt and gunmetal surfaces. Wide 35mm anamorphic cinema still, realistic hard rim light and dark negative space. Real skin and tactile costume textures where people are present. Powerful minimal silhouette. Avoid video game rendering.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:37:24+08:00",
+      "request_id": "20261221143725778582815uYAdONO7",
+      "output": "canvas_media/PH_art02_F1_冰羽蔓延_能力特效.jpg",
+      "sha256": "0b79ad5ab867aa0a0a006a8d612dd403e596ee39289de3efe6f30630ad7c168e",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-21T22:38:45+08:00",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/text-to-image",
+      "cost_usd": "0.04"
+    },
+    {
+      "code": "F2",
+      "group": "冰的生长",
+      "title": "蓝白冰刃",
+      "kind": "能力特效",
+      "note": "保留三根长刃，观察近大远小的透视。",
+      "medium": "赛璐璐",
+      "engine": "banana",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "google/nano-banana-pro/text-to-image",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        },
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. Extreme foreshortened view from between three needle-thin enormous prismatic blades of turquoise ice spearing diagonally out of a navy blue sea from lower left to upper right, one blade thrusting almost past the lens. Ragged wind streaks of white frost curl between the blades. A tiny navy warship on the far horizon provides scale. Bold geometric cutouts of deep cobalt water, mint refraction marks, graphic white accents. Unoccupied seascape, no people.\n\nAn exceptionally striking Japanese hand-drawn theatrical action anime key illustration. Assertive varying ink contours, exactly shaped cel shadows, vivid flat color planes, highly expressive silhouettes, stylized perspective and intentional empty areas. Ink splinters and graphic energy. No 3D rendering, no photographic gradients.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:37:28+08:00",
+      "request_id": "202612211437295497978253QXlFYAD",
+      "output": "canvas_media/PH_art02_F2_蓝白冰刃_能力特效.png",
+      "sha256": "6d4bdb08d97855394618d145baa44805d0d3d369aeaeb2189604131a3c5b2100",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-21T22:38:48+08:00",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/text-to-image",
+      "cost_usd": "0.111125"
+    },
+    {
+      "code": "F3",
+      "group": "冰的生长",
+      "title": "凝浪如山",
+      "kind": "能力特效",
+      "note": "让冰的轮廓保留海浪卷曲的重量。",
+      "medium": "木刻版画",
+      "engine": "gpt",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "openai/gpt-image-2/text-to-image",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        },
+        "output_format": "png"
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. The entire ocean has suddenly stopped, the instant that a colossal curling wall of deep indigo water turns into solid frosted ice. Its curling top is broken into thousands of angular translucent slabs while the foot has become a faceted glacier, with an impossibly small three-masted naval ship in the hollow for scale. A distant pale winter disk, icy turquoise and off-white spray curls. Design the wave as heavy, suspended architecture. No people.\n\nA hand printed monumental maritime color woodblock print. Intricate black keyblock carved lines, imperfect registration of vermilion and indigo ink, tarnished gold, parchment ivory and pitch-black masses. Elegant negative shapes, assertive stylization, flattened depth. Clean full bleed without any calligraphic marks or page furniture.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:37:30+08:00",
+      "request_id": "20261221143731577197524K4PDMy3X",
+      "output": "canvas_media/PH_art02_F3_凝浪如山_能力特效.png",
+      "sha256": "7787ca54e5e812aabea07271407af2a3b6b2316e4f5f3935d18f12a58d425055",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:38:51+08:00",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/text-to-image",
+      "cost_usd": "0.03478"
+    },
+    {
+      "code": "G1",
+      "group": "熔岩的重量",
+      "title": "暗壳红脉",
+      "kind": "能力特效",
+      "note": "用少量橙红裂隙交代积热，表面压暗。",
+      "medium": "写实电影",
+      "engine": "seedream",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "bytedance/seedream-4.5/text-to-image",
+      "params": {
+        "size": "2K",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. Tight close-up of one clenched fist of volcanic basalt suspended above the rain-wet dock. Its bulky silhouette grows naturally out of the wine red uniform sleeve of a naval officer, visible only to the forearm. Weathered coal-black mineral armor with irregular octagonal plates and only fine red-hot orange veins between them. Slow beads of honey-viscous molten rock drop from the knuckles, steam rises from the wet planks. The weight of basalt, no flames, no other hands, five-finger anatomy.\n\nA cinematic, photoreal live action nautical epic. Physical practical effects, intimate wet textures, pale salt and gunmetal surfaces. Wide 35mm anamorphic cinema still, realistic hard rim light and dark negative space. Real skin and tactile costume textures where people are present. Powerful minimal silhouette. Avoid video game rendering.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:38:57+08:00",
+      "request_id": "20261221143858204578742EKEtJ5Gi",
+      "output": "canvas_media/PH_art02_G1_暗壳红脉_能力特效.jpg",
+      "sha256": "48873e32a221e981e3516c013f0ef5e9f0a053420b93bd5e97d578a6f3b20859",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-21T22:39:16+08:00",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/text-to-image",
+      "cost_usd": "0.04"
+    },
+    {
+      "code": "G2",
+      "group": "熔岩的重量",
+      "title": "赤焰甩尾",
+      "kind": "能力特效",
+      "note": "熔岩像被甩出去的长鞭，末端分叉。",
+      "medium": "赛璐璐",
+      "engine": "banana",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "google/nano-banana-pro/text-to-image",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        },
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. A single colossal lava fist attached to a curving, comet-like forearm of molten orange rock hooks from the lower right corner to the upper left across a black sky over a naval base. Its long sharp, thin trailing whips form an elegant S, dividing into three tongues with glowing droplets. A graphic lemon yellow core, vivid scarlet, charcoal crust. Low angle, fierce speed. The molten fist reads clearly in silhouette. No people visible.\n\nAn exceptionally striking Japanese hand-drawn theatrical action anime key illustration. Assertive varying ink contours, exactly shaped cel shadows, vivid flat color planes, highly expressive silhouettes, stylized perspective and intentional empty areas. Ink splinters and graphic energy. No 3D rendering, no photographic gradients.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:38:59+08:00",
+      "request_id": "202612211438598272149281gC9E8fy",
+      "output": "canvas_media/PH_art02_G2_赤焰甩尾_能力特效.png",
+      "sha256": "af8c9607a229e743a19b0a35de280ddecc0a31c22ac5ad09629bfd8e1f35ccfa",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-21T22:39:36+08:00",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/text-to-image",
+      "cost_usd": "0.111898"
+    },
+    {
+      "code": "G3",
+      "group": "熔岩的重量",
+      "title": "玄武熔潮",
+      "kind": "能力特效",
+      "note": "把熔岩压成一排排推进的黑色岩墙。",
+      "medium": "木刻版画",
+      "engine": "gpt",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "openai/gpt-image-2/text-to-image",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        },
+        "output_format": "png"
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. A pool of lava pushing forward in weighty waves splits a volcanic black stone breakwater. A low, square mound of incandescent magma with stacked plates of matte basalt flows left to right like a slow army. Lines of vermilion trickle between layers thick as armor and golden tears of melt glow against black water. One tiny empty iron derrick crumples on the edge of the pier. No people or letters.\n\nA hand printed monumental maritime color woodblock print. Intricate black keyblock carved lines, imperfect registration of vermilion and indigo ink, tarnished gold, parchment ivory and pitch-black masses. Elegant negative shapes, assertive stylization, flattened depth. Clean full bleed without any calligraphic marks or page furniture.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:39:00+08:00",
+      "request_id": "20261221143901797379225vL1Nk37v",
+      "output": "canvas_media/PH_art02_G3_玄武熔潮_能力特效.png",
+      "sha256": "5e92d19dd37640693fba0fe2e246884381cd1e4d15b564ce93aa0e260c7b0f84",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:39:39+08:00",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/text-to-image",
+      "cost_usd": "0.03476"
+    },
+    {
+      "code": "H1",
+      "group": "冰火碰撞",
+      "title": "触点白汽",
+      "kind": "打斗节奏",
+      "note": "极近景先看拳掌接触，蒸汽只开一道缝。",
+      "medium": "写实电影",
+      "engine": "seedream",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "bytedance/seedream-4.5/text-to-image",
+      "params": {
+        "size": "2K",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. An extreme close-up of the precise instant a broad open palm encased in glass-clear sculpted ice from the left catches a lava-coated clenched fist from the right, side view. Cold blue sleeve and hot red sleeve at either edge. A narrow, unbearably bright vertical seam of steam between the hands, discrete water droplets suspended in a crescent. A charcoal background, no faces. One anatomically believable hand per side, crisp readable silhouettes and the seam must stay visible.\n\nA cinematic, photoreal live action nautical epic. Physical practical effects, intimate wet textures, pale salt and gunmetal surfaces. Wide 35mm anamorphic cinema still, realistic hard rim light and dark negative space. Real skin and tactile costume textures where people are present. Powerful minimal silhouette. Avoid video game rendering.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:39:02+08:00",
+      "request_id": "20261221143903555084097dt1V0yc9",
+      "output": "canvas_media/PH_art02_H1_触点白汽_打斗节奏.jpg",
+      "sha256": "b2fbd7b038a2e75f467284e8c2c72569f5ef78407cbc445b931f61013da0ec61",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-21T22:39:20+08:00",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/text-to-image",
+      "cost_usd": "0.04"
+    },
+    {
+      "code": "H2",
+      "group": "冰火碰撞",
+      "title": "黑白撞帧",
+      "kind": "打斗节奏",
+      "note": "收掉颜色，用反白的剪影打出停顿。",
+      "medium": "赛璐璐",
+      "engine": "banana",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "google/nano-banana-pro/text-to-image",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        },
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. One singular high-contrast monochrome impact frame suitable for a theatrical action sequence. A negative-space white angular ice lance from the left meets the unmistakable black silhouette of an oversized clenched lava fist from the right. A dense explosion of tapering ink rays expands from one tiny white negative starburst slightly off center. Large graphic ink brush arcs whip around the circle, an explosive staccato rhythm. Black and paper white only, a single tiny red accent at the focus. No faces or letters.\n\nAn exceptionally striking Japanese hand-drawn theatrical action anime key illustration. Assertive varying ink contours, exactly shaped cel shadows, vivid flat color planes, highly expressive silhouettes, stylized perspective and intentional empty areas. Ink splinters and graphic energy. No 3D rendering, no photographic gradients.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:39:04+08:00",
+      "request_id": "20261221143905226932409ck6wxnPo",
+      "output": "canvas_media/PH_art02_H2_黑白撞帧_打斗节奏.png",
+      "sha256": "aa00099193f6c8939be28b469a0ea8938e5c6c59f151488a5e525e10c5b97289",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-21T22:39:42+08:00",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/text-to-image",
+      "cost_usd": "0.111779"
+    },
+    {
+      "code": "H3",
+      "group": "冰火碰撞",
+      "title": "潮汐裂环",
+      "kind": "打斗节奏",
+      "note": "俯视全岛，用一圈断裂的白浪表现余震。",
+      "medium": "木刻版画",
+      "engine": "gpt",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "openai/gpt-image-2/text-to-image",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        },
+        "output_format": "png"
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. Directly overhead aerial map-like painting, no lettering. A circular black volcanic island divided by the meeting of an ivory glacier and a field of vermilion lava. A concentric white shockwave has torn open a perfect ring of dark teal ocean surrounding the island, its outer edge fringed with small wedge-shaped ships riding the impact. The circle of rushing foam must be bold and unmistakable. Strong scale contrast, no people.\n\nA hand printed monumental maritime color woodblock print. Intricate black keyblock carved lines, imperfect registration of vermilion and indigo ink, tarnished gold, parchment ivory and pitch-black masses. Elegant negative shapes, assertive stylization, flattened depth. Clean full bleed without any calligraphic marks or page furniture.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:39:06+08:00",
+      "request_id": "20261221143907154699544ChG9CAiI",
+      "output": "canvas_media/PH_art02_H3_潮汐裂环_打斗节奏.png",
+      "sha256": "79bb4fee9f5a75f07ad60116f67cce707f00029a78b43eb5d60f357f54f9f9e7",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:40:06+08:00",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/text-to-image",
+      "cost_usd": "0.034768"
+    },
+    {
+      "code": "I1",
+      "group": "人物表情与光位",
+      "title": "青雉 · 倦意",
+      "kind": "人物造型",
+      "note": "冰光从下颌反上来，眼神往画外走。",
+      "medium": "写实电影",
+      "engine": "seedream",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "bytedance/seedream-4.5/text-to-image",
+      "params": {
+        "size": "2K",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. An original intense shoulder-up portrait of adult Aokiji Kuzan of One Piece on a rainy winter pier. Tall lean middle-aged man, warm deep tan complexion, long wet black ringlets, turquoise sleeping goggles pushed onto forehead, navy shirt, ivory officer cape with damp gold tassels. One breath of cold air and frost at his cheek. The camera is close enough to study his tired, conflicted eyes looking offscreen right, his jaw loose. Face on the left with dark space to his right, soft blue bounce from below. No text or insignia.\n\nA cinematic, photoreal live action nautical epic. Physical practical effects, intimate wet textures, pale salt and gunmetal surfaces. Wide 35mm anamorphic cinema still, realistic hard rim light and dark negative space. Real skin and tactile costume textures where people are present. Powerful minimal silhouette. Avoid video game rendering.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:39:08+08:00",
+      "request_id": "2026122114390931188672DqrZVuyu",
+      "output": "canvas_media/PH_art02_I1_青雉_倦意_人物造型.jpg",
+      "sha256": "d07823ee5df35206f2e6e02f6cdfd9270838279ce02d2e7de4bc94ef982ca2ea",
+      "size": [
+        2848,
+        1600
+      ],
+      "completed": "2026-12-21T22:39:25+08:00",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-4.5/text-to-image",
+      "cost_usd": "0.04"
+    },
+    {
+      "code": "I2",
+      "group": "人物表情与光位",
+      "title": "赤犬 · 克制",
+      "kind": "人物造型",
+      "note": "把表情压在帽檐下面，只抬起一侧眼睛。",
+      "medium": "赛璐璐",
+      "engine": "banana",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "google/nano-banana-pro/text-to-image",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        },
+        "output_format": "png",
+        "response_format": "url"
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. An original close portrait of adult Admiral Sakazuki, Akainu of One Piece, facing left in three-quarter view, broad square granite jaw, short black sideburns, heavy brow. Wears a blank white peaked naval cap with black visor shadow, ivory officer coat and gold epaulette over a double-breasted wine-red suit, a red rose. One thin slash of orange reflected light cuts across the lower half of the face and the near eye just opens under the brim. Contained determination, mouth closed. Immense dark violet clouds behind. No insignia or letters on cap.\n\nAn exceptionally striking Japanese hand-drawn theatrical action anime key illustration. Assertive varying ink contours, exactly shaped cel shadows, vivid flat color planes, highly expressive silhouettes, stylized perspective and intentional empty areas. Ink splinters and graphic energy. No 3D rendering, no photographic gradients.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:39:10+08:00",
+      "request_id": "20261221143910796431639gKRMMImw",
+      "output": "canvas_media/PH_art02_I2_赤犬_克制_人物造型.png",
+      "sha256": "a7751ee5aa4bf660324704a79bc23b0bfe13e47b4d50bb261702724999da6af5",
+      "size": [
+        1376,
+        768
+      ],
+      "completed": "2026-12-21T22:39:46+08:00",
+      "upstream": "google-vertex",
+      "returned_model": "google/nano-banana-pro/text-to-image",
+      "cost_usd": "0.111771"
+    },
+    {
+      "code": "I3",
+      "group": "人物表情与光位",
+      "title": "同袍 · 决裂",
+      "kind": "人物造型",
+      "note": "把两张侧脸拉到同一高度，中间留一道海峡。",
+      "medium": "木刻版画",
+      "engine": "gpt",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "openai/gpt-image-2/text-to-image",
+      "params": {
+        "size": "2048x1152",
+        "quality": "medium",
+        "n": 1,
+        "provider": {
+          "service_tier": "standard"
+        },
+        "output_format": "png"
+      },
+      "inputs": [],
+      "prompt": "One single wide horizontal 16:9 still image. Original visual development for a maritime duel on an isolated volcanic island. An original dramatic double profile portrait in one composition, close faces of two adult naval admirals before their duel. Left Aokiji Kuzan of One Piece, tall narrow face, dark curly hair, lifted blue sleep mask on forehead, cool indigo shadow. Right Admiral Akainu Sakazuki, broad square jaw, white naval cap with a completely blank front and black visor, vermilion glow and rose at his collar. Two white high officer collars and golden epaulettes. Silhouettes almost meet, the vertical shape between the profiles forms a tiny narrow seaway with one distant warship. Perfectly controlled solemn expressions. No insignia.\n\nA hand printed monumental maritime color woodblock print. Intricate black keyblock carved lines, imperfect registration of vermilion and indigo ink, tarnished gold, parchment ivory and pitch-black masses. Elegant negative shapes, assertive stylization, flattened depth. Clean full bleed without any calligraphic marks or page furniture.\n\nOne finished image filling the canvas. No captions, signatures, characters of writing, letters, numbers, watermarks, stamps, logos, grids, borders or panels.",
+      "status": "ready",
+      "created": "2026-12-21T22:39:11+08:00",
+      "request_id": "20261221143912597011001qbbFbF4G",
+      "output": "canvas_media/PH_art02_I3_同袍_决裂_人物造型.png",
+      "sha256": "5fbe5653c73ded0ac177ad43f78bea2fffdf6be0bf8017a1e1f307e166070636",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:39:57+08:00",
+      "upstream": "Azure",
+      "returned_model": "openai/gpt-image-2/text-to-image",
+      "cost_usd": "0.034952"
+    }
+  ]
+}

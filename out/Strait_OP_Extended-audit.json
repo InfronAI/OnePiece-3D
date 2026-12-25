@@ -1,0 +1,47 @@
+{
+  "edition": "Plan B — Jump-PV Motion-Comic Extended Movie + Locked Act 2 Battle",
+  "h264_path": "/Users/apple/Projects/OnePiece-3D/out/Strait_OP_Extended_JP.mp4",
+  "h264_mb": 639.0,
+  "hevc_path": "/Users/apple/Projects/OnePiece-3D/out/Strait_OP_Extended_JP_HEVC.mp4",
+  "hevc_mb": 329.64,
+  "duration_s": 180.0,
+  "frames_rendered": 10800,
+  "act2_locked_frames": 4314,
+  "resolution": "1902x1080",
+  "fps": 60,
+  "streams": [
+    {
+      "type": "video",
+      "codec": "h264",
+      "lang": "und"
+    },
+    {
+      "type": "audio",
+      "codec": "aac",
+      "lang": "jpn"
+    },
+    {
+      "type": "audio",
+      "codec": "aac",
+      "lang": "und"
+    },
+    {
+      "type": "subtitle",
+      "codec": "mov_text",
+      "lang": "chi"
+    },
+    {
+      "type": "subtitle",
+      "codec": "mov_text",
+      "lang": "jpn"
+    }
+  ],
+  "audio_loudness": {
+    "LUFS": -14.8,
+    "LRA": 9.5,
+    "dBTP": -1.2
+  },
+  "official_dialogue_lines": 18,
+  "subtitle_cues": 42,
+  "render_elapsed_s": 1268.0
+}

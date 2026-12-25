@@ -1,0 +1,104 @@
+{
+  "previous": 24,
+  "revision": 25,
+  "script": 6,
+  "art": 10,
+  "cuts": [
+    {
+      "at": 0,
+      "title": "水珠还没落",
+      "decision": "保留",
+      "explanation": "湿绳、锈桩和垂下的水珠在同一平面。沿细绳找船，给后面的松紧变化留出起点。",
+      "before": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "after": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+      "boundary": "S01 首",
+      "script_before": "",
+      "script_after": "黑场里先响了一声，很轻，像有人咬断了线。晨光从锈红色缆桩背后漏过来。湿麻绳拧紧，一根沾着水珠的细丝突然弹直，水珠留在原处。"
+    },
+    {
+      "at": 45,
+      "title": "救人的手握成拳",
+      "decision": "保留",
+      "explanation": "岛在视线前方，右手戴着黑手套。下一段先留风声，延续拳头的姿态，别再握一次。",
+      "before": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "after": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "sha256": "cdfe654429f1dcef12c52d0e7a8c5576b53be4a20a6537909f0a3f1c91d225b1",
+      "boundary": "S01 尾　→　S02 首",
+      "script_before": "萨卡斯基眯眼，越过军舰，望向天边第二座岛的轮廓。那只刚刚替人解绳结的手攥成了拳。\n萨卡斯基「漏掉一个，下个岛怎么办？」",
+      "script_after": "接住上段结束时的姿态，不重复已发生的动作和台词。那只刚刚替人解绳结的手攥成了拳。"
+    },
+    {
+      "at": 90,
+      "title": "铆钉将出未出",
+      "decision": "换帧",
+      "explanation": "旧画面已经翻板倒悬。换到桥底，让五道红线沿支梁聚拢，左侧铆钉才刚松动。下一段从一声尖啸进入翻板。",
+      "before": "06_panels/storyboard_v05_03/F06a2_D06.png",
+      "after": "06_panels/storyboard_v05_03/F06a1_D06.png",
+      "sha256": "8ecb5f9c3ac776cd095806c3bd4813f63e3a08d36c8206bdf08f2ecc91d1c8b8",
+      "boundary": "S02 尾　→　S03 首",
+      "script_before": "那线红从铁板缝里透下来。隔着桥底看，五根指头的轮廓先后亮起。五道暗红沿不同的支梁向同一双脚追去。最前面一颗铆钉开始往外退。",
+      "script_after": "铆钉带着一声哨响弹出。桥板绕着仅剩的一排钉子翻了面。库赞两脚一下朝了天。镜头跟他翻过半圈，海面一下到了头顶，一段断梁贴着他的背往下砸。"
+    },
+    {
+      "at": 135,
+      "title": "断墩把两人隔开",
+      "decision": "换帧",
+      "explanation": "旧图把两人放在墙的同一面，还提前坐下了。改用远景，左边雪地，右边余热，两人分居断墩两侧。各向内踉跄，切近景才听到背撞石面的两声闷响。",
+      "before": "06_panels/storyboard_v05_03/F08a2_D08.png",
+      "after": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "sha256": "3e0f1a8313643481184605d70e24dc04d803f3ff7baedf53c08dc21c4a53f10b",
+      "boundary": "S03 尾　→　S04 首",
+      "script_before": "斜阳把桥墩的影子拉过冰面。黑影掠过同一块石头，短了一截。桥下新添了半人高的雪，背面却还在冒热气。那一小片阴凉，刚好挤得下两个人。\n字幕　第九日",
+      "script_after": "咚。库赞后背先撞上去，衬衫沿着粗石往上搓，人一路滑到底。墙的另一边传来同样一声。萨卡斯基坐下时还抬着拳头，过了片刻才想起放下。"
+    },
+    {
+      "at": 180,
+      "title": "先看见铁锈发红",
+      "decision": "换帧",
+      "explanation": "旧图两人已经蹬地。现在库赞指尖还留在地面，铁锈冒出第一缕烟，目光斜过去。先听隔壁鞋底刮砂，再收手。",
+      "before": "06_panels/storyboard_v05_03/F10a3_D10.png",
+      "after": "06_panels/storyboard_v05_03/F10a2_D10.png",
+      "sha256": "c0a3acb73e05fdeb2d38e48cb3c02944c9a2558c10695cd0e14362b5a81f67cd",
+      "boundary": "S04 尾　→　S05 首",
+      "script_before": "身后没动静。库赞掌下几粒铁锈一颗接一颗由黑转红。指尖起了一缕白烟。他的眼睛往墙角斜了一下。",
+      "script_after": "一声短促的砂石刮擦。桥墩那边，萨卡斯基后脚蹬地，鞋底推出一扇碎砂。这边，库赞收手、沉腰，背脊刚离开石面，两人几乎贴着桥墩同时转身。"
+    },
+    {
+      "at": 225,
+      "title": "鞋跟落下，五指未合",
+      "decision": "换帧",
+      "explanation": "旧图已经扣住了脚踝。俯看鞋跟落回冰面破口，暗红五指在冰下敞开。下一段才破冰、合指、掉刀。",
+      "before": "06_panels/storyboard_v05_03/F12b3_D12.png",
+      "after": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "sha256": "4ddf0fc7265914e1592ba4759bbfd0a66c62f8c49ea21f48e35bf57539768c8f",
+      "boundary": "S05 尾　→　S06 首",
+      "script_before": "库赞猛地往脚底送冰，想把自己顶出圈外。一小截冰楔已经把鞋跟抬了起来。脚弓内侧那道暗红突然一亮，冰楔从中间化空。鞋跟重新落下，正好落进掌心。",
+      "script_after": "五根裹着黑岩壳的手指破冰而出，扣死脚踝。库赞右手一松，冰刀从手里脱了出去。"
+    },
+    {
+      "at": 270,
+      "title": "伸手去摸衣袋",
+      "decision": "保留",
+      "explanation": "跪姿、垂下的视线和摸向胸前的黑手套都接得上。下一段从衣袋里取出电话虫。",
+      "before": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "after": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "sha256": "72458a01e5aeab107953a83dc6f041f5eaddc6fadd295a6d2277a63509d1af14",
+      "boundary": "S06 尾　→　S07 首",
+      "script_before": "萨卡斯基望着他，开口时气还没喘匀。后半句放低了声音。\n萨卡斯基「你说你输了。我听见了。」\n他想站起来。左掌刚一离地，两膝就重重跪了回去。库赞的目光跟着往下一落。萨卡斯基别开脸，伸手去摸胸前的衣袋。",
+      "script_after": "接住上段结束时的姿态，不重复已发生的动作和台词。萨卡斯基别开脸，伸手去摸胸前的衣袋。"
+    },
+    {
+      "at": 300,
+      "title": "两只空袖口之间",
+      "decision": "补帧",
+      "explanation": "补上最后一张可见画面。红紫袖口已经分开，水纹还在。总剪时再切黑，最后一声水响留在黑场里。",
+      "before": "",
+      "after": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "sha256": "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd",
+      "boundary": "S07 尾",
+      "script_before": "画面只剩两只袖口之间一圈很小的水纹。切黑。一声水响。",
+      "script_after": ""
+    }
+  ]
+}

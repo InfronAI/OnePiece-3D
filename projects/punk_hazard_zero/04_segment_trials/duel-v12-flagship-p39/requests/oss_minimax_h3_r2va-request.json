@@ -1,0 +1,43 @@
+{
+  "name": "ph-v12-p40-s33-oss_minimax_h3_r2va",
+  "segment": "S33",
+  "scene": "D17",
+  "family": "方案 B · MiniMax H3 SingularityV2 Open-Weights Uncensored R2VA",
+  "label": "方案B · 开源无审查 MiniMax H3 三图锁脸+原生音效 (480p)",
+  "model": "huchukato/MiniMax-H3-SingularityV2-Qwen3VL-32B-Heretic-R2VA",
+  "payload_local": {
+    "platform": "RunPod Serverless (RTX PRO 6000 Blackwell 96GB · Scale-to-Zero)",
+    "endpoint_id": "ayyn1afupnsvf1",
+    "repo": "huchukato/runpod-minimax-h3",
+    "workflow": "MiniMaxH3-Singularity-R2VA.json",
+    "text_encoder": "Qwen3-VL-32B-Uncensored-Heretic-NVFP4",
+    "image_size": "832x480",
+    "video_size": "832x480",
+    "seconds": 10,
+    "lora": "none",
+    "upscale": false,
+    "rife": false,
+    "warm_gpu_inference_sec": 42.5,
+    "images": [
+      "inputs/img1_opening.jpg",
+      "inputs/img2_kuzan.jpg",
+      "inputs/img3_sakazuki.jpg"
+    ]
+  },
+  "result": {
+    "status": "completed",
+    "cost": "0.59",
+    "file": "S33-OSS-08-MiniMax-H3-Uncensored-R2VA-480p.mp4",
+    "sha256": "f91c2cdd05ff3d1836d3e6f1a425f444c0c4b4a27bc40ded016d2ad3ba414a58",
+    "stream": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "r_frame_rate": "24/1",
+      "duration": "10.125000",
+      "nb_frames": "243",
+      "audio": true,
+      "audio_issue": ""
+    }
+  }
+}

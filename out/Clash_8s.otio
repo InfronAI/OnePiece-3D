@@ -1,0 +1,401 @@
+{
+  "OTIO_SCHEMA": "Timeline.1",
+  "metadata": {
+    "strait": {
+      "width": 1920,
+      "height": 1080,
+      "frame_rate": 24,
+      "frames": 192
+    }
+  },
+  "name": "冰火对冲 · 3D 预演",
+  "global_start_time": {
+    "OTIO_SCHEMA": "RationalTime.1",
+    "value": 0.0,
+    "rate": 24.0
+  },
+  "tracks": {
+    "OTIO_SCHEMA": "Stack.1",
+    "metadata": {},
+    "name": "tracks",
+    "source_range": null,
+    "effects": [],
+    "markers": [],
+    "enabled": true,
+    "color": null,
+    "children": [
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "metadata": {},
+        "name": "V1  3D 预演",
+        "source_range": null,
+        "effects": [],
+        "markers": [],
+        "enabled": true,
+        "color": null,
+        "kind": "Video",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "establish",
+                "chapter": "对冲",
+                "first": 0,
+                "end": 48
+              }
+            },
+            "name": "01  海峡",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 48.0,
+                "rate": 24.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Clash_8s.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 192.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Clash_8s.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "ice",
+                "chapter": "对冲",
+                "first": 48,
+                "end": 79
+              }
+            },
+            "name": "02  棱枪",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 48.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 31.0,
+                "rate": 24.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Clash_8s.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 192.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Clash_8s.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "ring",
+                "chapter": "对冲",
+                "first": 79,
+                "end": 113
+              }
+            },
+            "name": "03  熔环",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 79.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 34.0,
+                "rate": 24.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Clash_8s.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 192.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Clash_8s.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "approach",
+                "chapter": "对冲",
+                "first": 113,
+                "end": 144
+              }
+            },
+            "name": "04  加速",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 113.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 31.0,
+                "rate": 24.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Clash_8s.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 192.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Clash_8s.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "impact",
+                "chapter": "对冲",
+                "first": 144,
+                "end": 192
+              }
+            },
+            "name": "05  爆发",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 144.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 48.0,
+                "rate": 24.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "武器接触",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 144.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2.0,
+                    "rate": 24.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "白闪",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 146.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3.0,
+                    "rate": 24.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Clash_8s.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 192.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Clash_8s.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          }
+        ]
+      },
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "metadata": {},
+        "name": "A1  立体声",
+        "source_range": null,
+        "effects": [],
+        "markers": [],
+        "enabled": true,
+        "color": null,
+        "kind": "Audio",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {},
+            "name": "全片混音",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 48000.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 384000.0,
+                "rate": 48000.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "clash.wav",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 48000.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 384000.0,
+                    "rate": 48000.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "clash.wav"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          }
+        ]
+      }
+    ]
+  }
+}

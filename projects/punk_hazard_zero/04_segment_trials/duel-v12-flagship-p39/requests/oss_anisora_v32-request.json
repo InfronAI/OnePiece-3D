@@ -1,0 +1,33 @@
+{
+  "name": "ph-v12-p40-s33-oss_anisora_v32",
+  "segment": "S33",
+  "scene": "D17",
+  "family": "方案 A · Bilibili Index-AniSora V3.2 (二次元作画特化)",
+  "label": "方案A · B站 Index-AniSora V3.2 番剧特化",
+  "model": "bilibili/Index-AniSora-V3.2-Wan2.2-I2V",
+  "payload_local": {
+    "platform": "RunPod Serverless LoRA Endpoint (Safety Off)",
+    "endpoint_id": "wan-2-2-t2v-720-lora",
+    "lora_weights": "Wan2_2_I2V_AniSora_3_2_HIGH_rank_64_fp16.safetensors",
+    "lora_scale": 1.0,
+    "duration": 5,
+    "enable_safety_checker": false,
+    "image": "inputs/img1_opening.jpg"
+  },
+  "result": {
+    "status": "completed",
+    "cost": "0.35",
+    "file": "S33-OSS-05-Index-AniSora-V3.2-RunPod.mp4",
+    "sha256": "00926a56116db8c90c4f41af7390a808f08fef73d43e626bd3276ec5b6bb6ada",
+    "stream": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "duration": "5.366667",
+      "nb_frames": "161",
+      "audio": false,
+      "audio_issue": "开源基座无原生音轨"
+    }
+  }
+}

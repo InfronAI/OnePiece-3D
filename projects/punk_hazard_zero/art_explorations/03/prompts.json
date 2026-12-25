@@ -1,0 +1,870 @@
+{
+  "round": 3,
+  "provider": "Infron.ai",
+  "entries": [
+    {
+      "code": "J1",
+      "group": "青雉的造型",
+      "title": "风中的长衣",
+      "kind": "人物造型",
+      "note": "看海风如何从肩章下掀起大衣，拉出一道长斜线。",
+      "medium": "实景服装",
+      "engine": "kling4",
+      "label": "Kling Image 4.0",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "kling/kling-image-4.0/text-to-image",
+      "params": {
+        "n": 1,
+        "aspect_ratio": "16:9",
+        "resolution": "2k",
+        "output_format": "png",
+        "response_format": "url",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Aokiji (Kuzan) from One Piece, an adult male naval admiral in his late forties. Towering, lean with a long, tired, angular face, deep tan skin, dark eyes and an abundance of shoulder length jet-black curly hair. A turquoise sleep mask pushed up on his forehead, navy shirt, crisp ivory double breasted suit, white officer coat draped over his shoulders like a cape, worn gold epaulettes.\nA full body costume fitting brought onto an icy pier, subject standing at the left of the frame with his body turned away and looking back at us over the edge of his shoulder. Both boots visible. A hard gust sweeps his sea-salt weathered greatcoat out to the right, a vast almost triangular silhouette against an overcast blue-hour ocean. One hand in his pocket. Photorealistic live-action movie still, 50mm lens, fabric weave, faint stubble and breath, overcast cool daylight, fine grain, unusually subdued ice effect. A real man on a real location.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:52:28+08:00",
+      "request_id": "202612211452293273841853dgL4BsD",
+      "output": "canvas_media/PH_art03_J1_风中的长衣_人物造型.png",
+      "sha256": "95b7e7048f718d464a7d54461162cda58cdf148b023bb03000e22f2663fff64a",
+      "size": [
+        2720,
+        1536
+      ],
+      "completed": "2026-12-21T22:53:46+08:00",
+      "returned_model": "kling/kling-image-4.0/text-to-image",
+      "cost_usd": "0.063",
+      "upstream": "Kling AI"
+    },
+    {
+      "code": "J2",
+      "group": "青雉的造型",
+      "title": "潮湿的白",
+      "kind": "人物造型",
+      "note": "把冷色藏在白衣暗部，发梢和眼罩留下最亮的水光。",
+      "medium": "不透明水彩",
+      "engine": "qwen3",
+      "label": "Qwen Image 3.0 Pro",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "qwen/qwen-image-3.0/pro/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2048*1152",
+        "watermark": false,
+        "enable_prompt_expansion": false,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Aokiji (Kuzan) from One Piece, an adult male naval admiral in his late forties. Towering, lean with a long, tired, angular face, deep tan skin, dark eyes and an abundance of shoulder length jet-black curly hair. A turquoise sleep mask pushed up on his forehead, navy shirt, crisp ivory double breasted suit, white officer coat draped over his shoulders like a cape, worn gold epaulettes.\nA loose hand-painted portrait in opaque gouache on coarse gray stock. Side-on waist-up, chin resting on one bent gloved hand as he sits on a coil of mooring rope, gazing across a cloud-white sea. His wet curls gather around the sleep mask. Strong foreshortening of the near knee. Large blocky lavender and pale turquoise shadows inside the folds of his ivory costume, speckled highlights from salt spray, warm skin, soft scumbled edges, visibly dry paint and tactile flat brushstrokes.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:52:30+08:00",
+      "request_id": "20261221145230936713927aV9MfVrI",
+      "output": "canvas_media/PH_art03_J2_潮湿的白_人物造型.png",
+      "sha256": "2da8b51c617de9941b197b8c20d5aa0774eefde5cd20a27fe432475136d5bc1a",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:52:59+08:00",
+      "upstream": "alibaba/sg",
+      "returned_model": "qwen/qwen-image-3.0/pro/text-to-image",
+      "cost_usd": "0.075"
+    },
+    {
+      "code": "J3",
+      "group": "青雉的造型",
+      "title": "下沉的目光",
+      "kind": "人物造型",
+      "note": "让百叶窗投影切过半张脸，眼神藏在暗处。",
+      "medium": "胶片黑色电影",
+      "engine": "grok2",
+      "label": "Grok Imagine 2.0",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "x-ai/grok-imagine-image-2.0/text-to-image",
+      "params": {
+        "n": 1,
+        "aspect_ratio": "16:9",
+        "resolution": "1k",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Aokiji (Kuzan) from One Piece, an adult male naval admiral in his late forties. Towering, lean with a long, tired, angular face, deep tan skin, dark eyes and an abundance of shoulder length jet-black curly hair. A turquoise sleep mask pushed up on his forehead, navy shirt, crisp ivory double breasted suit, white officer coat draped over his shoulders like a cape, worn gold epaulettes.\nA stark 1940s black-and-white optical film noir close-up. Rectangular bands of light from naval shutters cross his tired eyes; the battered goggles slip sideways in his hair. Eyes looking down, one hard catchlight, beard shadow, chiaroscuro, rich crushed blacks, silver nitrate grain. Touch of blue only inside the glass lens of his sleep mask. Black rain falling outside a porthole. A candid photograph of a real, unglamorous, imposing man. Graphic use of almost black empty space.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:52:31+08:00",
+      "request_id": "202612211452326536941595CKY48is",
+      "output": "canvas_media/PH_art03_J3_下沉的目光_人物造型.jpg",
+      "sha256": "e8145ad3633903fae161ef8a391c8cc2759fbb4694ae2312edadc97a07bdf9af",
+      "size": [
+        1280,
+        720
+      ],
+      "completed": "2026-12-21T22:54:12+08:00",
+      "upstream": "xAI",
+      "returned_model": "x-ai/grok-imagine-image-2.0/text-to-image",
+      "cost_usd": "0.048"
+    },
+    {
+      "code": "J4",
+      "group": "青雉的造型",
+      "title": "候船的人",
+      "kind": "人物造型",
+      "note": "用弯背、长腿和低垂的肩膀做出松弛感。",
+      "medium": "剪纸与布偶",
+      "engine": "mai27",
+      "label": "MAI Image 2.7",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "microsoft/mai-image-2.7/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "1536x864",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Aokiji (Kuzan) from One Piece, an adult male naval admiral in his late forties. Towering, lean with a long, tired, angular face, deep tan skin, dark eyes and an abundance of shoulder length jet-black curly hair. A turquoise sleep mask pushed up on his forehead, navy shirt, crisp ivory double breasted suit, white officer coat draped over his shoulders like a cape, worn gold epaulettes.\nA meticulously lit hand-made physical paper and cloth puppet, dimensional matte miniature theatre. Long limbs, sculpted angular expressive face, densely knotted black thread curls and an embroidered sleep mask. Full figure seated sideways on an enormous rusty anchor, legs hanging, visibly tired, one shoulder drooping. Indigo paper ocean and a cut-paper moon casting long shadows. Scissors-cut shapes, ragged edges, real visible fibers. Elegant old European theatrical design, mature somber proportion, striking silhouette and depth.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:52:33+08:00",
+      "request_id": "20261221145234371264563ogqctSBf",
+      "output": "canvas_media/PH_art03_J4_候船的人_人物造型.png",
+      "sha256": "62209ca2549d934504632eee1c8dd4e08ceb165963edb5e8bf6d9c2351571791",
+      "size": [
+        1536,
+        864
+      ],
+      "completed": "2026-12-21T22:53:20+08:00",
+      "upstream": "Azure",
+      "returned_model": "microsoft/mai-image-2.7/text-to-image",
+      "cost_usd": "0.045374"
+    },
+    {
+      "code": "K1",
+      "group": "赤犬与原创造型对照",
+      "title": "军礼服",
+      "kind": "人物造型",
+      "note": "看双排扣和厚垫肩能否让人物站着就有压迫感。",
+      "medium": "实景服装",
+      "engine": "nb3",
+      "label": "Nano Banana 3",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "google/gemini-nano-banana-3/text-to-image",
+      "params": {
+        "resolution": "1K",
+        "aspect_ratio": "16:9",
+        "output_format": "png",
+        "enable_web_search": false,
+        "enable_image_search": false,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Akainu (Sakazuki) from One Piece, an adult naval admiral in his fifties. Wide muscular build, square jaw, deep brow crease and severe eyes in shadow under a plain white marine baseball cap with dark visor, close-cropped black hair, wine-red double-breasted suit over an open tropical shirt, a red rose on his lapel. An ivory admirals coat with heavy gold epaulettes draped on his shoulders.\nA low three-quarter view of his full body from the pier deck, boots planted wide in the wet. He holds a slow steady gaze towards the horizon, both hands locked behind his back. Photographic live-action costume design test at a real battleship anchorage in gusting rain, salt-encrusted wool, double rows of brass buttons, dense padded shoulders, folded red rose, faint warm bounce from a distant furnace under his white cape. Dark green-gray sky. Monumental silhouette, natural skin detail.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:52:35+08:00",
+      "request_id": "2026122114523691344294QKhSTtGM",
+      "output": "canvas_media/PH_art03_K1_军礼服_人物造型.jpg",
+      "sha256": "ba09f7bd0b293896913f81739076ac2ded2edb7c5e542ee7201b786a2b9f64d5",
+      "size": [
+        1344,
+        756
+      ],
+      "completed": "2026-12-21T22:53:04+08:00",
+      "upstream": "google-ai-studio",
+      "returned_model": "google/gemini-nano-banana-3/text-to-image",
+      "cost_usd": "0.053261"
+    },
+    {
+      "code": "K2",
+      "group": "赤犬与原创造型对照",
+      "title": "火山的背面",
+      "kind": "人物造型",
+      "note": "正背两种角度并置，比较红西装和白大衣的轮廓。",
+      "medium": "厚涂油画",
+      "engine": "wan27",
+      "label": "Wan 2.7 Pro",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "wan/wan2.7/pro/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2048*1152",
+        "watermark": false,
+        "sequential_image_generation": "disabled",
+        "output_format": "png",
+        "response_format": "url",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Akainu (Sakazuki) from One Piece, an adult naval admiral in his fifties. Wide muscular build, square jaw, deep brow crease and severe eyes in shadow under a plain white marine baseball cap with dark visor, close-cropped black hair, wine-red double-breasted suit over an open tropical shirt, a red rose on his lapel. An ivory admirals coat with heavy gold epaulettes draped on his shoulders.\nA monumental expressionist oil painting built with a palette knife, seen nearly from behind. He turns his head in profile; the red collar cuts across the back of his immense neck. His blank ivory greatcoat blocks nearly two thirds of the picture like a mountain. On the far right beyond his shoulder a tiny active volcano on a sea horizon exhales a column of black ash. Thick sculpted oil impasto, dirty ivory and soot, shock of vermilion at the crater. Powerful back silhouette.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:52:36+08:00",
+      "request_id": "20261221145237832927274Nttpo3WT",
+      "output": "canvas_media/PH_art03_K2_火山的背面_人物造型.png",
+      "sha256": "f022133359e69c8e3f2254202d97cbfed3813e0ce9f6226fbdb49b9a73aaac91",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:53:07+08:00",
+      "upstream": "alibaba/sg",
+      "returned_model": "wan/wan2.7/pro/text-to-image",
+      "cost_usd": "0.0525"
+    },
+    {
+      "code": "K3",
+      "group": "赤犬与原创造型对照",
+      "title": "熔炉守望者 · 原创对照",
+      "kind": "人物造型",
+      "note": "原创造型对照，试试用黄铜面罩和旧皮革表现高热与威严。",
+      "medium": "工业服装设计",
+      "engine": "sd55",
+      "label": "Seedream 5.5",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "bytedance/seedream-5.5/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. An original costume design for the idea of volcanic authority. This is an unrelated new character, a grizzled sixty year old lighthouse warden with a clean-shaved head, dark complexion, a cropped white beard and a scar through one eyebrow, wearing a slate industrial leather rain hood with a brass visor, slate workwear, rust red heatproof apron. No naval uniform.\nTightly cropped hand painted profile portrait at a furnace. The half lifted hammered brass visor catches a single crescent of orange reflection. Its shadow crosses one intensely focused eye, soot deposits trapped at the eyebrow, heavyweight stitched rubber hood. Atmosphere of a pressure chamber. Smoky olive and iron with one copper accent, carved forms, dry tempera on rough canvas.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:27+08:00",
+      "request_id": "2026122114552822367548IMy9n03r",
+      "output": "canvas_media/PH_art03_K3_熔炉守望者_人物造型.png",
+      "sha256": "82f9182a77e2409e30b32baa2a1e438910656c95fc2f03adbddbca7822815309",
+      "size": [
+        2816,
+        1584
+      ],
+      "completed": "2026-12-21T22:56:00+08:00",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-5.5/text-to-image",
+      "cost_usd": "0.035"
+    },
+    {
+      "code": "K4",
+      "group": "赤犬与原创造型对照",
+      "title": "赤色制服",
+      "kind": "人物造型",
+      "note": "研究大衣、帽檐、领口三条斜线形成的硬轮廓。",
+      "medium": "几何海报",
+      "engine": "sun26",
+      "label": "GPT Image 2.6 Sunburst",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "openai/gpt-image-2.6-sunburst/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "1536x864",
+        "quality": "medium",
+        "output_format": "png",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Akainu (Sakazuki) from One Piece, an adult naval admiral in his fifties. Wide muscular build, square jaw, deep brow crease and severe eyes in shadow under a plain white marine baseball cap with dark visor, close-cropped black hair, wine-red double-breasted suit over an open tropical shirt, a red rose on his lapel. An ivory admirals coat with heavy gold epaulettes draped on his shoulders.\nA bold mid-century constructivist screen print. Upper body filling the frame, hands pulling the black tie of his deep-red uniform taut, jaw clenched, with a blank black visor over his eyes. A tilted triangular wedge of ivory coat with a single vermilion lapel rose against a massive black trapezoid of a naval funnel. Just four flat inks: oxblood, black, dirty cream and a harsh spot of yellow. Deliberate misregistration, cropped diagonal geometry. Strong adult human anatomy with no exaggeration of hands. No typography.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:52:40+08:00",
+      "request_id": "2026122114524152583691sjuay6MQ",
+      "output": "canvas_media/PH_art03_K4_赤色制服_人物造型.png",
+      "sha256": "bc44d6c0839dc3cd04947c7094a9bbf20beb6a0bc25cc12928c5cbc19fc68b9d",
+      "size": [
+        1536,
+        864
+      ],
+      "completed": "2026-12-21T22:53:23+08:00",
+      "upstream": "OpenAI",
+      "returned_model": "openai/gpt-image-2.6-sunburst/text-to-image",
+      "cost_usd": "0.0291"
+    },
+    {
+      "code": "L1",
+      "group": "场景与空间",
+      "title": "环形船坞",
+      "kind": "场景氛围",
+      "note": "一圈圈台阶把人围在中央，边缘的脚手架能否作为退路。",
+      "medium": "工业剖面",
+      "engine": "wan27",
+      "label": "Wan 2.7 Pro",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "wan/wan2.7/pro/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2048*1152",
+        "watermark": false,
+        "sequential_image_generation": "disabled",
+        "output_format": "png",
+        "response_format": "url",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. The deserted volcanic naval island of Punk Hazard before the duel. No people, no figures.\nA vertiginous view from one wall of a gigantic, empty, half-drained ocean dry dock: a deep, narrow monumental trench recedes into the far distant sun. Towering concentric concrete steps streaked with rust, cod-gray scaffolding, clusters of tiny ladders, pearl white salt stains, green-black water in a long line along the bottom like a dueling piste. Hand-drafted hard-surface background art with extremely fine steel-nib detail, colored with delicate washes of celadon, rust and old bone. Precise atmospheric perspective.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:28+08:00",
+      "request_id": "20261221145529466212809AOegp0GK",
+      "output": "canvas_media/PH_art03_L1_排水船坞_场景氛围.png",
+      "sha256": "ab4a9bb1326234c975f5af568587b9de07395ebc56b97ff29da35fc64352fffc",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:56:41+08:00",
+      "upstream": "alibaba/sg",
+      "returned_model": "wan/wan2.7/pro/text-to-image",
+      "cost_usd": "0.0525"
+    },
+    {
+      "code": "L2",
+      "group": "场景与空间",
+      "title": "浮冰教堂",
+      "kind": "场景氛围",
+      "note": "借冰柱上的搁浅船交代尺度，留一道天光给人物。",
+      "medium": "玻璃建筑",
+      "engine": "mai27",
+      "label": "MAI Image 2.7",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "microsoft/mai-image-2.7/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "1536x864",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. The deserted volcanic naval island of Punk Hazard before the duel. No people, no figures.\nThe interior of an immense glacier grotto, hexagonal fluted columns of aquamarine glassy ice soar upward like architectural organ pipes in a cathedral. Broken suspended hull of one tiny timber gunboat embedded high above in one column. A central narrow path of dry black rocks and an overhead shaft of pale lemon daylight hitting the wet sand like a stage. Convincing natural scale, wide lens architectural photograph, subtle caustic refractions playing across the walls. A solemn empty room carved by nature, no literal church furniture.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:30+08:00",
+      "request_id": "202612211455312374562255xn9Yg65",
+      "output": "canvas_media/PH_art03_L2_浮冰教堂_场景氛围.png",
+      "sha256": "6a73055d19163d70f808529d56d0a170b8af6941c58ed0dc7c3c62589d2d9c4d",
+      "size": [
+        1536,
+        864
+      ],
+      "completed": "2026-12-21T22:56:44+08:00",
+      "upstream": "Azure",
+      "returned_model": "microsoft/mai-image-2.7/text-to-image",
+      "cost_usd": "0.045039"
+    },
+    {
+      "code": "L3",
+      "group": "场景与空间",
+      "title": "黑沙月湾",
+      "kind": "场景氛围",
+      "note": "两舰分守月牙两端，沙滩成为一条狭窄的通道。",
+      "medium": "航拍摄影",
+      "engine": "nb3",
+      "label": "Nano Banana 3",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "google/gemini-nano-banana-3/text-to-image",
+      "params": {
+        "resolution": "1K",
+        "aspect_ratio": "16:9",
+        "output_format": "png",
+        "enable_web_search": false,
+        "enable_image_search": false,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. The deserted volcanic naval island of Punk Hazard before the duel. No people, no figures.\nA near-vertical 65mm aerial film still of a remarkable sickle-shaped black volcanic sandbar dividing luminous seafoam jade surf and the still brown-red mineral water of a circular geothermal lake. Two miniature iron naval gunships moored at the opposite tips of the sandbar. Discrete mustard sulfur stains. The composition reads like a precise abstract ink brushstroke carved into the sea, absolutely real geology, cold milky hazy light, immense scale, no sky.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:32+08:00",
+      "request_id": "20261221145532993593235sDEryaEW",
+      "output": "canvas_media/PH_art03_L3_黑沙月湾_场景氛围.jpg",
+      "sha256": "7f7063602ccbdecd1eddc1039908bd758ab6df75bfb595c891543047839439c5",
+      "size": [
+        1344,
+        756
+      ],
+      "completed": "2026-12-21T22:56:05+08:00",
+      "upstream": "google-ai-studio",
+      "returned_model": "google/gemini-nano-banana-3/text-to-image",
+      "cost_usd": "0.052148"
+    },
+    {
+      "code": "L4",
+      "group": "场景与空间",
+      "title": "吊桥尽头",
+      "kind": "场景氛围",
+      "note": "把前后景压成几层，试出走到尽头无路可退的感觉。",
+      "medium": "舞台模型",
+      "engine": "sun26",
+      "label": "GPT Image 2.6 Sunburst",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "openai/gpt-image-2.6-sunburst/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "1536x864",
+        "quality": "medium",
+        "output_format": "png",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. The deserted volcanic naval island of Punk Hazard before the duel. No people, no figures.\nPractical museum maquette for a tragic opera. Across the full width, an absurdly long thin wooden suspension bridge lashes two broken black basalt sea stacks together. The center of the bridge is a delicate curve against three layers of dusty pink fog and a lone coral sun. We see the gatehouse, a tangle of hand-tied taut threads, warning pennants, rough volcanic miniature texture, cut-out gulls and a tiny ladder. Dramatic bilateral symmetry interrupted by one stone tower. Underlit by blue sea. Hand-painted, cinematic miniature photography with shallow focus.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:33+08:00",
+      "request_id": "20261221145534585751320wZfViFNE",
+      "output": "canvas_media/PH_art03_L4_吊桥尽头_场景氛围.png",
+      "sha256": "cdf5b89bb9a42c10f9334457c769089c01507a37a6a2846008dd5ed076c41d49",
+      "size": [
+        1536,
+        864
+      ],
+      "completed": "2026-12-21T22:56:47+08:00",
+      "upstream": "OpenAI",
+      "returned_model": "openai/gpt-image-2.6-sunburst/text-to-image",
+      "cost_usd": "0.02873"
+    },
+    {
+      "code": "M1",
+      "group": "打斗与节奏",
+      "title": "拔刀前一拍",
+      "kind": "打斗节奏",
+      "note": "两个远景剪影隔着大片留白对峙，只有拳头上一点红。",
+      "medium": "长停顿",
+      "engine": "sd55",
+      "label": "Seedream 5.5",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "bytedance/seedream-5.5/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Two tiny original anonymous silhouettes, both in plain dark wool coats, at a vast arctic dock.\nLocked wide lateral view in a samurai standoff. The small rivals stand VERY far apart at opposite edges of a flat charcoal breakwater, sleeves barely stirring, feet grounded, no attacking yet. One thin ice sabre points down and an ember smolders in a fist. The tremendous static white sea haze filling the empty interval between them is the subject. An austere brush-and-ink monochrome spread on textured washi with a single red ember. Masterly empty space, bold silhouette.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:35+08:00",
+      "request_id": "202612211455363227319562R94CosJ",
+      "output": "canvas_media/PH_art03_M1_拔刀前一拍_打斗节奏.png",
+      "sha256": "b2c6d605cc7082f434cc2a4a29aed03e2245bac02be11b16e6a524ab72cf40d5",
+      "size": [
+        2816,
+        1584
+      ],
+      "completed": "2026-12-21T22:56:10+08:00",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-5.5/text-to-image",
+      "cost_usd": "0.035"
+    },
+    {
+      "code": "M2",
+      "group": "打斗与节奏",
+      "title": "迎面突进",
+      "kind": "打斗节奏",
+      "note": "倾斜甲板压低视线，两条速度线在冰刀和熔拳间交会。",
+      "medium": "极快横移",
+      "engine": "kling4",
+      "label": "Kling Image 4.0",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "kling/kling-image-4.0/text-to-image",
+      "params": {
+        "n": 1,
+        "aspect_ratio": "16:9",
+        "resolution": "2k",
+        "output_format": "png",
+        "response_format": "url",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Two tiny original anonymous silhouettes, both in plain dark wool coats, at a vast arctic dock.\nMidair instant of a blisteringly fast horizontal pass, seen from below the deck rail. Rivals lunge in opposite directions, their moving backs about to brush, faces in sharp side profile. The thin diagonal arc of a blue ice sabre crosses the trail of a heavy red-hot rock fist. Trailing capes and broken white horizontal speed strokes, an extreme foreground railing whipping past. Polished dynamic theatrical anime drawing with razor sharp ink contours, cool cobalt and burnt orange, strong asymmetric foreshortening, crisp silhouettes, no blood.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:37+08:00",
+      "request_id": "20261221145538538262520PSYCSsE",
+      "output": "canvas_media/PH_art03_M2_错身_打斗节奏.png",
+      "sha256": "8756a6b53b08f1c330a2d696575a796718d9e9cbeedf058a14a0a11c85a89e6f",
+      "size": [
+        2720,
+        1536
+      ],
+      "completed": "2026-12-21T22:56:52+08:00",
+      "upstream": "Kling AI",
+      "returned_model": "kling/kling-image-4.0/text-to-image",
+      "cost_usd": "0.063"
+    },
+    {
+      "code": "M3",
+      "group": "打斗与节奏",
+      "title": "雨中格挡",
+      "kind": "打斗节奏",
+      "note": "雨滴从前臂弹开，试试贴身格挡的力度。",
+      "medium": "近身短打",
+      "engine": "grok2",
+      "label": "Grok Imagine 2.0",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "x-ai/grok-imagine-image-2.0/text-to-image",
+      "params": {
+        "n": 1,
+        "aspect_ratio": "16:9",
+        "resolution": "1k",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Two tiny original anonymous silhouettes, both in plain dark wool coats, at a vast arctic dock.\nClaustrophobic medium view at elbow height, a technical boxing parry in a brutal downpour. On left, Kuzan firmly braces his frosted bent forearm against a rock-coated punch thrown from the right by Sakazuki. Low shoulders, tucked chins, clenched jaws, overlapping sleeve folds, twisting spines. Only one near arm from each man, other hands out of frame. Slender spatter of water lifts off the sleeves. Hard flash sports photo from ringside, photographic natural anatomy, grungy film grain, cobalt black shadows. No blood.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:38+08:00",
+      "request_id": "20261221145539634856341m67G12gq",
+      "output": "canvas_media/PH_art03_M3_肘下封拳_打斗节奏.jpg",
+      "sha256": "cf3cc472796f7d28e4be15e6fda29548e50afe54d70019f428160ab5db1fcfd7",
+      "size": [
+        1280,
+        720
+      ],
+      "completed": "2026-12-21T22:56:55+08:00",
+      "upstream": "xAI",
+      "returned_model": "x-ai/grok-imagine-image-2.0/text-to-image",
+      "cost_usd": "0.048"
+    },
+    {
+      "code": "M4",
+      "group": "打斗与节奏",
+      "title": "退潮之后",
+      "kind": "打斗节奏",
+      "note": "两人一坐一立，远处的水墙继续落下。",
+      "medium": "余震与停顿",
+      "engine": "qwen3",
+      "label": "Qwen Image 3.0 Pro",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "qwen/qwen-image-3.0/pro/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2048*1152",
+        "watermark": false,
+        "enable_prompt_expansion": false,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Two tiny original anonymous silhouettes, both in plain dark wool coats, at a vast arctic dock.\nExtremely wide scene AFTER the collision, the rivals small and separated. White-coated Kuzan crouches on one knee, a hand at the ground, left edge. Sakazuki stands turned away far right. A perfectly straight broad canyon has been ripped into the black sea, high water falling slowly back like twin colossal curtains behind them. A few stones and droplets caught in the air. Hand-rendered pastel and charcoal on smoky blue paper. Deep charcoal silhouettes, chalky white streaks, a single rift of deep red. Quiet grandeur.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:40+08:00",
+      "request_id": "20261221145541187131732t33X0nbI",
+      "output": "canvas_media/PH_art03_M4_退潮之后_打斗节奏.png",
+      "sha256": "968a471aed1e4a537cce0f881b520b745016c670e654d73c71c32434186e6174",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:56:15+08:00",
+      "upstream": "alibaba/sg",
+      "returned_model": "qwen/qwen-image-3.0/pro/text-to-image",
+      "cost_usd": "0.075"
+    },
+    {
+      "code": "P1",
+      "group": "微观材质与道具",
+      "title": "旧眼罩",
+      "kind": "道具细节",
+      "note": "水珠映着远处的火，纤维边缘结了一圈细冰。",
+      "medium": "微距摄影",
+      "engine": "grok2",
+      "label": "Grok Imagine 2.0",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "x-ai/grok-imagine-image-2.0/text-to-image",
+      "params": {
+        "n": 1,
+        "aspect_ratio": "16:9",
+        "resolution": "1k",
+        "quality": "medium",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. An intimate close-up of one key prop at a deserted military harbor, for continuity of costume and surface design. No visible person or face.\nA worn turquoise padded fabric sleep mask with a frayed navy elastic lies upside down in salt water on oak planks, the corner anchored by the tiniest of emerging ice crystals. A bead of water magnifies the jagged frayed stitching and reflects a distant orange fire. Low lateral macro photograph through an old 100mm cinema lens, raking twilight, natural imperfect stitching, faint oily colors on black water.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:42+08:00",
+      "request_id": "20261221145542802214546XzdoLgcY",
+      "output": "canvas_media/PH_art03_P1_裂开的眼罩_道具细节.jpg",
+      "sha256": "8d2baddf7412f3b99291bd36a412f8426f5971358597c9d0a151227ea888330d",
+      "size": [
+        1280,
+        720
+      ],
+      "completed": "2026-12-21T22:57:21+08:00",
+      "upstream": "xAI",
+      "returned_model": "x-ai/grok-imagine-image-2.0/text-to-image",
+      "cost_usd": "0.048"
+    },
+    {
+      "code": "P2",
+      "group": "微观材质与道具",
+      "title": "灰中的玫瑰",
+      "kind": "道具细节",
+      "note": "花瓣边缘焦黑，火场的余光只照亮一根别针。",
+      "medium": "古典静物",
+      "engine": "sun26",
+      "label": "GPT Image 2.6 Sunburst",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "openai/gpt-image-2.6-sunburst/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "1536x864",
+        "quality": "medium",
+        "output_format": "png",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. An intimate close-up of one key prop at a deserted military harbor, for continuity of costume and surface design. No visible person or face.\nA single partially burned deep vermilion lapel rose pinned to a fold of dark red wool uniform fabric. Its outer petals are charcoal lace just beginning to glow at the edges, a single tiny teardrop of liquid brass beside the pin. Fresh dew persists in the flower’s center. Dramatic Dutch oil still life, rich translucent glazing on umber, a beam from upper left making every curled petal tangible against velvety black. Quiet, precise, vulnerable.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:43+08:00",
+      "request_id": "20261221145544217642729YBa2LIhu",
+      "output": "canvas_media/PH_art03_P2_灰中的玫瑰_道具细节.png",
+      "sha256": "462060b76a44ebf6f16c4e4c8eb67ca95b445a243f98d7d76c10a5954bc99d46",
+      "size": [
+        1536,
+        864
+      ],
+      "completed": "2026-12-21T22:56:18+08:00",
+      "upstream": "OpenAI",
+      "returned_model": "openai/gpt-image-2.6-sunburst/text-to-image",
+      "cost_usd": "0.028685"
+    },
+    {
+      "code": "P3",
+      "group": "微观材质与道具",
+      "title": "金线肩章",
+      "kind": "道具细节",
+      "note": "观察金线的绞合和垂坠，作为肩章受损前的参考。",
+      "medium": "材料设计",
+      "engine": "wan27",
+      "label": "Wan 2.7 Pro",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "wan/wan2.7/pro/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2048*1152",
+        "watermark": false,
+        "sequential_image_generation": "disabled",
+        "output_format": "png",
+        "response_format": "url",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. An intimate close-up of one key prop at a deserted military harbor, for continuity of costume and surface design. No visible person or face.\nOne damaged formal naval epaulette lies alone on one folded piece of ivory cloth. Its heavy gold rope fringe melts at one end into nearly liquid reflective brass and is silvered with sea salt at the other; three immaculate braided arcs still hold across the center of the pad. An intimate physical studio prop photograph. Feature dark oxidized patina, strand-by-strand woven metal and sea salt granules. Neutral deep teal ground, very narrow strip of amber specular light.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:45+08:00",
+      "request_id": "202612211455458205471635kmFEkNS",
+      "output": "canvas_media/PH_art03_P3_半枚肩章_道具细节.png",
+      "sha256": "5d392952ea3f4987da8269090a3037a4006df2b98cdb8d822c28a257ed1bcef5",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:56:59+08:00",
+      "upstream": "alibaba/sg",
+      "returned_model": "wan/wan2.7/pro/text-to-image",
+      "cost_usd": "0.0525"
+    },
+    {
+      "code": "P4",
+      "group": "微观材质与道具",
+      "title": "冻住的指针",
+      "kind": "道具细节",
+      "note": "冰面下的罗盘，用细线交代金属与裂纹。",
+      "medium": "机械插画",
+      "engine": "nb3",
+      "label": "Nano Banana 3",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "google/gemini-nano-banana-3/text-to-image",
+      "params": {
+        "resolution": "1K",
+        "aspect_ratio": "16:9",
+        "output_format": "png",
+        "enable_web_search": false,
+        "enable_image_search": false,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. An intimate close-up of one key prop at a deserted military harbor, for continuity of costume and surface design. No visible person or face.\nA worn brass maritime compass, half embedded in a block of almost clear blue ice. Seen obliquely from above, one compass needle and simple radial ticks, no writing. Delicate trapped air bubbles rise like a miniature galaxy under the glass, a hairline fracture refracts the thin vermilion needle in two. Hyper-detailed hand-drawn technical illustration, black etched lines with subtle pearlescent muted blue, one copper accent. Oversized macro full bleed, shadows of distant rigging.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:46+08:00",
+      "request_id": "202612211455475739129393yGe7ANz",
+      "output": "canvas_media/PH_art03_P4_冻住的指针_道具细节.jpg",
+      "sha256": "20a8efde8b788ed33e8225ddb71463266f641d41a8533124dea0233d0557a5fb",
+      "size": [
+        1344,
+        756
+      ],
+      "completed": "2026-12-21T22:56:22+08:00",
+      "upstream": "google-ai-studio",
+      "returned_model": "google/gemini-nano-banana-3/text-to-image",
+      "cost_usd": "0.043985"
+    },
+    {
+      "code": "Q1",
+      "group": "光色与气候",
+      "title": "雾里的硫黄",
+      "kind": "色彩氛围",
+      "note": "让灯塔保持深黑，远处的军舰逐渐融进黄雾。",
+      "medium": "黄绿漫射光",
+      "engine": "qwen3",
+      "label": "Qwen Image 3.0 Pro",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "qwen/qwen-image-3.0/pro/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2048*1152",
+        "watermark": false,
+        "enable_prompt_expansion": false,
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. The same simple motif throughout the study: one tall unlit lighthouse on a narrow breakwater, the silhouette of one moored battleship and the open sea at a volcanic naval island. No visible people.\nA thick sulfur mist swallows everything except a few black silhouettes and one sharp guardrail cutting diagonally through the foreground. Sickly citron yellow sky over chartreuse sea, very limited range of light mids, dark aubergine foreground, eerily luminous spray. A color script painted in chalky matte gouache with big blunt shapes and absolutely no detail beyond a row of pinprick lamps.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:48+08:00",
+      "request_id": "20261221145549176937691o0q0bwnj",
+      "output": "canvas_media/PH_art03_Q1_雾里的硫黄_色彩氛围.png",
+      "sha256": "f13a10545c18d5abba74afc29ebecb3bbc25ab59ede075ecb119ddfb16d7fea5",
+      "size": [
+        2048,
+        1152
+      ],
+      "completed": "2026-12-21T22:56:25+08:00",
+      "upstream": "alibaba/sg",
+      "returned_model": "qwen/qwen-image-3.0/pro/text-to-image",
+      "cost_usd": "0.075"
+    },
+    {
+      "code": "Q2",
+      "group": "光色与气候",
+      "title": "雪夜探照灯",
+      "kind": "色彩氛围",
+      "note": "试一束有体积的灯光，逆着飞雪划开蓝黑色空间。",
+      "medium": "冷白逆光",
+      "engine": "sd55",
+      "label": "Seedream 5.5",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "bytedance/seedream-5.5/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "2K",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. The same simple motif throughout the study: one tall unlit lighthouse on a narrow breakwater, the silhouette of one moored battleship and the open sea at a volcanic naval island. No visible people.\nAn almost black Prussian blue midnight snowstorm. A single stark ivory searchlight from the deck of the battleship cuts a diagonal cone of light into the blizzard to reveal the distant lighthouse. Wind drives the snow almost horizontally against the beam. Snow grains glitter in the volume of haze; sparse dark foreground brush shapes. Airbrushed hand-painted feature anime background with delicate speckled paint, high contrast, mysterious.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:49+08:00",
+      "request_id": "20261221145550601932002N0pAZTDW",
+      "output": "canvas_media/PH_art03_Q2_雪夜探照灯_色彩氛围.png",
+      "sha256": "e336886be93dffe75b17e106f5d1771c87d1cb83cd73050c0b4ca5bcefb7af62",
+      "size": [
+        2816,
+        1584
+      ],
+      "completed": "2026-12-21T22:56:29+08:00",
+      "upstream": "byteplus",
+      "returned_model": "bytedance/seedream-5.5/text-to-image",
+      "cost_usd": "0.035"
+    },
+    {
+      "code": "Q3",
+      "group": "光色与气候",
+      "title": "夜海荧光",
+      "kind": "色彩氛围",
+      "note": "水里的青光从下方照亮船腹，天空留出整片暗部。",
+      "medium": "低照度青绿",
+      "engine": "mai27",
+      "label": "MAI Image 2.7",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "microsoft/mai-image-2.7/text-to-image",
+      "params": {
+        "n": 1,
+        "size": "1536x864",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. The same simple motif throughout the study: one tall unlit lighthouse on a narrow breakwater, the silhouette of one moored battleship and the open sea at a volcanic naval island. No visible people.\nAn almost black, moonless night in which a wide serpentine ribbon of bioluminescent teal plankton moves in the sea beneath the dark iron battleship. The glow rakes its riveted hull and parts of the lighthouse. No stars. Immense quiet negative space above. Waves dissolve into tiny separate luminous particles, subtle sea fog, poetic natural history photograph on fast film. A single warm amber lamp on the ship.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:51+08:00",
+      "request_id": "202612211455522235559788TUy1kqv",
+      "output": "canvas_media/PH_art03_Q3_赤潮荧光_色彩氛围.png",
+      "sha256": "72ed9c2100ffd92fe2a7881825f6d64f5cc67dd75fb499d8a7d61e6514c64e32",
+      "size": [
+        1536,
+        864
+      ],
+      "completed": "2026-12-21T22:56:32+08:00",
+      "upstream": "Azure",
+      "returned_model": "microsoft/mai-image-2.7/text-to-image",
+      "cost_usd": "0.045059"
+    },
+    {
+      "code": "Q4",
+      "group": "光色与气候",
+      "title": "灰落如金",
+      "kind": "色彩氛围",
+      "note": "把爆炸后的灰烬拍得很安静，比较它和冷色方案的情绪。",
+      "medium": "灰粉夕照",
+      "engine": "kling4",
+      "label": "Kling Image 4.0",
+      "api": "https://media.onerouter.pro/v1/images/generations",
+      "model": "kling/kling-image-4.0/text-to-image",
+      "params": {
+        "n": 1,
+        "aspect_ratio": "16:9",
+        "resolution": "2k",
+        "output_format": "png",
+        "response_format": "url",
+        "provider": {
+          "service_tier": "standard"
+        }
+      },
+      "inputs": [],
+      "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. The same simple motif throughout the study: one tall unlit lighthouse on a narrow breakwater, the silhouette of one moored battleship and the open sea at a volcanic naval island. No visible people.\nAfter a volcanic eruption, pale pink ash rains down like a first snowfall into still black water. A large blood orange sunset bleached by dirty rose and lilac haze, discrete copper ash flakes catch the warm light. Dark-off-black silhouette of a half listing ship. A single reflection in a narrow vertical band beneath the sun. A luxurious layered background painting in oil and wax, soft tonal edges and smoked gold leaf glints. A beautiful melancholy end of day.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+      "status": "ready",
+      "created": "2026-12-21T22:55:53+08:00",
+      "request_id": "20261221145553899064124dCpSmo94",
+      "output": "canvas_media/PH_art03_Q4_灰落如金_色彩氛围.png",
+      "sha256": "bd3f8363d108c2a88bdca9d634dcc82aa7ef7112c905b99ef043a37e16198f05",
+      "size": [
+        2720,
+        1536
+      ],
+      "completed": "2026-12-21T22:57:02+08:00",
+      "upstream": "Kling AI",
+      "returned_model": "kling/kling-image-4.0/text-to-image",
+      "cost_usd": "0.063"
+    }
+  ]
+}

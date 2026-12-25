@@ -1,0 +1,689 @@
+{
+  "project": "punk_hazard_zero",
+  "plan_sha256": "b7660f81aaa61788dbabae8eaab6cbba82d8ff178cf2a650b1efeec41a73f7f1",
+  "duration": 5,
+  "frame_rate": 24,
+  "bounds": [
+    0,
+    34,
+    72,
+    96,
+    120
+  ],
+  "assets": [
+    {
+      "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "code": "F01a1",
+      "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "rel": "screen_tests/d01_ab_v01/pilot/bridge.png",
+      "code": "V01 · f30",
+      "sha256": "bd1c766f94be0758d8c905218ae7bacde1e43f06b0dbc6af0bb6b865ce3543ca",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+      "code": "F01a2",
+      "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+      "code": "D01-03",
+      "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+      "code": "F01a3",
+      "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+      "size": [
+        830,
+        464
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "name": "ph-ab16p1-k45-b",
+      "label": "可灵 4.5 Preview",
+      "profile": "k45",
+      "arm": "B",
+      "first": 0,
+      "end": 120,
+      "request_seconds": 5,
+      "payload_local": {
+        "model": "kling/kling-4.5-preview/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n五秒内按以下时刻切换景别，动作只发生一次。保持同一条缆绳的受力方向，先解扣，后被勒，再伸左手。\n0–1.4 秒　缆桩压在左侧，湿绳向右。微距固定水珠，受力从右传来，一根细丝下坠、猛地弹直，水珠悬空一刹才落下。只响一声绳纤维的细响。粗缆完好。\n1.4–3.0 秒　沿绳向右迅速拉开，切到船尾中景。水兵从右上方探身，左手捏绳尾，裸右手解最后一个扣。船突然加速，他猛抬头，嘴张开只喊一次日语「待ってください！」末尾右手还在绳扣里。\n3.0–4.0 秒　从舷外反看。余绳滑过右掌根，收成右腕两圈活扣，五指一张，右肘被拖直，右肩跟着跌出去。他咬牙望向下方，左手慌忙松绳，离舷边还有一点距离。低沉的绞绳声。\n4.0–5.0 秒　明确切入他的主观俯视，船舷向画右上倾斜。右腕仍被套牢，位置在画右。唯一动作是空着的左手从画左拍住白漆船舷，四指扣紧、指甲刮漆。掌根撑住，透过两臂看见狭窄水缝。\n声音随动作走，海浪和引擎连续，呼救被风截短。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "480p",
+        "duration": 5,
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png"
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "code": "F01a1",
+          "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "code": "F01a3",
+          "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k45-a1",
+      "label": "可灵 4.5 Preview",
+      "profile": "k45",
+      "arm": "A1",
+      "first": 0,
+      "end": 34,
+      "request_seconds": 3,
+      "payload_local": {
+        "model": "kling/kling-4.5-preview/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。无人入画，只拍桩、绳和水珠。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。缆桩压在左侧，湿绳向右。微距固定水珠，受力从右传来，一根细丝下坠、猛地弹直，水珠悬空一刹才落下。只响一声绳纤维的细响。粗缆完好。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "480p",
+        "duration": 3,
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "end_image_url": "screen_tests/d01_ab_v01/pilot/bridge.png"
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "code": "F01a1",
+          "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "screen_tests/d01_ab_v01/pilot/bridge.png",
+          "code": "V01 · f30",
+          "sha256": "bd1c766f94be0758d8c905218ae7bacde1e43f06b0dbc6af0bb6b865ce3543ca",
+          "size": [
+            1280,
+            720
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k45-a2",
+      "label": "可灵 4.5 Preview",
+      "profile": "k45",
+      "arm": "A2",
+      "first": 34,
+      "end": 72,
+      "request_seconds": 3,
+      "payload_local": {
+        "model": "kling/kling-4.5-preview/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。沿绳向右迅速拉开，切到船尾中景。水兵从右上方探身，左手捏绳尾，裸右手解最后一个扣。船突然加速，他猛抬头，嘴张开只喊一次日语「待ってください！」末尾右手还在绳扣里。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "480p",
+        "duration": 3,
+        "start_image_url": "screen_tests/d01_ab_v01/pilot/bridge.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a2_D01.png"
+      },
+      "input_map": [
+        {
+          "rel": "screen_tests/d01_ab_v01/pilot/bridge.png",
+          "code": "V01 · f30",
+          "sha256": "bd1c766f94be0758d8c905218ae7bacde1e43f06b0dbc6af0bb6b865ce3543ca",
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "code": "F01a2",
+          "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k45-a3",
+      "label": "可灵 4.5 Preview",
+      "profile": "k45",
+      "arm": "A3",
+      "first": 72,
+      "end": 96,
+      "request_seconds": 3,
+      "payload_local": {
+        "model": "kling/kling-4.5-preview/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。从舷外反看。余绳滑过右掌根，收成右腕两圈活扣，五指一张，右肘被拖直，右肩跟着跌出去。他咬牙望向下方，左手慌忙松绳，离舷边还有一点距离。低沉的绞绳声。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "480p",
+        "duration": 3,
+        "start_image_url": "06_panels/storyboard_v05_03/F01a2_D01.png",
+        "end_image_url": "02_short_shots/continuity_v02/art/D01-03.png"
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "code": "F01a2",
+          "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+          "code": "D01-03",
+          "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+          "size": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k45-a4",
+      "label": "可灵 4.5 Preview",
+      "profile": "k45",
+      "arm": "A4",
+      "first": 96,
+      "end": 120,
+      "request_seconds": 3,
+      "payload_local": {
+        "model": "kling/kling-4.5-preview/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。明确切入他的主观俯视，船舷向画右上倾斜。右腕仍被套牢，位置在画右。唯一动作是空着的左手从画左拍住白漆船舷，四指扣紧、指甲刮漆。掌根撑住，透过两臂看见狭窄水缝。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "480p",
+        "duration": 3,
+        "start_image_url": "02_short_shots/continuity_v02/art/D01-03.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png"
+      },
+      "input_map": [
+        {
+          "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+          "code": "D01-03",
+          "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+          "size": [
+            1672,
+            941
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "code": "F01a3",
+          "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k40-b",
+      "label": "可灵 4.0",
+      "profile": "k40",
+      "arm": "B",
+      "first": 0,
+      "end": 120,
+      "request_seconds": 5,
+      "payload_local": {
+        "model": "kling/kling-4.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n五秒内按以下时刻切换景别，动作只发生一次。保持同一条缆绳的受力方向，先解扣，后被勒，再伸左手。\n0–1.4 秒　缆桩压在左侧，湿绳向右。微距固定水珠，受力从右传来，一根细丝下坠、猛地弹直，水珠悬空一刹才落下。只响一声绳纤维的细响。粗缆完好。\n1.4–3.0 秒　沿绳向右迅速拉开，切到船尾中景。水兵从右上方探身，左手捏绳尾，裸右手解最后一个扣。船突然加速，他猛抬头，嘴张开只喊一次日语「待ってください！」末尾右手还在绳扣里。\n3.0–4.0 秒　从舷外反看。余绳滑过右掌根，收成右腕两圈活扣，五指一张，右肘被拖直，右肩跟着跌出去。他咬牙望向下方，左手慌忙松绳，离舷边还有一点距离。低沉的绞绳声。\n4.0–5.0 秒　明确切入他的主观俯视，船舷向画右上倾斜。右腕仍被套牢，位置在画右。唯一动作是空着的左手从画左拍住白漆船舷，四指扣紧、指甲刮漆。掌根撑住，透过两臂看见狭窄水缝。\n声音随动作走，海浪和引擎连续，呼救被风截短。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": 5,
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "dynamic_range": "sdr",
+        "image_urls": [
+          "screen_tests/d01_ab_v01/pilot/bridge.png",
+          "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "02_short_shots/continuity_v02/art/D01-03.png"
+        ]
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "code": "F01a1",
+          "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "screen_tests/d01_ab_v01/pilot/bridge.png",
+          "code": "V01 · f30",
+          "sha256": "bd1c766f94be0758d8c905218ae7bacde1e43f06b0dbc6af0bb6b865ce3543ca",
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "code": "F01a2",
+          "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+          "code": "D01-03",
+          "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+          "size": [
+            1672,
+            941
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "code": "F01a3",
+          "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k40-a1",
+      "label": "可灵 4.0",
+      "profile": "k40",
+      "arm": "A1",
+      "first": 0,
+      "end": 34,
+      "request_seconds": 3,
+      "payload_local": {
+        "model": "kling/kling-4.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。无人入画，只拍桩、绳和水珠。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。缆桩压在左侧，湿绳向右。微距固定水珠，受力从右传来，一根细丝下坠、猛地弹直，水珠悬空一刹才落下。只响一声绳纤维的细响。粗缆完好。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": 3,
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "end_image_url": "screen_tests/d01_ab_v01/pilot/bridge.png",
+        "dynamic_range": "sdr"
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "code": "F01a1",
+          "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "screen_tests/d01_ab_v01/pilot/bridge.png",
+          "code": "V01 · f30",
+          "sha256": "bd1c766f94be0758d8c905218ae7bacde1e43f06b0dbc6af0bb6b865ce3543ca",
+          "size": [
+            1280,
+            720
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k40-a2",
+      "label": "可灵 4.0",
+      "profile": "k40",
+      "arm": "A2",
+      "first": 34,
+      "end": 72,
+      "request_seconds": 3,
+      "payload_local": {
+        "model": "kling/kling-4.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。沿绳向右迅速拉开，切到船尾中景。水兵从右上方探身，左手捏绳尾，裸右手解最后一个扣。船突然加速，他猛抬头，嘴张开只喊一次日语「待ってください！」末尾右手还在绳扣里。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": 3,
+        "start_image_url": "screen_tests/d01_ab_v01/pilot/bridge.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a2_D01.png",
+        "dynamic_range": "sdr"
+      },
+      "input_map": [
+        {
+          "rel": "screen_tests/d01_ab_v01/pilot/bridge.png",
+          "code": "V01 · f30",
+          "sha256": "bd1c766f94be0758d8c905218ae7bacde1e43f06b0dbc6af0bb6b865ce3543ca",
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "code": "F01a2",
+          "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k40-a3",
+      "label": "可灵 4.0",
+      "profile": "k40",
+      "arm": "A3",
+      "first": 72,
+      "end": 96,
+      "request_seconds": 3,
+      "payload_local": {
+        "model": "kling/kling-4.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。从舷外反看。余绳滑过右掌根，收成右腕两圈活扣，五指一张，右肘被拖直，右肩跟着跌出去。他咬牙望向下方，左手慌忙松绳，离舷边还有一点距离。低沉的绞绳声。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": 3,
+        "start_image_url": "06_panels/storyboard_v05_03/F01a2_D01.png",
+        "end_image_url": "02_short_shots/continuity_v02/art/D01-03.png",
+        "dynamic_range": "sdr"
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "code": "F01a2",
+          "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+          "code": "D01-03",
+          "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+          "size": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-k40-a4",
+      "label": "可灵 4.0",
+      "profile": "k40",
+      "arm": "A4",
+      "first": 96,
+      "end": 120,
+      "request_seconds": 3,
+      "payload_local": {
+        "model": "kling/kling-4.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。明确切入他的主观俯视，船舷向画右上倾斜。右腕仍被套牢，位置在画右。唯一动作是空着的左手从画左拍住白漆船舷，四指扣紧、指甲刮漆。掌根撑住，透过两臂看见狭窄水缝。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": 3,
+        "start_image_url": "02_short_shots/continuity_v02/art/D01-03.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "dynamic_range": "sdr"
+      },
+      "input_map": [
+        {
+          "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+          "code": "D01-03",
+          "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+          "size": [
+            1672,
+            941
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "code": "F01a3",
+          "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-sd2-b",
+      "label": "Seedance 2.0",
+      "profile": "sd2",
+      "arm": "B",
+      "first": 0,
+      "end": 120,
+      "request_seconds": 5,
+      "payload_local": {
+        "model": "bytedance/seedance-2.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n五秒内按以下时刻切换景别，动作只发生一次。保持同一条缆绳的受力方向，先解扣，后被勒，再伸左手。\n0–1.4 秒　缆桩压在左侧，湿绳向右。微距固定水珠，受力从右传来，一根细丝下坠、猛地弹直，水珠悬空一刹才落下。只响一声绳纤维的细响。粗缆完好。\n1.4–3.0 秒　沿绳向右迅速拉开，切到船尾中景。水兵从右上方探身，左手捏绳尾，裸右手解最后一个扣。船突然加速，他猛抬头，嘴张开只喊一次日语「待ってください！」末尾右手还在绳扣里。\n3.0–4.0 秒　从舷外反看。余绳滑过右掌根，收成右腕两圈活扣，五指一张，右肘被拖直，右肩跟着跌出去。他咬牙望向下方，左手慌忙松绳，离舷边还有一点距离。低沉的绞绳声。\n4.0–5.0 秒　明确切入他的主观俯视，船舷向画右上倾斜。右腕仍被套牢，位置在画右。唯一动作是空着的左手从画左拍住白漆船舷，四指扣紧、指甲刮漆。掌根撑住，透过两臂看见狭窄水缝。\n声音随动作走，海浪和引擎连续，呼救被风截短。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": "5",
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 324632
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "code": "F01a1",
+          "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "code": "F01a3",
+          "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-sd2-a1",
+      "label": "Seedance 2.0",
+      "profile": "sd2",
+      "arm": "A1",
+      "first": 0,
+      "end": 34,
+      "request_seconds": 4,
+      "payload_local": {
+        "model": "bytedance/seedance-2.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。无人入画，只拍桩、绳和水珠。\n用完整4秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。缆桩压在左侧，湿绳向右。微距固定水珠，受力从右传来，一根细丝下坠、猛地弹直，水珠悬空一刹才落下。只响一声绳纤维的细响。粗缆完好。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": "4",
+        "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "end_image_url": "screen_tests/d01_ab_v01/pilot/bridge.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 324632
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+          "code": "F01a1",
+          "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "screen_tests/d01_ab_v01/pilot/bridge.png",
+          "code": "V01 · f30",
+          "sha256": "bd1c766f94be0758d8c905218ae7bacde1e43f06b0dbc6af0bb6b865ce3543ca",
+          "size": [
+            1280,
+            720
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-sd2-a2",
+      "label": "Seedance 2.0",
+      "profile": "sd2",
+      "arm": "A2",
+      "first": 34,
+      "end": 72,
+      "request_seconds": 4,
+      "payload_local": {
+        "model": "bytedance/seedance-2.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整4秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。沿绳向右迅速拉开，切到船尾中景。水兵从右上方探身，左手捏绳尾，裸右手解最后一个扣。船突然加速，他猛抬头，嘴张开只喊一次日语「待ってください！」末尾右手还在绳扣里。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": "4",
+        "start_image_url": "screen_tests/d01_ab_v01/pilot/bridge.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a2_D01.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 324632
+      },
+      "input_map": [
+        {
+          "rel": "screen_tests/d01_ab_v01/pilot/bridge.png",
+          "code": "V01 · f30",
+          "sha256": "bd1c766f94be0758d8c905218ae7bacde1e43f06b0dbc6af0bb6b865ce3543ca",
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "code": "F01a2",
+          "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-sd2-a3",
+      "label": "Seedance 2.0",
+      "profile": "sd2",
+      "arm": "A3",
+      "first": 72,
+      "end": 96,
+      "request_seconds": 4,
+      "payload_local": {
+        "model": "bytedance/seedance-2.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整4秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。从舷外反看。余绳滑过右掌根，收成右腕两圈活扣，五指一张，右肘被拖直，右肩跟着跌出去。他咬牙望向下方，左手慌忙松绳，离舷边还有一点距离。低沉的绞绳声。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": "4",
+        "start_image_url": "06_panels/storyboard_v05_03/F01a2_D01.png",
+        "end_image_url": "02_short_shots/continuity_v02/art/D01-03.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 324632
+      },
+      "input_map": [
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+          "code": "F01a2",
+          "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d",
+          "size": [
+            830,
+            464
+          ]
+        },
+        {
+          "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+          "code": "D01-03",
+          "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+          "size": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.0/image-to-video/api-reference"
+    },
+    {
+      "name": "ph-ab16p1-sd2-a4",
+      "label": "Seedance 2.0",
+      "profile": "sd2",
+      "arm": "A4",
+      "first": 96,
+      "end": 120,
+      "request_seconds": 4,
+      "payload_local": {
+        "model": "bytedance/seedance-2.0/image-to-video",
+        "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整4秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。明确切入他的主观俯视，船舷向画右上倾斜。右腕仍被套牢，位置在画右。唯一动作是空着的左手从画左拍住白漆船舷，四指扣紧、指甲刮漆。掌根撑住，透过两臂看见狭窄水缝。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+        "resolution": "720p",
+        "duration": "4",
+        "start_image_url": "02_short_shots/continuity_v02/art/D01-03.png",
+        "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 324632
+      },
+      "input_map": [
+        {
+          "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+          "code": "D01-03",
+          "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+          "size": [
+            1672,
+            941
+          ]
+        },
+        {
+          "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+          "code": "F01a3",
+          "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+          "size": [
+            830,
+            464
+          ]
+        }
+      ],
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.0/image-to-video/api-reference"
+    }
+  ]
+}

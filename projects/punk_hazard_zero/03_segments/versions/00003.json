@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "revision": 3,
+  "source": "a9f796e3e77095b365e12508ca97a4797ce8f4a30ef0d4e84aedc02e531f1536",
+  "script": 6,
+  "art": 9,
+  "rows": [
+    {
+      "end": 45,
+      "title": "松手 · 最后一艘船",
+      "goal": "一个险些被拖下海的年轻水兵，让两个争夺元帅职位的人先默契救人，再为另一条船针锋相对。",
+      "direction": "以麻绳纤维断裂声起，先拉回歪白帽新兵的脸再沿卷袖走到右腕。黑短发、帽沿一道深蓝带、蓝领巾、左手撑舷。军舰向右离岸。库赞蹲下探水，手、肩与脸保持同框。萨卡斯基在绳子减速后才压低它，热量只落在手前的绳股。手放开再跟新兵敬礼。汽笛把视线交还岸上，两人的调侃渐止。最后那句反问在握拳前开口，切走前说完。",
+      "landing": "萨卡斯基眯眼望向第二座岛，拇指停住，解缆的手握紧。风声不断。",
+      "refs": [
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_art06_X01_人物造型.png",
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X18_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "closing": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [
+        {
+          "rel": "screen_tests/opening30_ab_v02/direct.mp4",
+          "label": "旧版 30 秒 · 可灵 4.5 · 开场整段直出",
+          "model": "kling/kling-4.5-preview/image-to-video",
+          "duration": 30.042,
+          "history": true
+        },
+        {
+          "rel": "screen_tests/short21_v02/clean.mp4",
+          "label": "旧版 30 秒 · 开场对照 · 21 个短镜拼接",
+          "model": "",
+          "duration": 30.0,
+          "history": true
+        },
+        {
+          "rel": "04_segment_trials/S01-v01/可灵 4.5 · 整段直出 · 480p.mp4",
+          "duration": 45.042,
+          "label": "可灵 4.5 · 整段直出 · 480p"
+        }
+      ],
+      "selected": "",
+      "trim": null,
+      "comparison": "screen_tests/opening30_ab_v02/index.html"
+    },
+    {
+      "end": 90,
+      "title": "还会开炮吗 · 抢进半步",
+      "goal": "库赞顺着海面的白线给出另一种选择。两人互相照应着挂好大衣，却因为同一条命令只能决斗。",
+      "direction": "第一秒只听风。库赞一句话接住刚才的反问，肩扣响两次，镜头留给替对方挪衣领的手指。「会」字落地后才正面对视。用全景交代引桥宽度和空处，再逼近刃墙与拳风。贴着下潜的耳侧让过岩拳，交代左脚如何踩住掌印。刀背击颌停两格，白帽翻滚把视点带到地面。",
+      "landing": "透过桥板看见五条暗红沿支梁合拢，第一颗铆钉向外退出。",
+      "refs": [
+        "canvas_media/PH_art06_X02_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X07_打斗节奏.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art06_X19_场景氛围.png",
+        "canvas_media/PH_art06_X30_能力特效.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "closing": "06_panels/storyboard_v05_03/F06a2_D06.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 135,
+      "title": "桥底翻身 · 三枚掌印",
+      "goal": "库赞从翻落的桥板上找回支点。几天交手中，他反复用同一招得手，也把规律留在了冰上。",
+      "direction": "铆钉一响镜头随桥板翻半圈，沿伸出的左手到水滴，再从托住重量的冰柱反向推回脸。刀背、前臂、断梁形成一条发力线。满屏的白切到月轮，重复同一座断墩的角度，改变天光、积雪和衣物破损。让每次掌落、脚踩、拧转的声音可以彼此辨认。最终停在夕阳映亮的鞋跟弧线上，跟阴影缓缓挪动。",
+      "landing": "第九日傍晚，断墩只剩够挤下两个人的一小片阴凉，两个疲惫的身影贴近石面。",
+      "refs": [
+        "canvas_media/PH_art06_X08_打斗节奏.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art06_X19_场景氛围.png",
+        "canvas_media/PH_art06_X31_能力特效.png",
+        "canvas_media/PH_art06_X23_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F06a2_D06.png",
+      "closing": "06_panels/storyboard_v05_03/F08a2_D08.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 180,
+      "title": "同一片阴凉 · 那天的手",
+      "goal": "两人背靠同一座断墩喘气。萨卡斯基问起萨乌罗，库赞承认那次执行命令的是自己，终于说清今天为何来争。",
+      "direction": "隔石听见第二声闷响再横移。把半截绿布、汗和两人的呼吸留在同一空间。按原文守住四秒不切。再跟那只生锈的手移向库赞摊开的五指，回应救援。起身时两掌分处石壁两侧，先滑一下才撑稳。最后一次让步说完，停在没有回答的空隙里。",
+      "landing": "绿布落在两双鞋之间，库赞掌下的铁锈变红，指尖冒烟，目光斜向墙角。",
+      "refs": [
+        "canvas_media/PH_art06_X03_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X11_人物造型.png",
+        "canvas_media/PH_art06_X24_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F08a2_D08.png",
+      "closing": "06_panels/storyboard_v05_03/F10a3_D10.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 225,
+      "title": "海从中间来 · 空掉的半拍",
+      "goal": "萨卡斯基从重复的鞋印识破了库赞的退路。这一次他改变出拳的节拍，诱使库赞把左脚跟送进掌心。",
+      "direction": "砂石声起，两人几乎贴着石头转身。双拳穿柱后停三格，跟着一颗铆钉越过桥顶，再沿裂缝回到浅滩。退潮中留出三步距离，库赞右肩衬衫已经烧掉。重复早先潜身闪避的机位，却让镜头去接一处空景。重新看见压住冰刀的肩时，手仍在水下，五道暗红从鞋尖向后包围。",
+      "landing": "冰楔融空，左鞋跟重新落进水下掌心。下一刻才扣紧。",
+      "refs": [
+        "canvas_media/PH_art06_X07_打斗节奏.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X35_场景氛围.png",
+        "canvas_media/PH_art06_X21_场景氛围.png",
+        "canvas_media/PH_art06_X30_能力特效.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F10a3_D10.png",
+      "closing": "06_panels/storyboard_v05_03/F12b3_D12.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 270,
+      "title": "还有一拳 · 收拳",
+      "goal": "左脚被扣住，库赞用最后一次反击把两人一同带入浪里。再浮出水面时，胜负只剩萨卡斯基是否把拳头落下。",
+      "direction": "五指破冰合拢，沿裤缝绷紧的方向抬头，才发现那一拳在上方。白汽后用空鞋交代伤势。低机位跟握住花领的手，右脚打滑，借力挺身。触颌停三格，海声拍回。退潮后守住原文第 29 至 35 秒的六秒长停顿，左臂颤一下也不能切。认输后先松小指，最后一句回答说完才移开视线。",
+      "landing": "萨卡斯基跪回湿砂，别过脸，手指摸到胸前衣袋。库赞的视线跟着落下。",
+      "refs": [
+        "canvas_media/PH_art06_X03_人物造型.png",
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X31_能力特效.png",
+        "canvas_media/PH_art06_X34_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F12b3_D12.png",
+      "closing": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    },
+    {
+      "end": 300,
+      "title": "两副担架 · 交班",
+      "goal": "一双发抖的手连听筒都拿不稳。库赞替对手多叫了一副担架，海军的第一道新命令由开场那名水兵接住。",
+      "direction": "从胸前的手接起，先看沾砂的电话虫，再让湿手和结霜的手都落在听筒上。切回第一天同一名黑短发水兵，帽沿一道深蓝带，蓝领巾、右腕勒痕。把视线从听筒移到两人的脸上。借白切到海上，镜头沿浪头回到挂着两件空大衣的铁栏。",
+      "landing": "空袖口碰一下，分开。最后一小圈水纹，切黑，只留一声水响。",
+      "refs": [
+        "canvas_media/PH_art06_X02_人物造型.png",
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_art06_X36_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "closing": "",
+      "resolution": "1080p",
+      "override": "",
+      "takes": [],
+      "selected": "",
+      "trim": null
+    }
+  ],
+  "approved": [],
+  "style": "庞克哈萨德。手绘二维动画电影，墨线有粗细，硬边赛璐璐色块，海面反光随身体移动。只用原文日语对白和现场声，说话的人才动嘴，保留停顿与换气。保持左右轴线和接触点，先见人物重心，再跟到手和衣袖。库赞高瘦黑卷发、紫衬衫白马甲。萨卡斯基方颌、暗红双排扣与花领。伤损逐段累积，已脱落的服饰不能复原。",
+  "final": "",
+  "updated_at": "2026-12-23T16:02:24+08:00"
+}

@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>松手 · 外港救援　D01 ／ 01–10</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090e14;color:#e7eef5;font:15px/1.55 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+a,button{font:inherit;color:inherit;cursor:pointer;text-decoration:none;background:none;border:0}main{padding:3vh 3vw;max-width:1870px;margin:auto}
+header,nav,.meta,.ctrl,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.meta,footer{justify-content:space-between}header{padding-bottom:19px}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,2vw,32px);font-weight:600;letter-spacing:.06em}
+h2{font-weight:600;font-size:18px}small,footer,nav,button{font-size:13px}small,footer{color:#96aaba}
+small{display:block}header small,.tag{color:#91e1c7;font-size:12px;letter-spacing:.12em;font-weight:600}
+section{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,21vw);gap:1.6vw}
+video{width:100%;display:block;aspect-ratio:16/9;background:black;border-radius:7px;max-height:69vh}
+article{min-width:0}.meta{margin:18px 0 8px}.ctrl{gap:6px}nav a,.ctrl button{padding:7px 12px;border:1px solid #2a3c4e;border-radius:7px;background:#101b26}nav a:first-child,.ctrl [aria-pressed=true]{background:#97e2c9;color:#081d1b;border-color:transparent}
+#list{overflow:auto;max-height:calc(69vh + 120px);scrollbar-width:thin;scrollbar-color:#384c5a transparent}
+#list button{display:flex;gap:14px;width:100%;text-align:left;align-items:center;background:#101720;padding:8px;margin-bottom:5px;border:1px solid transparent;border-radius:8px}#list button[aria-current=true]{background:#163439;border-color:#488675}
+#list img{width:36%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}#list b{font-size:15px;font-weight:550}
+#list small{font-size:12px}#list button:hover,.ctrl button:hover,nav a:hover{border-color:#8ddfc1}
+#cuts{display:flex;margin-top:12px;gap:3px}#cuts button{height:8px;border-radius:2px;background:#304258;padding:0}#cuts [aria-current=true]{background:#8de0c4}
+#note{font-size:13px;color:#a6bdcf}#note a,footer a{color:#9dd5f7}footer{border-top:1px solid #233240;padding-top:16px;margin-top:18px}
+@media(max-width:860px){section{display:block}#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-height:none;margin-top:16px}#list button{gap:7px;padding:5px;margin:0}#list b{font-size:13px}#list small{font-size:10px}.ctrl button{padding:6px 10px}#list img{width:32%}main{padding:16px 3vw}}
+</style>
+<main>
+<header><div><small>短镜拆解　／　首轮动态预演　01</small><h1>松手 · 外港救援</h1></div>
+<nav><a href="preview.mp4" download="外港救援_前十镜.mp4">下载连剪 ↓</a><a href="manifest.json" target="_blank">剪辑清单</a></nav></header>
+<section><article>
+<video id="film" controls playsinline preload="auto" poster="poster.jpg" src="./preview.mp4"></video>
+<div id="cuts"></div>
+<div class="meta"><div><small id="counter"></small><h2 id="current"></h2></div>
+<div class="ctrl"><button id="all" aria-pressed="true">全片连看</button><button id="single" aria-pressed="false">单镜循环</button><button id="slow" aria-pressed="false">0.5× 慢放</button></div></div>
+<div id="note"></div>
+</article><aside id="list" aria-label="十条短镜"></aside></section>
+<footer><div>302 帧　·　24 fps　·　12.58 秒　·　立体声日语试配<br>原创救援者动作预演，逐格绘制与本地合成。此版本未调用云端视频模型。</div>
+<div><a target="_blank" href="prompts.json">动作画稿提示词 ↗</a>　<a target="_blank" href="/?project=punk_hazard_zero&amp;step=short_shots&amp;clip=D01-01">回短镜拆解 ↗</a></div></footer></main>
+<script>
+const rows=[{"id": "D01-01", "index": 1, "title": "细丝弹直", "in_frame": 0, "out_frame": 34, "sound": "一声干响先于画面", "timecode": "00:00.0–00:01.4", "boards": [1], "exposures": [6, 5, 4, 3, 3, 2, 3, 3, 5], "sheet": "art/D01-01.png", "duration_seconds": 1.416667, "sha256": "e8ae7cdd5e803055c92c9ed6309c7c8b0b4d1d18dec3a4a7fdafe9b73206f2da", "video": "shots/D01-01.mp4", "thumb": "shots/D01-01.jpg", "sheet_sha256": "3804dd660f57947547f836fad09503bebebc1bc252ae6a0995c006e756ae7932", "prompt_key": "D01-01"}, {"id": "D01-02", "index": 2, "title": "最后一扣", "in_frame": 34, "out_frame": 72, "sound": "引擎逼近，呼救切入", "timecode": "00:01.4–00:03.0", "boards": [2], "exposures": [6, 5, 4, 4, 4, 3, 3, 4, 5], "sheet": "art/D01-02.png", "duration_seconds": 1.583333, "sha256": "905539562a3751876364652b66dc4413848a47df51815a7f8d70a7b688dd51dc", "video": "shots/D01-02.mp4", "thumb": "shots/D01-02.jpg", "sheet_sha256": "b13ed431bb8575c99fffb9b484cdfbb390a6c45b7e6413d846bc9d95644eaa98", "prompt_key": "D01-02"}, {"id": "D01-03", "index": 3, "title": "右腕被勒", "in_frame": 72, "out_frame": 96, "sound": "绳股绞紧", "timecode": "00:03.0–00:04.0", "boards": [3], "exposures": [3, 3, 2, 2, 2, 2, 3, 3, 4], "sheet": "art/D01-03.png", "duration_seconds": 1.0, "sha256": "aa34bf41c28e6a0ea64ad2773a4c138cde58728faa65b7a6d40de0bb575fdb7c", "video": "shots/D01-03.mp4", "thumb": "shots/D01-03.jpg", "sheet_sha256": "81db218d59abbe123025a9dc1b6d112506ddb82eb1d08dc3bcab8f6455865fb0", "prompt_key": "D01-03"}, {"id": "D01-04", "index": 4, "title": "左掌刮漆", "in_frame": 96, "out_frame": 120, "sound": "刮漆盖过引擎", "timecode": "00:04.0–00:05.0", "boards": [3], "exposures": [3, 2, 2, 2, 2, 3, 3, 3, 4], "sheet": "art/D01-04.png", "duration_seconds": 1.0, "sha256": "0126e03765d97f9a0f1c72e6614d17a6e64976cda2ddb8b4190c289045110668", "video": "shots/D01-04.mp4", "thumb": "shots/D01-04.jpg", "sheet_sha256": "4521b596ae78b36a3ab94d06e0d6a0cb77b4a7a691dea6287567e03e7a2b9b5b", "prompt_key": "D01-04"}, {"id": "D01-05", "index": 5, "title": "指尖入海", "in_frame": 120, "out_frame": 156, "sound": "水声突然抽空", "timecode": "00:05.0–00:06.5", "boards": [4], "exposures": [4, 3, 3, 3, 3, 3, 4, 5, 8], "sheet": "art/D01-05.png", "duration_seconds": 1.5, "sha256": "46bff974d4029f00ffe97412d7f7cc6b2927f4952e3e71993fa405c3ae1e06b7", "video": "shots/D01-05.mp4", "thumb": "shots/D01-05.jpg", "sheet_sha256": "af8571a2ad641e43aceaa896cadaaa755604351f9f433215f381fc6dc1cceeba", "prompt_key": "D01-05"}, {"id": "D01-06", "index": 6, "title": "浪脊刹船", "in_frame": 156, "out_frame": 180, "sound": "船底低鸣", "timecode": "00:06.5–00:07.5", "boards": [5], "exposures": [2, 2, 3, 2, 2, 2, 2, 3, 6], "sheet": "art/D01-06.png", "duration_seconds": 1.0, "sha256": "04033d946e8c2f48ff47ccebd6cb9244679871d4cd22abb01cf692a05b218c56", "video": "shots/D01-06.mp4", "thumb": "shots/D01-06.jpg", "sheet_sha256": "78eb43b9402e5ee4381bb27f7e03c2bc289044f6929ed8fe7789f9f1dd3b82d9", "prompt_key": "D01-06"}, {"id": "D01-07", "index": 7, "title": "隔腕一掌", "in_frame": 180, "out_frame": 204, "sound": "皮革攥紧", "timecode": "00:07.5–00:08.5", "boards": [5], "exposures": [4, 3, 2, 2, 2, 2, 2, 3, 4], "sheet": "art/D01-07.png", "duration_seconds": 1.0, "sha256": "6177bd2db22b20b6de41e4edab53add5d1e6c7ef219379e498561127a25b3dad", "video": "shots/D01-07.mp4", "thumb": "shots/D01-07.jpg", "sheet_sha256": "0867282bb35e6787471b9776b26a74832e4eb07684d6d6351b8d3ee030eec07b", "prompt_key": "D01-07"}, {"id": "D01-08", "index": 8, "title": "断绳", "in_frame": 204, "out_frame": 233, "sound": "焦麻一声嗤", "timecode": "00:08.5–00:09.7", "boards": [6], "exposures": [5, 4, 3, 2, 2, 2, 2, 3, 6], "sheet": "art/D01-08.png", "duration_seconds": 1.208333, "sha256": "a576324addb6dc66e1d6c652ecd1f9afe621f8971a380d0b4526ff0667064ba1", "video": "shots/D01-08.mp4", "thumb": "shots/D01-08.jpg", "sheet_sha256": "4dc2123e653ca88a9cbf209d52e7e8c542d172ed24b6f4c612494ec264e5e95f", "prompt_key": "D01-08"}, {"id": "D01-09", "index": 9, "title": "挡住回抽", "in_frame": 233, "out_frame": 264, "sound": "水兵喘息", "timecode": "00:09.7–00:11.0", "boards": [6], "exposures": [3, 3, 2, 2, 2, 2, 4, 5, 8], "sheet": "art/D01-09.png", "duration_seconds": 1.291667, "sha256": "c3b69881b44bc0b45a0a45cd1ca76d012b2559b5be45d4c95e059e930e6c3038", "video": "shots/D01-09.mp4", "thumb": "shots/D01-09.jpg", "sheet_sha256": "24b5cbd656879cb486d0c0a97ec02d89c05514b0bae724eff10a9f6a50ed2c1e", "prompt_key": "D01-09"}, {"id": "D01-10", "index": 10, "title": "挑开死结", "in_frame": 264, "out_frame": 302, "sound": "麻绳轻磨", "timecode": "00:11.0–00:12.6", "boards": [7], "exposures": [5, 4, 4, 4, 3, 3, 3, 5, 7], "sheet": "art/D01-10.png", "duration_seconds": 1.583333, "sha256": "b2791ef101558ac044bb536671fb314c691d646970a9edb54029becad61ceb0c", "video": "shots/D01-10.mp4", "thumb": "shots/D01-10.jpg", "sheet_sha256": "2963b24bc6d5261b99d6f7e9e412488feb544f16c8c82259444ae2dd00ecb27b", "prompt_key": "D01-10"}],el=id=>document.getElementById(id),v=el('film'),rail=el('list'),bars=el('cuts');
+let active=-1,solo=false,locked=0;
+const play=()=>v.play().catch(()=>{});
+function go(i,run=true){
+    if(i<0||i>=rows.length)return;
+    locked=i;v.currentTime=(rows[i].in_frame+.035)/24;mark(i);
+    if(run)play();
+}
+function mark(i){
+    if(i===active)return;
+    active=i;const r=rows[i];
+    [rail,bars].forEach(n=>[...n.children].forEach((e,j)=>e.setAttribute('aria-current',i===j)));
+    const btn=rail.children[i],p=btn.getBoundingClientRect(),box=rail.getBoundingClientRect();
+    if(rail.scrollHeight>rail.clientHeight&&(p.top<box.top||p.bottom>box.bottom))rail.scrollTop+=p.top-box.top-(rail.clientHeight-p.height)*.5;
+    el('counter').textContent=r.id+'　·　'+r.timecode+'　·　'+(r.out_frame-r.in_frame)+' 帧';
+    el('current').textContent=r.title;
+    el('note').innerHTML='声音　'+r.sound+'　　 <a href="'+r.video+'" download>下载单镜 ↓</a>　 <a target="_blank" href="'+r.sheet+'">九格动作稿 ↗</a>';
+}
+rows.forEach((r,i)=>{
+    const b=document.createElement('button');b.innerHTML='<img alt="" src="'+r.thumb+'"><span><small>'+r.id+'　'+((r.out_frame-r.in_frame)/24).toFixed(2)+'s</small><b>'+r.title+'</b></span>';
+    b.onclick=()=>go(i);rail.append(b);const a=document.createElement('button');a.setAttribute('aria-label',r.title);a.style.flex=r.out_frame-r.in_frame;a.onclick=b.onclick;bars.append(a);
+});
+function loop(on){
+    solo=on;el('all').setAttribute('aria-pressed',!on);el('single').setAttribute('aria-pressed',on);go(on?active:0);
+}
+el('all').onclick=()=>loop(false);el('single').onclick=()=>loop(true);
+el('slow').onclick=()=>{v.playbackRate=v.playbackRate===1?.5:1;el('slow').setAttribute('aria-pressed',v.playbackRate===.5)};
+function refresh(){
+    const f=Math.min(301,Math.floor(v.currentTime*24+.015));
+    if(!v.seeking&&solo&&f>=rows[locked].out_frame){go(locked,!v.paused);return}
+    if(!v.seeking&&!solo)mark(rows.findIndex(r=>r.out_frame>f));
+}
+function tick(){if(!v.paused)refresh();requestAnimationFrame(tick)}
+v.onseeked=refresh;v.onended=()=>{if(solo)go(locked)};
+window.onkeydown=e=>{if(e.target===v||e.metaKey||e.ctrlKey)return;
+if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(active+(e.key==='ArrowRight'?1:-1))}
+if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();v.paused?play():v.pause()}};
+mark(0);v.onloadedmetadata=()=>{const i=rows.findIndex(r=>r.id===location.hash.slice(1));if(i>=0)go(i,false)};
+tick();
+</script></html>

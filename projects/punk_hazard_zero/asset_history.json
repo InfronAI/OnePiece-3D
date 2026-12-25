@@ -1,0 +1,69 @@
+{
+  "jobs": {
+    "7b9f1aa065b440b695dc62c6c6d0b41d": {
+      "id": "7b9f1aa065b440b695dc62c6c6d0b41d",
+      "engine": "imagegen",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "prompt": "Reimagine the TWO supplied individual character reference portraits into one coherent landscape 16:9 paired full-body costume concept plate of One Piece's two adult admirals ahead of their Punk Hazard duel. Left Kuzan/Aokiji from reference 1, right Sakazuki/Akainu from reference 2. Exactly two men, one of each on the same baseline. Keep identity cues, reinterpret shape language entirely. Leave a clear margin around both heads and around both pairs of shoes.\n\nNaturalistic live-action maritime war drama at midnight. Dark rain-drenched naval dock. A warm, low tungsten floodlight rakes across the scene from behind camera right, blue moonlight skims the edges of the ivory coats, wet ground reflects the two tall silhouettes. Rain streaks sparkle under a single crane lamp. Distant industrial structures fall off softly into deep navy, as in a beautifully developed 35 mm color negative. Preserve depth in the shadows and the shapes of the faces. No lightning or magical glow.\n\nKuzan: long sinewy silhouette, wind-tossed wet curls and lifted teal sleep mask, worn off-white officer waistcoat over dark navy open-collar shirt, long salt-stained ivory wool admiral coat draped only at shoulders, simple gold cords. Sakazuki: powerful thick neck and jaw, black-visored white naval peaked cap, dark oxblood double-breasted suit over muted floral shirt and crushed pink rose, squarer heavy white justice coat, gloved left hand.\n\nNew costume variation: before the duel, in heavy weather. Kuzan has rolled his cuffs to the elbow, teal goggles pushed up, and wears a narrow blue scarf pulled sideways by wind. An edged frost texture runs over one glove. Sakazuki wears a storm collar standing up behind his head and a single dark leather glove, his palm pressed over his own rose lapel. Both are standing still, staring at the same distant point with quiet tension. Believable anatomy, rain and weathered olive skin. Leave space between the two men and show both pairs of shoes.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "parent": "canvas_media/PH_art01_A1_铅海军港_人物造型.png",
+      "inputs": [
+        "03_bible/01_kuzan_3dcg_bible.png",
+        "03_bible/02_akainu_3dcg_bible.png"
+      ],
+      "input_sha256": [
+        "f4a9c009c893bee7f75738f8fb0ecefb4e4a2e839279c8eeb6de327a520e4731",
+        "7c9023e126f59cdadec403aa140e7b191f1b921fe7745bcda52c357323ff531a"
+      ],
+      "created": "2026-12-21T14:16:59+00:00",
+      "status": "ready",
+      "output": "canvas_media/PH_art01_A1_铅海军港_人物造型_v_7b9f1aa065b4.png",
+      "completed": "2026-12-21T14:18:36+00:00",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "e07c624a513b329f2fbdaaf7cba0b5f42f849b10ad042a7720572d1ab3851de3",
+      "original": "exec-1d80abd4-e51c-4b9f-8eca-a6368dddbef3.png",
+      "title": "N1 铅海军港 雨夜造型",
+      "collection": "art_explorations/01/index.html"
+    }
+  },
+  "outputs": {
+    "canvas_media/PH_art01_A1_铅海军港_人物造型_v_7b9f1aa065b4.png": {
+      "id": "7b9f1aa065b440b695dc62c6c6d0b41d",
+      "engine": "imagegen",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "prompt": "Reimagine the TWO supplied individual character reference portraits into one coherent landscape 16:9 paired full-body costume concept plate of One Piece's two adult admirals ahead of their Punk Hazard duel. Left Kuzan/Aokiji from reference 1, right Sakazuki/Akainu from reference 2. Exactly two men, one of each on the same baseline. Keep identity cues, reinterpret shape language entirely. Leave a clear margin around both heads and around both pairs of shoes.\n\nNaturalistic live-action maritime war drama at midnight. Dark rain-drenched naval dock. A warm, low tungsten floodlight rakes across the scene from behind camera right, blue moonlight skims the edges of the ivory coats, wet ground reflects the two tall silhouettes. Rain streaks sparkle under a single crane lamp. Distant industrial structures fall off softly into deep navy, as in a beautifully developed 35 mm color negative. Preserve depth in the shadows and the shapes of the faces. No lightning or magical glow.\n\nKuzan: long sinewy silhouette, wind-tossed wet curls and lifted teal sleep mask, worn off-white officer waistcoat over dark navy open-collar shirt, long salt-stained ivory wool admiral coat draped only at shoulders, simple gold cords. Sakazuki: powerful thick neck and jaw, black-visored white naval peaked cap, dark oxblood double-breasted suit over muted floral shirt and crushed pink rose, squarer heavy white justice coat, gloved left hand.\n\nNew costume variation: before the duel, in heavy weather. Kuzan has rolled his cuffs to the elbow, teal goggles pushed up, and wears a narrow blue scarf pulled sideways by wind. An edged frost texture runs over one glove. Sakazuki wears a storm collar standing up behind his head and a single dark leather glove, his palm pressed over his own rose lapel. Both are standing still, staring at the same distant point with quiet tension. Believable anatomy, rain and weathered olive skin. Leave space between the two men and show both pairs of shoes.\n\nHighest quality professional visual development. Absolutely no writing, logos, seals, characters of text, captions, panels of lettering, branding, numbers, color swatches, graphics or watermarks. Full bleed, no surrounding page furniture.",
+      "parent": "canvas_media/PH_art01_A1_铅海军港_人物造型.png",
+      "inputs": [
+        "03_bible/01_kuzan_3dcg_bible.png",
+        "03_bible/02_akainu_3dcg_bible.png"
+      ],
+      "input_sha256": [
+        "f4a9c009c893bee7f75738f8fb0ecefb4e4a2e839279c8eeb6de327a520e4731",
+        "7c9023e126f59cdadec403aa140e7b191f1b921fe7745bcda52c357323ff531a"
+      ],
+      "created": "2026-12-21T14:16:59+00:00",
+      "status": "ready",
+      "output": "canvas_media/PH_art01_A1_铅海军港_人物造型_v_7b9f1aa065b4.png",
+      "completed": "2026-12-21T14:18:36+00:00",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "e07c624a513b329f2fbdaaf7cba0b5f42f849b10ad042a7720572d1ab3851de3",
+      "original": "exec-1d80abd4-e51c-4b9f-8eca-a6368dddbef3.png",
+      "title": "N1 铅海军港 雨夜造型",
+      "collection": "art_explorations/01/index.html",
+      "kind": "generated"
+    }
+  }
+}

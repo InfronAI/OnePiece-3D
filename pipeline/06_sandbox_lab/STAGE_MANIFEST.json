@@ -1,0 +1,73 @@
+{
+  "stage_code": "STG-06",
+  "stage_id": "motion_lab",
+  "title": "AI 扩充打斗实验沙箱（隔离区）",
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "item_count": 9,
+  "online_count": 9,
+  "entries": [
+    {
+      "name": "S1_o1_kuzan_glacier_t1.mp4",
+      "source_rel": "build/kling_demo/raw/S1_o1_kuzan_glacier_t1.mp4",
+      "pipeline_rel": "pipeline/06_sandbox_lab/raw_takes/S1_o1_kuzan_glacier_t1.mp4",
+      "exists": true,
+      "size_bytes": 10969063
+    },
+    {
+      "name": "S2_o1_akainu_eruption_t1.mp4",
+      "source_rel": "build/kling_demo/raw/S2_o1_akainu_eruption_t1.mp4",
+      "pipeline_rel": "pipeline/06_sandbox_lab/raw_takes/S2_o1_akainu_eruption_t1.mp4",
+      "exists": true,
+      "size_bytes": 12155415
+    },
+    {
+      "name": "S3_mc_kuzan_saber_t1.mp4",
+      "source_rel": "build/kling_demo/raw/S3_mc_kuzan_saber_t1.mp4",
+      "pipeline_rel": "pipeline/06_sandbox_lab/raw_takes/S3_mc_kuzan_saber_t1.mp4",
+      "exists": true,
+      "size_bytes": 8008726
+    },
+    {
+      "name": "S4_mc_akainu_charge_t1.mp4",
+      "source_rel": "build/kling_demo/raw/S4_mc_akainu_charge_t1.mp4",
+      "pipeline_rel": "pipeline/06_sandbox_lab/raw_takes/S4_mc_akainu_charge_t1.mp4",
+      "exists": true,
+      "size_bytes": 6677259
+    },
+    {
+      "name": "S5_o1_midair_clash_t1.mp4",
+      "source_rel": "build/kling_demo/raw/S5_o1_midair_clash_t1.mp4",
+      "pipeline_rel": "pipeline/06_sandbox_lab/raw_takes/S5_o1_midair_clash_t1.mp4",
+      "exists": true,
+      "size_bytes": 11290518
+    },
+    {
+      "name": "S6_o1_sky_split_t1.mp4",
+      "source_rel": "build/kling_demo/raw/S6_o1_sky_split_t1.mp4",
+      "pipeline_rel": "pipeline/06_sandbox_lab/raw_takes/S6_o1_sky_split_t1.mp4",
+      "exists": true,
+      "size_bytes": 11138283
+    },
+    {
+      "name": "Strait_Kling_Demo_10s.mp4",
+      "source_rel": "out/Strait_Kling_Demo_10s.mp4",
+      "pipeline_rel": "pipeline/06_sandbox_lab/Strait_Kling_Demo_10s.mp4",
+      "exists": true,
+      "size_bytes": 27931977
+    },
+    {
+      "name": "Strait_Kling_Seamless_Test.mp4",
+      "source_rel": "out/Strait_Kling_Seamless_Test.mp4",
+      "pipeline_rel": "pipeline/06_sandbox_lab/Strait_Kling_Seamless_Test.mp4",
+      "exists": true,
+      "size_bytes": 67629948
+    },
+    {
+      "name": "strait-kling-demo-board.jpg",
+      "source_rel": "out/strait-kling-demo-board.jpg",
+      "pipeline_rel": "pipeline/06_sandbox_lab/strait-kling-demo-board.jpg",
+      "exists": true,
+      "size_bytes": 441298
+    }
+  ]
+}

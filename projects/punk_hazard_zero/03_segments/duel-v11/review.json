@@ -1,0 +1,2083 @@
+{
+  "script_revision": 11,
+  "sequence_revision": 35,
+  "proposal": false,
+  "total_seconds": 525,
+  "scenes": 24,
+  "segments": [
+    {
+      "id": "S01",
+      "title": "松手 · 最后一艘船",
+      "start": 0,
+      "end": 45,
+      "scenes": [
+        {
+          "scene": "D01",
+          "title": "松手",
+          "start": 0,
+          "end": 24,
+          "continuity": "看清最后一只脚离板、绳眼滑过卷袖、岸桩与轮胎拉远再停住。托肘那只手直到小指展开才离开。"
+        },
+        {
+          "scene": "D02",
+          "title": "四天",
+          "start": 24,
+          "end": 45,
+          "continuity": "用四指放下后露出的船，把笑声转入奥哈拉。水兵面向岸边，两人看清他敬礼才动。"
+        }
+      ],
+      "clashes": [],
+      "opening": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "closing": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "goal": "一条引绳留住了最后一艘撤离军舰。两位即将争夺元帅之位的大将在救人时分毫不差。等船开远，库赞才问起那艘没能回来的避难船。",
+      "visual_guides": [
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_art06_X01_人物造型.png",
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X20_场景氛围.png",
+        "canvas_media/PH_art07_K01_技能动效.png",
+        "canvas_media/PH_art07_K02_技能动效.png",
+        "canvas_media/PH_art07_K03_技能动效.png",
+        "canvas_media/PH_art07_K04_技能动效.png",
+        "canvas_media/PH_art07_K06_技能动效.png",
+        "canvas_media/PH_art07_K07_技能动效.png"
+      ],
+      "concept_frames": []
+    },
+    {
+      "id": "S02",
+      "title": "海在头顶",
+      "start": 45,
+      "end": 90,
+      "scenes": [
+        {
+          "scene": "D03",
+          "title": "过了堤再打",
+          "start": 45,
+          "end": 65,
+          "continuity": "开战后相距两公里，只让能力跨过海湾。先给远处舰上水兵看第二道海平线，接裸露港底仰拍，沉船与吊机同框定高。扣住浪尖、压下冰天、山拳上冲依次看清。岸梯外侧是避风港，不在抬起的内湾里。"
+        },
+        {
+          "scene": "D04",
+          "title": "海在头顶",
+          "start": 65,
+          "end": 90,
+          "continuity": "开战后相距两公里，只让能力跨过海湾。先给远处舰上水兵看第二道海平线，接裸露港底仰拍，沉船与吊机同框定高。扣住浪尖、压下冰天、山拳上冲依次看清。岸梯外侧是避风港，不在抬起的内湾里。"
+        }
+      ],
+      "clashes": [
+        1,
+        2
+      ],
+      "opening": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "closing": "06_panels/duel_v11/sea.png",
+      "goal": "一艘军舰刚驶过堤口，两个人便分赴两岸。前两拳夺走库赞的视线，真正的一拳把海从脚底掀起来。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X03_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X17_场景氛围.png",
+        "canvas_media/PH_art06_X20_场景氛围.png",
+        "canvas_media/PH_art07_K03_技能动效.png",
+        "canvas_media/PH_art06_X15_打斗节奏.png",
+        "canvas_media/PH_art06_X35_场景氛围.png",
+        "canvas_media/PH_art06_X21_场景氛围.png"
+      ],
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/sea.png",
+          "title": "海在头顶",
+          "caption": "站在裸露的港底，才能看见那只拳头托住了多少海水。",
+          "at": 81.5
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "在海底仰泳",
+      "start": 90,
+      "end": 135,
+      "scenes": [
+        {
+          "scene": "D05",
+          "title": "在海底仰泳",
+          "start": 90,
+          "end": 109,
+          "continuity": "先让攀住冰顶的拳开成爪，再长成犬颚。青雉的冰身碎裂，霜沿水迹逆袭。熔岩由右下往上打进斜冰夹层，冰板依次喷发，回到断桥缺口看下方的热光。"
+        },
+        {
+          "scene": "D06",
+          "title": "火山口朝哪边开",
+          "start": 109,
+          "end": 135,
+          "continuity": "先让攀住冰顶的拳开成爪，再长成犬颚。青雉的冰身碎裂，霜沿水迹逆袭。熔岩由右下往上打进斜冰夹层，冰板依次喷发，回到断桥缺口看下方的热光。"
+        }
+      ],
+      "clashes": [
+        3,
+        4
+      ],
+      "opening": "06_panels/duel_v11/sea.png",
+      "closing": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "goal": "萨卡斯基沿岩臂登天。犬口合拢时，猎物已经从雨里反咬回来。赤犬把库赞的盾变成一排朝他开的炮口。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X06_打斗节奏.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art07_K08_技能动效.png",
+        "canvas_media/PH_art06_X21_场景氛围.png",
+        "canvas_media/PH_art06_X34_场景氛围.png",
+        "canvas_media/PH_art07_K05_技能动效.png",
+        "canvas_media/PH_art06_X35_场景氛围.png"
+      ],
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/pursuit.png",
+          "title": "扑空",
+          "caption": "犬牙之间留着一只冰做的眼睛。真正的库赞，已经从雨里游了回来。",
+          "at": 95.0
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "一座火山，一颗冰球",
+      "start": 135,
+      "end": 180,
+      "scenes": [
+        {
+          "scene": "D07",
+          "title": "两个月亮",
+          "start": 135,
+          "end": 157,
+          "continuity": "从桥面同一缺口看天上坠拳和脚底火口。青雉借喷流反射，沿外侧云壁收球。赤犬的冥狗先占满画面，退到港外才看清它仅在球面冒出一寸。"
+        },
+        {
+          "scene": "D08",
+          "title": "一座火山，一颗冰球",
+          "start": 157,
+          "end": 180,
+          "continuity": "从桥面同一缺口看天上坠拳和脚底火口。青雉借喷流反射，沿外侧云壁收球。赤犬的冥狗先占满画面，退到港外才看清它仅在球面冒出一寸。"
+        }
+      ],
+      "clashes": [
+        5,
+        6
+      ],
+      "opening": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "closing": "06_panels/duel_v11/caldera.png",
+      "goal": "赤犬上下夹攻，把一座山从海底顶起来。库赞借蒸起的云，连人带山封在冰球里。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X08_打斗节奏.png",
+        "canvas_media/PH_art06_X15_打斗节奏.png",
+        "canvas_media/PH_art06_X35_场景氛围.png",
+        "canvas_media/PH_art06_X22_场景氛围.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X33_场景氛围.png"
+      ],
+      "concept_frames": []
+    },
+    {
+      "id": "S05",
+      "title": "断翼开海",
+      "start": 180,
+      "end": 225,
+      "scenes": [
+        {
+          "scene": "D09",
+          "title": "把山连根拔起",
+          "start": 180,
+          "end": 200,
+          "continuity": "由冰球底部的裂纹导向冰军刀。昼夜转换留在山尘和雨中。第三夜，冰雉从左往右俯冲，左翼先断，剩下的右翼由下往上挑颌。让翼尖飞过两座山后才落地。"
+        },
+        {
+          "scene": "D10",
+          "title": "把另一边也送进去",
+          "start": 200,
+          "end": 225,
+          "continuity": "由冰球底部的裂纹导向冰军刀。昼夜转换留在山尘和雨中。第三夜，冰雉从左往右俯冲，左翼先断，剩下的右翼由下往上挑颌。让翼尖飞过两座山后才落地。"
+        }
+      ],
+      "clashes": [
+        7,
+        8,
+        9
+      ],
+      "opening": "06_panels/duel_v11/caldera.png",
+      "closing": "06_panels/duel_v07/inlet.png",
+      "goal": "赤犬掏空山根推山而来。库赞循裂缝剖山，再把断翼送入犬口。两半山砸出的谷被拉开成海峡。",
+      "visual_guides": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X33_场景氛围.png",
+        "canvas_media/PH_art06_X23_场景氛围.png"
+      ],
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/caldera.png",
+          "title": "山在球里",
+          "caption": "火山在球里上浮了一寸。萨卡斯基已经掏空了山根。",
+          "at": 180.0
+        },
+        {
+          "file": "06_panels/duel_v11/wing.png",
+          "title": "断翼开海",
+          "caption": "库赞把另一边翅膀也送了进去。这回，他要借犬齿撬开整条山谷。",
+          "at": 207.0
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "第三声",
+      "start": 225,
+      "end": 270,
+      "scenes": [
+        {
+          "scene": "D11",
+          "title": "谁先把脚落下去",
+          "start": 225,
+          "end": 247,
+          "continuity": "沿海峡侧跟冰桥和海床。第五、六、七日用同一段黄漆标桩对切。刀响、左鞋跟擦地、整片冰床翻起，每次间隔相同。第八日先听见擦地声才扣动拇指。"
+        },
+        {
+          "scene": "D12",
+          "title": "刀响，擦地，山起",
+          "start": 247,
+          "end": 270,
+          "continuity": "沿海峡侧跟冰桥和海床。第五、六、七日用同一段黄漆标桩对切。刀响、左鞋跟擦地、整片冰床翻起，每次间隔相同。第八日先听见擦地声才扣动拇指。"
+        }
+      ],
+      "clashes": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "opening": "06_panels/duel_v07/inlet.png",
+      "closing": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "goal": "隔着海打了几天，赤犬听懂三个声音。他用一次次被掀翻的代价，换来预判库赞退步的时机。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X07_打斗节奏.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art07_K08_技能动效.png",
+        "canvas_media/PH_art06_X23_场景氛围.png",
+        "canvas_media/PH_art06_X34_场景氛围.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+        "canvas_media/PH_art06_X30_能力特效.png"
+      ],
+      "concept_frames": []
+    },
+    {
+      "id": "S07",
+      "title": "同一片阴凉",
+      "start": 270,
+      "end": 315,
+      "scenes": [
+        {
+          "scene": "D13",
+          "title": "那边归你",
+          "start": 270,
+          "end": 291,
+          "continuity": "给足两声落座，先看两双撞上的鞋，再缓缓后退到全岛。两人都避开对方的视线。斜墩供人坐，前方另一根细高直柱才是下一轮碰撞的位置。"
+        },
+        {
+          "scene": "D14",
+          "title": "那天的手",
+          "start": 291,
+          "end": 315,
+          "continuity": "给足两声落座，先看两双撞上的鞋，再缓缓后退到全岛。两人都避开对方的视线。斜墩供人坐，前方另一根细高直柱才是下一轮碰撞的位置。"
+        }
+      ],
+      "clashes": [],
+      "opening": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "closing": "06_panels/duel_v07/pillar.png",
+      "goal": "两个人把岛打成两个季节，还得为同一寸阴凉挪脚。萨卡斯基把奥哈拉的问题问了回去。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X02_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X36_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png",
+        "canvas_media/PH_art06_X33_场景氛围.png",
+        "canvas_media/PH_art06_X31_能力特效.png"
+      ],
+      "concept_frames": []
+    },
+    {
+      "id": "S08",
+      "title": "打出一座风眼",
+      "start": 315,
+      "end": 360,
+      "scenes": [
+        {
+          "scene": "D15",
+          "title": "那一拳迟了半拍",
+          "start": 315,
+          "end": 336,
+          "continuity": "拳头接触停三格，先拍远方的海凹下去，再让声浪追上船窗。赤犬左肘元素化脱开冰封。冰雉主动收翼让火雨穿过，再张翼抛高。通过救生圈回到水面，风墙仍在转。"
+        },
+        {
+          "scene": "D16",
+          "title": "风眼",
+          "start": 336,
+          "end": 360,
+          "continuity": "拳头接触停三格，先拍远方的海凹下去，再让声浪追上船窗。赤犬左肘元素化脱开冰封。冰雉主动收翼让火雨穿过，再张翼抛高。通过救生圈回到水面，风墙仍在转。"
+        }
+      ],
+      "clashes": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "opening": "06_panels/duel_v07/pillar.png",
+      "closing": "06_panels/duel_v11/eye.png",
+      "goal": "两拳只隔一线，反震让环岛海水站立。第一场被咬断的左翼再次展开，把整个风暴掏出一个眼。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X06_打斗节奏.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art06_X31_能力特效.png",
+        "canvas_media/PH_art06_X30_能力特效.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X35_场景氛围.png",
+        "canvas_media/PH_art06_X36_场景氛围.png"
+      ],
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/punch.png",
+          "title": "纸薄的一拳",
+          "caption": "两张脸之间，一根桥柱被压成一线白。海面在远处陷下去。",
+          "at": 317.0
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "整座岛，握拳",
+      "start": 360,
+      "end": 405,
+      "scenes": [
+        {
+          "scene": "D17",
+          "title": "别看他的手",
+          "start": 360,
+          "end": 381,
+          "continuity": "盯住眼睛、左脚、赤犬拇指。地底红线穿过三道旧岬，四股从北边回卷，第五股从南边合拢。到最后才出全岛俯视。河流构成手势，不画出肉掌。"
+        },
+        {
+          "scene": "D18",
+          "title": "整座岛，握拳",
+          "start": 381,
+          "end": 405,
+          "continuity": "盯住眼睛、左脚、赤犬拇指。地底红线穿过三道旧岬，四股从北边回卷，第五股从南边合拢。到最后才出全岛俯视。河流构成手势，不画出肉掌。"
+        }
+      ],
+      "clashes": [
+        18,
+        19,
+        20
+      ],
+      "opening": "06_panels/duel_v11/eye.png",
+      "closing": "06_panels/duel_v11/palm.png",
+      "goal": "赤犬肯挨一刀，只为听准那声擦地。库赞一直在封住熔流的表面，替他把底下的路留到了今天。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X07_打斗节奏.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art06_X23_场景氛围.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X34_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png"
+      ],
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/eye.png",
+          "title": "风眼",
+          "caption": "环岛的海水立了起来。风眼里，连头发都没动。",
+          "at": 360.0
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "右脚",
+      "start": 405,
+      "end": 450,
+      "scenes": [
+        {
+          "scene": "D19",
+          "title": "第十天，没有第三声",
+          "start": 405,
+          "end": 427,
+          "continuity": "从高空俯视等形切到左鞋。武装色接触锁定，赤犬右拳入球后才张开。伤势只拍空裤管和鞋。先听右鞋跟擦地，再看西岸冰架一座座撞过来。反击后在同一俯拍内换位。"
+        },
+        {
+          "scene": "D20",
+          "title": "右脚",
+          "start": 427,
+          "end": 450,
+          "continuity": "从高空俯视等形切到左鞋。武装色接触锁定，赤犬右拳入球后才张开。伤势只拍空裤管和鞋。先听右鞋跟擦地，再看西岸冰架一座座撞过来。反击后在同一俯拍内换位。"
+        }
+      ],
+      "clashes": [
+        21,
+        22
+      ],
+      "opening": "06_panels/duel_v11/palm.png",
+      "closing": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "goal": "第一夜封山的冰球被赤犬从内部破解。左脚失去支撑，库赞用右脚扣住冰架，追回了第三声。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X06_打斗节奏.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art06_X31_能力特效.png",
+        "canvas_media/PH_art06_X30_能力特效.png",
+        "canvas_media/PH_art06_X23_场景氛围.png",
+        "canvas_media/PH_art06_X36_场景氛围.png"
+      ],
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/palm.png",
+          "title": "整座岛，握拳",
+          "caption": "四道从北边，拇指从南边。五条熔河的终点在左脚跟后面。",
+          "at": 405.0
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "一寸",
+      "start": 450,
+      "end": 490,
+      "scenes": [
+        {
+          "scene": "D21",
+          "title": "拐弯",
+          "start": 450,
+          "end": 466,
+          "continuity": "镜头跟人绕回冰左火右。把举着的手、开口的嘴和赤犬视线放进一幅画，保持眉前一寸。远山继续坍塌，近处只听喘息。认输在停拳之后。"
+        },
+        {
+          "scene": "D22",
+          "title": "等一下",
+          "start": 466,
+          "end": 490,
+          "continuity": "镜头跟人绕回冰左火右。把举着的手、开口的嘴和赤犬视线放进一幅画，保持眉前一寸。远山继续坍塌，近处只听喘息。认输在停拳之后。"
+        }
+      ],
+      "clashes": [],
+      "opening": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "closing": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "goal": "赤犬听见库赞想说话，在分出胜负前先收住拳头。那股冲劲来不及停，只能送往身后的无人山口。",
+      "visual_guides": [
+        "canvas_media/PH_art06_X02_人物造型.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art06_X31_能力特效.png",
+        "canvas_media/PH_art06_X36_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png",
+        "canvas_media/PH_art06_X22_场景氛围.png"
+      ],
+      "concept_frames": []
+    },
+    {
+      "id": "S12",
+      "title": "两副担架",
+      "start": 490,
+      "end": 525,
+      "scenes": [
+        {
+          "scene": "D23",
+          "title": "两副担架",
+          "start": 490,
+          "end": 510,
+          "continuity": "开头救出的水兵接线，白帽歪斜，小指慢半拍。两岸持续冒烟结雪。两人分别松开水道两端，先看进港小艇，再看无人的两件大衣。"
+        },
+        {
+          "scene": "D24",
+          "title": "交班",
+          "start": 510,
+          "end": 525,
+          "continuity": "开头救出的水兵接线，白帽歪斜，小指慢半拍。两岸持续冒烟结雪。两人分别松开水道两端，先看进港小艇，再看无人的两件大衣。"
+        }
+      ],
+      "clashes": [],
+      "opening": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "closing": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "goal": "赢的人发出第一道命令，输的人却改了它。两个人最后一次合力给船留了条水路。",
+      "visual_guides": [
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_art06_X02_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X20_场景氛围.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+        "canvas_media/PH_art06_X23_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png"
+      ],
+      "concept_frames": []
+    }
+  ],
+  "anchors": [
+    {
+      "time": 0,
+      "title": "引绳上的水珠",
+      "why": "外港向右离岸，细麻绳压在粗缆下。",
+      "file": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+      "origin": "project"
+    },
+    {
+      "time": 45,
+      "title": "望向下一座岛",
+      "why": "军舰退出决斗区，萨卡斯基朝右握拳。",
+      "file": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "sha256": "cdfe654429f1dcef12c52d0e7a8c5576b53be4a20a6537909f0a3f1c91d225b1",
+      "origin": "project"
+    },
+    {
+      "time": 90,
+      "title": "海在头顶",
+      "why": "港底抬头能见到沉船龙骨。岸上的拳头托住整片海。",
+      "file": "06_panels/duel_v11/sea.png",
+      "sha256": "e07f2af4314f198a15a286aae378b1d126edde7053ad8fb83bbbc4144a4a6416",
+      "origin": "image_gen"
+    },
+    {
+      "time": 135,
+      "title": "月下火雨",
+      "why": "岩拳砸断桥面。下一拍从同一缺口看见脚底还有一轮火光。",
+      "file": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "sha256": "faa5bf9c351b62d1f14f0625c515ff4996b1e4ab713adf6f0fd198920bfb6b02",
+      "origin": "project"
+    },
+    {
+      "time": 180,
+      "title": "山在球里",
+      "why": "熔岩还在喷，冰已在山外合拢。注意球底那条红线。",
+      "file": "06_panels/duel_v11/caldera.png",
+      "sha256": "9347fbff40981cfe30d80b8df26acfb10e13e626a7e3ffb066c80655a6cf2e07",
+      "origin": "image_gen"
+    },
+    {
+      "time": 225,
+      "title": "岛屿分开",
+      "why": "第四日拂晓，冰崖在左，火岸在右，海水穿过中间。",
+      "file": "06_panels/duel_v07/inlet.png",
+      "sha256": "c4ece4ef22e6db5ef39336995d2e9b26a0687a036c6371a2bc02b1fa94e5fc3f",
+      "origin": "project"
+    },
+    {
+      "time": 270,
+      "title": "一人一边",
+      "why": "两人拖着脚走向同一座斜断墩。双方都没有力气追击。",
+      "file": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "sha256": "3e0f1a8313643481184605d70e24dc04d803f3ff7baedf53c08dc21c4a53f10b",
+      "origin": "project"
+    },
+    {
+      "time": 315,
+      "title": "一柱之隔",
+      "why": "库赞右拳与萨卡斯基左拳都已收至身后。柱身还未断。",
+      "file": "06_panels/duel_v07/pillar.png",
+      "sha256": "86024dcceca7022cce3f876ea239cd2b485fb0d126c433ac7c39ece972d71be7",
+      "origin": "project"
+    },
+    {
+      "time": 360,
+      "title": "风眼",
+      "why": "断桥还在天上转。风暴中央两人只隔三步，水面没有风。",
+      "file": "06_panels/duel_v11/eye.png",
+      "sha256": "67eec40c8df3b14b2388cdfd75841b6eae6b8a6cd9e8a6ab24612aa8fd76befb",
+      "origin": "image_gen"
+    },
+    {
+      "time": 405,
+      "title": "整座岛，握拳",
+      "why": "从云上看清五条熔河。下一拍切左脚跟，大小两只手对位。",
+      "file": "06_panels/duel_v11/palm.png",
+      "sha256": "c2f64c296abda16ec06ab8d26d322874ae0ad06e221f52008cac5d5b13ec94fe",
+      "origin": "image_gen"
+    },
+    {
+      "time": 450,
+      "title": "一起倒下",
+      "why": "花领脱手后左右换位，赤犬在左呛水，库赞在右仰倒。",
+      "file": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "sha256": "e0b0bf044bb617c1b3135b9795322acabfddcd251a15fa084a0523d9dfd929bc",
+      "origin": "project"
+    },
+    {
+      "time": 490,
+      "title": "摸向胸袋",
+      "why": "红光已退。库赞坐在左侧，萨卡斯基回到右边，双膝跪地。",
+      "file": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "sha256": "72458a01e5aeab107953a83dc6f041f5eaddc6fadd295a6d2277a63509d1af14",
+      "origin": "project"
+    },
+    {
+      "time": 525,
+      "title": "空袖",
+      "why": "挂在断栏上的两件大衣浮动，一圈水纹留在两只袖口中间。",
+      "file": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "sha256": "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd",
+      "origin": "project"
+    }
+  ],
+  "exchanges": [
+    {
+      "n": 1,
+      "id": "D04",
+      "seg": 2,
+      "t": 67.5,
+      "title": "双棘矛 × 流星火山",
+      "effect": "两支矛串走漫天岩弹，赤犬早把第三拳送进了海床。",
+      "named": [
+        "双棘矛",
+        "流星火山"
+      ],
+      "calls": [
+        1,
+        2
+      ]
+    },
+    {
+      "n": 2,
+      "id": "D04",
+      "seg": 2,
+      "t": 81.5,
+      "title": "冰河时代 × 大喷火",
+      "effect": "库赞把卷过岛顶的海冻成一面闸。赤犬托着整片海往上再打一拳，五指扣住天。",
+      "named": [
+        "冰河时代",
+        "大喷火"
+      ],
+      "calls": [
+        3,
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "id": "D05",
+      "seg": 3,
+      "t": 92.3,
+      "title": "冰冻时光胶囊 × 犬啮红莲",
+      "effect": "犬牙刚合拢，霜已经沿犬背攀回主人手上。碎成一场雨的库赞从下方游了回来。",
+      "named": [
+        "冰冻时光胶囊",
+        "犬啮红莲"
+      ],
+      "calls": [
+        5,
+        6
+      ]
+    },
+    {
+      "n": 4,
+      "id": "D06",
+      "seg": 3,
+      "t": 112.0,
+      "title": "层冰偏转 × 大喷火",
+      "effect": "冰板逐层架高拳路。赤犬就着冰板做炮膛，让整顶冰天长满火山口。",
+      "named": [
+        "大喷火"
+      ],
+      "calls": [
+        7
+      ]
+    },
+    {
+      "n": 5,
+      "id": "D07",
+      "seg": 4,
+      "t": 137.4,
+      "title": "双棘矛 × 流星火山",
+      "effect": "一矛劈开脚底喷口，一矛借反冲凿穿火雨。余弹把码头从海里顶成一座火山。",
+      "named": [
+        "双棘矛",
+        "流星火山"
+      ],
+      "calls": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 6,
+      "id": "D08",
+      "seg": 4,
+      "t": 162.5,
+      "title": "冰球 × 冥狗",
+      "effect": "赤犬贯穿七层冰，指尖只差一寸。拉远才看见，球里还冻着一整座喷发的山。",
+      "named": [
+        "冰球",
+        "冥狗"
+      ],
+      "calls": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 7,
+      "id": "D09",
+      "seg": 5,
+      "t": 180.0,
+      "title": "冰球收紧 × 熔岩潜行",
+      "effect": "球壳挤扁一具空形。萨卡斯基已经掏空山根，连球带山滚向西岸。",
+      "named": [
+        "冰球"
+      ],
+      "calls": [],
+      "continues": 6
+    },
+    {
+      "n": 8,
+      "id": "D09",
+      "seg": 5,
+      "t": 188.0,
+      "title": "冰军刀 × 冥狗",
+      "effect": "赤犬刺穿的是冰身。库赞从裂缝里面握住刀，让整座山从自己两侧滚过。",
+      "named": [
+        "冰军刀",
+        "冥狗"
+      ],
+      "calls": [
+        12,
+        13
+      ]
+    },
+    {
+      "n": 9,
+      "id": "D10",
+      "seg": 5,
+      "t": 207.0,
+      "title": "暴雉嘴 × 犬啮红莲",
+      "effect": "岩犬咬碎左翼。库赞把右翼也送进去，卡住下颌，借下坠的重量把山谷劈成海峡。",
+      "named": [
+        "暴雉嘴",
+        "犬啮红莲"
+      ],
+      "calls": [
+        14,
+        15
+      ]
+    },
+    {
+      "n": 10,
+      "id": "D11",
+      "seg": 6,
+      "t": 227.5,
+      "title": "浪脊冰桥 × 海床熔流",
+      "effect": "一步生桥，一步塌桥。冰下那个人已经比冰上的人快了半步。",
+      "named": [],
+      "calls": []
+    },
+    {
+      "n": 11,
+      "id": "D11",
+      "seg": 6,
+      "t": 236.5,
+      "title": "双棘矛 × 大喷火",
+      "effect": "双矛把岩浆退路封进瀑布。赤犬背对敌人出拳，借反冲横渡海峡，一肩把人轰进西崖。",
+      "named": [
+        "双棘矛",
+        "大喷火"
+      ],
+      "calls": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 12,
+      "id": "D12",
+      "seg": 6,
+      "t": 247.0,
+      "title": "冰军刀 × 熔岩护臂",
+      "effect": "刀响，鞋跟擦地，冰脊翻海。第三次硬接时，赤犬听懂了第二声。",
+      "named": [
+        "冰军刀"
+      ],
+      "calls": [
+        18
+      ]
+    },
+    {
+      "n": 13,
+      "id": "D12",
+      "seg": 6,
+      "t": 254.5,
+      "title": "冰冻时光胶囊 × 熔岩暗渠",
+      "effect": "寒气封住熔河表皮。黑壳下，拇指悄悄给最细的那一股改了道。",
+      "named": [
+        "冰冻时光胶囊"
+      ],
+      "calls": [
+        19
+      ]
+    },
+    {
+      "n": 14,
+      "id": "D15",
+      "seg": 8,
+      "t": 317.0,
+      "title": "冰拳 × 大喷火",
+      "effect": "柱心只剩纸薄的一线白。声响追上海军军舰时，岛外一圈海已经站了起来。",
+      "named": [
+        "冰拳",
+        "大喷火"
+      ],
+      "calls": [
+        20,
+        21
+      ]
+    },
+    {
+      "n": 15,
+      "id": "D15",
+      "seg": 8,
+      "t": 324.0,
+      "title": "冰冻时刻 × 冥狗",
+      "effect": "库赞抱住对手冻住环海巨浪。赤犬从自己空掉的肘窝脱身，朝冰环打出一个针孔。",
+      "named": [
+        "冰冻时刻",
+        "冥狗"
+      ],
+      "calls": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 16,
+      "id": "D16",
+      "seg": 8,
+      "t": 338.4,
+      "title": "暴雉嘴 × 流星火山",
+      "effect": "这次左翼在咬合前自己收起。绕岛追来的火雨一颗没落下，全飞回了右岸。",
+      "named": [
+        "暴雉嘴",
+        "流星火山"
+      ],
+      "calls": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 17,
+      "id": "D16",
+      "seg": 8,
+      "t": 343.0,
+      "title": "冰河时代 × 大喷火",
+      "effect": "冰轨托起火雨，巨拳抵住冰轨。赤犬抬肘，库赞开翼。云海被捅穿，风眼里只剩救生圈落水。",
+      "named": [
+        "冰河时代",
+        "大喷火"
+      ],
+      "calls": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 18,
+      "id": "D17",
+      "seg": 9,
+      "t": 362.5,
+      "title": "弧形冰镜 × 犬啮红莲",
+      "effect": "岩犬追着倒影咬穿冰墙，库赞藏在薄冰下掀翻了半条山脊。",
+      "named": [
+        "犬啮红莲"
+      ],
+      "calls": [
+        28
+      ]
+    },
+    {
+      "n": 19,
+      "id": "D17",
+      "seg": 9,
+      "t": 371.0,
+      "title": "冰军刀 × 冥狗",
+      "effect": "赤犬让出左肩挨刀，听见鞋跟擦地才动手。指尖直刺三条旧熔岩岬的交点。",
+      "named": [
+        "冰军刀",
+        "冥狗"
+      ],
+      "calls": [
+        29,
+        30
+      ]
+    },
+    {
+      "n": 20,
+      "id": "D18",
+      "seg": 9,
+      "t": 381.0,
+      "title": "冰冻时光胶囊 × 五道熔河",
+      "effect": "俯瞰全岛，四条熔河先合，南边第五条拦住后路。合围的中心在库赞身后半步。",
+      "named": [
+        "冰冻时光胶囊"
+      ],
+      "calls": [
+        31
+      ]
+    },
+    {
+      "n": 21,
+      "id": "D19",
+      "seg": 10,
+      "t": 409.0,
+      "title": "冰球 × 大喷火",
+      "effect": "第一夜的冰球又合上了。赤犬松开五指，把整座火山倒过来，喷口朝下。",
+      "named": [
+        "冰球",
+        "大喷火"
+      ],
+      "calls": [
+        32,
+        33
+      ]
+    },
+    {
+      "n": 22,
+      "id": "D20",
+      "seg": 10,
+      "t": 435.0,
+      "title": "冰拳 × 熔岩护臂",
+      "effect": "左脚没能踏出第三声。右脚跟一扣，西岸冰山一座接一座撞上他的拳头。",
+      "named": [
+        "冰拳"
+      ],
+      "calls": [
+        34
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "n": 1,
+      "scene": "D04",
+      "segment": "S02",
+      "at": 0,
+      "until": 1.9,
+      "start": 65,
+      "stop": 66.9,
+      "from_tc": "01:05",
+      "to_tc": "01:06.9",
+      "duration": 1.9,
+      "speaker": "萨卡斯基",
+      "move": "流星火山",
+      "line": "萨卡斯基「流星——火山！」",
+      "zh": "流星——火山！",
+      "ja": "りゅうせい……かざん！",
+      "delivery": "萨卡斯基左、右两拳交替上冲。镜头跟着第二拳升到云上，几十颗燃着的黑拳已排成弧，第一排翻过最高点。喊到尾音，他忽然压低拳口。",
+      "exchange": 1,
+      "local_start": 20,
+      "local_stop": 21.9,
+      "role": "赤犬",
+      "short": "20–21.9"
+    },
+    {
+      "n": 2,
+      "scene": "D04",
+      "segment": "S02",
+      "at": 2.5,
+      "until": 4.8,
+      "start": 67.5,
+      "stop": 69.8,
+      "from_tc": "01:07.5",
+      "to_tc": "01:09.8",
+      "duration": 2.3,
+      "speaker": "库赞",
+      "move": "双棘矛",
+      "line": "库赞「冰块——双棘矛！」",
+      "zh": "冰块——双棘矛！",
+      "ja": "アイスブロック……パルチザン！",
+      "delivery": "左岸。库赞的两指刚离开裤袋，两支蓝矛已经从桥下超越他。一支串穿落拳，另一支横撞矛尾。整串火山弹贴着云底横扫，擦亮半边天。",
+      "exchange": 1,
+      "local_start": 22.5,
+      "local_stop": 24.8,
+      "role": "青雉",
+      "short": "22.5–24.8"
+    },
+    {
+      "n": 3,
+      "scene": "D04",
+      "segment": "S02",
+      "at": 11,
+      "until": 12.7,
+      "start": 76,
+      "stop": 77.7,
+      "from_tc": "01:16",
+      "to_tc": "01:17.7",
+      "duration": 1.7,
+      "speaker": "库赞",
+      "move": "冰河时代",
+      "line": "库赞「冰河——时代！」",
+      "zh": "冰河——时代！",
+      "ja": "アイス……エイジ！",
+      "delivery": "库赞一步踏出桥沿，一手勾住回卷的浪尖，五指猛合。白线顺弧面跑完一整圈，最后一湾海水在他睫毛前停住。人吊在冰天底下，朝右一甩手。",
+      "exchange": 2,
+      "local_start": 31,
+      "local_stop": 32.7,
+      "role": "青雉",
+      "short": "31–32.7"
+    },
+    {
+      "n": 4,
+      "scene": "D04",
+      "segment": "S02",
+      "at": 15.2,
+      "until": 16.4,
+      "start": 80.2,
+      "stop": 81.4,
+      "from_tc": "01:20.2",
+      "to_tc": "01:21.4",
+      "duration": 1.2,
+      "speaker": "萨卡斯基",
+      "move": "大喷火",
+      "line": "萨卡斯基「大——喷火！」",
+      "zh": "大——喷火！",
+      "ja": "だい……ふんか！",
+      "delivery": "萨卡斯基两脚犁开桥面，几乎坐到脚跟。喉头一滚，声音和右拳一起拔高。右岸从烟囱后升起一条通红的山脉，抡了上去。",
+      "exchange": 2,
+      "local_start": 35.2,
+      "local_stop": 36.4,
+      "role": "赤犬",
+      "short": "35.2–36.4"
+    },
+    {
+      "n": 5,
+      "scene": "D05",
+      "segment": "S03",
+      "at": 1.1,
+      "until": 2.5,
+      "start": 91.1,
+      "stop": 92.5,
+      "from_tc": "01:31.1",
+      "to_tc": "01:32.5",
+      "duration": 1.4,
+      "speaker": "萨卡斯基",
+      "move": "犬啮红莲",
+      "line": "萨卡斯基「犬啮红莲！」",
+      "zh": "犬啮红莲！",
+      "ja": "いぬがみぐれん！",
+      "delivery": "他翻腕一拧。扣进冰里的指节接连炸开，连成一排獠牙。黑红长吻贴着冰天底面奔向倒悬的白衣人。",
+      "exchange": 3,
+      "local_start": 1.1,
+      "local_stop": 2.5,
+      "role": "赤犬",
+      "short": "1.1–2.5"
+    },
+    {
+      "n": 6,
+      "scene": "D05",
+      "segment": "S03",
+      "at": 2.8,
+      "until": 4.7,
+      "start": 92.8,
+      "stop": 94.7,
+      "from_tc": "01:32.8",
+      "to_tc": "01:34.7",
+      "duration": 1.9,
+      "speaker": "库赞",
+      "move": "冰冻时光胶囊",
+      "line": "库赞「冰冻时光胶囊！」",
+      "zh": "冰冻时光胶囊！",
+      "ja": "アイスタイムカプセル！",
+      "delivery": "眼睛碎成盐粒。喊声从岩犬身后追上来。一缕寒气早沿犬身熔出的水沟逆行，钻进萨卡斯基还扣着冰的手腕。",
+      "exchange": 3,
+      "local_start": 2.8,
+      "local_stop": 4.7,
+      "role": "青雉",
+      "short": "2.8–4.7"
+    },
+    {
+      "n": 7,
+      "scene": "D06",
+      "segment": "S03",
+      "at": 0,
+      "until": 1.2,
+      "start": 109,
+      "stop": 110.2,
+      "from_tc": "01:49",
+      "to_tc": "01:50.2",
+      "duration": 1.2,
+      "speaker": "萨卡斯基",
+      "move": "大喷火",
+      "line": "萨卡斯基「大喷火！」",
+      "zh": "大喷火！",
+      "ja": "だいふんか！",
+      "delivery": "右岸。萨卡斯基蹬碎脚下的斜坡，拧肩直送右拳。新生的拳头比刚才小得多，起初只融穿一个圆孔。孔里映出库赞的脸。",
+      "exchange": 4,
+      "local_start": 19,
+      "local_stop": 20.2,
+      "role": "赤犬",
+      "short": "19–20.2"
+    },
+    {
+      "n": 8,
+      "scene": "D06",
+      "segment": "S03",
+      "at": 18,
+      "until": 19.7,
+      "start": 127,
+      "stop": 128.7,
+      "from_tc": "02:07",
+      "to_tc": "02:08.7",
+      "duration": 1.7,
+      "speaker": "萨卡斯基",
+      "move": "流星火山",
+      "line": "萨卡斯基「流星火山！」",
+      "zh": "流星火山！",
+      "ja": "りゅうせいかざん！",
+      "delivery": "深井底般的右岸。赤犬左拳右拳接连灌入冰下的喷口。每一下回声都从另一个地方传来。最后一声拖长到云顶。",
+      "exchange": 5,
+      "local_start": 37,
+      "local_stop": 38.7,
+      "role": "赤犬",
+      "short": "37–38.7"
+    },
+    {
+      "n": 9,
+      "scene": "D07",
+      "segment": "S04",
+      "at": 2.4,
+      "until": 3.5,
+      "start": 137.4,
+      "stop": 138.5,
+      "from_tc": "02:17.4",
+      "to_tc": "02:18.5",
+      "duration": 1.1,
+      "speaker": "库赞",
+      "move": "双棘矛",
+      "line": "库赞「双棘矛！」",
+      "zh": "双棘矛！",
+      "ja": "パルチザン！",
+      "delivery": "他在飞起时反手朝下掷出双矛。一支横穿喷口，把上涌的岩柱犁成两股。另一支借这两股力弹射上去，凿穿迎面落下来的第一颗。",
+      "exchange": 5,
+      "local_start": 2.4,
+      "local_stop": 3.5,
+      "role": "青雉",
+      "short": "2.4–3.5"
+    },
+    {
+      "n": 10,
+      "scene": "D08",
+      "segment": "S04",
+      "at": 4,
+      "until": 5.3,
+      "start": 161,
+      "stop": 162.3,
+      "from_tc": "02:41",
+      "to_tc": "02:42.3",
+      "duration": 1.3,
+      "speaker": "库赞",
+      "move": "冰球",
+      "line": "库赞「冰球！」",
+      "zh": "冰球！",
+      "ja": "アイスボール！",
+      "delivery": "外侧冰脊，库赞轻轻合拢手指。喊声压低。雾圈从山脚和云顶同时凝成透明球壳。两半相接的一圈寒气贴海扫出去，压平所有浪尖。",
+      "exchange": 6,
+      "local_start": 26,
+      "local_stop": 27.3,
+      "role": "青雉",
+      "short": "26–27.3"
+    },
+    {
+      "n": 11,
+      "scene": "D08",
+      "segment": "S04",
+      "at": 5.9,
+      "until": 6.8,
+      "start": 162.9,
+      "stop": 163.8,
+      "from_tc": "02:42.9",
+      "to_tc": "02:43.8",
+      "duration": 0.9,
+      "speaker": "萨卡斯基",
+      "move": "冥狗",
+      "line": "萨卡斯基「冥狗！」",
+      "zh": "冥狗！",
+      "ja": "めいごう！",
+      "delivery": "赤犬咬出后半声。锐到几乎看不见的红指贯穿七层冰壁。指尖冒出一寸，朝库赞的喉结弹去。",
+      "exchange": 6,
+      "local_start": 27.9,
+      "local_stop": 28.8,
+      "role": "赤犬",
+      "short": "27.9–28.8"
+    },
+    {
+      "n": 12,
+      "scene": "D09",
+      "segment": "S05",
+      "at": 8.7,
+      "until": 9.8,
+      "start": 188.7,
+      "stop": 189.8,
+      "from_tc": "03:08.7",
+      "to_tc": "03:09.8",
+      "duration": 1.1,
+      "speaker": "库赞",
+      "move": "冰军刀",
+      "line": "库赞「冰军刀！」",
+      "zh": "冰军刀！",
+      "ja": "アイスサーベル！",
+      "delivery": "碎叶吐出一线蓝光。库赞刀脊贴着岩指往上送，擦过眉骨。右眼直盯前面那条从峰顶一直裂到底的红线。",
+      "exchange": 8,
+      "local_start": 8.7,
+      "local_stop": 9.8,
+      "role": "青雉",
+      "short": "8.7–9.8"
+    },
+    {
+      "n": 13,
+      "scene": "D09",
+      "segment": "S05",
+      "at": 10,
+      "until": 10.8,
+      "start": 190,
+      "stop": 190.8,
+      "from_tc": "03:10",
+      "to_tc": "03:10.8",
+      "duration": 0.8,
+      "speaker": "萨卡斯基",
+      "move": "冥狗",
+      "line": "萨卡斯基「冥狗！」",
+      "zh": "冥狗！",
+      "ja": "めいごう！",
+      "delivery": "萨卡斯基吼出招名，五指骤然岔开。第一指剖开白马甲的侧缝，第二指刺穿胸口，第三指卡住刀背。胸腔里透出天光。人已化冰。",
+      "exchange": 8,
+      "local_start": 10,
+      "local_stop": 10.8,
+      "role": "赤犬",
+      "short": "10–10.8"
+    },
+    {
+      "n": 14,
+      "scene": "D10",
+      "segment": "S05",
+      "at": 3.4,
+      "until": 5.6,
+      "start": 203.4,
+      "stop": 205.6,
+      "from_tc": "03:23.4",
+      "to_tc": "03:25.6",
+      "duration": 2.2,
+      "speaker": "库赞",
+      "move": "暴雉嘴",
+      "line": "库赞「冰块——暴雉嘴！」",
+      "zh": "冰块——暴雉嘴！",
+      "ja": "アイスブロック……フェザントベック！",
+      "delivery": "库赞甩开右臂。整场暴雨中间突然少了一大块。镜头跟一根羽毛往后退，退出三道山梁还没退到翼尖。巨雉俯冲，两翅下的风把谷底的雾犁开。",
+      "exchange": 9,
+      "local_start": 23.4,
+      "local_stop": 25.6,
+      "role": "青雉",
+      "short": "23.4–25.6"
+    },
+    {
+      "n": 15,
+      "scene": "D10",
+      "segment": "S05",
+      "at": 5.8,
+      "until": 7.2,
+      "start": 205.8,
+      "stop": 207.2,
+      "from_tc": "03:25.8",
+      "to_tc": "03:27.2",
+      "duration": 1.4,
+      "speaker": "萨卡斯基",
+      "move": "犬啮红莲",
+      "line": "萨卡斯基「犬啮——红莲！」",
+      "zh": "犬啮——红莲！",
+      "ja": "いぬがみ……ぐれん！",
+      "delivery": "萨卡斯基朝左挥拳。东山的熔岩顺着山脊一节节拱起来，熔岩犬从最前一座峰张嘴跃出。犬眼朝下扫，躲过雉喙。",
+      "exchange": 9,
+      "local_start": 25.8,
+      "local_stop": 27.2,
+      "role": "赤犬",
+      "short": "25.8–27.2"
+    },
+    {
+      "n": 16,
+      "scene": "D11",
+      "segment": "S06",
+      "at": 7.4,
+      "until": 8.5,
+      "start": 232.4,
+      "stop": 233.5,
+      "from_tc": "03:52.4",
+      "to_tc": "03:53.5",
+      "duration": 1.1,
+      "speaker": "库赞",
+      "move": "双棘矛",
+      "line": "库赞「双棘矛！」",
+      "zh": "双棘矛！",
+      "ja": "パルチザン！",
+      "delivery": "库赞两手交剪。第一矛穿过洞钉进后方悬崖，第二矛紧贴岩壁偏折。赤犬身后，整壁瀑布同时凝住，把那条熔岩退路封进厚冰。",
+      "exchange": 11,
+      "local_start": 7.4,
+      "local_stop": 8.5,
+      "role": "青雉",
+      "short": "7.4–8.5"
+    },
+    {
+      "n": 17,
+      "scene": "D11",
+      "segment": "S06",
+      "at": 10.3,
+      "until": 11.4,
+      "start": 235.3,
+      "stop": 236.4,
+      "from_tc": "03:55.3",
+      "to_tc": "03:56.4",
+      "duration": 1.1,
+      "speaker": "萨卡斯基",
+      "move": "大喷火",
+      "line": "萨卡斯基「大喷火！」",
+      "zh": "大喷火！",
+      "ja": "だいふんか！",
+      "delivery": "萨卡斯基猛转过背，把胸口亮给库赞，右拳却打向自己的山。拳焰在两道冰矛中间压成一张薄薄的红饼。",
+      "exchange": 11,
+      "local_start": 10.3,
+      "local_stop": 11.4,
+      "role": "赤犬",
+      "short": "10.3–11.4"
+    },
+    {
+      "n": 18,
+      "scene": "D12",
+      "segment": "S06",
+      "at": 0.5,
+      "until": 1.6,
+      "start": 247.5,
+      "stop": 248.6,
+      "from_tc": "04:07.5",
+      "to_tc": "04:08.6",
+      "duration": 1.1,
+      "speaker": "库赞",
+      "move": "冰军刀",
+      "line": "库赞「冰军刀！」",
+      "zh": "冰军刀！",
+      "ja": "アイスサーベル！",
+      "delivery": "库赞挥刀。锋芒沿着整条潮线竖起，在东山与护臂撞响。铛。左鞋跟后擦半步。沙。海床翘出一排巨齿，轰，把赤犬和他身后的岸一起掀走。",
+      "exchange": 12,
+      "local_start": 22.5,
+      "local_stop": 23.6,
+      "role": "青雉",
+      "short": "22.5–23.6"
+    },
+    {
+      "n": 19,
+      "scene": "D12",
+      "segment": "S06",
+      "at": 8,
+      "until": 9.8,
+      "start": 255,
+      "stop": 256.8,
+      "from_tc": "04:15",
+      "to_tc": "04:16.8",
+      "duration": 1.8,
+      "speaker": "库赞",
+      "move": "冰冻时光胶囊",
+      "line": "库赞「冰冻时光胶囊！」",
+      "zh": "冰冻时光胶囊！",
+      "ja": "アイスタイムカプセル！",
+      "delivery": "库赞指尖沿冰一弹，霜线飞过整片滩涂。连片熔流从表面转黑。铛，沙，轰。冰脊再次扫空东岸。",
+      "exchange": 13,
+      "local_start": 30,
+      "local_stop": 31.8,
+      "role": "青雉",
+      "short": "30–31.8"
+    },
+    {
+      "n": 20,
+      "scene": "D15",
+      "segment": "S08",
+      "at": 0,
+      "until": 1.1,
+      "start": 315,
+      "stop": 316.1,
+      "from_tc": "05:15",
+      "to_tc": "05:16.1",
+      "duration": 1.1,
+      "speaker": "库赞",
+      "move": "冰拳",
+      "line": "库赞「冰拳！」",
+      "zh": "冰拳！",
+      "ja": "アイスグローブ！",
+      "delivery": "接没吸完的那口气。库赞脚掌踩碎石缝，白霜螺旋缠上右拳。拳刚离腰，最后一字已经冲出口。月光从柱心一线裂缝漏过来。",
+      "exchange": 14,
+      "local_start": 0,
+      "local_stop": 1.1,
+      "role": "青雉",
+      "short": "0–1.1"
+    },
+    {
+      "n": 21,
+      "scene": "D15",
+      "segment": "S08",
+      "at": 1.2,
+      "until": 2.2,
+      "start": 316.2,
+      "stop": 317.2,
+      "from_tc": "05:16.2",
+      "to_tc": "05:17.2",
+      "duration": 1.0,
+      "speaker": "萨卡斯基",
+      "move": "大喷火",
+      "line": "萨卡斯基「大喷火！」",
+      "zh": "大喷火！",
+      "ja": "だいふんか！",
+      "delivery": "赤犬左拳迎上。腕骨一节节压进黑色岩壳，后脚猛蹬，鞋底在混凝土上留下一整块烧红的橡胶。",
+      "exchange": 14,
+      "local_start": 1.2,
+      "local_stop": 2.2,
+      "role": "赤犬",
+      "short": "1.2–2.2"
+    },
+    {
+      "n": 22,
+      "scene": "D15",
+      "segment": "S08",
+      "at": 9,
+      "until": 10.4,
+      "start": 324,
+      "stop": 325.4,
+      "from_tc": "05:24",
+      "to_tc": "05:25.4",
+      "duration": 1.4,
+      "speaker": "库赞",
+      "move": "冰冻时刻",
+      "line": "库赞「冰冻时刻！」",
+      "zh": "冰冻时刻！",
+      "ja": "アイスタイム！",
+      "delivery": "库赞用碎裂的手臂抱住那股岩浆，膝盖顶住赤犬肋下。喊声贴耳响起。冰沿肋骨攀到下巴，再飞上身后的水墙。整圈海浪保持奔跑的形状冻死。",
+      "exchange": 15,
+      "local_start": 9,
+      "local_stop": 10.4,
+      "role": "青雉",
+      "short": "9–10.4"
+    },
+    {
+      "n": 23,
+      "scene": "D15",
+      "segment": "S08",
+      "at": 12.7,
+      "until": 13.5,
+      "start": 327.7,
+      "stop": 328.5,
+      "from_tc": "05:27.7",
+      "to_tc": "05:28.5",
+      "duration": 0.8,
+      "speaker": "萨卡斯基",
+      "move": "冥狗",
+      "line": "萨卡斯基「冥狗！」",
+      "zh": "冥狗！",
+      "ja": "めいごう！",
+      "delivery": "熔浆绕过库赞的肩背，在正后方凝回赤犬咬紧的半张脸。喊声短促。指尖擦穿紫衬衫，库赞提前碎开的肋下透出红光。一线暗红贯向冰环。",
+      "exchange": 15,
+      "local_start": 12.7,
+      "local_stop": 13.5,
+      "role": "赤犬",
+      "short": "12.7–13.5"
+    },
+    {
+      "n": 24,
+      "scene": "D16",
+      "segment": "S08",
+      "at": 0,
+      "until": 1.4,
+      "start": 336,
+      "stop": 337.4,
+      "from_tc": "05:36",
+      "to_tc": "05:37.4",
+      "duration": 1.4,
+      "speaker": "萨卡斯基",
+      "move": "流星火山",
+      "line": "萨卡斯基「流星火山！」",
+      "zh": "流星火山！",
+      "ja": "りゅうせいかざん！",
+      "delivery": "萨卡斯基仰天连轰。岩拳进入旋风，绕岛一圈后从库赞背后回来。最前一颗熔成犬吻，朝上次撕下的左翼根部咬去。",
+      "exchange": 16,
+      "local_start": 21,
+      "local_stop": 22.4,
+      "role": "赤犬",
+      "short": "21–22.4"
+    },
+    {
+      "n": 25,
+      "scene": "D16",
+      "segment": "S08",
+      "at": 2.4,
+      "until": 3.5,
+      "start": 338.4,
+      "stop": 339.5,
+      "from_tc": "05:38.4",
+      "to_tc": "05:39.5",
+      "duration": 1.1,
+      "speaker": "库赞",
+      "move": "暴雉嘴",
+      "line": "库赞「暴雉嘴！」",
+      "zh": "暴雉嘴！",
+      "ja": "フェザントベック！",
+      "delivery": "库赞张臂唤雉。刚让敌人看清左翼，左肘骤收。那片翼主动折起。犬吻一口咬空，后面整列岩拳从翼下穿过去，直扑右岸。",
+      "exchange": 16,
+      "local_start": 23.4,
+      "local_stop": 24.5,
+      "role": "青雉",
+      "short": "23.4–24.5"
+    },
+    {
+      "n": 26,
+      "scene": "D16",
+      "segment": "S08",
+      "at": 4.2,
+      "until": 5.4,
+      "start": 340.2,
+      "stop": 341.4,
+      "from_tc": "05:40.2",
+      "to_tc": "05:41.4",
+      "duration": 1.2,
+      "speaker": "库赞",
+      "move": "冰河时代",
+      "line": "库赞「冰河时代！」",
+      "zh": "冰河时代！",
+      "ja": "アイスエイジ！",
+      "delivery": "岩拳擦过海面，身后水柱冲起。库赞反掌拍下，喝到末音，亿万飞沫同时凝成斜向上的冰轨，托起还在向前冲的火雨。",
+      "exchange": 17,
+      "local_start": 25.2,
+      "local_stop": 26.4,
+      "role": "青雉",
+      "short": "25.2–26.4"
+    },
+    {
+      "n": 27,
+      "scene": "D16",
+      "segment": "S08",
+      "at": 5.9,
+      "until": 6.9,
+      "start": 341.9,
+      "stop": 342.9,
+      "from_tc": "05:41.9",
+      "to_tc": "05:42.9",
+      "duration": 1.0,
+      "speaker": "萨卡斯基",
+      "move": "大喷火",
+      "line": "萨卡斯基「大喷火！」",
+      "zh": "大喷火！",
+      "ja": "だいふんか！",
+      "delivery": "赤犬迎着自己打回来的整片火山雨，没退。他右脚一沉，腰带肩转，一拳凿进最前面那颗。前臂黑壳一层层剥光。",
+      "exchange": 17,
+      "local_start": 26.9,
+      "local_stop": 27.9,
+      "role": "赤犬",
+      "short": "26.9–27.9"
+    },
+    {
+      "n": 28,
+      "scene": "D17",
+      "segment": "S09",
+      "at": 1,
+      "until": 2.4,
+      "start": 361,
+      "stop": 362.4,
+      "from_tc": "06:01",
+      "to_tc": "06:02.4",
+      "duration": 1.4,
+      "speaker": "萨卡斯基",
+      "move": "犬啮红莲",
+      "line": "萨卡斯基「犬啮红莲！」",
+      "zh": "犬啮红莲！",
+      "ja": "いぬがみぐれん！",
+      "delivery": "赤犬的右臂化进东边黑滩。整片火岸亮起来。岩犬沿扇形山脊伸颈，一口咬向冰墙上那道急速移动的白影。",
+      "exchange": 18,
+      "local_start": 1,
+      "local_stop": 2.4,
+      "role": "赤犬",
+      "short": "1–2.4"
+    },
+    {
+      "n": 29,
+      "scene": "D17",
+      "segment": "S09",
+      "at": 9.5,
+      "until": 10.8,
+      "start": 369.5,
+      "stop": 370.8,
+      "from_tc": "06:09.5",
+      "to_tc": "06:10.8",
+      "duration": 1.3,
+      "speaker": "库赞",
+      "move": "冰军刀",
+      "line": "库赞「冰军刀！」",
+      "zh": "冰军刀！",
+      "ja": "アイスサーベル！",
+      "delivery": "库赞拧腰出刀。铛。刀锋从他手里沿半环冰壁斩到山后，寒光一闪又回到前景。赤犬没躲，任刀口劈开左肩的岩壳。",
+      "exchange": 19,
+      "local_start": 9.5,
+      "local_stop": 10.8,
+      "role": "青雉",
+      "short": "9.5–10.8"
+    },
+    {
+      "n": 30,
+      "scene": "D17",
+      "segment": "S09",
+      "at": 11,
+      "until": 11.8,
+      "start": 371,
+      "stop": 371.8,
+      "from_tc": "06:11",
+      "to_tc": "06:11.8",
+      "duration": 0.8,
+      "speaker": "萨卡斯基",
+      "move": "冥狗",
+      "line": "萨卡斯基「冥狗！」",
+      "zh": "冥狗！",
+      "ja": "めいごう！",
+      "delivery": "赤犬从牙缝里吼出招名。右手借旋身刺穿刀脊，黑尖冲破霜幕。库赞仰头让开，指尖削走他一绺卷发，扎向空着的海床。",
+      "exchange": 19,
+      "local_start": 11,
+      "local_stop": 11.8,
+      "role": "赤犬",
+      "short": "11–11.8"
+    },
+    {
+      "n": 31,
+      "scene": "D18",
+      "segment": "S09",
+      "at": 0,
+      "until": 1.8,
+      "start": 381,
+      "stop": 382.8,
+      "from_tc": "06:21",
+      "to_tc": "06:22.8",
+      "duration": 1.8,
+      "speaker": "库赞",
+      "move": "冰冻时光胶囊",
+      "line": "库赞「冰冻时光胶囊！」",
+      "zh": "冰冻时光胶囊！",
+      "ja": "アイスタイムカプセル！",
+      "delivery": "库赞一掌送出寒气。镜头潜到掌下，贴着白线追上第一条熔流。黑壳凝住，第二、第三条先后熄灭。怒吼的后半截被他自己咳断。",
+      "exchange": 20,
+      "local_start": 21,
+      "local_stop": 22.8,
+      "role": "青雉",
+      "short": "21–22.8"
+    },
+    {
+      "n": 32,
+      "scene": "D19",
+      "segment": "S10",
+      "at": 2.5,
+      "until": 3.6,
+      "start": 407.5,
+      "stop": 408.6,
+      "from_tc": "06:47.5",
+      "to_tc": "06:48.6",
+      "duration": 1.1,
+      "speaker": "库赞",
+      "move": "冰球",
+      "line": "库赞「冰球！」",
+      "zh": "冰球！",
+      "ja": "アイスボール！",
+      "delivery": "库赞捧水怒喝。整片滩上的水倒抽回他掌心，又沿球面卷上去。镜头穿过透明冰层，赤犬瞳孔里映出第一夜那座山的轮廓。",
+      "exchange": 21,
+      "local_start": 2.5,
+      "local_stop": 3.6,
+      "role": "青雉",
+      "short": "2.5–3.6"
+    },
+    {
+      "n": 33,
+      "scene": "D19",
+      "segment": "S10",
+      "at": 3.8,
+      "until": 4.9,
+      "start": 408.8,
+      "stop": 409.9,
+      "from_tc": "06:48.8",
+      "to_tc": "06:49.9",
+      "duration": 1.1,
+      "speaker": "萨卡斯基",
+      "move": "大喷火",
+      "line": "萨卡斯基「大喷火！」",
+      "zh": "大喷火！",
+      "ja": "だいふんか！",
+      "delivery": "萨卡斯基猛地压下整条右臂。结着硬壳的拳头中间先透出一条红线。低吼到最后，后背的红衣裂开。",
+      "exchange": 21,
+      "local_start": 3.8,
+      "local_stop": 4.9,
+      "role": "赤犬",
+      "short": "3.8–4.9"
+    },
+    {
+      "n": 34,
+      "scene": "D20",
+      "segment": "S10",
+      "at": 6.5,
+      "until": 7.9,
+      "start": 433.5,
+      "stop": 434.9,
+      "from_tc": "07:13.5",
+      "to_tc": "07:14.9",
+      "duration": 1.4,
+      "speaker": "库赞",
+      "move": "冰拳",
+      "line": "库赞「冰——拳！」",
+      "zh": "冰——拳！",
+      "ja": "アイス……グローブ！",
+      "delivery": "他拧腰。招名的前半声只是气。右拳从肋下钻出的一寸，后半声突然吼穿了嗓子。等了整整一场的第三声，轰。",
+      "exchange": 22,
+      "local_start": 28.5,
+      "local_stop": 29.9,
+      "role": "青雉",
+      "short": "28.5–29.9"
+    }
+  ],
+  "skills": [
+    {
+      "name": "双棘矛",
+      "owner": "库赞",
+      "original": "アイス塊「両棘矛」",
+      "source": "漫画 397 话",
+      "visual": "双矛交叉。一支刺穿，另一支击尾改向。上可串走火雨，下可借喷口反弹，横飞封住瀑布。",
+      "uses": [
+        1,
+        5,
+        11
+      ],
+      "calls": [
+        2,
+        9,
+        16
+      ]
+    },
+    {
+      "name": "冰河时代",
+      "owner": "库赞",
+      "original": "氷河時代",
+      "source": "漫画 319 话",
+      "visual": "拽住回卷的海尖，霜线从人手一路跑到天边。第二次把风暴里所有水柱冻成斜轨。",
+      "uses": [
+        2,
+        17
+      ],
+      "calls": [
+        3,
+        26
+      ]
+    },
+    {
+      "name": "冰冻时光胶囊",
+      "owner": "库赞",
+      "original": "アイスタイムカプセル",
+      "source": "漫画 397 话",
+      "visual": "寒气顺着湿痕贴地追击。先逆着岩犬追到掌根，后来只封住黑壳，熔流仍在下面转弯。",
+      "uses": [
+        3,
+        13,
+        20
+      ],
+      "calls": [
+        6,
+        19,
+        31
+      ]
+    },
+    {
+      "name": "冰球",
+      "owner": "库赞",
+      "original": "アイスBALL",
+      "source": "漫画 567 话",
+      "visual": "从山脚和云顶向中间合围，冻住整座喷发的山。再使时球口倒转，反被熔岩从里面灌满。",
+      "uses": [
+        6,
+        7,
+        21
+      ],
+      "calls": [
+        10,
+        32
+      ]
+    },
+    {
+      "name": "冰军刀",
+      "owner": "库赞",
+      "original": "アイスサーベル",
+      "source": "漫画 320 话",
+      "visual": "叶上吐出刀锋，手腕翻转，冰刃顺山体裂缝长到峰顶。刀鸣掩护脚下的真正杀招。",
+      "uses": [
+        8,
+        12,
+        19
+      ],
+      "calls": [
+        12,
+        18,
+        29
+      ]
+    },
+    {
+      "name": "暴雉嘴",
+      "owner": "库赞",
+      "original": "アイス塊「暴雉嘴」",
+      "source": "漫画 572 话",
+      "visual": "从整场暴雨中抽走水，化作巨雉。断翼借坠势挑穿犬颚，第二次主动收翼放过火雨。",
+      "uses": [
+        9,
+        16
+      ],
+      "calls": [
+        14,
+        25
+      ]
+    },
+    {
+      "name": "冰拳",
+      "owner": "库赞",
+      "original": "氷拳（アイスグローブ）",
+      "source": "漫画 1087 话",
+      "visual": "冰在指骨上贴紧。先用拳压掀起一圈海，再用仅存的脚抵住整片冰架发力。",
+      "uses": [
+        14,
+        22
+      ],
+      "calls": [
+        20,
+        34
+      ]
+    },
+    {
+      "name": "冰冻时刻",
+      "owner": "库赞",
+      "original": "アイスタイム",
+      "source": "漫画 320 话",
+      "visual": "以碎臂抱紧对方的身体，寒气从肋下爬到下颌，接触的水墙也一同冻结。",
+      "uses": [
+        15
+      ],
+      "calls": [
+        22
+      ]
+    },
+    {
+      "name": "流星火山",
+      "owner": "萨卡斯基",
+      "original": "流星火山",
+      "source": "漫画 564 话",
+      "visual": "交替向云端抛拳，翻顶后如火雨坠落。低发先打海床，再使时借风绕岛追背。",
+      "uses": [
+        1,
+        5,
+        16
+      ],
+      "calls": [
+        1,
+        8,
+        24
+      ]
+    },
+    {
+      "name": "大喷火",
+      "owner": "萨卡斯基",
+      "original": "大噴火",
+      "source": "漫画 554 话",
+      "visual": "黑壳叠压，拳心高热。上挑托海，反打山壁抢身位，末次张手沿球壁改向。",
+      "uses": [
+        2,
+        4,
+        11,
+        14,
+        17,
+        21
+      ],
+      "calls": [
+        4,
+        7,
+        17,
+        21,
+        27,
+        33
+      ]
+    },
+    {
+      "name": "犬啮红莲",
+      "owner": "萨卡斯基",
+      "original": "犬噛紅蓮",
+      "source": "TV 477 集命名",
+      "visual": "岩脊连成犬身，攻击先追真人，再咬翼根，最后被冰壁上的倒影带偏。",
+      "uses": [
+        3,
+        9,
+        18
+      ],
+      "calls": [
+        5,
+        15,
+        28
+      ]
+    },
+    {
+      "name": "冥狗",
+      "owner": "萨卡斯基",
+      "original": "冥狗（めいごう）",
+      "source": "漫画 575 话",
+      "visual": "熔岩沿肩臂急刺，压成一线热锋。先穿冰层，后穿山体，最后埋入三道熔岩岬的交点。",
+      "uses": [
+        6,
+        8,
+        15,
+        19
+      ],
+      "calls": [
+        11,
+        13,
+        23,
+        30
+      ]
+    }
+  ],
+  "skill_scope": "本页按漫画正篇与电视动画中可核对的具名战斗招式统计。同招异译合并，游戏原创招式和推测中的觉醒未计入。",
+  "interpretation": "犬啮红莲沿用动画命名。冰拳在漫画第 1087 话展示，本片把这种打法前置到十日决斗。倒海、封山、熔河合围等具体攻防和港口救援是本片原创演绎。",
+  "checks": {
+    "shouts": 34,
+    "dialogues": 66,
+    "cues": 213,
+    "segment_chars": [
+      2017,
+      2031,
+      1844,
+      1711,
+      1902,
+      1874,
+      1497,
+      2071,
+      1870,
+      1977,
+      1431,
+      1587
+    ],
+    "skill_count": 12,
+    "clashes": 22,
+    "double_named": 14
+  },
+  "skill_sources": [
+    {
+      "name": "青雉 · 具名招式",
+      "url": "https://nandemoichiran.com/%E3%82%AF%E3%82%B6%E3%83%B3/"
+    },
+    {
+      "name": "赤犬 · 具名招式",
+      "url": "https://nandemoichiran.com/%E3%82%B5%E3%82%AB%E3%82%BA%E3%82%AD/"
+    },
+    {
+      "name": "漫画出场卷话",
+      "url": "https://www5b.biglobe.ne.jp/~ryu-tn/onepiece/skill/op.s.naval-o.html"
+    },
+    {
+      "name": "冰拳与冰系用法",
+      "url": "https://www.pirate-king.es/eng_ataques_lKuzan.html"
+    },
+    {
+      "name": "犬噛紅蓮 · 动画命名",
+      "url": "https://onepiece.ria10.com/anime4"
+    },
+    {
+      "name": "赤犬 · 日语读法",
+      "url": "https://devil-fruit.sakura.ne.jp/magumagu-no-mi/"
+    },
+    {
+      "name": "青雉 · 日语读法",
+      "url": "https://w.atwiki.jp/aniwotawiki/pages/701.html"
+    },
+    {
+      "name": "海军招式索引",
+      "url": "https://kaizokura.com/archives/skill.marine.html"
+    }
+  ],
+  "reference_video": "reference/BV1MBmdzrEgv.mp4",
+  "sources": [
+    {
+      "episode": "462",
+      "note": "青雉出手后，远处海浪的形状和整片水面的变化一起交代招式范围。第 2 段从海底仰看冻在头顶的沉船。",
+      "url": "https://one-piece.com/anime/462/index.html"
+    },
+    {
+      "episode": "463",
+      "note": "参考赤犬熔岩拳的体积、岩壳和喷发方向。第 2 段用桥梁和吊机作尺度，攻击在高空相遇。",
+      "url": "https://one-piece.com/anime/463/index.html"
+    },
+    {
+      "episode": "474",
+      "note": "赤犬用流星火山熔掉青雉冻住的海面，摧毁冰上立足点。第 4 段让双棘矛借喷口反冲向上穿过火雨。",
+      "url": "https://one-piece.com/anime/474/index.html"
+    },
+    {
+      "episode": "1121",
+      "note": "库赞与卡普长期以军舰练拳。第 8 段借鉴拳力的表现，写两人隔柱同时发力，先见材料形变，后听冲击声。",
+      "url": "https://one-piece.com/anime/69144/"
+    },
+    {
+      "episode": "570",
+      "note": "保留元帅之争的结果。港口救援、二十二次对拼的顺序和对白均为本片创作。",
+      "url": "https://one-piece.com/anime/570/index.html"
+    }
+  ],
+  "concept_frames": [
+    {
+      "file": "06_panels/duel_v11/sea.png",
+      "time": "01:21.5",
+      "title": "海在头顶",
+      "caption": "站在裸露的港底，才能看见那只拳头托住了多少海水。",
+      "link": "c2"
+    },
+    {
+      "file": "06_panels/duel_v11/pursuit.png",
+      "time": "01:35",
+      "title": "扑空",
+      "caption": "犬牙之间留着一只冰做的眼睛。真正的库赞，已经从雨里游了回来。",
+      "link": "c3"
+    },
+    {
+      "file": "06_panels/duel_v11/caldera.png",
+      "time": "03:00",
+      "title": "山在球里",
+      "caption": "火山在球里上浮了一寸。萨卡斯基已经掏空了山根。",
+      "link": "c7"
+    },
+    {
+      "file": "06_panels/duel_v11/wing.png",
+      "time": "03:27",
+      "title": "断翼开海",
+      "caption": "库赞把另一边翅膀也送了进去。这回，他要借犬齿撬开整条山谷。",
+      "link": "c9"
+    },
+    {
+      "file": "06_panels/duel_v11/punch.png",
+      "time": "05:17",
+      "title": "纸薄的一拳",
+      "caption": "两张脸之间，一根桥柱被压成一线白。海面在远处陷下去。",
+      "link": "c14"
+    },
+    {
+      "file": "06_panels/duel_v11/eye.png",
+      "time": "06:00",
+      "title": "风眼",
+      "caption": "环岛的海水立了起来。风眼里，连头发都没动。",
+      "link": "c17"
+    },
+    {
+      "file": "06_panels/duel_v11/palm.png",
+      "time": "06:45",
+      "title": "整座岛，握拳",
+      "caption": "四道从北边，拇指从南边。五条熔河的终点在左脚跟后面。",
+      "link": "c20"
+    }
+  ],
+  "segment_status": "pending_review"
+}

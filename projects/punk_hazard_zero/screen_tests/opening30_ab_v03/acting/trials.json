@@ -1,0 +1,77 @@
+{
+  "project": "punk_hazard_zero",
+  "duration": 6,
+  "local_reference": {
+    "path": "reference/BV1MBmdzrEgv.mp4",
+    "sha256": "087bc413a0ea556771d02d70e1e8e8cf6e491fed320df4ba121949779d630acf",
+    "use": "本机核对卷发、肩线、红袖和金穗。无原片画面或音频送模、入剪。"
+  },
+  "plan_sha256": "b7660f81aaa61788dbabae8eaab6cbba82d8ff178cf2a650b1efeec41a73f7f1",
+  "script_sha256": "ecf3350e8b872a661e25ff504b6ee83476a3727edcac8b9652ab56f3f869b940",
+  "art_sha256": "10d7e0c63b70bb1765e0d4f47d37383057c216e557849547fb38a5b4c231e103",
+  "jobs": [
+    {
+      "name": "ph-s25acting-01-m01",
+      "profile": "s25-acting",
+      "request_seconds": 6,
+      "payload_local": {
+        "model": "bytedance/seedance-2.5/image-to-video",
+        "prompt": "从这张水兵角色原图接着演六秒。原创二维手绘港口短片，竖构图，一个连续的中近景。镜头只留在这名成年新兵身上。他刚刚脱险，终于发现右手还能动，匆忙扶正帽子，向岸边郑重敬礼。以首帧的脸型、眼距、发际、肤色和体格为准。单条深蓝带的白色无檐水手帽，黑色短碎发，卷至肘上的白袖，双蓝边水手领和蓝领巾结。维持同一人同一套衣物，左眼下皮肤干净，保持原画的线宽与硬边阴影。画面左侧举起的手是他的右手，右腕留一圈浅红勒痕，左手始终撑着金属栏杆。整个镜头脸、帽顶、抬起的手和手肘都有空间，手腕与前臂连续，五根手指自然弯曲。\n0至1.4秒，沿首帧眼神，他屏息盯着自己的右手，蜷起的小指最后一点点打开，五个指头终于全伸直，水滴从小指下坠。瞳孔循着指尖移动，下颌合拢，长出一口气，肩膀沉下去。\n1.4至3.2秒，左边吹来一阵海风，帽子向右滑动，黑发与蓝领巾随风扬起。他用同一只右手捉住白帽的蓝边，把歪帽轻轻按正，短促闭眼再睁眼，眼神从手移向远处的岸边。\n3.2至4.6秒，右手离帽沿一掌，挺起胸口，指尖并拢，手肘向外提起，右手食指触到右眉上缘，完成标准的军礼。眼神由惊讶转为认真，嘴角一点点放松。\n4.6至6秒，保持敬礼与眼神。摄影机随船轻轻后移，始终不越轴，背景栈桥和跨海管道产生柔和视差，阳光在水面碎成小片。清晨暖色轮廓光和海面蓝反光保持稳定。只听见短促吸气、呼气、风声、衣服摩擦、船尾水声，没有说话、音乐、解说或字幕。",
+        "start_image_url": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "aspect_ratio": "adaptive",
+        "duration": "6",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "n": 1,
+        "seed": 20261223
+      },
+      "input_map": [
+        {
+          "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "role": "首帧 · 歪帽新兵",
+          "code": "M01",
+          "sha256": "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c",
+          "size": [
+            1086,
+            1448
+          ],
+          "art_revision": 9,
+          "art_note": "歪白帽压住黑发，湿袖卷到肘上。他看着自己张开的手，嘴还停在那声「等一下」。"
+        }
+      ],
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.5/image-to-video/api-reference"
+    }
+  ],
+  "assets": [
+    {
+      "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+      "role": "首帧 · 歪帽新兵",
+      "code": "M01",
+      "sha256": "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c",
+      "size": [
+        1086,
+        1448
+      ],
+      "art_revision": 9,
+      "art_note": "歪白帽压住黑发，湿袖卷到肘上。他看着自己张开的手，嘴还停在那声「等一下」。"
+    }
+  ],
+  "baseline_sha256": "5c1d6b3cafd33fc24c5e500087f900bc6a392c99e5d112ffee3596bcef1be547",
+  "line_ids": [],
+  "script_range": [
+    "D01 [14.5,16)",
+    "D02 [0,4.5)"
+  ],
+  "baseline_trial_sha256": "4203e7cdebc0cfd95d17c9ce31a013923b3695157ea470006abee1d474d32733",
+  "baseline_model": "kling/kling-4.5-preview/image-to-video",
+  "control_trial_sha256": "f9063aa5abf2450c8391e8b3f54546f96729f77a06e63097b057f1a3d6b74328",
+  "character_binding": {
+    "D01": "M01",
+    "D02": "M01"
+  },
+  "baseline_range": [
+    14.5,
+    20.5
+  ],
+  "test": "歪帽新兵 · 伸指、扶帽、敬礼的独立表演试拍"
+}

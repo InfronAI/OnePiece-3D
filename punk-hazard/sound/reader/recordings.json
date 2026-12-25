@@ -1,0 +1,226 @@
+{
+  "ch01": {
+    "n": 1037280,
+    "channels": 2,
+    "sha256": "738aef3533534d0098c2479ee2cbf6c0df3ae9c2eb622726391d75fdd67c5b9c",
+    "id": "wharf",
+    "start": 0,
+    "stop": 21.61
+  },
+  "ch02": {
+    "n": 637920,
+    "channels": 2,
+    "sha256": "5e91d99bd699fe395e1084e4804c0641bc443fc0a7de8317e95c1996cf123a63",
+    "id": "chain",
+    "start": 21.61,
+    "stop": 34.9
+  },
+  "ch03": {
+    "n": 456000,
+    "channels": 2,
+    "sha256": "88a6986eb07e3a1a44ea754c18db237f8d6b1b0f57ec2b1da31c423821855dfb",
+    "id": "coat",
+    "start": 34.9,
+    "stop": 44.4
+  },
+  "ch04": {
+    "n": 408000,
+    "channels": 2,
+    "sha256": "62c2492b9357cb5c543c7d0f679504cca6f6c947889e72a2d133f81d43822f94",
+    "id": "tracks",
+    "start": 44.4,
+    "stop": 52.9
+  },
+  "ch05": {
+    "n": 806400,
+    "channels": 2,
+    "sha256": "e6cbfc4a8e6d5187247bfd2705e6e50320af4502163b0194fc094f316ced3eb4",
+    "id": "inlet",
+    "start": 52.9,
+    "stop": 69.7
+  },
+  "ch06": {
+    "n": 504000,
+    "channels": 2,
+    "sha256": "c60ddd6a13d76ae484ded6838a5fa94ffb4673dc6ca5910f44f66070544d9121",
+    "id": "stepping",
+    "start": 69.7,
+    "stop": 80.2
+  },
+  "ch07": {
+    "n": 552000,
+    "channels": 2,
+    "sha256": "9c488cd35437c171b99ac74f6ed269a0f3fa622de1fed6313215c5c5d0c00b3c",
+    "id": "blade",
+    "start": 80.2,
+    "stop": 91.7
+  },
+  "ch08": {
+    "n": 1344000,
+    "channels": 2,
+    "sha256": "461d6d5dc613f23a5cd2db8f61a16410424d01fc4c3b6f191640734040a86d85",
+    "id": "watch",
+    "start": 91.7,
+    "stop": 119.7
+  },
+  "ch09": {
+    "n": 672000,
+    "channels": 2,
+    "sha256": "24f3f0b909472ea4a90f38b44193ab2e7e1956cfa3cbc150d5ca386c9f4ce15c",
+    "id": "brim",
+    "start": 119.7,
+    "stop": 133.7
+  },
+  "ch10": {
+    "n": 869760,
+    "channels": 2,
+    "sha256": "50262636c49856e73d1dd39bb9e6d584f542f585a7b40a9f1a81c546f0106592",
+    "id": "ninth",
+    "start": 133.7,
+    "stop": 151.82
+  },
+  "ch11": {
+    "n": 900960,
+    "channels": 2,
+    "sha256": "67895b8b5bc3b4eb00c56746976eab3afc9b5e908988c47118e2acd1a7bc3564",
+    "id": "reversal",
+    "start": 151.82,
+    "stop": 170.59
+  },
+  "ch12": {
+    "n": 727200,
+    "channels": 2,
+    "sha256": "0e1ea1ff580f2421f5e3533b5b1d13c2622c036781eacbea519fa5337fd17ca5",
+    "id": "mercy",
+    "start": 170.59,
+    "stop": 185.74
+  },
+  "ch13": {
+    "n": 1212480,
+    "channels": 2,
+    "sha256": "e5e681ee91d39b0ea6241a78674353ecd1a2ac6b0d14f646658aede48a5a7732",
+    "id": "whistle",
+    "start": 185.74,
+    "stop": 211
+  },
+  "K1": {
+    "n": 218400,
+    "channels": 1,
+    "sha256": "1014e3f930542edb3182b9f24835aaf792a060dc570496819b92d6f1aa89ea30"
+  },
+  "K2": {
+    "n": 203184,
+    "channels": 1,
+    "sha256": "0d28612dc75e10caebb972175574864bae3bdf8302807f8a6ae7e239fdcbe0f8"
+  },
+  "K3": {
+    "n": 330384,
+    "channels": 1,
+    "sha256": "db1857b7ce8b8bd491b0708cc026fe8adc413cd693b3334054785246e22a77db"
+  },
+  "K4": {
+    "n": 153600,
+    "channels": 1,
+    "sha256": "f03382dfd941d1c041bb63e8e301510ebe03f7184e186cd07cc702edb9a323df"
+  },
+  "K5": {
+    "n": 95760,
+    "channels": 1,
+    "sha256": "de399b83819979877cfbe44d9581a84190df3976f11d187a674fcd6e177be719"
+  },
+  "K10": {
+    "n": 311520,
+    "channels": 1,
+    "sha256": "3818e47ac276bee4af5e483a2f7d8d2da2a0173bcd91a08d3f1aacad867a0f7e"
+  },
+  "K11": {
+    "n": 192960,
+    "channels": 1,
+    "sha256": "ddbf416b79e1bc8ded988cfbc158ed17bf62dbcffc4ebf98cb8651550638b684"
+  },
+  "K12": {
+    "n": 155520,
+    "channels": 1,
+    "sha256": "bf9ac8f03b34686b3684a71a1d1edda456abeb12cfb1fd33ec57d3c1c8a19de9"
+  },
+  "K6": {
+    "n": 126720,
+    "channels": 1,
+    "sha256": "d2c6598553eee3862b6f2b0768f2f2d57e5c0be62d6bc394b5dd91b63f8653d6"
+  },
+  "K7": {
+    "n": 145920,
+    "channels": 1,
+    "sha256": "31e5429c65a23a231cbc288b498be01bd752269ce21152dc81ddf48d1ae99d20"
+  },
+  "K8": {
+    "n": 94560,
+    "channels": 1,
+    "sha256": "9c1ee05e25ebdf948f3ce5436919131fa260ebf4b21ac18dd079ed4e56be2fe6"
+  },
+  "K9": {
+    "n": 148320,
+    "channels": 1,
+    "sha256": "ac14c24aff76664faf81716c793e3d107db27c8845f6d0cc2695082e1151be57"
+  },
+  "S1": {
+    "n": 105840,
+    "channels": 1,
+    "sha256": "192cb8295df4a665a8455a9ff057faa2dc183c71812420e63d452ede7dd1696d"
+  },
+  "S2": {
+    "n": 74160,
+    "channels": 1,
+    "sha256": "1bcd0863f417a7cc48477d80b2e546ed2ad92d73bc614f9f9f3c992a2f0fbc03"
+  },
+  "S3": {
+    "n": 128160,
+    "channels": 1,
+    "sha256": "b73f51e6009c7938dd626561d8aa59c8fe5b7bcdffe8626a29bd0c099ac52cb8"
+  },
+  "S4": {
+    "n": 79680,
+    "channels": 1,
+    "sha256": "590af78523c7ac5922d20ffe871a4329fb9b220f04d8732b05249d13d74f3646"
+  },
+  "S10": {
+    "n": 109920,
+    "channels": 1,
+    "sha256": "4cf545a712c244167d90c18b23440c58c189f53d0afee577a4379c2d93299660"
+  },
+  "S11": {
+    "n": 39120,
+    "channels": 1,
+    "sha256": "acffcf704cfe1e78e2c089604cabc1d45ed61b9f04cba6aec4baafc8c3b1b877"
+  },
+  "S12": {
+    "n": 121200,
+    "channels": 1,
+    "sha256": "0996c520975c5ff72c180b6ab726a9185dc55af85b5712ec92489f35de65ccf2"
+  },
+  "S5": {
+    "n": 88560,
+    "channels": 1,
+    "sha256": "85c1f2610780dd37de9cc64adac4caf0efa4be08537d7798699cebaf0e85a41f"
+  },
+  "S6": {
+    "n": 144000,
+    "channels": 1,
+    "sha256": "f34c4cb76e1d159fb7f5430950f6900d54f207df724d2edae7eed2110b05e0ac"
+  },
+  "S7": {
+    "n": 139680,
+    "channels": 1,
+    "sha256": "0cffb83a510c3b29fcbb2a0e9fb7501de1f0436748ebfe65823810d9a17011a3"
+  },
+  "S8": {
+    "n": 208800,
+    "channels": 1,
+    "sha256": "43dc56eb6dccf03bc31258eaa071a07e6e6e7d34e02885472d31c0183c20d929"
+  },
+  "S9": {
+    "n": 130320,
+    "channels": 1,
+    "sha256": "91adfef5ed4b462e39e0a8e4244c2176423ff2fe0502dbcb8be7f96868a33318"
+  }
+}

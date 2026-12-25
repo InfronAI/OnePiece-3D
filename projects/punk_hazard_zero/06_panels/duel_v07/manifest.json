@@ -1,0 +1,97 @@
+{
+  "version": 7,
+  "assets": [
+    {
+      "file": "ice-shell.png",
+      "sha256": "c37d6a50a4479fe97970bb19063184fb0bc47aa4e65000a85851ef391fb01c95",
+      "type": "static story frame",
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "transparent_background": false,
+      "prompt": "Create a new single widescreen 16:9 hand-painted 2D anime film still for the Punk Hazard duel between Kuzan and Sakazuki from One Piece. Recompose the supplied artwork. Image 1 and 2 define the exact faces, hair, builds, costume damage (both bareheaded with no overcoats, no masks, no hats) and ink line quality. Image 3 defines geography and texture. The same two adult men only. Match the rich theatrical cel shading, exceptional pen draftsmanship and painted industrial island backgrounds, firm blacks, stylized glints. One clean sharp frame, no motion blur, no typography, no overlays or borders. Night. An eerie moment of near silence after a hit, medium wide shot looking very slightly up. Over the back of Kuzan’s black curly head and left purple shoulder, cropped large on the far left of frame. His bare hand is extended, ice spreading from his fingertips. Center and right, a huge solid round mass of faceted translucent deep aquamarine ice frozen fast to a broken steel quay, rim-lit silver by the moon at upper left. INSIDE THE SOLID ICE Sakazuki in red double breasted suit with an orange lapel is visible as a single dark bulky human figure, legs apart, back hunched slightly, head down. His right fist held low near his knee is glowing red-orange deep within the ice. A thin crooked red-lit hairline fissure goes DOWN toward the foot of the ice. No flames, the shell is intact and still holds him. Tiny splinters of frost. Distant shattered factory pier supports in the mist. An immense sense of pressure.",
+      "references": [
+        {
+          "file": "06_panels/storyboard_v05_03/F07a2_D07.png",
+          "sha256": "d98fc2bf6e111ca1a3361065b262cd7ab40b2650d2c4087cdb19e2ceda6dacc3"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F11a2_D11.png",
+          "sha256": "93f723016dc0e086c2ae6c62bedbb97ad685adf0c6d22316af2ff6acd4ac0439"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F10b1_D10.png",
+          "sha256": "c2b196f2685ee4603698ffefc3ccb7d416525de5991b66b1296ee8ab45d58e30"
+        }
+      ]
+    },
+    {
+      "file": "inlet.png",
+      "sha256": "c4ece4ef22e6db5ef39336995d2e9b26a0687a036c6371a2bc02b1fa94e5fc3f",
+      "type": "static story frame",
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "transparent_background": false,
+      "prompt": "Create a new single widescreen 16:9 hand-painted 2D anime film still for the Punk Hazard duel between Kuzan and Sakazuki from One Piece. Recompose the supplied artwork. Image 1 and 2 define the exact faces, hair, builds, costume damage (both bareheaded with no overcoats, no masks, no hats) and ink line quality. Image 3 defines geography and texture. The same two adult men only. Match the rich theatrical cel shading, exceptional pen draftsmanship and painted industrial island backgrounds, firm blacks, stylized glints. One clean sharp frame, no motion blur, no typography, no overlays or borders. Extreme wide, high oblique aerial view from sea looking inland in steel-blue early morning light, showing the *aftermath* of the island splitting. A long deep jagged newly opened sea channel, white breakers gushing through the fault from the bottom edge INTO the island at the center. Ragged ice shelves and a shattered pier on the LEFT, black basalt cliffs gleaming with thin molten orange veins and collapsed rust-red factory girders on the RIGHT, a broken bridge with a huge gap. Leave top third to receding ruins in hazy pale sunshine. The two exhausted men are relatively small but legible, roughly 14 percent of frame height, clear silhouettes standing braced on opposite cliff edges across the gap, at the lower third facing each other. Kuzan on the left wears a dirty torn white vest and white trousers, dark curly hair, purple shirt sleeves. On the right Sakazuki short black hair broad shoulders dark crimson suit with magma cooling on one fist. White plume of steam peeling away in the wind reveals unbroken view of the water far below between them. Stark scale contrast, epic, sweeping composition. No energy projectiles, no flying people.",
+      "references": [
+        {
+          "file": "06_panels/storyboard_v05_03/F07a2_D07.png",
+          "sha256": "d98fc2bf6e111ca1a3361065b262cd7ab40b2650d2c4087cdb19e2ceda6dacc3"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F11a2_D11.png",
+          "sha256": "93f723016dc0e086c2ae6c62bedbb97ad685adf0c6d22316af2ff6acd4ac0439"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F10b1_D10.png",
+          "sha256": "c2b196f2685ee4603698ffefc3ccb7d416525de5991b66b1296ee8ab45d58e30"
+        }
+      ]
+    },
+    {
+      "file": "deck.png",
+      "sha256": "9f8ed08836d758c02c9385c316fbb4553fc499151eb9e6ba36a8fe69413217d5",
+      "type": "static story frame",
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "transparent_background": false,
+      "prompt": "Create a new single widescreen 16:9 hand-painted 2D anime film still for the Punk Hazard duel between Kuzan and Sakazuki from One Piece. Recompose the supplied artwork. Image 1 and 2 define the exact faces, hair, builds, costume damage (both bareheaded with no overcoats, no masks, no hats) and ink line quality. Image 3 defines geography and texture. The same two adult men only. Match the rich theatrical cel shading, exceptional pen draftsmanship and painted industrial island backgrounds, firm blacks, stylized glints. One clean sharp frame, no motion blur, no typography, no overlays or borders. First morning. Action freeze frame, low ground-level tilt, foreshortening through the gap between two adversaries on a wet riveted steel pier deck. Kuzan on left in clean white vest, yellow tie, purple sleeves, white trousers is crouched and pulling his shoulder back. Opposite at right Sakazuki in fresh red double breasted suit with pink rose and orange shirt is down on one knee and just recovering from a throw, his LEFT black leather gloved palm is planted flat in front of him against the steel floor. Both men are on the same floor. Both faces visible in fierce direct eye contact. Hero focal point low center is the small patch of contact where lava heat glowing through his splayed fingertips heats the riveted seam between the wet steel floor panels incandescent orange. Kuzan’s leading boot on the left has sent a crackling frost pattern into the seam to meet the hot hand. Small steam tendrils. No flames. Show the physical weight on the planted hand, no disconnected hands or floating people. Clear unbroken background bridge deck, sunrise over distant factory cranes and blue sea. Early duel costumes still practically unscathed. No headgear, no eye mask, no coats, no hats.",
+      "references": [
+        {
+          "file": "06_panels/storyboard_v05_03/F07a2_D07.png",
+          "sha256": "d98fc2bf6e111ca1a3361065b262cd7ab40b2650d2c4087cdb19e2ceda6dacc3"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F11a2_D11.png",
+          "sha256": "93f723016dc0e086c2ae6c62bedbb97ad685adf0c6d22316af2ff6acd4ac0439"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F10b1_D10.png",
+          "sha256": "c2b196f2685ee4603698ffefc3ccb7d416525de5991b66b1296ee8ab45d58e30"
+        }
+      ]
+    },
+    {
+      "file": "pillar.png",
+      "sha256": "86024dcceca7022cce3f876ea239cd2b485fb0d126c433ac7c39ece972d71be7",
+      "type": "static story frame",
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "transparent_background": false,
+      "prompt": "Create a new single widescreen 16:9 hand-painted 2D anime film still for the Punk Hazard duel between Kuzan and Sakazuki from One Piece. Recompose the supplied artwork. Image 1 and 2 define the exact faces, hair, builds, costume damage (both bareheaded with no overcoats, no masks, no hats) and ink line quality. Image 3 defines geography and texture. The same two adult men only. Match the rich theatrical cel shading, exceptional pen draftsmanship and painted industrial island backgrounds, firm blacks, stylized glints. One clean sharp frame, no motion blur, no typography, no overlays or borders. Tight cinematic side-on medium shot, center frame a single narrow cracked reinforced concrete bridge pillar still standing, rusty rebar peeking through. Show an extreme standoff with both men in profile facing each other through opposite sides of this one column. Kuzan on the LEFT with ragged white vest, torn purple shirt sleeves and messy black curls, winds up for a devastating punch, his big jagged transparent blue ice-encrusted fist is pulled BACK near his own waist. Sakazuki on RIGHT in battered crimson suit and orange floral collar, winds up mirroring Kuzan with his enormous black basalt fist full of incandescent orange lava fissures drawn back. Both knees bent, faces grim, front shoulders lowered, glowing eyes locked onto their own side of the solid concrete that separates them, ready to strike towards center. The fists have NOT connected yet. Ice flakes hanging at left and embers thrown off arm at right. The moon behind storm clouds, snow-covered quayside at midnight, rim lighting on heads, narrow warm side light from volcanic eruption beyond right edge. Close enough to feel their exhaustion, sharp dramatic angular ink and clean cel shading. No energy beams.",
+      "references": [
+        {
+          "file": "06_panels/storyboard_v05_03/F07a2_D07.png",
+          "sha256": "d98fc2bf6e111ca1a3361065b262cd7ab40b2650d2c4087cdb19e2ceda6dacc3"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F11a2_D11.png",
+          "sha256": "93f723016dc0e086c2ae6c62bedbb97ad685adf0c6d22316af2ff6acd4ac0439"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F10b1_D10.png",
+          "sha256": "c2b196f2685ee4603698ffefc3ccb7d416525de5991b66b1296ee8ab45d58e30"
+        }
+      ]
+    }
+  ]
+}

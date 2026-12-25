@@ -1,0 +1,118 @@
+{
+  "type": "concept_art",
+  "project": "punk_hazard_zero",
+  "script_proposal": 11,
+  "images": [
+    {
+      "file": "06_panels/duel_v11/sea.png",
+      "sha256": "e07f2af4314f198a15a286aae378b1d126edde7053ad8fb83bbbc4144a4a6416",
+      "segment": "S02",
+      "second": 90,
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "parameters": {
+        "prompt": "Original single widescreen still for a theatrical hand-drawn Japanese anime feature, 16:9 landscape. Treat supplied images as visual references ONLY for the project’s ink lines, hard-edged cel shadows, complex hand-painted backgrounds, geography and cold versus incandescent palette. Compose a wholly new shot. No typography, logos, inset panels, border, subtitles, speech bubbles, energy laser beams, UI, or watermark. No 3D photorealism. Reference 1 establishes a tiny, intact early morning truss bridge and the red and white opponents. Change the scale radically. Our camera is DOWN ON THE NEWLY EXPOSED SEABED far below their bridge looking almost straight up with a 12mm lens. The sea has LEFT THE GROUND. A colossal concave shell of turquoise ocean water flash-frozen halfway through overturning a tsunami forms a translucent blue vaulted CEILING across the entire sky. One big old rusted shipwreck, its barnacled keel and broken propeller seen FROM BELOW, is caught in the underside of the translucent ice, upside down HIGH OVER the dockside city. Nothing connects this empty wreck to the floor. Strong sun shafts and fish silhouettes trapped in pale blue layers create vertigo. From screen right a city-block-sized curved forearm of angular black lava rock split by orange magma thrusts UP-LEFT into that frozen roof, with recognisable uppercut knuckles pressing a deep dark tensile star fracture into the ice. Almost no flame and nothing obscures the fist. Down at the lower fifth a very small straight steel-truss bridge spans a deep dry basin above pipes, chains, dripping black rocks and stranded anchor. Speck-sized fighters on the two opposite ends, white on the left red on right, should barely register. The quay warehouses, immense cranes and pinnacles must look like toys under the ice. Let the impossible solemn suspension before the sky collapses take the viewer's breath away. Distinct spatial planes, vivid cyan, dark navy, sunrise amber, fine frame-by-frame action draftsmanship.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "06_panels/duel_v08/bridge-wide.png"
+        ]
+      }
+    },
+    {
+      "file": "06_panels/duel_v11/caldera.png",
+      "sha256": "9347fbff40981cfe30d80b8df26acfb10e13e626a7e3ffb066c80655a6cf2e07",
+      "segment": "S04",
+      "second": 180,
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "parameters": {
+        "prompt": "Original single widescreen still for a theatrical hand-drawn Japanese anime feature, 16:9 landscape. Treat supplied images as visual references ONLY for the project’s ink lines, hard-edged cel shadows, complex hand-painted backgrounds, geography and cold versus incandescent palette. Compose a wholly new shot. No typography, logos, inset panels, border, subtitles, speech bubbles, energy laser beams, UI, or watermark. No 3D photorealism. Awe, then dread. Lunar night after a coastal battle. Extreme WIDE seen from a low, distant promontory behind a rusty tiny gantry crane, sinew of the ruined bridge. Within the bay beyond, ONE ENORMOUS TRANSPARENT faceted blue glacial sphere the size of a city has just encased an entire erupting volcanic mountain. Mountain's base is still anchored in the ground; sphere bottom deeply embedded, sphere top penetrates and disrupts a luminous streaky layer of low clouds. Freeze its unmistakable incandescent lava fountain instantly INSIDE the blue clear ice, the big orange spraying filaments, black smoking basalt and cascading streams inside still perfectly readable, glowing like a tiny flame in an enormous blue glass candle. One ominous hairline glowing hot orange crack runs down the front and branches at ground level, hissing steam, orange reflection through the sky blue ice. Black ocean rippling with orange light at bottom right. Tiny cirrus clouds at many depths scale the globe, a sliver of pale moon, deep indigo sky. Cold glints, expressive graphic faceting but keep the silhouette clean. Black ink silhouette in foreground of the back of the dark curly haired white waistcoat male Kuzan from second reference standing on a tiny ice spire bottom left, no larger than 4 percent of frame height. Make it a unique unforgettable emblem of catastrophic scale. No other figures or giant humans.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "06_panels/duel_v08/bridge-wide.png",
+          "06_panels/duel_v07/pillar.png"
+        ]
+      }
+    },
+    {
+      "file": "06_panels/duel_v11/wing.png",
+      "sha256": "e070be88c6b49193d89804c400d9fb5ca5a7704b2bd836e1760fbe6cab31c66e",
+      "segment": "S05",
+      "second": 207,
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "parameters": {
+        "prompt": "Original single widescreen still for a theatrical hand-drawn Japanese anime feature, 16:9 landscape. Treat supplied images as visual references ONLY for the project’s ink lines, hard-edged cel shadows, complex hand-painted backgrounds, geography and cold versus incandescent palette. Compose a wholly new shot. No typography, logos, inset panels, border, subtitles, speech bubbles, energy laser beams, UI, or watermark. No 3D photorealism. Reference 1 supplies the scale witnesses: cranes and distant industrial port. Reference 2 supplies color and weather only. Create a new panoramic extreme long shot of two impossibly COLOSSAL ELEMENTAL ATTACKS making physical contact high above the mountain ridge of the island, in a dark predawn rainstorm. Lower quarter dotted with TINY cranes, a thin ravaged industrial bridge spanning a mountain canyon, and a long row of tiny white smoke stacks, cities visible on both slopes. No large human figures. A fantastically elegant translucent ice pheasant dives from upper left toward lower right, slicing out of the storm cloud, recognizable long sharp beak, angular crest, streaks of crystalline tail feathers as long as the ridge. A giant ferocious snarling hound's head formed entirely of angular black basalt with deep incandescent lava fissures erupts diagonally out of the right volcano like a gigantic molten forearm. Its heavy jaws are clamped ONTO ONE BROAD GLASSY WING of the pheasant in the foreground at center right. The face, beak and neck of the bird are CLEAR OF the bite, visibly diving BELOW the jaws and its one other long unbroken wing hooks from beneath the angular jaw, lifting it. Render fangs occluding and cracking wing feathers, instantly legible force, tiny orange sparks and cut angular ice falling in foreground. The huge beasts' silhouettes cover most of the sky like two landslides colliding. The hound is a flow of lava, no legs. Violently bent rows of rain behind them. Nearly black thunderclouds, luminous clear blues against deep reds, long curved tapered ink strokes, rich negative space, tactile impacts, no glowing ball of light, no generic explosion.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "06_panels/duel_v08/bridge-wide.png",
+          "06_panels/duel_v07/pillar.png"
+        ]
+      }
+    },
+    {
+      "file": "06_panels/duel_v11/eye.png",
+      "sha256": "67eec40c8df3b14b2388cdfd75841b6eae6b8a6cd9e8a6ab24612aa8fd76befb",
+      "segment": "S08",
+      "second": 360,
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "parameters": {
+        "prompt": "Original single widescreen still for a theatrical hand-drawn Japanese anime feature, 16:9 landscape. Treat supplied images as visual references ONLY for the project’s ink lines, hard-edged cel shadows, complex hand-painted backgrounds, geography and cold versus incandescent palette. Compose a wholly new shot. No typography, logos, inset panels, border, subtitles, speech bubbles, energy laser beams, UI, or watermark. No 3D photorealism. ONE breathtaking extreme wide shot, the very first thin gold light of dawn. From just inside the broken industrial port look slightly upward at a towering three dimensional rotating WALL OF CLOUDS, hollowed into a perfectly open VAST VERTICAL EYE of the typhoon directly above center harbor. Left half of the hollow vortex is white pulverized snow and shattered glacial shelves in cold turquoise; right half writhing heavy charcoal ash, incandescent volcanic eruptions and flying embers in red-orange. A slice of deep blue sky and thin morning sunlight shine through the elliptical opening of that funnel to the floor. So high you can see floating scraps of the smashed bridge and circling thin streaks of sleet at different levels, deep perspective, low curling storm ledges like rows in a giant amphitheater. Each spiral of snow is being pulled into ash, each spiral of ash flashes into steam. The calm shallow water at the center on the bottom ground catches a slim golden stripe. Empty broken span of the iron truss bridge reaches in on either edge but lost its center and central pillar, low on the horizon anchoring the scale. At extreme bottom center maybe 5 percent of the frame high two exhausted full-body men in silhouette (from second reference, Kuzan white purple left, Sakazuki red right) bending over catching breath facing one another about three steps apart in the water, not fighting now. A single intact tiny yellow ring of a buoy at bottom. The eye is the huge subject. One frozen moment of absolute shocked silence after a whole war just happened. Graphic, cinematic, dramatic Japanese watercolor brushwork with extreme depth, a calm negative space in the center and outrageous churning motion all around. No magic, no lightning.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "06_panels/duel_v08/bridge-wide.png",
+          "06_panels/duel_v07/pillar.png"
+        ]
+      }
+    },
+    {
+      "file": "06_panels/duel_v11/palm.png",
+      "sha256": "c2f64c296abda16ec06ab8d26d322874ae0ad06e221f52008cac5d5b13ec94fe",
+      "segment": "S09",
+      "second": 405,
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "parameters": {
+        "prompt": "Original single widescreen still for a theatrical hand-drawn Japanese anime feature, 16:9 landscape. Treat supplied images as visual references ONLY for the project’s ink lines, hard-edged cel shadows, complex hand-painted backgrounds, geography and cold versus incandescent palette. Compose a wholly new shot. No typography, logos, inset panels, border, subtitles, speech bubbles, energy laser beams, UI, or watermark. No 3D photorealism. The climactic tactical reveal. View from almost the stratosphere, near vertical top-down satellite shot ENTIRE rugged island sharply readable between wisps of high cloud in dark open teal ocean. It is day. Snow and glaciers smother the mountains of the LEFT half. A range of black volcanoes and calderas smoking on the RIGHT. An abnormally bright tiny white point in the middle of the frozen central bay on which a hairline ruined bridge is barely visible. From the right, a HUGE burnt black and incandescent orange natural pattern of a GRASPING HAND formed entirely of separate molten lava rivers centuries-old in appearance closing a trap around that white point, ONE metaphor, already almost closed. Think arm enters frame from right side horizontally, an enormous molten palm made of one united flow entering the bay from the volcanic coast, dividing into FOUR DISTINCT arcuate rivers flowing like bent fingers across upper ice to reach down around the white dot; a separate fifth curved thumb-like lava stream cutting its escape from below. No literal hand! No human anatomy or skin or physical fingers; just a thrilling readable aerial geographical pattern made out of dark crust angular fragmented lava rivers with burning orange centres, white steam curls on edges. Huge fracturing glaciers, damaged miniature factory harbor and geometric quays in bay give epic scale. A painting of an entire island becoming someone's weapon. Strong readable deep ink silhouettes and nuanced halftones, morning sun glitters, foamy shoreline. No character or person visible, and do NOT put second reference boot into this shot, that reference shows texture only.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "06_panels/duel_v08/bridge-wide.png",
+          "06_panels/storyboard_v05_03/F12b2_D12.png"
+        ]
+      }
+    },
+    {
+      "file": "06_panels/duel_v11/punch.png",
+      "sha256": "5bce5356ce352210b96713f253d0dca178256b55f37814329b49d8a42c4591e7",
+      "segment": "S08",
+      "second": 317,
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "parameters": {
+        "prompt": "Original single widescreen still for a theatrical hand-drawn Japanese anime feature, 16:9 landscape. Treat supplied images as visual references ONLY for the project’s ink lines, hard-edged cel shadows, complex hand-painted backgrounds, geography and cold versus incandescent palette. Compose a wholly new shot. No typography, logos, inset panels, border, subtitles, speech bubbles, energy laser beams, UI, or watermark. No 3D photorealism. ELECTRIFYING DYNAMIC JAPANESE ACTION ANIME SAKUGA IMPACT FRAME, tactile hand-drawn old film cel with bold tapered ink, scarce hatching and gorgeous red/black/navy/white shapes. Character identity strictly match the 2nd reference. CLOSE, punched in on the two original adult men in furious three quarter profile at the INSTANT their two fists COLLIDE THROUGH A FRACTURING PILLAR. Night-time, no rain. LEFT Kuzan/Aokiji, dark tanned lean long-jawed face, small eyes narrow in rage, curly black hair, torn sleeveless white vest above purple shirt. He drives his RIGHT fist coated in translucent deep cyan glacier ice from lower LEFT towards center. RIGHT Sakazuki/Akainu, short cropped black hair, massively muscular square jaw, crimson suit shredded at shoulder, orange hibiscus print shirt. He torques his left shoulder driving his LEFT incandescent molten basalt knuckles from top RIGHT towards center. No hats or capes, scarred and exhausted men grit teeth through pain. Two physical massive FORESHORTENED fists make contact knuckle-to-knuckle DEAD CENTER, the remaining concrete compressed into a razor thin flat white explosion between them. Keep both eyes and silhouettes readable. Forearms attached, vivid angular dark broken hatching under knuckles; one gesture on both sides. Crisp trails of black ink flecks, pulverised masonry frozen like confetti, a couple of fat perspective shards. Hard low tilted camera from wet ground. Outside through the rubble we see giant curved wall of sea lifted sky high in background, cyan to left orange to right, shattered industrial nighttime harbor so small it reads in glimpses. A precious quarter second of contact held still, absolutely forceful, jaw-dropping animation key drawing tightly composed. No glowing orbs or flares at impact, no red lasers, no fist logos, no divide between the two images; single picture.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "06_panels/duel_v08/bridge-wide.png",
+          "06_panels/duel_v07/pillar.png"
+        ]
+      }
+    },
+    {
+      "file": "06_panels/duel_v11/pursuit.png",
+      "sha256": "033ad8796c5e4cf9a702773e44c5a92fa04de12ebfa4182d97f4596fc728cd8f",
+      "segment": "S03",
+      "second": 95,
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "parameters": {
+        "prompt": "Original single widescreen still for a theatrical hand-drawn Japanese anime feature, 16:9 landscape. Treat supplied images as visual references ONLY for the project’s ink lines, hard-edged cel shadows, complex hand-painted backgrounds, geography and cold versus incandescent palette. Compose a wholly new shot. No typography, logos, inset panels, border, subtitles, speech bubbles, energy laser beams, UI, or watermark. No 3D photorealism. Climactic reversal in the chase under the suspended sea. Dramatic close sakuga action drawing, legible, high-impact graphic shadow shapes with sparkling facets; traditional 2D hand animation cel. Extreme three-quarter upshot RETREATING with the target against a vivid frozen turquoise vaulted ceiling composed of an upside down frozen ocean with the hull of an enormous overturned wreck ship hanging inside it, and a strip of distant sunlit harbor swallowed by speed along bottom. Kuzan, Aokiji from the 2nd image, one single adult man on LEFT sweeping into center, tanned skin, sleepy glaring eyes now alert and sharp, prominent cheekbones, natural very curly black hair, violet dress shirt with rolled sleeves and white waistcoat, a yellow tie fluttering back. No glasses or eye mask, no hat, no coat. His face and extended right hand are in sharp large perspective rushing at us on a strong diagonal. His anatomical hand has just reassembled from crystal clear fragments of ice and white frost. Midriff and legs still an exquisite organic twisting trail of turquoise sharp-edged ice fragments and droplets. A MASSIVE incandescent black-basalt MAGMA HOUND'S open maw with blazing orange fangs is swooping by sideways ABOVE his head from far RIGHT, jaws snapping shut on the remaining crystals of what was his body, MISSING him by an inch, his dark curls blowing back in its slipstream. Flaming cracked chunks at one edge, sharp white steam, dynamic Japanese brush smears in direction of attack. Extreme speed and clever calm, his very slight mocking crooked smile is center of the story. Only one man, no opponent except the huge lava dog's head, no injury.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "06_panels/duel_v08/bridge-wide.png",
+          "06_panels/duel_v07/pillar.png"
+        ]
+      }
+    }
+  ]
+}

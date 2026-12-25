@@ -1,0 +1,7 @@
+{
+  "stage_code": "A-03",
+  "stage_id": "segments",
+  "title": "剧情分段",
+  "qa_gate": "覆盖全片，每段 3–45 秒。",
+  "created_at": "2026-12-23T15:18:11+08:00"
+}

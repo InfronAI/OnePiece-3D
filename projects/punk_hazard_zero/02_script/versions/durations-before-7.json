@@ -1,0 +1,9 @@
+{
+  "targets": {
+    "01_charter/charter.json": 180,
+    "standards.json": {
+      "extended_duration_s": 180.0,
+      "extended_total_frames": 10800
+    }
+  }
+}

@@ -1,0 +1,2161 @@
+{
+  "title": "十日决斗",
+  "project": "punk_hazard_zero",
+  "script": 10,
+  "art": 10,
+  "source_plan": 33,
+  "trial": "01",
+  "provider": "Infron",
+  "model": "kling/kling-4.5-preview/image-to-video",
+  "fee_usd": "20.46",
+  "duration": 525,
+  "film": "PunkHazard-V10-Kling45-review.mp4",
+  "newfilm": "PunkHazard-V10-Kling45-new.mp4",
+  "fresh_duration": 310,
+  "reused_seconds": 57,
+  "board_seconds": 158,
+  "returned": 7,
+  "submitted": 12,
+  "parts": [
+    {
+      "id": "S01",
+      "number": 1,
+      "at": 0,
+      "stop": 45,
+      "title": "松手 · 最后一艘船",
+      "goal": "一条引绳留住了最后一艘撤离军舰。两位即将争夺元帅之位的大将在救人时分毫不差。等船开远，库赞才问起那艘没能回来的避难船。",
+      "request": "requests/S01.json",
+      "label": "旧版试剪",
+      "status": "failed",
+      "cost": null,
+      "note": "采用项目既有可灵素材的 V09.2 试剪。两句日语措辞与 V10 有差别，这里按 V10 剧本显示字幕。",
+      "scenes": [
+        {
+          "scene": "D01",
+          "title": "松手",
+          "start": 0,
+          "end": 24,
+          "continuity": "看清最后一只脚离板、绳眼滑过卷袖、岸桩与轮胎拉远再停住。托肘那只手直到小指展开才离开。"
+        },
+        {
+          "scene": "D02",
+          "title": "四天",
+          "start": 24,
+          "end": 45,
+          "continuity": "用四指放下后露出的船，把笑声转入奥哈拉。水兵面向岸边，两人看清他敬礼才动。"
+        }
+      ],
+      "reason": "平台风控未通过，未返回新视频及费用。"
+    },
+    {
+      "id": "S02",
+      "number": 2,
+      "at": 45,
+      "stop": 90,
+      "title": "隔桥对轰",
+      "goal": "那声回答斩断了退让的可能。等军舰过堤，两人各退到桥的一头。萨卡斯基想从水下掀掉左桥台，库赞把他送来的海浪立成了刀。",
+      "request": "requests/S02.json",
+      "label": "可灵新回片",
+      "status": "completed",
+      "cost": "2.97",
+      "note": "",
+      "scenes": [
+        {
+          "scene": "D03",
+          "title": "过了堤再打",
+          "start": 45,
+          "end": 65,
+          "continuity": "先让军舰越过防波堤，决裂才变成实战。用顶视跟完换位，接全桥和两个单人反打。"
+        },
+        {
+          "scene": "D04",
+          "title": "第三枚",
+          "start": 65,
+          "end": 90,
+          "continuity": "两人隔桥接招。先跟三枚岩弹，再跟矛尖出水。喊声止于接触之前，最后五秒留给螺母和桥心吊索。"
+        }
+      ],
+      "mp4": "S02.mp4",
+      "sha256": "e801aaa9dbbcacc6b23635465845d340c24be13f2cc9579ef29a75089d9b0d91",
+      "source_width": 800,
+      "source_height": 448,
+      "frames": 1081,
+      "seconds": 45.041667,
+      "newAt": 0
+    },
+    {
+      "id": "S03",
+      "number": 3,
+      "at": 90,
+      "stop": 135,
+      "title": "第五颗铆钉",
+      "goal": "库赞把即将断掉的桥变成一扇活门。萨卡斯基借上升的桥板抢到制高点，第一次把目标从人移到了整片海。",
+      "request": "requests/S03.json",
+      "label": "可灵新回片",
+      "status": "completed",
+      "cost": "2.97",
+      "note": "",
+      "scenes": [
+        {
+          "scene": "D05",
+          "title": "第五颗铆钉",
+          "start": 90,
+          "end": 109,
+          "continuity": "犬吻钻入钢梁再接霜线。隔桥的两个声音分开，让观众数清四声钉响和第五颗的停顿。"
+        },
+        {
+          "scene": "D06",
+          "title": "把海让给他",
+          "start": 109,
+          "end": 135,
+          "continuity": "一口气连轰两拳，只报一次招名。第二轮流星火山先闻声，等螺母的孔映红才抬头。"
+        }
+      ],
+      "mp4": "S03.mp4",
+      "sha256": "19918132744b329d595bbcaccf57a9514abcab4eb06f798da953a6a969bec67c",
+      "source_width": 848,
+      "source_height": 480,
+      "frames": 1081,
+      "seconds": 45.041667,
+      "newAt": 45
+    },
+    {
+      "id": "S04",
+      "number": 4,
+      "at": 135,
+      "stop": 180,
+      "title": "没有落脚点",
+      "goal": "赤犬熔掉整片立足的冰海。库赞把来袭的岩弹当成空中踏板，用最后一支折矛把攻势引进冷却渠，隔着货台封住赤犬。",
+      "request": "requests/S04.json",
+      "label": "可灵新回片",
+      "status": "completed",
+      "cost": "2.97",
+      "note": "",
+      "scenes": [
+        {
+          "scene": "D07",
+          "title": "脚下的月亮",
+          "start": 135,
+          "end": 157,
+          "continuity": "沿用上一场已经升空的岩弹。这轮只听库赞短喝，矛身弹直之前收声。"
+        },
+        {
+          "scene": "D08",
+          "title": "冰里的人",
+          "start": 157,
+          "end": 180,
+          "continuity": "冰壳合拢前赤犬开口，声音随小孔封闭变闷。贯刺后才见第二股水封肘。"
+        }
+      ],
+      "mp4": "S04.mp4",
+      "sha256": "98ce5053ba01b1c980b22d43e6dfaf2cd532dc8df7816e6c0e5651c0ac467614",
+      "source_width": 800,
+      "source_height": 448,
+      "frames": 1081,
+      "seconds": 45.041667,
+      "newAt": 90
+    },
+    {
+      "id": "S05",
+      "number": 5,
+      "at": 180,
+      "stop": 225,
+      "title": "断翼",
+      "goal": "熔岩从排水孔逃出去，逼得两人一路上山。一次足以分胜负的空中对拼，最后把他们脚下的岛分成两半。",
+      "request": "requests/S05.json",
+      "label": "静态分镜及上轮可灵",
+      "status": "failed",
+      "cost": null,
+      "note": "03:23–03:35 为上一轮可灵的断翼试拍。其余画面是项目分镜，主要用来对照时间。",
+      "scenes": [
+        {
+          "scene": "D09",
+          "title": "往下打",
+          "start": 180,
+          "end": 200,
+          "continuity": "库赞吹气结刃后换气再喊。萨卡斯基在网下出声，镜头里的库赞只转腕。"
+        },
+        {
+          "scene": "D10",
+          "title": "咬掉一边翅膀",
+          "start": 200,
+          "end": 225,
+          "continuity": "冰羽展开时从低声起，扇开雨幕时拔高。岩犬紧跟一声。合齿处停雨，给折翼单独一拍。"
+        }
+      ],
+      "reason": "平台风控未通过，未返回新视频及费用。"
+    },
+    {
+      "id": "S06",
+      "number": 6,
+      "at": 225,
+      "stop": 270,
+      "title": "三枚掌印",
+      "goal": "萨卡斯基看了三天，终于看出库赞每次出刀后，左脚都会多补半步。他把最后一掌留在空地上。",
+      "request": "requests/S06.json",
+      "label": "可灵新回片",
+      "status": "completed",
+      "cost": "2.97",
+      "note": "",
+      "scenes": [
+        {
+          "scene": "D11",
+          "title": "桥往哪头长",
+          "start": 225,
+          "end": 247,
+          "continuity": "从挥手到上矛封住日光，再切赤犬屈臂反冲。声音从两岸来，刀锋擦肋只留布裂声。"
+        },
+        {
+          "scene": "D12",
+          "title": "三枚掌印",
+          "start": 247,
+          "end": 270,
+          "continuity": "第一次造刀有招名。后两次从刀锋碰响切入。三枚掌印和第三次提前落下的手，保留同侧同景别。"
+        }
+      ],
+      "mp4": "S06.mp4",
+      "sha256": "52db59a2bc24bbfd7b26fc1d6fe77a97492a3adadf85e0a2d60c169f8b66262c",
+      "source_width": 848,
+      "source_height": 480,
+      "frames": 1081,
+      "seconds": 45.041667,
+      "newAt": 135
+    },
+    {
+      "id": "S07",
+      "number": 7,
+      "at": 270,
+      "stop": 315,
+      "title": "同一片阴凉",
+      "goal": "对着同一块石头坐下，两人才发觉连笑都疼。萨卡斯基把奥哈拉的问题问了回去。库赞承认当年动手的人正是自己。",
+      "request": "requests/S07.json",
+      "label": "静态分镜",
+      "status": "failed",
+      "cost": null,
+      "note": "以项目静态分镜示意两人短暂休息和再起身。",
+      "scenes": [
+        {
+          "scene": "D13",
+          "title": "那边归你",
+          "start": 270,
+          "end": 291,
+          "continuity": "让两个人都尝试过起身，坐回地上后才开口。第四次起伏只剩风声。"
+        },
+        {
+          "scene": "D14",
+          "title": "那天的手",
+          "start": 291,
+          "end": 315,
+          "continuity": "别插过往画面。萨乌罗的名字一出口，拍库赞刚才还会说笑的那只手。两人先后起身，收在同一口气上。"
+        }
+      ],
+      "reason": "平台风控未通过，未返回新视频及费用。"
+    },
+    {
+      "id": "S08",
+      "number": 8,
+      "at": 315,
+      "stop": 360,
+      "title": "一拳打穿一座桥",
+      "goal": "隔柱一击把两人的射程从整座海港缩到一只手。库赞第一次碰到萨卡斯基本人。桥倒后，海水把他们推回第一次对轰的位置，双方都改了招。",
+      "request": "requests/S08.json",
+      "label": "可灵新回片",
+      "status": "completed",
+      "cost": "2.97",
+      "note": "",
+      "scenes": [
+        {
+          "scene": "D15",
+          "title": "隔柱一拳",
+          "start": 315,
+          "end": 336,
+          "continuity": "两声隔柱先后响，停声后再震。近耳冷喝封身。赤犬下颌破冰吸气，才有破冰那一声。"
+        },
+        {
+          "scene": "D16",
+          "title": "海从中间来",
+          "start": 336,
+          "end": 360,
+          "continuity": "浪背齐射、冰鸟收翼、反向封海、岩拳破拱，四句错开。第七秒起只听海水与冰层。"
+        }
+      ],
+      "mp4": "S08.mp4",
+      "sha256": "bb42be8c2825e539467f5c6bb9f2abd5bde6252c32e5b93b0d0c895ac6421949",
+      "source_width": 848,
+      "source_height": 480,
+      "frames": 1081,
+      "seconds": 45.041667,
+      "newAt": 180
+    },
+    {
+      "id": "S09",
+      "number": 9,
+      "at": 360,
+      "stop": 405,
+      "title": "等你那半步",
+      "goal": "库赞把镜里的自己留给岩犬。萨卡斯基发现真正的左脚藏在后面，于是用自己的肩膀把它引出来。",
+      "request": "requests/S09.json",
+      "label": "静态分镜",
+      "status": "failed",
+      "cost": null,
+      "note": "以项目静态分镜示意左脚落点与掌底熔流。",
+      "scenes": [
+        {
+          "scene": "D17",
+          "title": "最后三步",
+          "start": 360,
+          "end": 381,
+          "continuity": "两人气息短，犬吻、刀刃、穿刺相继到位。金属声独立出来，和第五天同一声。"
+        },
+        {
+          "scene": "D18",
+          "title": "空掉的半拍",
+          "start": 381,
+          "end": 405,
+          "continuity": "鞋声和喊声先后收住。留出该有冰脊声的半拍。失去支点后鞋跟才落回去。"
+        }
+      ],
+      "reason": "平台风控未通过，未返回新视频及费用。"
+    },
+    {
+      "id": "S10",
+      "number": 10,
+      "at": 405,
+      "stop": 450,
+      "title": "还剩一拳",
+      "goal": "赤犬破掉库赞最后一层冰，伸手去扶。库赞借他俯下的肩膀，把最后一拳送了出去。",
+      "request": "requests/S10.json",
+      "label": "可灵新回片",
+      "status": "completed",
+      "cost": "2.97",
+      "note": "",
+      "scenes": [
+        {
+          "scene": "D19",
+          "title": "抓住了",
+          "start": 405,
+          "end": 427,
+          "continuity": "双掌起水和落拳各有一声。冰球砸下之前，两个声音都断在球壳里。用落鞋和空裤管交代结果。"
+        },
+        {
+          "scene": "D20",
+          "title": "还剩一拳",
+          "start": 427,
+          "end": 450,
+          "continuity": "第一拍挤出气，第二拍才冲出声。拳抵下巴时没有喊声，停三格，腕骨响完海声才回。"
+        }
+      ],
+      "mp4": "S10.mp4",
+      "sha256": "0b527bd90cfcd781014110414d607e9e887f2fd440895bad2708c152822870ed",
+      "source_width": 800,
+      "source_height": 448,
+      "frames": 1081,
+      "seconds": 45.041667,
+      "newAt": 225
+    },
+    {
+      "id": "S11",
+      "number": 11,
+      "at": 450,
+      "stop": 490,
+      "title": "等一下",
+      "goal": "赤犬追上来。他的拳停住时，库赞连一个字都还没说出来。等他听清认输，才把拳头松开。",
+      "request": "requests/S11.json",
+      "label": "可灵新回片",
+      "status": "completed",
+      "cost": "2.64",
+      "note": "",
+      "scenes": [
+        {
+          "scene": "D21",
+          "title": "他还有话",
+          "start": 450,
+          "end": 466,
+          "continuity": "先见库赞开口无声，萨卡斯基的眼睛有了落点，右拳才停。左臂始终在砂上有支撑。"
+        },
+        {
+          "scene": "D22",
+          "title": "等一下",
+          "start": 466,
+          "end": 490,
+          "continuity": "两个人都不替对方说完。水兵的等一下只在开场有声音，结局留给两个老同僚自己听。"
+        }
+      ],
+      "mp4": "S11.mp4",
+      "sha256": "671641a7ff4b80e92a5a4970a92e4973d5de6292e0620ab0a95166941f300aed",
+      "source_width": 800,
+      "source_height": 448,
+      "frames": 961,
+      "seconds": 40.041667,
+      "newAt": 270
+    },
+    {
+      "id": "S12",
+      "number": 12,
+      "at": 490,
+      "stop": 525,
+      "title": "两副担架",
+      "goal": "赢的人发出第一道命令，输的人却改了它。两人最后一次一起指挥那艘船。",
+      "request": "requests/S12.json",
+      "label": "静态分镜",
+      "status": "failed",
+      "cost": null,
+      "note": "用电话虫、担架问答和两只空袖口的项目分镜收尾。",
+      "scenes": [
+        {
+          "scene": "D23",
+          "title": "两副担架",
+          "start": 490,
+          "end": 510,
+          "continuity": "让观众比赤犬早看见砂里的两个膝窝。先听到接线员的声音，再从白帽和小指认出第一天的水兵。"
+        },
+        {
+          "scene": "D24",
+          "title": "交班",
+          "start": 510,
+          "end": 525,
+          "continuity": "开场军舰离岸，结尾救生艇靠岸。用同一侧的堤口交代往返。浪过后两件衣服仍挂在原来那截横栏上。"
+        }
+      ],
+      "reason": "平台风控未通过，未返回新视频及费用。"
+    }
+  ],
+  "calls": [
+    {
+      "n": 1,
+      "id": "L01",
+      "speaker": "水兵",
+      "segment": "S01",
+      "start": 0.0,
+      "stop": 1.95,
+      "ja": "あの二人……勝った方がげんすいに？",
+      "zh": "那两位……谁赢了谁当元帅？",
+      "move": ""
+    },
+    {
+      "n": 2,
+      "id": "L02",
+      "speaker": "水手长（画外）",
+      "segment": "S01",
+      "start": 2.3,
+      "stop": 5.4,
+      "ja": "決闘見物か！ 最後の船だ。綱を取れ！",
+      "zh": "看决斗呢！最后一艘船了，收绳！",
+      "move": ""
+    },
+    {
+      "n": 3,
+      "id": "L03",
+      "speaker": "水兵",
+      "segment": "S01",
+      "start": 8.0,
+      "stop": 9.25,
+      "ja": "待ってください！",
+      "zh": "等一下！",
+      "move": ""
+    },
+    {
+      "n": 4,
+      "id": "L04",
+      "speaker": "萨卡斯基",
+      "segment": "S01",
+      "start": 21.0,
+      "stop": 23.2,
+      "ja": "指だ。動かしてみろ。",
+      "zh": "手指。动给我看。",
+      "move": ""
+    },
+    {
+      "n": 5,
+      "id": "L05",
+      "speaker": "萨卡斯基",
+      "segment": "S01",
+      "start": 29.0,
+      "stop": 31.95,
+      "ja": "センゴクさんがげんすいに推したら、みっかも逃げたのう。",
+      "zh": "战国先生推你当元帅，你躲了他三天。",
+      "move": ""
+    },
+    {
+      "n": 6,
+      "id": "L06",
+      "speaker": "库赞",
+      "segment": "S01",
+      "start": 32.1,
+      "stop": 33.26,
+      "ja": "よっかだよ。",
+      "zh": "四天。",
+      "move": ""
+    },
+    {
+      "n": 7,
+      "id": "L07",
+      "speaker": "库赞",
+      "segment": "S01",
+      "start": 33.5,
+      "stop": 36.42,
+      "ja": "一つ聞かせろ。答え次第で、おれが降りる。",
+      "zh": "我问一句。你答得好，我就退出。",
+      "move": ""
+    },
+    {
+      "n": 8,
+      "id": "L08",
+      "speaker": "库赞",
+      "segment": "S01",
+      "start": 37.2,
+      "stop": 41.45,
+      "ja": "オハラで、学者がいるかもしれねェってだけで、避難船を沈めたな。",
+      "zh": "奥哈拉。就因为船上可能有学者，你连避难船也打沉了。",
+      "move": ""
+    },
+    {
+      "n": 9,
+      "id": "L09",
+      "speaker": "萨卡斯基",
+      "segment": "S01",
+      "start": 41.7,
+      "stop": 44.61,
+      "ja": "一人逃がせば、次の島はどうなるんじゃ。",
+      "zh": "放跑一个，下座岛怎么办？",
+      "move": ""
+    },
+    {
+      "n": 10,
+      "id": "L10",
+      "speaker": "库赞",
+      "segment": "S02",
+      "start": 45.0,
+      "stop": 47.22,
+      "ja": "追えばいい。軍艦があるだろ。",
+      "zh": "追啊。你有军舰。",
+      "move": ""
+    },
+    {
+      "n": 11,
+      "id": "L11",
+      "speaker": "库赞",
+      "segment": "S02",
+      "start": 47.5,
+      "stop": 50.25,
+      "ja": "もう一度あの時に戻っても、撃つのか。",
+      "zh": "再来一次，你还开炮吗？",
+      "move": ""
+    },
+    {
+      "n": 12,
+      "id": "L12",
+      "speaker": "萨卡斯基",
+      "segment": "S02",
+      "start": 50.6,
+      "stop": 51.65,
+      "ja": "撃つ。",
+      "zh": "会。",
+      "move": ""
+    },
+    {
+      "n": 13,
+      "id": "L13",
+      "speaker": "库赞",
+      "segment": "S02",
+      "start": 51.9,
+      "stop": 55.0,
+      "ja": "なら、お前を元帥にはさせられねェな。",
+      "zh": "那我就不能让你当元帅了。",
+      "move": ""
+    },
+    {
+      "n": 14,
+      "id": "L14",
+      "speaker": "萨卡斯基",
+      "segment": "S02",
+      "start": 55.6,
+      "stop": 57.57,
+      "ja": "負けた方が降りる。",
+      "zh": "输的人，退出。",
+      "move": ""
+    },
+    {
+      "n": 15,
+      "id": "L15",
+      "speaker": "库赞",
+      "segment": "S02",
+      "start": 62.0,
+      "stop": 63.1,
+      "ja": "ああ。",
+      "zh": "好。",
+      "move": ""
+    },
+    {
+      "n": 16,
+      "id": "L16",
+      "speaker": "萨卡斯基",
+      "segment": "S02",
+      "start": 65.0,
+      "stop": 66.9,
+      "ja": "りゅうせい……かざん！",
+      "zh": "流星——火山！",
+      "move": "流星火山"
+    },
+    {
+      "n": 17,
+      "id": "L17",
+      "speaker": "库赞",
+      "segment": "S02",
+      "start": 67.5,
+      "stop": 69.8,
+      "ja": "アイスブロック……パルチザン！",
+      "zh": "冰块——双棘矛！",
+      "move": "双棘矛"
+    },
+    {
+      "n": 18,
+      "id": "L18",
+      "speaker": "库赞",
+      "segment": "S02",
+      "start": 76.0,
+      "stop": 77.7,
+      "ja": "アイス……エイジ！",
+      "zh": "冰河——时代！",
+      "move": "冰河时代"
+    },
+    {
+      "n": 19,
+      "id": "L19",
+      "speaker": "萨卡斯基",
+      "segment": "S02",
+      "start": 80.2,
+      "stop": 81.4,
+      "ja": "だい……ふんか！",
+      "zh": "大——喷火！",
+      "move": "大喷火"
+    },
+    {
+      "n": 20,
+      "id": "L20",
+      "speaker": "萨卡斯基",
+      "segment": "S03",
+      "start": 91.1,
+      "stop": 92.5,
+      "ja": "いぬがみぐれん！",
+      "zh": "犬啮红莲！",
+      "move": "犬啮红莲"
+    },
+    {
+      "n": 21,
+      "id": "L21",
+      "speaker": "库赞",
+      "segment": "S03",
+      "start": 92.8,
+      "stop": 94.7,
+      "ja": "アイスタイムカプセル！",
+      "zh": "冰冻时光胶囊！",
+      "move": "冰冻时光胶囊"
+    },
+    {
+      "n": 22,
+      "id": "L22",
+      "speaker": "萨卡斯基",
+      "segment": "S03",
+      "start": 109.0,
+      "stop": 110.2,
+      "ja": "だいふんか！",
+      "zh": "大喷火！",
+      "move": "大喷火"
+    },
+    {
+      "n": 23,
+      "id": "L23",
+      "speaker": "萨卡斯基",
+      "segment": "S03",
+      "start": 127.0,
+      "stop": 128.7,
+      "ja": "りゅうせいかざん！",
+      "zh": "流星火山！",
+      "move": "流星火山"
+    },
+    {
+      "n": 24,
+      "id": "L24",
+      "speaker": "库赞",
+      "segment": "S04",
+      "start": 137.4,
+      "stop": 138.5,
+      "ja": "パルチザン！",
+      "zh": "双棘矛！",
+      "move": "双棘矛"
+    },
+    {
+      "n": 25,
+      "id": "L25",
+      "speaker": "库赞",
+      "segment": "S04",
+      "start": 161.0,
+      "stop": 162.3,
+      "ja": "アイスボール！",
+      "zh": "冰球！",
+      "move": "冰球"
+    },
+    {
+      "n": 26,
+      "id": "L26",
+      "speaker": "萨卡斯基",
+      "segment": "S04",
+      "start": 162.9,
+      "stop": 163.8,
+      "ja": "めいごう！",
+      "zh": "冥狗！",
+      "move": "冥狗"
+    },
+    {
+      "n": 27,
+      "id": "L27",
+      "speaker": "库赞",
+      "segment": "S05",
+      "start": 188.7,
+      "stop": 189.8,
+      "ja": "アイスサーベル！",
+      "zh": "冰军刀！",
+      "move": "冰军刀"
+    },
+    {
+      "n": 28,
+      "id": "L28",
+      "speaker": "萨卡斯基",
+      "segment": "S05",
+      "start": 190.0,
+      "stop": 190.8,
+      "ja": "めいごう！",
+      "zh": "冥狗！",
+      "move": "冥狗"
+    },
+    {
+      "n": 29,
+      "id": "L29",
+      "speaker": "库赞",
+      "segment": "S05",
+      "start": 203.4,
+      "stop": 205.6,
+      "ja": "アイスブロック……フェザントベック！",
+      "zh": "冰块——暴雉嘴！",
+      "move": "暴雉嘴"
+    },
+    {
+      "n": 30,
+      "id": "L30",
+      "speaker": "萨卡斯基",
+      "segment": "S05",
+      "start": 205.8,
+      "stop": 207.2,
+      "ja": "いぬがみ……ぐれん！",
+      "zh": "犬啮——红莲！",
+      "move": "犬啮红莲"
+    },
+    {
+      "n": 31,
+      "id": "L31",
+      "speaker": "库赞",
+      "segment": "S06",
+      "start": 232.4,
+      "stop": 233.5,
+      "ja": "パルチザン！",
+      "zh": "双棘矛！",
+      "move": "双棘矛"
+    },
+    {
+      "n": 32,
+      "id": "L32",
+      "speaker": "萨卡斯基",
+      "segment": "S06",
+      "start": 235.3,
+      "stop": 236.4,
+      "ja": "だいふんか！",
+      "zh": "大喷火！",
+      "move": "大喷火"
+    },
+    {
+      "n": 33,
+      "id": "L33",
+      "speaker": "库赞",
+      "segment": "S06",
+      "start": 247.5,
+      "stop": 248.6,
+      "ja": "アイスサーベル！",
+      "zh": "冰军刀！",
+      "move": "冰军刀"
+    },
+    {
+      "n": 34,
+      "id": "L34",
+      "speaker": "库赞",
+      "segment": "S06",
+      "start": 255.0,
+      "stop": 256.8,
+      "ja": "アイスタイムカプセル！",
+      "zh": "冰冻时光胶囊！",
+      "move": "冰冻时光胶囊"
+    },
+    {
+      "n": 35,
+      "id": "L35",
+      "speaker": "库赞",
+      "segment": "S07",
+      "start": 276.0,
+      "stop": 278.0,
+      "ja": "あっついなぁ……",
+      "zh": "热死了……",
+      "move": ""
+    },
+    {
+      "n": 36,
+      "id": "L36",
+      "speaker": "萨卡斯基",
+      "segment": "S07",
+      "start": 279.0,
+      "stop": 281.85,
+      "ja": "左へ寄れ。そっちがお前の陣地じゃ。",
+      "zh": "往左挪。那边归你。",
+      "move": ""
+    },
+    {
+      "n": 37,
+      "id": "L37",
+      "speaker": "萨卡斯基",
+      "segment": "S07",
+      "start": 291.0,
+      "stop": 294.75,
+      "ja": "オハラで人を助けようとしたサウロを、凍らせたのは誰じゃ。",
+      "zh": "奥哈拉那天，萨乌罗想救人。谁冻住了他？",
+      "move": ""
+    },
+    {
+      "n": 38,
+      "id": "L38",
+      "speaker": "库赞",
+      "segment": "S07",
+      "start": 295.0,
+      "stop": 296.28,
+      "ja": "おれだ。",
+      "zh": "我。",
+      "move": ""
+    },
+    {
+      "n": 39,
+      "id": "L39",
+      "speaker": "萨卡斯基",
+      "segment": "S07",
+      "start": 298.0,
+      "stop": 300.7,
+      "ja": "また上から撃てと言われたら、どうする。",
+      "zh": "上头再叫你开炮呢？",
+      "move": ""
+    },
+    {
+      "n": 40,
+      "id": "L40",
+      "speaker": "库赞",
+      "segment": "S07",
+      "start": 301.0,
+      "stop": 304.36,
+      "ja": "あいつに砲を下げさせる。船を出して、追うんだ。",
+      "zh": "我叫那小子放下炮口。开船去追。",
+      "move": ""
+    },
+    {
+      "n": 41,
+      "id": "L41",
+      "speaker": "库赞",
+      "segment": "S07",
+      "start": 305.0,
+      "stop": 307.85,
+      "ja": "だから、その命令はおれが出す。",
+      "zh": "所以，这道命令得归我下。",
+      "move": ""
+    },
+    {
+      "n": 42,
+      "id": "L42",
+      "speaker": "库赞",
+      "segment": "S08",
+      "start": 315.0,
+      "stop": 316.1,
+      "ja": "アイスグローブ！",
+      "zh": "冰拳！",
+      "move": "冰拳"
+    },
+    {
+      "n": 43,
+      "id": "L43",
+      "speaker": "萨卡斯基",
+      "segment": "S08",
+      "start": 316.2,
+      "stop": 317.2,
+      "ja": "だいふんか！",
+      "zh": "大喷火！",
+      "move": "大喷火"
+    },
+    {
+      "n": 44,
+      "id": "L44",
+      "speaker": "库赞",
+      "segment": "S08",
+      "start": 324.0,
+      "stop": 325.4,
+      "ja": "アイスタイム！",
+      "zh": "冰冻时刻！",
+      "move": "冰冻时刻"
+    },
+    {
+      "n": 45,
+      "id": "L45",
+      "speaker": "萨卡斯基",
+      "segment": "S08",
+      "start": 327.7,
+      "stop": 328.5,
+      "ja": "めいごう！",
+      "zh": "冥狗！",
+      "move": "冥狗"
+    },
+    {
+      "n": 46,
+      "id": "L46",
+      "speaker": "萨卡斯基",
+      "segment": "S08",
+      "start": 336.0,
+      "stop": 337.4,
+      "ja": "りゅうせいかざん！",
+      "zh": "流星火山！",
+      "move": "流星火山"
+    },
+    {
+      "n": 47,
+      "id": "L47",
+      "speaker": "库赞",
+      "segment": "S08",
+      "start": 338.4,
+      "stop": 339.5,
+      "ja": "フェザントベック！",
+      "zh": "暴雉嘴！",
+      "move": "暴雉嘴"
+    },
+    {
+      "n": 48,
+      "id": "L48",
+      "speaker": "库赞",
+      "segment": "S08",
+      "start": 340.2,
+      "stop": 341.4,
+      "ja": "アイスエイジ！",
+      "zh": "冰河时代！",
+      "move": "冰河时代"
+    },
+    {
+      "n": 49,
+      "id": "L49",
+      "speaker": "萨卡斯基",
+      "segment": "S08",
+      "start": 341.9,
+      "stop": 342.9,
+      "ja": "だいふんか！",
+      "zh": "大喷火！",
+      "move": "大喷火"
+    },
+    {
+      "n": 50,
+      "id": "L50",
+      "speaker": "萨卡斯基",
+      "segment": "S09",
+      "start": 361.0,
+      "stop": 362.4,
+      "ja": "いぬがみぐれん！",
+      "zh": "犬啮红莲！",
+      "move": "犬啮红莲"
+    },
+    {
+      "n": 51,
+      "id": "L51",
+      "speaker": "库赞",
+      "segment": "S09",
+      "start": 369.5,
+      "stop": 370.8,
+      "ja": "アイスサーベル！",
+      "zh": "冰军刀！",
+      "move": "冰军刀"
+    },
+    {
+      "n": 52,
+      "id": "L52",
+      "speaker": "萨卡斯基",
+      "segment": "S09",
+      "start": 371.0,
+      "stop": 371.8,
+      "ja": "めいごう！",
+      "zh": "冥狗！",
+      "move": "冥狗"
+    },
+    {
+      "n": 53,
+      "id": "L53",
+      "speaker": "库赞",
+      "segment": "S09",
+      "start": 381.0,
+      "stop": 382.8,
+      "ja": "アイスタイムカプセル！",
+      "zh": "冰冻时光胶囊！",
+      "move": "冰冻时光胶囊"
+    },
+    {
+      "n": 54,
+      "id": "L54",
+      "speaker": "库赞",
+      "segment": "S10",
+      "start": 407.5,
+      "stop": 408.6,
+      "ja": "アイスボール！",
+      "zh": "冰球！",
+      "move": "冰球"
+    },
+    {
+      "n": 55,
+      "id": "L55",
+      "speaker": "萨卡斯基",
+      "segment": "S10",
+      "start": 408.8,
+      "stop": 409.9,
+      "ja": "だいふんか！",
+      "zh": "大喷火！",
+      "move": "大喷火"
+    },
+    {
+      "n": 56,
+      "id": "L56",
+      "speaker": "库赞",
+      "segment": "S10",
+      "start": 433.5,
+      "stop": 434.9,
+      "ja": "アイス……グローブ！",
+      "zh": "冰——拳！",
+      "move": "冰拳"
+    },
+    {
+      "n": 57,
+      "id": "L57",
+      "speaker": "库赞",
+      "segment": "S11",
+      "start": 472.5,
+      "stop": 475.25,
+      "ja": "……おれの負けだ。",
+      "zh": "……是我输了。",
+      "move": ""
+    },
+    {
+      "n": 58,
+      "id": "L58",
+      "speaker": "库赞",
+      "segment": "S11",
+      "start": 478.0,
+      "stop": 479.86,
+      "ja": "なんで止めた？",
+      "zh": "怎么停了？",
+      "move": ""
+    },
+    {
+      "n": 59,
+      "id": "L59",
+      "speaker": "萨卡斯基",
+      "segment": "S11",
+      "start": 480.5,
+      "stop": 482.98,
+      "ja": "何か言いかけちょったろう。",
+      "zh": "你有话要说。",
+      "move": ""
+    },
+    {
+      "n": 60,
+      "id": "L60",
+      "speaker": "萨卡斯基",
+      "segment": "S12",
+      "start": 496.0,
+      "stop": 497.84,
+      "ja": "艇を出せ。軍医も乗せろ。",
+      "zh": "派艇来。带上军医。",
+      "move": ""
+    },
+    {
+      "n": 61,
+      "id": "L61",
+      "speaker": "水兵（电话里）",
+      "segment": "S12",
+      "start": 498.0,
+      "stop": 500.16,
+      "ja": "はい！　担架はいくつ要りますか？",
+      "zh": "是！担架要几副？",
+      "move": ""
+    },
+    {
+      "n": 62,
+      "id": "L62",
+      "speaker": "萨卡斯基",
+      "segment": "S12",
+      "start": 500.5,
+      "stop": 501.82,
+      "ja": "一つじゃ。",
+      "zh": "一副。",
+      "move": ""
+    },
+    {
+      "n": 63,
+      "id": "L63",
+      "speaker": "库赞",
+      "segment": "S12",
+      "start": 502.5,
+      "stop": 504.82,
+      "ja": "二つだ。おれの言うことを聞け。",
+      "zh": "两副。听我的。",
+      "move": ""
+    },
+    {
+      "n": 64,
+      "id": "L64",
+      "speaker": "萨卡斯基",
+      "segment": "S12",
+      "start": 505.5,
+      "stop": 507.88,
+      "ja": "……そいつの言う通りにせい。",
+      "zh": "……听他的。",
+      "move": ""
+    },
+    {
+      "n": 65,
+      "id": "L65",
+      "speaker": "库赞",
+      "segment": "S12",
+      "start": 510.0,
+      "stop": 513.73,
+      "ja": "これがおれの、海兵として最後の命令だ。",
+      "zh": "这是我在海军下的最后一道命令了。",
+      "move": ""
+    },
+    {
+      "n": 66,
+      "id": "L66",
+      "speaker": "库赞",
+      "segment": "S12",
+      "start": 514.5,
+      "stop": 517.41,
+      "ja": "あとは頼んだぜ、元帥。",
+      "zh": "接下来归你了，元帅。",
+      "move": ""
+    }
+  ],
+  "clashes": [
+    {
+      "n": 1,
+      "id": "D04",
+      "seg": 2,
+      "t": 67.5,
+      "title": "双棘矛 × 流星火山",
+      "effect": "两颗高弹牵走冰矛，贴海的一颗直奔左桥墩。",
+      "named": [
+        "双棘矛",
+        "流星火山"
+      ],
+      "calls": [
+        1,
+        2
+      ]
+    },
+    {
+      "n": 2,
+      "id": "D04",
+      "seg": 2,
+      "t": 81.5,
+      "title": "冰河时代 × 大喷火",
+      "effect": "落海的岩弹替对手掀起一座冰山。第一排冰脊破碎，第二排托住拳底。",
+      "named": [
+        "冰河时代",
+        "大喷火"
+      ],
+      "calls": [
+        3,
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "id": "D05",
+      "seg": 3,
+      "t": 92.3,
+      "title": "冰冻时光胶囊 × 犬啮红莲",
+      "effect": "追脚的霜线锁住赤犬后腿，追梁的岩犬却被翻下去的桥板带偏。",
+      "named": [
+        "冰冻时光胶囊",
+        "犬啮红莲"
+      ],
+      "calls": [
+        5,
+        6
+      ]
+    },
+    {
+      "n": 4,
+      "id": "D06",
+      "seg": 3,
+      "t": 112.0,
+      "title": "斜冰盾 × 大喷火",
+      "effect": "断梁变支点，向下轰的第二股熔流被反抛回高处。",
+      "named": [
+        "大喷火"
+      ],
+      "calls": [
+        7
+      ]
+    },
+    {
+      "n": 5,
+      "id": "D07",
+      "seg": 4,
+      "t": 137.4,
+      "title": "双棘矛 × 流星火山",
+      "effect": "上一轮冰矛负责拦截，这次借矛的回弹把人送出包围。",
+      "named": [
+        "双棘矛",
+        "流星火山"
+      ],
+      "calls": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 6,
+      "id": "D08",
+      "seg": 4,
+      "t": 162.5,
+      "title": "冰球 × 冥狗",
+      "effect": "这记贯刺能穿透一面冰，却给第二股水留下封住手肘的孔道。",
+      "named": [
+        "冰球",
+        "冥狗"
+      ],
+      "calls": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 7,
+      "id": "D09",
+      "seg": 5,
+      "t": 180.0,
+      "title": "冰球收紧 × 岩浆潜行",
+      "effect": "封上了拳头打出的洞，赤犬却从最细的排水孔离开。",
+      "named": [
+        "冰球"
+      ],
+      "calls": [],
+      "continues": 6
+    },
+    {
+      "n": 8,
+      "id": "D09",
+      "seg": 5,
+      "t": 188.0,
+      "title": "冰军刀 × 冥狗",
+      "effect": "刀背只偏一寸，穿刺便打断承重斜撑。库赞也为这次借力付出了脚下的路。",
+      "named": [
+        "冰军刀",
+        "冥狗"
+      ],
+      "calls": [
+        12,
+        13
+      ]
+    },
+    {
+      "n": 9,
+      "id": "D10",
+      "seg": 5,
+      "t": 207.0,
+      "title": "暴雉嘴 × 犬啮红莲",
+      "effect": "岩犬占住一翼却露出下颚。残翼借下坠翻身，带着两股力扎进地裂。",
+      "named": [
+        "暴雉嘴",
+        "犬啮红莲"
+      ],
+      "calls": [
+        14,
+        15
+      ]
+    },
+    {
+      "n": 10,
+      "id": "D11",
+      "seg": 6,
+      "t": 227.5,
+      "title": "生长的冰桥 × 桥底熔流",
+      "effect": "赤犬从底下抢掉下一步。库赞干脆让桥折下去，从低处起攻。",
+      "named": [],
+      "calls": []
+    },
+    {
+      "n": 11,
+      "id": "D11",
+      "seg": 6,
+      "t": 236.5,
+      "title": "双棘矛封路 × 大喷火反冲",
+      "effect": "用一拳换来更高的落点，右肋却留下破口。",
+      "named": [
+        "双棘矛",
+        "大喷火"
+      ],
+      "calls": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 12,
+      "id": "D12",
+      "seg": 6,
+      "t": 247.0,
+      "title": "冰军刀 × 熔岩护臂",
+      "effect": "挡得住横斩，挡不住补步后从水里翻起来的冰脊。",
+      "named": [
+        "冰军刀"
+      ],
+      "calls": [
+        18
+      ]
+    },
+    {
+      "n": 13,
+      "id": "D12",
+      "seg": 6,
+      "t": 254.5,
+      "title": "冰冻时光胶囊 × 沟底潜流",
+      "effect": "赤犬先打尚未落脚的黄线。这次冰脊只长出一半。",
+      "named": [
+        "冰冻时光胶囊"
+      ],
+      "calls": [
+        19
+      ]
+    },
+    {
+      "n": 14,
+      "id": "D15",
+      "seg": 8,
+      "t": 317.0,
+      "title": "冰拳 × 大喷火",
+      "effect": "两股拳力把整根柱子的腰打空。先弯下去的熔岩手腕露出了肩窝。",
+      "named": [
+        "冰拳",
+        "大喷火"
+      ],
+      "calls": [
+        20,
+        21
+      ]
+    },
+    {
+      "n": 15,
+      "id": "D15",
+      "seg": 8,
+      "t": 324.0,
+      "title": "冰冻时刻 × 冥狗",
+      "effect": "全身刚被冰封，已经指向上方的右手先化开。冥狗刺穿承重钢筋，两人同时失去掩体。",
+      "named": [
+        "冰冻时刻",
+        "冥狗"
+      ],
+      "calls": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 16,
+      "id": "D16",
+      "seg": 8,
+      "t": 338.4,
+      "title": "暴雉嘴 × 流星火山",
+      "effect": "上次断翼栽进山缝，这次主动收翼。落空的岩弹把冰鸟送上浪尖，冰从海的上方扑下来。",
+      "named": [
+        "暴雉嘴",
+        "流星火山"
+      ],
+      "calls": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 17,
+      "id": "D16",
+      "seg": 8,
+      "t": 343.0,
+      "title": "冰河时代 × 大喷火",
+      "effect": "库赞照旧抬拳底。赤犬抢先舍掉拳形，让压力从五指之间泄出。桥下的海水冲回旧泊位。",
+      "named": [
+        "冰河时代",
+        "大喷火"
+      ],
+      "calls": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 18,
+      "id": "D17",
+      "seg": 9,
+      "t": 362.5,
+      "title": "斜冰镜 × 犬啮红莲",
+      "effect": "冰镜保住左腿。赤犬却在镜上烧了个小孔，看见藏在后面的真脚。",
+      "named": [
+        "犬啮红莲"
+      ],
+      "calls": [
+        28
+      ]
+    },
+    {
+      "n": 19,
+      "id": "D17",
+      "seg": 9,
+      "t": 371.0,
+      "title": "冰军刀 × 冥狗",
+      "effect": "第一次偏锋切断斜撑，这次赤犬记得刀的去向，顺势送上右肩。",
+      "named": [
+        "冰军刀",
+        "冥狗"
+      ],
+      "calls": [
+        29,
+        30
+      ]
+    },
+    {
+      "n": 20,
+      "id": "D18",
+      "seg": 9,
+      "t": 381.0,
+      "title": "冰冻时光胶囊 × 掌底熔流",
+      "effect": "赤犬先让霜线离水，再烧空下一步。库赞早准备好的反击迟迟没有响。",
+      "named": [
+        "冰冻时光胶囊"
+      ],
+      "calls": [
+        31
+      ]
+    },
+    {
+      "n": 21,
+      "id": "D19",
+      "seg": 10,
+      "t": 409.0,
+      "title": "冰球 × 大喷火",
+      "effect": "上次从冰壳底下逃走，这次赤犬直接把冰球压了下去。库赞剩下的力气只够让拳头偏离胸口。",
+      "named": [
+        "冰球",
+        "大喷火"
+      ],
+      "calls": [
+        32,
+        33
+      ]
+    },
+    {
+      "n": 22,
+      "id": "D20",
+      "seg": 10,
+      "t": 435.0,
+      "title": "冰拳 × 熔岩护臂",
+      "effect": "隔柱那拳硬撞岩壳，最后这拳却借结冰带走护臂。拳头只走一掌远，足以把两个人都掀翻。",
+      "named": [
+        "冰拳"
+      ],
+      "calls": [
+        34
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "time": 0,
+      "title": "引绳上的水珠",
+      "why": "外港向右离岸，细麻绳压在粗缆下。",
+      "file": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+      "origin": "project"
+    },
+    {
+      "time": 45,
+      "title": "望向下一座岛",
+      "why": "军舰退出决斗区，萨卡斯基朝右握拳。",
+      "file": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "sha256": "cdfe654429f1dcef12c52d0e7a8c5576b53be4a20a6537909f0a3f1c91d225b1",
+      "origin": "project"
+    },
+    {
+      "time": 90,
+      "title": "隔桥对轰",
+      "why": "青雉在左，赤犬在右，冻浪与巨拳在桥心上空相撞。",
+      "file": "06_panels/duel_v08/bridge-wide.png",
+      "sha256": "df2ff8a0e7dcc89dbd7adeb8dc9cb341306a211ad5ec439e156749ec07ff5102",
+      "origin": "project"
+    },
+    {
+      "time": 135,
+      "title": "月下火雨",
+      "why": "第一枚岩弹撞上断桥。库赞在画外，下一拍才露出他脚下的空洞。",
+      "file": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "sha256": "faa5bf9c351b62d1f14f0625c515ff4996b1e4ab713adf6f0fd198920bfb6b02",
+      "origin": "project"
+    },
+    {
+      "time": 180,
+      "title": "封在冰里的右拳",
+      "why": "赤犬被冻在货台上，拳下第一道红线向底部延伸。",
+      "file": "06_panels/duel_v07/ice-shell.png",
+      "sha256": "c37d6a50a4479fe97970bb19063184fb0bc47aa4e65000a85851ef391fb01c95",
+      "origin": "project"
+    },
+    {
+      "time": 225,
+      "title": "岛屿分开",
+      "why": "第四日拂晓，冰崖在左，火岸在右，海水穿过中间。",
+      "file": "06_panels/duel_v07/inlet.png",
+      "sha256": "c4ece4ef22e6db5ef39336995d2e9b26a0687a036c6371a2bc02b1fa94e5fc3f",
+      "origin": "project"
+    },
+    {
+      "time": 270,
+      "title": "一人一边",
+      "why": "两人拖着脚走向同一座斜断墩。双方都没有力气追击。",
+      "file": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "sha256": "3e0f1a8313643481184605d70e24dc04d803f3ff7baedf53c08dc21c4a53f10b",
+      "origin": "project"
+    },
+    {
+      "time": 315,
+      "title": "一柱之隔",
+      "why": "库赞右拳与萨卡斯基左拳都已收至身后。柱身还未断。",
+      "file": "06_panels/duel_v07/pillar.png",
+      "sha256": "86024dcceca7022cce3f876ea239cd2b485fb0d126c433ac7c39ece972d71be7",
+      "origin": "project"
+    },
+    {
+      "time": 360,
+      "title": "相距三步",
+      "why": "第十日清晨，副跨下水浅至鞋底。两人弯着腰喘气。",
+      "file": "06_panels/storyboard_v05_03/F11a2_D11.png",
+      "sha256": "93f723016dc0e086c2ae6c62bedbb97ad685adf0c6d22316af2ff6acd4ac0439",
+      "origin": "project"
+    },
+    {
+      "time": 405,
+      "title": "掌还没合上",
+      "why": "左脚跟落回缺口。五指仍在裂冰下张着。",
+      "file": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "sha256": "4ddf0fc7265914e1592ba4759bbfd0a66c62f8c49ea21f48e35bf57539768c8f",
+      "origin": "project"
+    },
+    {
+      "time": 450,
+      "title": "一起倒下",
+      "why": "花领脱手后左右换位，赤犬在左呛水，库赞在右仰倒。",
+      "file": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "sha256": "e0b0bf044bb617c1b3135b9795322acabfddcd251a15fa084a0523d9dfd929bc",
+      "origin": "project"
+    },
+    {
+      "time": 490,
+      "title": "摸向胸袋",
+      "why": "红光已退。库赞坐在左侧，萨卡斯基回到右边，双膝跪地。",
+      "file": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "sha256": "72458a01e5aeab107953a83dc6f041f5eaddc6fadd295a6d2277a63509d1af14",
+      "origin": "project"
+    },
+    {
+      "time": 525,
+      "title": "空袖",
+      "why": "挂在断栏上的两件大衣浮动，一圈水纹留在两只袖口中间。",
+      "file": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "sha256": "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd",
+      "origin": "project"
+    }
+  ],
+  "edl": [
+    {
+      "start": 0,
+      "stop": 45,
+      "source": "04_segment_trials/duel-v07-p27/S01-V09.2-local-45s.mp4",
+      "kind": "old",
+      "id": "S01"
+    },
+    {
+      "start": 45,
+      "stop": 90,
+      "source": "04_segment_trials/duel-v10-kling-p33/S02.mp4",
+      "kind": "new",
+      "id": "S02"
+    },
+    {
+      "start": 90,
+      "stop": 135,
+      "source": "04_segment_trials/duel-v10-kling-p33/S03.mp4",
+      "kind": "new",
+      "id": "S03"
+    },
+    {
+      "start": 135,
+      "stop": 180,
+      "source": "04_segment_trials/duel-v10-kling-p33/S04.mp4",
+      "kind": "new",
+      "id": "S04"
+    },
+    {
+      "start": 180,
+      "stop": 182.25,
+      "source": "06_panels/duel_v07/ice-shell.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 182.25,
+      "stop": 184,
+      "source": "06_panels/storyboard_v03_02/Q06a1_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 184,
+      "stop": 185.5,
+      "source": "06_panels/storyboard_v05_03/F06a1_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 185.5,
+      "stop": 187,
+      "source": "06_panels/storyboard_v03_02/Q06b2_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 187,
+      "stop": 188.25,
+      "source": "06_panels/storyboard_v03_02/Q06b3_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 188.25,
+      "stop": 190,
+      "source": "06_panels/storyboard_v05_03/F11a4_D11.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 190,
+      "stop": 191,
+      "source": "06_panels/storyboard_v05_03/F06b3_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 191,
+      "stop": 192.25,
+      "source": "06_panels/storyboard_v03_02/Q06b4_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 192.25,
+      "stop": 194.25,
+      "source": "06_panels/storyboard_v03_02/Q06a2_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 194.25,
+      "stop": 196.75,
+      "source": "06_panels/storyboard_v05_03/F06b2_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 196.75,
+      "stop": 199.5,
+      "source": "06_panels/storyboard_v05_03/F06b1_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 199.5,
+      "stop": 203,
+      "source": "04_segment_trials/duel-v10-core-p33/inputs/S05-original.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 203,
+      "stop": 215,
+      "source": "04_segment_trials/duel-v10-core-p33/S05-Kling4.5.mp4",
+      "kind": "legacy",
+      "id": "S05"
+    },
+    {
+      "start": 215,
+      "stop": 217.25,
+      "source": "06_panels/storyboard_v05_03/F07b1_D07.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 217.25,
+      "stop": 219,
+      "source": "06_panels/storyboard_v05_03/F10b2_D10.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 219,
+      "stop": 221,
+      "source": "06_panels/storyboard_v05_03/F10b1_D10.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 221,
+      "stop": 225,
+      "source": "06_panels/duel_v07/inlet.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 225,
+      "stop": 270,
+      "source": "04_segment_trials/duel-v10-kling-p33/S06.mp4",
+      "kind": "new",
+      "id": "S06"
+    },
+    {
+      "start": 270,
+      "stop": 271.75,
+      "source": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 271.75,
+      "stop": 273,
+      "source": "06_panels/storyboard_v05_03/F08a1_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 273,
+      "stop": 275.25,
+      "source": "06_panels/storyboard_v03_02/Q08a2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 275.25,
+      "stop": 278.5,
+      "source": "06_panels/storyboard_v03_02/Q08a3_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 278.5,
+      "stop": 281.75,
+      "source": "06_panels/storyboard_v03_02/Q08b2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 281.75,
+      "stop": 284.75,
+      "source": "06_panels/storyboard_v03_02/Q08b3_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 284.75,
+      "stop": 289,
+      "source": "06_panels/storyboard_v03_02/Q08a2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 289,
+      "stop": 291,
+      "source": "06_panels/storyboard_v05_03/F09a1_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 291,
+      "stop": 294.5,
+      "source": "06_panels/storyboard_v05_03/F09a3_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 294.5,
+      "stop": 297.5,
+      "source": "06_panels/storyboard_v03_02/Q08b4_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 297.5,
+      "stop": 300.75,
+      "source": "06_panels/storyboard_v05_03/F08b2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 300.75,
+      "stop": 304.5,
+      "source": "06_panels/storyboard_v05_03/F09b2_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 304.5,
+      "stop": 308.25,
+      "source": "06_panels/storyboard_v05_03/F09b3_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 308.25,
+      "stop": 310.5,
+      "source": "06_panels/storyboard_v05_03/F09b4_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 310.5,
+      "stop": 312,
+      "source": "06_panels/storyboard_v05_03/F10a2_D10.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 312,
+      "stop": 315,
+      "source": "06_panels/duel_v07/pillar.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 315,
+      "stop": 360,
+      "source": "04_segment_trials/duel-v10-kling-p33/S08.mp4",
+      "kind": "new",
+      "id": "S08"
+    },
+    {
+      "start": 360,
+      "stop": 361.25,
+      "source": "06_panels/storyboard_v05_03/F11a2_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 361.25,
+      "stop": 362.5,
+      "source": "06_panels/storyboard_v03_02/Q11a3_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 362.5,
+      "stop": 364,
+      "source": "06_panels/storyboard_v05_03/F11b2_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 364,
+      "stop": 365.5,
+      "source": "06_panels/storyboard_v05_03/F11b1_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 365.5,
+      "stop": 367,
+      "source": "06_panels/storyboard_v03_02/Q11b2_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 367,
+      "stop": 368.25,
+      "source": "06_panels/storyboard_v03_02/Q11b1_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 368.25,
+      "stop": 370.75,
+      "source": "06_panels/storyboard_v05_03/F11a4_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 370.75,
+      "stop": 371.75,
+      "source": "06_panels/storyboard_v05_03/F11b4_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 371.75,
+      "stop": 374,
+      "source": "06_panels/storyboard_v05_03/F12a2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 374,
+      "stop": 376.75,
+      "source": "06_panels/storyboard_v05_03/F12a4_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 376.75,
+      "stop": 378.75,
+      "source": "06_panels/storyboard_v05_03/F11b3_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 378.75,
+      "stop": 380.75,
+      "source": "06_panels/storyboard_v03_02/Q12a1_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 380.75,
+      "stop": 382.75,
+      "source": "06_panels/storyboard_v05_03/H12c1_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 382.75,
+      "stop": 383.5,
+      "source": "06_panels/storyboard_v03_02/Q12a3_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 383.5,
+      "stop": 386,
+      "source": "06_panels/storyboard_v05_03/F12a2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 386,
+      "stop": 389,
+      "source": "06_panels/storyboard_v05_03/H12c2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 389,
+      "stop": 391.75,
+      "source": "06_panels/storyboard_v03_02/Q11b3_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 391.75,
+      "stop": 394,
+      "source": "06_panels/storyboard_v03_02/Q12b1_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 394,
+      "stop": 395.5,
+      "source": "06_panels/storyboard_v03_02/Q12b2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 395.5,
+      "stop": 397,
+      "source": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 397,
+      "stop": 399.25,
+      "source": "06_panels/storyboard_v05_03/H12c3_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 399.25,
+      "stop": 402,
+      "source": "06_panels/storyboard_v05_03/H12c2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 402,
+      "stop": 405,
+      "source": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 405,
+      "stop": 450,
+      "source": "04_segment_trials/duel-v10-kling-p33/S10.mp4",
+      "kind": "new",
+      "id": "S10"
+    },
+    {
+      "start": 450,
+      "stop": 490,
+      "source": "04_segment_trials/duel-v10-kling-p33/S11.mp4",
+      "kind": "new",
+      "id": "S11"
+    },
+    {
+      "start": 490,
+      "stop": 491,
+      "source": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 491,
+      "stop": 492,
+      "source": "06_panels/storyboard_v05_03/F15a1_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 492,
+      "stop": 494,
+      "source": "06_panels/storyboard_v05_03/F15a2_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 494,
+      "stop": 496,
+      "source": "06_panels/storyboard_v05_03/F15a3_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 496,
+      "stop": 498,
+      "source": "06_panels/storyboard_v05_03/F15a4_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 498,
+      "stop": 500.5,
+      "source": "06_panels/storyboard_v05_03/F15b1_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 500.5,
+      "stop": 502.5,
+      "source": "06_panels/storyboard_v05_03/F15b2_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 502.5,
+      "stop": 505.5,
+      "source": "06_panels/storyboard_v05_03/F15b3_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 505.5,
+      "stop": 508,
+      "source": "06_panels/storyboard_v05_03/F15b4_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 508,
+      "stop": 512.75,
+      "source": "06_panels/storyboard_v05_03/F16a1_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 512.75,
+      "stop": 514.5,
+      "source": "06_panels/storyboard_v05_03/F16a2_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 514.5,
+      "stop": 517,
+      "source": "06_panels/storyboard_v05_03/F16a3_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 517,
+      "stop": 518.5,
+      "source": "06_panels/storyboard_v05_03/F16a4_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 518.5,
+      "stop": 520.5,
+      "source": "06_panels/storyboard_v05_03/F16b1_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 520.5,
+      "stop": 522.75,
+      "source": "06_panels/storyboard_v05_03/F16b2_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 522.75,
+      "stop": 523.75,
+      "source": "06_panels/storyboard_v05_03/F16b3_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 523.75,
+      "stop": 525,
+      "source": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "kind": "board",
+      "id": "S12"
+    }
+  ],
+  "audio": false,
+  "fps": 24
+}

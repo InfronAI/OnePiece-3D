@@ -1,0 +1,24 @@
+{
+  "stage_code": "ARCH",
+  "stage_id": "archive",
+  "title": "历史实验与旧版归档索引",
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "item_count": 2,
+  "online_count": 2,
+  "entries": [
+    {
+      "name": "legacy_v9_vidu_prologue_abandoned",
+      "source_rel": "build/ext",
+      "pipeline_rel": "pipeline/_archive/legacy_v9_vidu_prologue_abandoned",
+      "exists": true,
+      "size_bytes": 0
+    },
+    {
+      "name": "legacy_v3_original_chars.mp4",
+      "source_rel": "out/Strait_JP_v3.mp4",
+      "pipeline_rel": "pipeline/_archive/legacy_v3_original_chars.mp4",
+      "exists": true,
+      "size_bytes": 323323701
+    }
+  ]
+}

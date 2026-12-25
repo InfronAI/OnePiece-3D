@@ -1,0 +1,619 @@
+{
+  "schema_version": 3,
+  "slug": "punk_hazard_zero",
+  "current_step": "segment_trials",
+  "steps": {
+    "project_charter": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "note": "已锁定海贼王官方剧场版 2D 手绘赛璐璐风（24fps · 尾田三米大将比例 · 24 张官方原画与 V12 一代精修设定卡，废止写实等身比例与第4代切片）。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "project_charter",
+        "audited_at": "2026-12-24T16:25:38+08:00",
+        "passed": true,
+        "score": "4/4",
+        "checks": [
+          {
+            "name": "美术参考已确认",
+            "ok": true,
+            "detail": "共 24 张，主参考图取第一张",
+            "standard": "",
+            "severity": "error"
+          },
+          {
+            "name": "原图可以读取",
+            "ok": true,
+            "detail": "24 / 24 张原图可用",
+            "standard": "",
+            "severity": "error"
+          },
+          {
+            "name": "画布关联",
+            "ok": true,
+            "detail": "画布保留 24 / 24 张参考，移除节点不会删除原图",
+            "standard": "",
+            "severity": "info"
+          },
+          {
+            "name": "创作 Prompt",
+            "ok": true,
+            "detail": "已保存 1174 字",
+            "standard": "",
+            "severity": "info"
+          }
+        ]
+      },
+      "updated_at": "2026-12-24T16:25:38+08:00",
+      "checked_labels": [
+        "换一个角度，仍能凭轮廓、服装和姿态认出每个角色",
+        "场地的距离、遮挡和落脚处能支撑关键动作",
+        "开场、冲突和结尾的光色变化符合人物情绪",
+        "Prompt 写清了需要保留的细节和要避免的画面"
+      ]
+    },
+    "script_beats": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "note": "已确认《十日决斗》第 12 版 · 24 场",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "script_beats",
+        "audited_at": "2026-12-24T16:25:38+08:00",
+        "passed": true,
+        "score": "2/2",
+        "checks": [
+          {
+            "name": "全文与时长",
+            "ok": true,
+            "detail": "24 场，共 525 秒",
+            "standard": "",
+            "severity": "error"
+          },
+          {
+            "name": "已确认剧本",
+            "ok": true,
+            "detail": "第 12 版",
+            "standard": "",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-24T16:25:38+08:00",
+      "checked_labels": [
+        "人物为什么出手、选择付出什么代价，观众看得懂",
+        "每次反击都能从前一场找到原因，关键停顿留够时间",
+        "读出台词，删去动作已经说清的内容",
+        "最后一个画面回应了开场"
+      ]
+    },
+    "character_bible": {
+      "status": "needs_redo",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "试拍 04 · 剧本 V06，54 段 × 8 种模型。配置草稿，未提交。旧样片已移入回收站。",
+      "revision": 2,
+      "last_audit": {
+        "step_id": "character_bible",
+        "audited_at": "2026-12-23T12:15:39+08:00",
+        "passed": true,
+        "score": "6/6",
+        "checks": [
+          {
+            "name": "阶段目录与清单就绪",
+            "ok": true,
+            "detail": "projects/punk_hazard_zero/03_bible/",
+            "standard": "STAGE_MANIFEST.json 在线",
+            "severity": "error"
+          },
+          {
+            "name": "已选试拍可用于分镜预演",
+            "ok": true,
+            "detail": "共 13 版试拍，已选 0 版，可播放 0 版",
+            "standard": "已选用的试拍文件均存在",
+            "severity": "info"
+          },
+          {
+            "name": "角色与场景画风圣经图",
+            "ok": true,
+            "detail": "在库 5 张高精设定图",
+            "standard": ">= 3 张核心角色/场景卡",
+            "severity": "error"
+          },
+          {
+            "name": "多视角背面/三视图锁脸覆盖",
+            "ok": true,
+            "detail": "已锁定背面「正義」三视图",
+            "standard": "含 back/turnaround 多视角卡",
+            "severity": "info"
+          },
+          {
+            "name": "设定图清晰度门禁",
+            "ok": true,
+            "detail": "全部 >= 1024px 达标",
+            "standard": "宽 >= 1024px",
+            "severity": "error"
+          },
+          {
+            "name": "单张审核无待返工残留",
+            "ok": true,
+            "detail": "无待返工设定图",
+            "standard": "0 待返工",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-23T12:15:39+08:00",
+      "checked_labels": [
+        "完成核心主角面部与服装设定图（>=1280px）",
+        "统一场景色调与光影基准",
+        "全员核验无错位徽章与乱码文字"
+      ]
+    },
+    "voice_premix": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        true,
+        true,
+        true
+      ],
+      "note": "MiniMax Speech 02 HD 生成战国/赤犬/青雉 7 句日语表演干声 + 63s 先导导轨（48kHz 立体声）。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "voice_premix",
+        "audited_at": "2026-12-22T11:29:28+08:00",
+        "passed": true,
+        "score": "3/3",
+        "checks": [
+          {
+            "name": "阶段目录与清单就绪",
+            "ok": true,
+            "detail": "projects/punk_hazard_zero/04_voice/",
+            "standard": "STAGE_MANIFEST.json 在线",
+            "severity": "error"
+          },
+          {
+            "name": "音频资产就绪",
+            "ok": true,
+            "detail": "当前 28 路音频文件",
+            "standard": ">= 1 路 48kHz 音频",
+            "severity": "error"
+          },
+          {
+            "name": "鼓点节拍表 (beat_markers.json)",
+            "ok": true,
+            "detail": "已锁定 BPM 节拍落点",
+            "standard": "先锁鼓点再切镜",
+            "severity": "info"
+          }
+        ]
+      },
+      "updated_at": "2026-12-22T11:29:28+08:00"
+    },
+    "animatic_layout": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        true,
+        true,
+        true
+      ],
+      "note": "锁定 8 镜 62.8s 暗黑 3D 样片分镜表并产出可播放 24fps 静态预演视频。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "animatic_layout",
+        "audited_at": "2026-12-22T11:29:28+08:00",
+        "passed": true,
+        "score": "3/3",
+        "checks": [
+          {
+            "name": "阶段目录与清单就绪",
+            "ok": true,
+            "detail": "projects/punk_hazard_zero/05_animatic/",
+            "standard": "STAGE_MANIFEST.json 在线",
+            "severity": "error"
+          },
+          {
+            "name": "逐镜分镜脚本表",
+            "ok": true,
+            "detail": "已规划 8 个分镜镜头",
+            "standard": ">= 6 镜完整时间轴",
+            "severity": "error"
+          },
+          {
+            "name": "动态预演 / 3D 骨架视频 (Animatic / Pre-Vis)",
+            "ok": true,
+            "detail": "在库 2 条预演视频",
+            "standard": ">= 1 条 24fps 节奏/动作预演",
+            "severity": "info"
+          }
+        ]
+      },
+      "updated_at": "2026-12-22T11:29:28+08:00"
+    },
+    "keyframe_production": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        true,
+        true,
+        true
+      ],
+      "note": "全部 8 张 1080p 暗黑 3D 关键帧（含冰火对冲/冰刀冥狗/天地分裂/寒冰义肢）100% 锁脸达标。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "keyframe_production",
+        "audited_at": "2026-12-22T11:29:28+08:00",
+        "passed": true,
+        "score": "4/4",
+        "checks": [
+          {
+            "name": "阶段目录与清单就绪",
+            "ok": true,
+            "detail": "projects/punk_hazard_zero/06_panels/",
+            "standard": "STAGE_MANIFEST.json 在线",
+            "severity": "error"
+          },
+          {
+            "name": "分镜原画/关键帧产出",
+            "ok": true,
+            "detail": "当前 13 张关键帧",
+            "standard": ">= 4 张关键帧",
+            "severity": "error"
+          },
+          {
+            "name": "大透视动作连招帧 / 首尾对覆盖",
+            "ok": true,
+            "detail": "已入库 6 张动作连招关键帧",
+            "standard": ">= 4 张大透视/首尾对",
+            "severity": "info"
+          },
+          {
+            "name": "灯箱复查待返工清零",
+            "ok": true,
+            "detail": "0 待返工",
+            "standard": "0 待返工",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-22T11:29:28+08:00"
+    },
+    "motion_and_sandbox": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        true,
+        true,
+        true
+      ],
+      "note": "Wan 2.6 I2V 1080p（音频驱动日语口型）+ Veo 3.1 Fast 1080p（原生环境音效）生成全 8 镜 1080p 动态片段，总耗时费用 $9.31。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "motion_and_sandbox",
+        "audited_at": "2026-12-22T11:29:28+08:00",
+        "passed": true,
+        "score": "3/3",
+        "checks": [
+          {
+            "name": "阶段目录与清单就绪",
+            "ok": true,
+            "detail": "projects/punk_hazard_zero/07_motion/",
+            "standard": "STAGE_MANIFEST.json 在线",
+            "severity": "error"
+          },
+          {
+            "name": "动态片段 / 沙箱产出",
+            "ok": true,
+            "detail": "当前 15 段动态视频",
+            "standard": ">= 1 段经审视频",
+            "severity": "error"
+          },
+          {
+            "name": "黄金切片时间码表 (1.2–2.2s 精剪)",
+            "ok": true,
+            "detail": "已标定 8 条黄金动作切片",
+            "standard": ">= 4 条黄金切片起止码",
+            "severity": "info"
+          }
+        ]
+      },
+      "updated_at": "2026-12-22T11:29:28+08:00"
+    },
+    "audio_mastering": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        true,
+        true,
+        true
+      ],
+      "note": "合成原创 D 小调暗黑交响配乐与冰火太鼓音效，与 8 镜原生音轨智能闪避混音，母带响度 -14 LUFS / 48kHz。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "audio_mastering",
+        "audited_at": "2026-12-22T11:29:28+08:00",
+        "passed": true,
+        "score": "2/2",
+        "checks": [
+          {
+            "name": "阶段目录与清单就绪",
+            "ok": true,
+            "detail": "projects/punk_hazard_zero/08_audio/",
+            "standard": "STAGE_MANIFEST.json 在线",
+            "severity": "error"
+          },
+          {
+            "name": "音频资产就绪",
+            "ok": true,
+            "detail": "当前 3 路音频文件",
+            "standard": ">= 1 路 48kHz 音频",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-22T11:29:28+08:00"
+    },
+    "typography_subtitles": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        true,
+        true,
+        true
+      ],
+      "note": "渲染无乱码暗黑电影片头片尾卡 + 精准对齐的中日双语字幕（防重影单轨架构）。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "typography_subtitles",
+        "audited_at": "2026-12-22T11:29:28+08:00",
+        "passed": true,
+        "score": "3/3",
+        "checks": [
+          {
+            "name": "阶段目录与清单就绪",
+            "ok": true,
+            "detail": "projects/punk_hazard_zero/09_overlays/",
+            "standard": "STAGE_MANIFEST.json 在线",
+            "severity": "error"
+          },
+          {
+            "name": "排版图层与字幕文件",
+            "ok": true,
+            "detail": "3 张图层 · 1 份 SRT",
+            "standard": "图层或防重影 SRT 就绪",
+            "severity": "error"
+          },
+          {
+            "name": "卡肉/冲击帧/甩镜后期引擎就绪",
+            "ok": true,
+            "detail": "action_fx_engine.py 已接入（Hit-Stop/Impact Flash/Whip-Pan）",
+            "standard": "v7 打击感合成引擎在线",
+            "severity": "info"
+          }
+        ]
+      },
+      "updated_at": "2026-12-22T11:29:28+08:00"
+    },
+    "final_delivery_qa": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        true,
+        true,
+        false
+      ],
+      "note": "端到端 0→1 暗黑 3D CG 电影版 62.8s 样片已成片封装（1920x1080 @ 24fps BT.709 · 48kHz -13.5 LUFS · 中日双语无重影字幕），待导演终审签核。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "final_delivery_qa",
+        "audited_at": "2026-12-24T16:25:38+08:00",
+        "passed": false,
+        "score": "1/2",
+        "checks": [
+          {
+            "name": "分段与剧本一致",
+            "ok": true,
+            "detail": "45 段，共 525 秒",
+            "standard": "",
+            "severity": "error"
+          },
+          {
+            "name": "阶段确认",
+            "ok": false,
+            "detail": "选用 0 / 45 段",
+            "standard": "",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-24T16:25:38+08:00"
+    },
+    "key_storyboard": {
+      "status": "in_progress",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-22T17:13:39+08:00"
+    },
+    "short_shots": {
+      "status": "in_progress",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 2,
+      "last_audit": null,
+      "updated_at": "2026-12-23T12:14:26+08:00",
+      "reviews": {},
+      "plan_key": "b7660f81aaa61788dbabae8eaab6cbba82d8ff178cf2a650b1efeec41a73f7f1",
+      "release_key": null
+    },
+    "segments": {
+      "status": "approved",
+      "locked": false,
+      "checked": [
+        true,
+        true,
+        true
+      ],
+      "note": "已确认 V12 混合多模型分段 P40 · 45 段 / 525 秒（36 段 Seedance 2.5 R2V 多图锁脸 + 9 段 Kling 4.5 I2V 宏观首尾锚定，试拍统一默认最低分辨率 480p，质检 45/45 净）。",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "segments",
+        "audited_at": "2026-12-24T16:25:38+08:00",
+        "passed": true,
+        "score": "2/2",
+        "checks": [
+          {
+            "name": "分段与剧本一致",
+            "ok": true,
+            "detail": "45 段，共 525 秒",
+            "standard": "",
+            "severity": "error"
+          },
+          {
+            "name": "阶段确认",
+            "ok": true,
+            "detail": "选用 0 / 45 段",
+            "standard": "",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-24T16:25:38+08:00"
+    },
+    "segment_trials": {
+      "status": "in_progress",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "segment_trials",
+        "audited_at": "2026-12-24T16:25:38+08:00",
+        "passed": false,
+        "score": "1/2",
+        "checks": [
+          {
+            "name": "分段与剧本一致",
+            "ok": true,
+            "detail": "45 段，共 525 秒",
+            "standard": "",
+            "severity": "error"
+          },
+          {
+            "name": "阶段确认",
+            "ok": false,
+            "detail": "选用 0 / 45 段",
+            "standard": "",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-24T16:25:38+08:00"
+    },
+    "edit": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": {
+        "step_id": "edit",
+        "audited_at": "2026-12-24T16:25:38+08:00",
+        "passed": false,
+        "score": "1/2",
+        "checks": [
+          {
+            "name": "分段与剧本一致",
+            "ok": true,
+            "detail": "45 段，共 525 秒",
+            "standard": "",
+            "severity": "error"
+          },
+          {
+            "name": "阶段确认",
+            "ok": false,
+            "detail": "选用 0 / 45 段",
+            "standard": "",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-24T16:25:38+08:00"
+    }
+  },
+  "items": {},
+  "trash": [
+    {
+      "kind": "trial_batch",
+      "batch": "opening_v03_03",
+      "title": "旧试拍 03 · 开场 D01 至 D03（3 条）",
+      "trash_id": "tr_1797932006867394000",
+      "step_id": "character_bible",
+      "rel_proj": "screen_tests/opening_v03_03",
+      "trash_rel_proj": ".trash/tr_1797932006867394000/opening_v03_03",
+      "discarded_at": "2026-12-22T17:33:26+08:00",
+      "reason": "按导演要求停用旧试拍，改用剧本 V06 的配置稿。"
+    },
+    {
+      "kind": "trial_batch",
+      "batch": "opening_v03_02",
+      "title": "旧试拍 02 · 开场 D01 至 D03（3 条）",
+      "trash_id": "tr_1797932006860942000",
+      "step_id": "character_bible",
+      "rel_proj": "screen_tests/opening_v03_02",
+      "trash_rel_proj": ".trash/tr_1797932006860942000/opening_v03_02",
+      "discarded_at": "2026-12-22T17:33:26+08:00",
+      "reason": "按导演要求停用旧试拍，改用剧本 V06 的配置稿。"
+    },
+    {
+      "kind": "trial_batch",
+      "batch": "seedance_v03_01",
+      "title": "断桥交锋 · D10–D12（3 段原片及连剪）",
+      "trash_id": "tr_1797919606881018000",
+      "step_id": "character_bible",
+      "rel_proj": "screen_tests/seedance_v03_01",
+      "trash_rel_proj": ".trash/tr_1797919606881018000/seedance_v03_01",
+      "discarded_at": "2026-12-22T14:06:46+08:00",
+      "reason": "撤下上一版试剪，改为开场三场"
+    }
+  ],
+  "updated_at": "2026-12-24T18:57:55+08:00"
+}

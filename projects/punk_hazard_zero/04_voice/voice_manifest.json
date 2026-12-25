@@ -1,0 +1,37 @@
+{
+  "S01_sengoku": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211124-b77f16f0-70cb-4f1c-ad96-30fece0cabea.mp3",
+    "duration_s": 7.2,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/lines/S01_sengoku.wav"
+  },
+  "S03_akainu_oath": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211124-4416d613-d707-4364-8407-3e4ad52d3749.mp3",
+    "duration_s": 7.837,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/lines/S03_akainu_oath.wav"
+  },
+  "S04_kuzan_ice_age": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211125-20c1c3ee-9b91-42f2-9ca7-20700a1f55ec.mp3",
+    "duration_s": 9.4,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/lines/S04_kuzan_ice_age.wav"
+  },
+  "S05_akainu_eruption": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211125-3897eedb-e869-45e0-a5f9-4b279d758ce6.mp3",
+    "duration_s": 2.113,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/lines/S05_akainu_eruption.wav"
+  },
+  "S06a_kuzan_saber": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211126-9345b714-430c-4e1b-a1e0-548e915780e1.mp3",
+    "duration_s": 3.0,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/lines/S06a_kuzan_saber.wav"
+  },
+  "S06b_akainu_meigo": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211126-0783fc90-e414-4e8a-be0d-4efa26200ccd.mp3",
+    "duration_s": 2.206,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/lines/S06b_akainu_meigo.wav"
+  },
+  "S08_kuzan_epilogue": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211127-397c97bc-aee1-41e8-8fbb-4683f70d0b61.mp3",
+    "duration_s": 10.2,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/lines/S08_kuzan_epilogue.wav"
+  }
+}

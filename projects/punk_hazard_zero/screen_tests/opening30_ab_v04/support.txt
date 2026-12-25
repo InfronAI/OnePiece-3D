@@ -1,0 +1,11 @@
+Infron 技术支持团队，你们好。
+
+请协助核查 Seedance 2.5 参考生视频的两处服务异常。
+
+模型为 bytedance/seedance-2.5/virtual-portrait-reference-to-video。
+请求时间为 2026-12-23T14:26:32+08:00。调用地区及上游路由请按贵方记录核查。
+
+1. 向 /v1/upload/resources 上传项目中的 5 张 PNG 后均未获得可用素材编号。查询其中 1 张的 /v1/status/resources 记录时，服务端返回 AccessDenied，提示缺少 ark:CreateAssetGroup 权限。请核查当前路由是否已开通对应的素材库权限。
+2. 向 /v1/videos/generations 提交一次请求，参数为 720p、30 秒、16:9、5 张参考图、原生声音。请求返回 HTTP 503，错误为 No available providers for model，未取得 task_id。请核查该模型当前是否有可用供应商、接入要求以及本次请求是否产生计费。
+
+谢谢。

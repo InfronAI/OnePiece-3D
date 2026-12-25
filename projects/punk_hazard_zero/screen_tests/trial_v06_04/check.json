@@ -1,0 +1,22 @@
+{
+  "status": "checked_offline",
+  "network_calls": 0,
+  "submitted": false,
+  "scenes": 16,
+  "segments": 54,
+  "template_count": 432,
+  "dialogue_lines": 36,
+  "boards": 160,
+  "references_used": 36,
+  "timeline_seconds": 300.0,
+  "requested_seconds": {
+    "seedance": 311,
+    "kling": 311,
+    "horse": 311,
+    "veo": 334,
+    "wan": 311,
+    "hailuo": 380,
+    "h3": 311,
+    "pixverse": 311
+  }
+}

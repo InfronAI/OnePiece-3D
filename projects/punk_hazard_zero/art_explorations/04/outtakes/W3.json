@@ -1,0 +1,61 @@
+{
+  "code": "W3",
+  "title": "只剩一道红线",
+  "refs": [
+    "OP03",
+    "OP12",
+    "OP05"
+  ],
+  "medium": "刮刀与剪影",
+  "note": "把火压到地平线，试一试胜者独处时的冷色。",
+  "engine": "seedream",
+  "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A high-end painterly visual development masterwork with carefully edited forms and visibly handcrafted pigment. Image 1 identifies Admiral Sakazuki with white naval cap, red floral collar, scarlet suit, ankle-length white officer coat. Reference 2 suggests colossal backlit mass only, absolutely omit the huge mustached man or polearm. Reference 3 contributes the blue-black night air only. Show a single figure from far behind, the winning admiral with broad bowed shoulders on the very small far right, sitting in silence on a length of toppled steel pipe after the storm. An abandoned naval station has turned into a charcoal silhouette on the horizon, behind a narrow line of vermilion. Wind-bent ash. Faceted impasto oil painting of deep petrol blue and pearlescent violet, light dusting of pale icy light on his heavy coat, thick visible strokes, broad flat expanse of silence. No other living thing. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+  "group": "决斗余波与光色",
+  "kind": "色彩氛围",
+  "inputs": [
+    "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+    "canvas_media/official_OP12_346a59de6c31a4d46103.jpg",
+    "canvas_media/official_OP05_ac8bc271530862689e92.png"
+  ],
+  "input_sha256": [
+    "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+    "346a59de6c31a4d46103036af81b798000a99807b973e26095ccfdf5284c3902",
+    "ac8bc271530862689e922f24cf6a9200be5d32af78dd2303f49033e876d001c1"
+  ],
+  "input_node_ids": [
+    "8992b37184a24752bb748ac6d4b9fb49",
+    "1c12850eb0844e4b922211bea14cbf58",
+    "1cbee5ee802541b8b75f173f831d7de2"
+  ],
+  "input_urls": [
+    "https://one-piece.com/anime/463/index.html",
+    "https://one-piece.com/anime/484/index.html",
+    "https://one-piece.com/anime/68048/"
+  ],
+  "parent": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+  "label": "Seedream 4.5",
+  "provider": "Infron",
+  "model": "bytedance/seedream-4.5/image-to-image",
+  "api": "https://media.onerouter.pro/v1/images/generations",
+  "params": {
+    "size": "2K",
+    "provider": {
+      "service_tier": "standard"
+    },
+    "n": 1
+  },
+  "status": "excluded",
+  "created": "2026-12-22T01:10:20+00:00",
+  "request_id": "20261222011023776368377VzJFEM6J",
+  "output": "art_explorations/04/outtakes/PH_art04_W3_只剩一道红线_色彩氛围.jpg",
+  "size": [
+    2848,
+    1600
+  ],
+  "completed": "2026-12-22T01:11:11+00:00",
+  "sha256": "2d48508df0e83071de99c17ff74216c3ee73372efafc9f4c4df9adfc84c147ff",
+  "upstream": "byteplus",
+  "returned_model": "bytedance/seedream-4.5/image-to-image",
+  "cost_usd": "0.04",
+  "reason": "原图中的第三人轮廓进入云层，影响双人故事。"
+}

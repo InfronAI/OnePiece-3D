@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.1",
+  "presets": [
+    {
+      "id": "toei_theatrical_2d_cel_24fps",
+      "name": "海贼王官方剧场版 2D 手绘赛璐璐风（尾田比例 · 24fps）",
+      "short_tag": "官方番外首选 · 尾田原著神韵",
+      "recommended_for": "追求《海贼王：Fan Letter》/《Film Z》/石谷惠时期正统东映剧场版质感、保留三米大将夸张比例与霸气演出的剧情番外",
+      "summary": "100% 锚定尾田荣一郎角色骨相（松田优作版青雉、菅原文太版赤犬）与 9.5 头身修长海军大将比例，采用富有弹性的 G 笔墨线、干净利落的 2–3 层硬边赛璐璐色块与手绘水彩背景；按「大远景奇观用首尾帧 I2V + 人物中近景用多图锁脸 R2V」混合路由出片，后期接入定制声优声线母带。",
+      "engines": [
+        "一代官方考据锁脸设定卡（OP01–OP30 直系 1080p 角色/战损/电话虫/封锁岛设定）",
+        "混合视频路由：Seedance 2.5 多图锁脸 R2V（人物表演与近战）+ 可灵 4.5 1080p 首尾帧 I2V（地貌级冰火奇观）",
+        "双轨视觉编译器（自动剥离文学隐喻与动画帧数黑话）+ 独立声优配音/霸气音效母带"
+      ],
+      "technical_standards": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "fps_rational": "24/1",
+        "optical_flow_60fps_interpolation": false,
+        "color_space": "bt709",
+        "audio_mode": "sfx_guide_plus_cast_voice_master",
+        "target_lufs_range": [-15.0, -13.5],
+        "max_true_peak_dbtp": -1.0,
+        "shot_median_s": 3.2,
+        "generation_clip_window_s": [8, 22],
+        "pacing_mix": "文戏 10–20s 锁脸叙事 + 战斗 8–15s 单一攻防链 + 后期合成卡肉与黑白冲击帧",
+        "human_scale_normalization": false
+      },
+      "iron_rules": [
+        "严禁「等身比例归一化」：必须保留海军大将 298cm/306cm 的 9.5 头身修长下肢、宽阔正义大衣肩线（大衣永远披挂肩头，双臂绝不穿入大衣袖管）。",
+        "切断多代 AI 传话筒：所有角色与庞克哈萨德封锁研究所设定卡必须一代直参官方原图（OP01–OP30），淘汰低清四宫格裁切图。",
+        "严格执行「文学剧本 vs 视觉 Prompt 双轨制」：比喻句、否定句、停X格/黑场X格严禁直灌视频模型；所有专属道具（如生物蜗牛电话虫、无护手冰军刀）必须附带物理形态定义。",
+        "严格对齐尾田正史战损与地图：赤犬冻伤在右肩颈并缺右耳一角、左胸露樱吹雪刺青；青雉灼伤在右肩臂、断左小腿并以寒冰义肢踏海独行；终局岛屿呈现左冰右火＋中央正圆裂谷湖。"
+      ],
+      "prompt_templates": {
+        "character_bible_card": "Authentic Toei Animation One Piece theatrical 2D hand-drawn anime cel reference sheet (One Piece Film Z / Fan Letter / Megumi Ishitani aesthetic), widescreen 16:9, crisp variable-width black G-pen ink contours, clean 2-to-3 tone hard-edged cel shadows, hand-painted watercolor anime background, canonical Eiichiro Oda 9.5-head-tall Admiral proportions (298cm-306cm towering long-legged silhouette, white Justice coat draped cape-style over shoulders with arms free). ZERO 3D CG, ZERO Western comic crosshatching, ZERO text/watermarks outside canonical MARINE insignia.",
+        "multishot_scene_updream": "[8-15s 单一戏剧节拍 · 东映剧场版 2D 赛璐璐 · 多图锁脸 R2V]\n画风与比例：海贼王官方剧场版二维手绘赛璐璐动画，粗细分明 G 笔墨线与硬边阴影，保留三米大将修长比例与松田优作/菅原文太骨相。\n锁脸资产：@青雉官方骨相卡 @赤犬官方骨相卡 @庞克哈萨德封锁港环境卡\n画面动作：以固定场景参照交代位移与支点，先给蓄力与武装色黑红闪电接触，再释放冰火冲击扩散；仅输出环境声与动作撞击音效，预留后期官方声线配音轨。"
+      },
+      "step_overrides": {}
+    },
+    {
+      "id": "dark_3d_cg_24fps",
+      "name": "暗黑写实 3D CG 电影风（24fps 原生音画同步）",
+      "short_tag": "《神之谷》同款 · AI 长片上限最高",
+      "recommended_for": "5–20 分钟带流畅日语口型对白与宏大史诗感的海贼王剧情大片",
+      "summary": "采用 UE5 / 暴雪 CG 级暗黑写实电影质感、写实人类等身比例归一化与 24fps 原生胶片帧率，精准踩中 Seedance 2.0/2.5（B 站 updream）多图锁脸 + 3D 预演台 + 原生音画同步直出日语配音/口型/音效的绝对舒适区。",
+      "engines": [
+        "B 站 updream（节点画布 + 3D 预演台 + 角色多视角资产锁）",
+        "字节 Seedance 2.0 / 2.5（原生音画联合生成 · 10~15s 多镜直出）",
+        "剪映 / CapCut（双语硬字幕 + 燃曲 BGM 托底 + 过审微调）"
+      ],
+      "technical_standards": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "fps_rational": "24/1",
+        "optical_flow_60fps_interpolation": false,
+        "color_space": "bt709",
+        "audio_mode": "joint_native_audio_video_plus_bgm_bed",
+        "target_lufs_range": [-14.5, -12.0],
+        "max_true_peak_dbtp": -0.8,
+        "shot_median_s": 2.5,
+        "generation_clip_window_s": [10, 15],
+        "pacing_mix": "70% 高质感特写对白/赶路/环境压迫 + 30% 1~3秒爆发撞击",
+        "human_scale_normalization": true
+      },
+      "iron_rules": [
+        "严格执行「人物等身比例归一化」：将原著 6–8 米巨人身高拉平为写实人类体型差，大幅提升同框搏斗稳定性。",
+        "锁定 24fps 原生电影帧率，禁止强行 60fps 光流插帧（保留胶片厚重感与天然动感模糊）。",
+        "统一低饱和阴郁影调（冷灰蓝天空 + 体积雾 + 电影浅景深虚化 + 真实皮肤/布料/金属纹理），杜绝 2D 扁平线稿混入。",
+        "利用 Seedance 2.0/2.5 原生音画同步，在提示词中直接写明角色日语台词、语气与打击音效，一次直出咬合口型。"
+      ],
+      "prompt_templates": {
+        "character_bible_card": "Cinematic dark-fantasy semi-realistic 3D CG film still (Unreal Engine 5 / Blizzard cinematic trailer quality), realistic human body proportions (normalized scale), intricate skin pore and weathered fabric textures, moody overcast storm lighting, cold desaturated slate-blue and charcoal color grading, shallow film depth of field, volumetric sea mist and ash particles. Character design reference turnaround of [角色名: 服装/疤痕/武器细节], fierce dramatic expression, crisp rim light, ZERO 2D flat anime cel lineart, ZERO cartoon proportions, ZERO text or watermarks.",
+        "multishot_scene_updream": "[10-15s 多镜连续叙事 · Seedance 2.0/2.5 原生音画同步]\n画风锁：暗黑写实 3D CG 电影质感，24fps 胶片感，阴郁暴风海天，体积烟雾与浅景深，人物采用写实等身比例。\n参考资产：@角色A_3D设定卡 @角色B_3D设定卡 @战场环境卡\n镜头1 (0-4s)：中近景推镜，@角色A 站在浓雾废墟前冷峻开口，日语激情台词：「[填入日语台词]」，嘴型与微表情精准咬合，背景海风与低沉管弦乐铺垫。\n镜头2 (4-8s)：反打特写，@角色B 怒目回应，日语怒吼：「[填入日语台词]」，衣袍随气浪剧烈翻飞。\n镜头3 (8-13s)：低机位 3D 环绕运镜，二人瞬步贴身对撞，霸气/元素能量炸裂，伴随重拳碎石爆发音效与震动烟尘，24fps 电影动感模糊。"
+      },
+      "step_overrides": {}
+    },
+    {
+      "id": "jump_manga_60fps",
+      "name": "尾田风 Jump 黑白精选点色动态漫（60fps）",
+      "short_tag": "新手最稳 · $0 算力 · 零崩坏",
+      "recommended_for": "追求原著尾田神韵、完整剧情叙事、零 AI 变脸与零算力成本的 2–5 分钟精品同人漫",
+      "summary": "纯正尾田荣一郎黑白 G 笔网点漫画 + 专属元素精选点色（如青雉冰蓝、赤犬熔红），配合本地 Apple Silicon GPU 60fps 运镜、粒子、集中线与反色冲击帧，100% 可控。",
+      "engines": [
+        "高精尾田风黑白点色原画（2400×1350 PNG）",
+        "本地 Apple Silicon MPS 60fps 动态漫画引擎（render_manga_extended.py）",
+        "Pillow 避头尾旁白框与双语字幕烧录引擎"
+      ],
+      "technical_standards": {
+        "width": 1902,
+        "height": 1080,
+        "fps": 60,
+        "fps_rational": "60/1",
+        "optical_flow_60fps_interpolation": false,
+        "color_space": "bt709",
+        "audio_mode": "official_cast_slices_plus_master_score",
+        "target_lufs_range": [-16.0, -13.5],
+        "max_true_peak_dbtp": -1.0,
+        "shot_median_s": 5.5,
+        "generation_clip_window_s": [4, 8],
+        "pacing_mix": "强叙事旁白框 + 18 句真实声优原声 + 关键决胜反色冲击帧",
+        "human_scale_normalization": false
+      },
+      "iron_rules": [
+        "全片保持黑白 G 笔网点基底，仅允许 1–2 种核心果实/霸气元素使用精选彩色点缀。",
+        "先锁真实声优对白时间码（audio_stats.json），再以 60fps 缓动运镜与跨分镜横移贴合台词。",
+        "画面直烧中文旁白框与双语字幕，软字幕与硬字幕区间严格互斥零重影。"
+      ],
+      "prompt_templates": {
+        "character_bible_card": "Authentic Eiichiro Oda One Piece Shonen Jump Japanese MANGA art style in widescreen 16:9: razor-sharp hand-inked G-pen black ink outlines, rich monochrome manga screentone shading (halftone dots & cross-hatching), dramatic pure black shadows and crisp white paper highlights, WITH SELECTIVE COLOR ACCENTS ONLY (luminous elemental glow only; all characters, coats, faces, and backgrounds remain pure B&W inked manga). ZERO 3D CGI, ZERO speech bubbles, ZERO text.",
+        "multishot_scene_updream": "（本路线使用本地 60fps GPU 运镜引擎直接驱动 2400×1350 原画，无需视频生成 API 费用：配置 zoom/pan/shake/粒子/15fps 集中线/2帧黑白反色冲击帧即可。）"
+      },
+      "step_overrides": {}
+    },
+    {
+      "id": "toei_cel_2d_sakuga",
+      "name": "东映 2D 全彩赛璐璐高燃快剪（60fps）",
+      "short_tag": "高燃纯打斗 MV · 进阶高难",
+      "recommended_for": "1–2 分钟极限高燃纯打斗名场面（类似《反叛的抽卡师》1.26s 极限快剪）",
+      "summary": "锁定东映剧场版粗黑可变线宽 + 二层平涂赛璐璐阴影，每镜多卡抽选仅截取 1.2–2.0 秒巅峰打击切片，统一过 Real-ESRGAN AnimeVideo-v3 4× 超分对齐线稿锐度。",
+      "engines": [
+        "2D 赛璐璐关键帧基准锚点",
+        "Seedance / Kling O1 R2V 隔离沙箱多卡抽选（1.2–2.0s 峰值切片）",
+        "本地 Real-ESRGAN AnimeVideo-v3 4× 折叠超分 + 反色冲击帧"
+      ],
+      "technical_standards": {
+        "width": 1902,
+        "height": 1080,
+        "fps": 60,
+        "fps_rational": "60/1",
+        "optical_flow_60fps_interpolation": true,
+        "color_space": "bt709",
+        "audio_mode": "battle_bgm_sfx_and_move_shouts",
+        "target_lufs_range": [-16.0, -13.5],
+        "max_true_peak_dbtp": -1.0,
+        "shot_median_s": 1.3,
+        "generation_clip_window_s": [3, 5],
+        "pacing_mix": "90% 高速招式碰撞与极近景特写 + 10% 霸气定格",
+        "human_scale_normalization": false
+      },
+      "iron_rules": [
+        "严格遵循「一镜一动 + 1.2–2.0s 极限快剪」，避开 2D AI 模型超 3 秒必崩脸的短板。",
+        "避免长段对白口型特写，以招式爆吼与重低音打击音效为主。",
+        "所有 AI 切片必须先在隔离沙箱过 20s A/B 盲测达标才允许晋级主线。"
+      ],
+      "prompt_templates": {
+        "character_bible_card": "2D hand-drawn Toei One Piece theatrical anime cel-shaded keyframe: thin crisp dark ink lineart, flat two-tone anime cel shading, dramatic overcast slate-blue sky, vivid glowing elemental VFX, ZERO 3D CGI, ZERO painterly airbrush, ZERO text or watermarks.",
+        "multishot_scene_updream": "2D hand-drawn Toei anime sakuga action cut (1.5s peak impact): [角色] lunges at high speed with expressive squash-and-stretch smear frames, whip-pan dynamic camera, razor-sharp cel outlines, explosive elemental shockwave and flying debris, zero 3D CGI, zero blur."
+      },
+      "step_overrides": {}
+    }
+  ]
+}

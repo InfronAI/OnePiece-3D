@@ -1,0 +1,146 @@
+{
+  "title": "庞克哈萨德 · 青雉 vs 赤犬（0→1 暗黑 3D 电影版 · 端到端样片）",
+  "fps": 24,
+  "resolution": "1920x1080",
+  "color_space": "bt709",
+  "audio_standard": "48kHz stereo -14 LUFS",
+  "duration_s": 62.8,
+  "zero_reference_video": true,
+  "engines": {
+    "keyframes": "Nano Banana Dark 3D CG (8 locked 1080p plates)",
+    "voice_acting": "MiniMax Speech 02 HD (Japanese multi-voice dramatic acting)",
+    "video_character_lipsync": "Alibaba Wan 2.6 I2V 1080p (audio-driven lip-sync)",
+    "video_environment_vfx": "Google Veo 3.1 Fast I2V 1080p (native atmospheric SFX)",
+    "score_and_master": "Original D-minor Dark Orchestral Score + Broadcast -14 LUFS Master"
+  },
+  "deliverables": [
+    "PunkHazard_3DCG_Pilot_24fps_1080p.mp4",
+    "PunkHazard_3DCG_Pilot_Clean_NoSub.mp4"
+  ],
+  "timeline": [
+    {
+      "id": "OPEN",
+      "kind": "card",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/09_overlays/01_opening_title_card.png",
+      "dur": 3.2,
+      "xfade_in": 0.0,
+      "has_voice": false,
+      "start": 0.0,
+      "end": 3.2
+    },
+    {
+      "id": "S01",
+      "kind": "video",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/07_motion/S01_sengoku_resigns.mp4",
+      "dur": 8.0,
+      "xfade_in": 0.45,
+      "has_voice": true,
+      "voice_win": [
+        0.2,
+        7.5
+      ],
+      "start": 2.75,
+      "end": 10.75
+    },
+    {
+      "id": "S02",
+      "kind": "video",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/07_motion/S02_warships_punk_hazard.mp4",
+      "dur": 6.0,
+      "xfade_in": 0.4,
+      "has_voice": false,
+      "start": 10.35,
+      "end": 16.35
+    },
+    {
+      "id": "S03",
+      "kind": "video",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/07_motion/S03_akainu_magma_oath.mp4",
+      "dur": 8.4,
+      "xfade_in": 0.35,
+      "has_voice": true,
+      "voice_win": [
+        0.1,
+        8.0
+      ],
+      "start": 16.0,
+      "end": 24.4
+    },
+    {
+      "id": "S04",
+      "kind": "video",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/07_motion/S04_kuzan_ice_age.mp4",
+      "dur": 9.8,
+      "xfade_in": 0.0,
+      "has_voice": true,
+      "voice_win": [
+        0.1,
+        9.4
+      ],
+      "start": 24.4,
+      "end": 34.2
+    },
+    {
+      "id": "S05",
+      "kind": "video",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/07_motion/S05_ice_vs_magma_clash.mp4",
+      "dur": 5.0,
+      "xfade_in": 0.0,
+      "has_voice": true,
+      "voice_win": [
+        0.1,
+        2.3
+      ],
+      "start": 34.2,
+      "end": 39.2
+    },
+    {
+      "id": "S06",
+      "kind": "video",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/07_motion/S06_ice_saber_vs_meigo.mp4",
+      "dur": 5.0,
+      "xfade_in": 0.0,
+      "has_voice": true,
+      "voice_win": [
+        0.1,
+        2.4
+      ],
+      "start": 39.2,
+      "end": 44.2
+    },
+    {
+      "id": "S07",
+      "kind": "video",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/07_motion/S07_split_island_cataclysm.mp4",
+      "dur": 6.0,
+      "xfade_in": 0.0,
+      "has_voice": false,
+      "start": 44.2,
+      "end": 50.2
+    },
+    {
+      "id": "S08",
+      "kind": "video",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/07_motion/S08_kuzan_ice_leg_departure.mp4",
+      "dur": 10.0,
+      "xfade_in": 0.45,
+      "has_voice": true,
+      "voice_win": [
+        0.2,
+        9.8
+      ],
+      "start": 49.75,
+      "end": 59.75
+    },
+    {
+      "id": "END",
+      "kind": "card",
+      "file": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/09_overlays/02_ending_credits_card.png",
+      "dur": 3.6,
+      "xfade_in": 0.55,
+      "has_voice": false,
+      "start": 59.2,
+      "end": 62.8
+    }
+  ]
+}

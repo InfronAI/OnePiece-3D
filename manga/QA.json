@@ -1,0 +1,159 @@
+{
+  "reader": {
+    "sha256": "93cb8253014bf4fbc64a58808c8f914b710c0f163c37a4838f4b1b33fbaaacde",
+    "embedded_media": 33,
+    "bytes": 69386585
+  },
+  "default": {
+    "story_pages": 24,
+    "lines": {
+      "参考片喊招": 8,
+      "节目原句": 17,
+      "动画原句": 6
+    },
+    "chapters": 24,
+    "print_pages": 28,
+    "pdf_links": 61,
+    "pdf_sha256": "6fb65b32e1ddefcd94add15b75ad41d18a8cf4f9f4d6d3369adb821ea5fb6200",
+    "album_sha256": "b64b6d12d56654b2924528d91506c4a65cf8c67c1e5331a57de4fb1b971591ea"
+  },
+  "alternate": {
+    "story_pages": 24,
+    "lines": {
+      "参考片喊招": 8,
+      "合成试配": 20
+    },
+    "chapters": 24,
+    "print_pages": 28,
+    "pdf_links": 55,
+    "pdf_sha256": "da5cdbb3fded02a18f8da14e83a1d0279a1c0796327da91ad16e4433e25181a9",
+    "album_sha256": "97522e6d607e523406ea2d39b6abca57f970b454ceeb283d5ca5fef9903162b4"
+  },
+  "media": {
+    "HalfStep_After.mp3": {
+      "seconds": 27.0,
+      "sha256": "543968cca3ef597a265f901074aa4a39cd2cf3d0a8abe5aaf01b45bbeb60f6cf",
+      "LUFS": -16.6,
+      "LRA": 10.5,
+      "dBTP": -1.8
+    },
+    "HalfStep_Action.mp3": {
+      "seconds": 64.52,
+      "sha256": "95a5d04740a15765d3d4f6a2c55ef70702e32eb5aac9cc2c15e07d29b46a67d8",
+      "LUFS": -16.7,
+      "LRA": 11.1,
+      "dBTP": -1.6
+    },
+    "HalfStep_Ninth.mp3": {
+      "seconds": 18.5,
+      "sha256": "8bd67db6cf17c80b77c289453478d34a124246c3e8b477fe2849969b85986587",
+      "LUFS": -16.6,
+      "LRA": 12.0,
+      "dBTP": -1.9
+    },
+    "HalfStep_Watch.mp3": {
+      "seconds": 55.74,
+      "sha256": "e4cb2976437c79287f0bcee9a5ec508335f1bd66ebbc688ac05b5f6fa97e4cbe",
+      "LUFS": -16.7,
+      "LRA": 13.9,
+      "dBTP": -1.6
+    },
+    "HalfStep_JP.mp3": {
+      "seconds": 236.0,
+      "sha256": "7806cb2580ce05f0164c80cc8806cc61a5b6214438a8251afa54ae81ea2de6f8",
+      "LUFS": -16.6,
+      "LRA": 11.6,
+      "dBTP": -1.7
+    },
+    "HalfStep_Field.mp3": {
+      "seconds": 236.0,
+      "sha256": "f59f135e51db2bb3cc0df98f392d5fac3c56183fbfb12cfc4c09d7d9d0d55b1d",
+      "LUFS": -16.8,
+      "LRA": 20.2,
+      "dBTP": -1.7
+    },
+    "HalfStep_Cast.mp3": {
+      "seconds": 236.0,
+      "sha256": "93f4cbbe8b147e5004c7ebab603e5332029d9c5c8b5b1aec5533346dc7519aa1",
+      "LUFS": -16.8,
+      "LRA": 13.3,
+      "dBTP": -1.5
+    },
+    "HalfStep_Album.mp3": {
+      "seconds": 236.0,
+      "sha256": "97522e6d607e523406ea2d39b6abca57f970b454ceeb283d5ca5fef9903162b4"
+    },
+    "HalfStep_Voices.mp3": {
+      "seconds": 236.0,
+      "sha256": "b64b6d12d56654b2924528d91506c4a65cf8c67c1e5331a57de4fb1b971591ea"
+    },
+    "HalfStep_Port.mp3": {
+      "seconds": 20.36,
+      "sha256": "fe3ef813401923d18c15db01a622381ed815a475bda69e1dccfc420a46f7d2ca",
+      "LUFS": -16.6,
+      "LRA": 10.6,
+      "dBTP": -1.5
+    },
+    "HalfStep_Tenth.mp3": {
+      "seconds": 49.76,
+      "sha256": "ab2fd7bd72ce3f920acb98f5fbe1b0cdfdac6a7bfac6db45b934adf1a3c26b77",
+      "LUFS": -16.7,
+      "LRA": 13.6,
+      "dBTP": -1.9
+    },
+    "HalfStep_Then.mp3": {
+      "seconds": 58.2,
+      "sha256": "f0ee699ea3e02c6e99893a2ba3d94dfead29c63cb8a39d38bf9e3821e9aa75fb",
+      "LUFS": -16.7,
+      "LRA": 18.1,
+      "dBTP": -1.5
+    },
+    "HalfStep_Cut.mp3": {
+      "seconds": 55.08,
+      "sha256": "d8cbc9c7e37c777664ce12b880d40238135d184135183ffbc01aca30155e6967",
+      "LUFS": -16.7,
+      "LRA": 10.9,
+      "dBTP": -2.0
+    },
+    "music.flac": {
+      "seconds": 236.0,
+      "sha256": "430e302a95d08ce40e633cdae484eb69d722a582a033c78f64eccd0afb25a083"
+    },
+    "dialogue.flac": {
+      "seconds": 236.0,
+      "sha256": "8085b9b5ccbc044d838d50fd01d8de5ac40d7b3ad728487cb4fd4f6a8918533e"
+    },
+    "effects.flac": {
+      "seconds": 236.0,
+      "sha256": "6323ad871dd1e6dbd3d24ae26f2ef4839b50f71ead9f04f2caf5270d6ae23515"
+    },
+    "recorded.flac": {
+      "seconds": 236.0,
+      "sha256": "36cc145376bb4c9e1c9784f0ea77f170122f01737014466390f57c72fae6e138"
+    },
+    "HalfStep_JP.flac": {
+      "seconds": 236.0,
+      "sha256": "9bb3c5da1dd62682dadfc8238d1ef0620e6ebc705e37a72b3edf8f30b1cf3b5b",
+      "LUFS": -16.6,
+      "LRA": 11.6,
+      "dBTP": -1.7
+    },
+    "HalfStep_Cast.flac": {
+      "seconds": 236.0,
+      "sha256": "7589e2b159f04db2e5477e79816f7e4676482d2d0acc0aeb60bc33edebb87cbb",
+      "LUFS": -16.8,
+      "LRA": 13.3,
+      "dBTP": -2.0
+    }
+  },
+  "subtitle_cues_per_language": {
+    "Action": 8,
+    "Cast": 85,
+    "Cut": 11,
+    "JP": 79,
+    "Ninth": 2,
+    "Port": 5,
+    "Tenth": 7,
+    "Then": 7
+  }
+}

@@ -1,0 +1,9 @@
+clip_group,shot_id,act,start_s,end_s,shot_type,camera_3d_previs,assets_ref,native_jp_dialogue,native_sfx,status
+G01_8.5s,S01,Act 1,0.0,8.5,暗调石殿推镜,慢推穿过石殿光束尘埃,@S01_sengoku_resigns,わしは元帥を退く…。次の元帥には、クザンを推す。,石殿回声+远处雷鸣,approved
+G02_6.0s,S02,Act 1,8.5,14.5,暴风航拍双舰登岛,高空平滑推进穿越海雾,@S02_warships_punk_hazard,(无对白·暴风海浪先导),狂风怒浪+军舰破浪+低沉雷声,approved
+G03_9.0s,S03,Act 1,14.5,23.5,赤犬熔岩觉醒特写,低机位仰拍慢推+火山灰漂浮,@S03_akainu_magma_oath,甘っちょろい正義で、この大海賊時代は守れんぞ、クザン！ならば、ここで決着をつけるまでじゃ！,岩浆沸腾爆裂+狂风呼啸,approved
+G04_10.0s,S04,Act 1-2,23.5,33.5,青雉冰河时代起手,海岸风雪推进+海面瞬冻,@S04_kuzan_ice_age,あんたの下につく気はねェんだよ、サカズキ。あらら…本気で行くぜ。アイスエイジ！,寒潮轰鸣+海浪冻结脆响,approved
+G05_5.0s,S05,Act 2,33.5,38.5,冰川海啸vs大喷火,广角震动急推+中心冲击波,@S05_ice_vs_magma_clash,大噴火！！焼き尽くしてやる！,巨冰碎裂+火山爆发+蒸汽轰鸣,approved
+G06_8.0s,S06,Act 2,38.5,46.5,裂谷白刃冰刀vs冥狗,近身低角冲突+火星四溅,@S06_ice_saber_vs_meigo,アイスサーベル！逃がさねェぞ！ / 冥狗！！これで終わりじゃ！,冰刃重击+熔岩爆裂+碎石飞溅,approved
+G07_6.0s,S07,Act 2-3,46.5,52.5,天地分裂庞克哈萨德,高空航拍拉升展现冰火两极,@S07_split_island_cataclysm,(无对白·冰火天灾奇观),暴雪飓风+火山爆发+闪电轰鸣,approved
+G08_10.0s,S08,Act 3,52.5,62.5,断腿寒冰义肢踏冰独行,暮色飘雪缓慢拉远,@S08_kuzan_ice_leg_departure,ええ…こりゃ参ったなあ。……俺も今、やりてェように生きてんだ。,飘雪寒风+冰晶微响+海浪远去,approved

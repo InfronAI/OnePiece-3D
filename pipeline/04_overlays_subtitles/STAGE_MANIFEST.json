@@ -1,0 +1,255 @@
+{
+  "stage_code": "STG-04",
+  "stage_id": "overlay_script",
+  "title": "旁白框、标题卡与双语字幕排版",
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "item_count": 35,
+  "online_count": 35,
+  "entries": [
+    {
+      "name": "stamp_prologue.png",
+      "source_rel": "build/manga_ext/overlays/stamp_prologue.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/stamp_prologue.png",
+      "exists": true,
+      "size_bytes": 25117
+    },
+    {
+      "name": "stamp_punkhazard.png",
+      "source_rel": "build/manga_ext/overlays/stamp_punkhazard.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/stamp_punkhazard.png",
+      "exists": true,
+      "size_bytes": 33472
+    },
+    {
+      "name": "title_10days.png",
+      "source_rel": "build/manga_ext/overlays/title_10days.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/title_10days.png",
+      "exists": true,
+      "size_bytes": 24086
+    },
+    {
+      "name": "title_end.png",
+      "source_rel": "build/manga_ext/overlays/title_end.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/title_end.png",
+      "exists": true,
+      "size_bytes": 37651
+    },
+    {
+      "name": "narr_01.png",
+      "source_rel": "build/manga_ext/overlays/narr_01.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/narr_01.png",
+      "exists": true,
+      "size_bytes": 33561
+    },
+    {
+      "name": "narr_02.png",
+      "source_rel": "build/manga_ext/overlays/narr_02.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/narr_02.png",
+      "exists": true,
+      "size_bytes": 37933
+    },
+    {
+      "name": "narr_03.png",
+      "source_rel": "build/manga_ext/overlays/narr_03.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/narr_03.png",
+      "exists": true,
+      "size_bytes": 46151
+    },
+    {
+      "name": "narr_10.png",
+      "source_rel": "build/manga_ext/overlays/narr_10.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/narr_10.png",
+      "exists": true,
+      "size_bytes": 41359
+    },
+    {
+      "name": "narr_13.png",
+      "source_rel": "build/manga_ext/overlays/narr_13.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/narr_13.png",
+      "exists": true,
+      "size_bytes": 26761
+    },
+    {
+      "name": "narr_14.png",
+      "source_rel": "build/manga_ext/overlays/narr_14.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/narr_14.png",
+      "exists": true,
+      "size_bytes": 29435
+    },
+    {
+      "name": "narr_15.png",
+      "source_rel": "build/manga_ext/overlays/narr_15.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/narr_15.png",
+      "exists": true,
+      "size_bytes": 38948
+    },
+    {
+      "name": "narr_16a.png",
+      "source_rel": "build/manga_ext/overlays/narr_16a.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/narr_16a.png",
+      "exists": true,
+      "size_bytes": 27884
+    },
+    {
+      "name": "sub_S15.png",
+      "source_rel": "build/manga_ext/overlays/sub_S15.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S15.png",
+      "exists": true,
+      "size_bytes": 38040
+    },
+    {
+      "name": "sub_S16.png",
+      "source_rel": "build/manga_ext/overlays/sub_S16.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S16.png",
+      "exists": true,
+      "size_bytes": 60886
+    },
+    {
+      "name": "sub_K1.png",
+      "source_rel": "build/manga_ext/overlays/sub_K1.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_K1.png",
+      "exists": true,
+      "size_bytes": 26316
+    },
+    {
+      "name": "sub_S1.png",
+      "source_rel": "build/manga_ext/overlays/sub_S1.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S1.png",
+      "exists": true,
+      "size_bytes": 20321
+    },
+    {
+      "name": "sub_S6.png",
+      "source_rel": "build/manga_ext/overlays/sub_S6.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S6.png",
+      "exists": true,
+      "size_bytes": 42125
+    },
+    {
+      "name": "sub_K7.png",
+      "source_rel": "build/manga_ext/overlays/sub_K7.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_K7.png",
+      "exists": true,
+      "size_bytes": 38617
+    },
+    {
+      "name": "sub_K2.png",
+      "source_rel": "build/manga_ext/overlays/sub_K2.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_K2.png",
+      "exists": true,
+      "size_bytes": 43757
+    },
+    {
+      "name": "sub_S2.png",
+      "source_rel": "build/manga_ext/overlays/sub_S2.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S2.png",
+      "exists": true,
+      "size_bytes": 38149
+    },
+    {
+      "name": "sub_K10.png",
+      "source_rel": "build/manga_ext/overlays/sub_K10.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_K10.png",
+      "exists": true,
+      "size_bytes": 26014
+    },
+    {
+      "name": "sub_K11.png",
+      "source_rel": "build/manga_ext/overlays/sub_K11.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_K11.png",
+      "exists": true,
+      "size_bytes": 26363
+    },
+    {
+      "name": "sub_S10.png",
+      "source_rel": "build/manga_ext/overlays/sub_S10.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S10.png",
+      "exists": true,
+      "size_bytes": 24197
+    },
+    {
+      "name": "sub_S11.png",
+      "source_rel": "build/manga_ext/overlays/sub_S11.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S11.png",
+      "exists": true,
+      "size_bytes": 33180
+    },
+    {
+      "name": "sub_S3.png",
+      "source_rel": "build/manga_ext/overlays/sub_S3.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S3.png",
+      "exists": true,
+      "size_bytes": 30626
+    },
+    {
+      "name": "sub_K8.png",
+      "source_rel": "build/manga_ext/overlays/sub_K8.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_K8.png",
+      "exists": true,
+      "size_bytes": 38377
+    },
+    {
+      "name": "sub_S8.png",
+      "source_rel": "build/manga_ext/overlays/sub_S8.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S8.png",
+      "exists": true,
+      "size_bytes": 21856
+    },
+    {
+      "name": "sub_K9.png",
+      "source_rel": "build/manga_ext/overlays/sub_K9.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_K9.png",
+      "exists": true,
+      "size_bytes": 23015
+    },
+    {
+      "name": "sub_S9.png",
+      "source_rel": "build/manga_ext/overlays/sub_S9.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_S9.png",
+      "exists": true,
+      "size_bytes": 22874
+    },
+    {
+      "name": "sub_K15.png",
+      "source_rel": "build/manga_ext/overlays/sub_K15.png",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/rgba_layers/sub_K15.png",
+      "exists": true,
+      "size_bytes": 50904
+    },
+    {
+      "name": "overlays_manifest.json",
+      "source_rel": "build/manga_ext/overlays/manifest.json",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/overlays_manifest.json",
+      "exists": true,
+      "size_bytes": 5650
+    },
+    {
+      "name": "subtitles_act2only.zh.srt",
+      "source_rel": "build/manga_ext/Strait_OP_Extended_act2only.zh.srt",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/subtitles_act2only.zh.srt",
+      "exists": true,
+      "size_bytes": 775
+    },
+    {
+      "name": "subtitles_act2only.ja.srt",
+      "source_rel": "build/manga_ext/Strait_OP_Extended_act2only.ja.srt",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/subtitles_act2only.ja.srt",
+      "exists": true,
+      "size_bytes": 895
+    },
+    {
+      "name": "subtitles_full_external.zh.srt",
+      "source_rel": "out/Strait_OP_Extended.zh.srt",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/subtitles_full_external.zh.srt",
+      "exists": true,
+      "size_bytes": 2851
+    },
+    {
+      "name": "subtitles_full_external.ja.srt",
+      "source_rel": "out/Strait_OP_Extended.ja.srt",
+      "pipeline_rel": "pipeline/04_overlays_subtitles/subtitles_full_external.ja.srt",
+      "exists": true,
+      "size_bytes": 3076
+    }
+  ]
+}

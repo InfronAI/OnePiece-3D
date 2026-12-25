@@ -1,0 +1,79 @@
+{
+  "type": "story_keyframes_v12",
+  "project": "punk_hazard_zero",
+  "script_revision": 12,
+  "images": [
+    {
+      "file": "06_panels/duel_v12/kuzan_unmasked_pier.png",
+      "sha256": "78e536bbd35eefc994f70e8ad27f655a91de797b1d577a8c67c4660ea272b2e6",
+      "scene": "D03",
+      "second": 52,
+      "title": "摘罩挂衣 · 封锁港栈桥决裂",
+      "caption": "库赞摘下纯深绿平纹眼罩握在手中，贴骨黑色爆炸卷发完整清晰，纯白正义大衣挂上锈钩；赤犬戴MARINE白帽立于左侧，背后为PH-006穹顶与远去护航舰。",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "06_panels/duel_v12/day9_pillar_shade.png",
+      "sha256": "a99f71c5edcd02496e3802902e199df418024a67611456d2d47c63032af8249e",
+      "scene": "D13",
+      "second": 270,
+      "title": "第九日暮 · 冰火分界断墩同荫",
+      "caption": "混凝土桥墩居中隔开飞雪冰崖与火山余烬；库赞（无帽无绿头巾）与萨卡斯基（无帽破损红西装）背靠石墩两侧喘息。",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "06_panels/duel_v12/haki_saber_right_ear.png",
+      "sha256": "b63781d908cd5d7fe925ec4bda01c80808252b99cc63076f59d64a0c456ae9e1",
+      "scene": "D17",
+      "second": 370,
+      "title": "第十日晨 · 霸气冰刀斩右颈与冥狗灼右肩",
+      "caption": "库赞无护手冰军刀缠绕黑红武装色闪电斩过赤犬右肩颈与右耳侧，赤犬不退反进以冥狗岩浆巨爪灼烧库赞右肩臂。",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "06_panels/duel_v12/final_inch_standoff.png",
+      "sha256": "fce9d48059534cc5c62e4940f48a9039468f0b8a2465ccb90ce1901116315553",
+      "scene": "D21",
+      "second": 462,
+      "title": "眉前一寸 · 元帅收拳留命",
+      "caption": "赤犬免冠昂然跨立（绝不下跪），冒着白汽的黑壳熔岩右拳停在仰卧库赞眉心上方；库赞右肩灼伤、左膝以下白裤管空瘪折平。",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "06_panels/duel_v12/denden_standing_order.png",
+      "sha256": "21479fbf59250715fae2d469ef4a3cb8c61278a8cb20fdf8a772f1e0c833f4d4",
+      "scene": "D23",
+      "second": 490,
+      "title": "两副担架 · 生物蜗牛电话虫首令",
+      "caption": "免冠赤犬扶焦黑玄武岩站立，手持连接生物蜗牛电话虫背壳的小听筒下令；左侧免冠库赞倚坐冰岸，右手寒气正在空瘪左膝处凝结冰晶。",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "06_panels/duel_v12/ice_leg_solitary_departure.png",
+      "sha256": "f7a69b0d21a8f4710b344ad9d1da98cf5129dfba3b4bb6dd9b3f5639c4d577fa",
+      "scene": "D24",
+      "second": 515,
+      "title": "寒冰义肢 · 留衣踏海独行",
+      "caption": "右前景锈栏孤悬纯白金扣袖口正义大衣，中景医疗小艇驶入冰火海峡，左远方库赞踩着晶莹深蓝寒冰左腿义肢在蔚蓝新世界海面冻出冰辙挥手远去。",
+      "size": [
+        1920,
+        1080
+      ]
+    }
+  ]
+}

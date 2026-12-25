@@ -1,0 +1,508 @@
+{
+  "sources": {
+    "k-port2": {
+      "seed": 1891,
+      "text": "なあ、サカズキ。オハラのあの船さ。あらら、まだ何にも聞いちゃいねえよ。もういい。やっぱり、おまえに海軍は任せらんねえな。とどめはどうした。ああ、おれはもう乗らねえよ。",
+      "language": "Japanese",
+      "instruct": "Native Japanese male actor of fifty. Spacious, smooth and deep baritone, effortless and a little bored, speaking very softly into a near microphone with a slight wry chuckle behind some words. Swings lazily up, then dives low at the last syllable. Dry casual conversation with an old comrade in unforced vernacular Japanese. Intense for the words about the Navy, surprisingly quiet at the finish. Very clear professional recording.",
+      "temperature": 0.78,
+      "top_k": 50,
+      "top_p": 0.98,
+      "repetition_penalty": 1.058,
+      "max_tokens": 428
+    },
+    "s-port1": {
+      "seed": 7418,
+      "text": "今でもわしは撃つぞ。なら、なんじゃ。もうええ、おどれの負けじゃ。げんすいを決めに来たんじゃ。もう決まった。クザン。船が出るぞ。",
+      "language": "Japanese",
+      "instruct": "这是一位接近60岁体格魁梧的日本中老年男子，用地道的日语、淡淡的广岛方言说话。声音像混着砂砾一样粗粝沙哑，暗而厚重的男低音，胸腔有低沉的轰鸣感。凶狠而克制，咬字有力，话很短，句尾立刻刹住。一名老将，低压沉稳，平静时也十分威严。电影对白，靠近话筒小声说话，无背景音无配乐。",
+      "temperature": 0.767,
+      "top_k": 50,
+      "top_p": 0.98,
+      "repetition_penalty": 1.058,
+      "max_tokens": 428
+    },
+    "s-match8": {
+      "seed": 1604,
+      "base": [
+        "s-port1",
+        0.0,
+        6.87,
+        "今でもわしは撃つぞ。なら、なんじゃ。もうええ、おどれの負けじゃ。"
+      ],
+      "text": "足場ごと、溶かしちゃる！　リュウセイ、カザン！　いぬがみぐれん！　手を離せ。足まで焼けるぞ。",
+      "lang_code": "Japanese",
+      "ref_text": "今でもわしは撃つぞ。なら、なんじゃ。もうええ、おどれの負けじゃ。",
+      "temperature": 0.846,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 289
+    },
+    "k-match8": {
+      "seed": 604,
+      "base": [
+        "k-port2",
+        9.19,
+        15.62,
+        "もういい。やっぱり、おまえに海軍は任せらんねえな。"
+      ],
+      "text": "そいつは、海まで続いてんだよ。　アイス、エイジ！　アイスブロック、フェザントベック！　おまえこそ。首までこおるぜ。",
+      "lang_code": "Japanese",
+      "ref_text": "もういい。やっぱり、おまえに海軍は任せらんねえな。",
+      "temperature": 0.846,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 289
+    },
+    "k-room1": {
+      "seed": 4031,
+      "text": "なあ、サカズキ。オハラの、あの船さ。　あらら。まだ、なんにも聞いちゃいねえよ。　もういい。やっぱり、おまえに海軍は任せらんねえな。　とどめは、どうした。　ああ。おれは、もう乗らねえよ。",
+      "language": "Japanese",
+      "instruct": "A mid-forties Japanese male actor performing intimate dialogue in standard native Japanese. Mellow, silk-textured, dark and slightly airy baritone with beautiful resonant upper overtones. Laid-back and faintly ironic, an old friend who sounds tired but never weak. Deliberate pauses, lengthens a vowel and lets it fall away softly, with a sudden focused steel edge on the decision. A close, natural conversation, no narration and no announcing. Clean studio recording.",
+      "temperature": 0.78,
+      "top_k": 50,
+      "top_p": 0.98,
+      "repetition_penalty": 1.058,
+      "max_tokens": 355
+    },
+    "k-storm0": {
+      "seed": 1111,
+      "base": [
+        "k-room1",
+        0.0,
+        9.67,
+        "なあ、サカズキ。オハラの、あの船さ。あらら。まだ、なんにも聞いちゃいねえよ。"
+      ],
+      "text": "アイス……エイジ！　アイスブロック……フェザントベック！　うおおっ！　くっ！",
+      "lang_code": "Japanese",
+      "ref_text": "なあ、サカズキ。オハラの、あの船さ。あらら。まだ、なんにも聞いちゃいねえよ。",
+      "temperature": 0.88,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "s-match7": {
+      "seed": 1527,
+      "base": [
+        "s-port1",
+        7.06,
+        13.72,
+        "げんすいを決めに来たんじゃ。もう決まった。クザン。船が出るぞ。"
+      ],
+      "text": "手を離せ。足まで焼けるぞ。　もうええ。おどれの負けじゃ。　げんすいを決めに来たんじゃ。もう決まった。　クザン。船が出るぞ。",
+      "lang_code": "Japanese",
+      "ref_text": "げんすいを決めに来たんじゃ。もう決まった。クザン。船が出るぞ。",
+      "temperature": 0.77,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 289
+    },
+    "k-storm4": {
+      "seed": 2521,
+      "base": [
+        "k-port2",
+        0,
+        8.99,
+        "なあ、サカズキ。オハラのあの船さ。あらら、まだ何にも聞いちゃいねえよ。"
+      ],
+      "text": "はぁ。　おまえこそ。首までこおるぜ。　はあっ、はあっ、はあっ。　とどめは……どうした。　ああ……おれは、もう乗らねえよ。",
+      "lang_code": "Japanese",
+      "ref_text": "なあ、サカズキ。オハラのあの船さ。あらら、まだ何にも聞いちゃいねえよ。",
+      "temperature": 0.879,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "s-storm7": {
+      "seed": 2671,
+      "base": [
+        "s-port1",
+        7.06,
+        13.72,
+        "げんすいを決めに来たんじゃ。もう決まった。クザン。船が出るぞ。"
+      ],
+      "text": "もうええ。おどれの負けじゃ。　げんすいを決めに来たんじゃ。もう、決まった。　クザン。　船が出るぞ。",
+      "lang_code": "Japanese",
+      "ref_text": "げんすいを決めに来たんじゃ。もう決まった。クザン。船が出るぞ。",
+      "temperature": 0.742,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "s-port0": {
+      "seed": 5103,
+      "text": "今でも、わしは撃つぞ。　なら、なんじゃ。　もうええ。おどれの負けじゃ。　げんすいを決めに来たんじゃ。もう、決まった。　クザン。船が出るぞ。",
+      "language": "Japanese",
+      "instruct": "A middle-aged man of fifty-five speaking natural Japanese with a restrained western Japanese, Hiroshima dialect inflection. A very deep, dense, chest-centred, dry, grainy male bass-baritone. Stern and commanding with brief, falling cutoffs. Understated anger from a veteran speaking to another veteran across a narrow space. Pronounces every consonant decisively and never raises his pitch to ask a question. Dry, isolated studio dialogue.",
+      "temperature": 0.78,
+      "top_k": 50,
+      "top_p": 0.98,
+      "repetition_penalty": 1.058,
+      "max_tokens": 428
+    },
+    "k-match7": {
+      "seed": 527,
+      "base": [
+        "k-port2",
+        0,
+        8.99,
+        "なあ、サカズキ。オハラのあの船さ。あらら、まだ何にも聞いちゃいねえよ。"
+      ],
+      "text": "おまえこそ。首まで、こおるぜ。　とどめは、どうした。　ああ。おれは、もう乗らねえよ。",
+      "lang_code": "Japanese",
+      "ref_text": "なあ、サカズキ。オハラのあの船さ。あらら、まだ何にも聞いちゃいねえよ。",
+      "temperature": 0.77,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 289
+    },
+    "k-storm3": {
+      "seed": 2913,
+      "base": [
+        "k-room1",
+        10.2,
+        15.77,
+        "もういい。やっぱり、おまえに海軍は任せらんねえな。"
+      ],
+      "text": "はっ！　くっ！　ぐあっ！　はぁっ！　アイスエイジ！　アイスブロック、フェザントベック！",
+      "lang_code": "Japanese",
+      "ref_text": "もういい。やっぱり、おまえに海軍は任せらんねえな。",
+      "temperature": 0.846,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "s-storm3": {
+      "seed": 3913,
+      "base": [
+        "s-port1",
+        0.0,
+        3.52,
+        "今でもわしは撃つぞ！なら、なんじゃ！"
+      ],
+      "text": "ふんっ！　ぐっ！　くあっ！　うおおおおっ！　リュウセイカザン！　イヌガミグレン！",
+      "lang_code": "Japanese",
+      "ref_text": "今でもわしは撃つぞ！なら、なんじゃ！",
+      "temperature": 0.846,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "s-storm2": {
+      "seed": 6398,
+      "base": [
+        "s-port1",
+        7.06,
+        13.72,
+        "げんすいを決めに来たんじゃ。もう決まった。クザン。船が出るぞ。"
+      ],
+      "text": "くっ、はあ、はあ……。　もうええ……おどれの負けじゃ。　げんすいを決めに来たんじゃ。もう……決まった。　クザン、船が出るぞ。",
+      "lang_code": "Japanese",
+      "ref_text": "げんすいを決めに来たんじゃ。もう決まった。クザン。船が出るぞ。",
+      "temperature": 0.784,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "s-storm1": {
+      "seed": 6511,
+      "base": [
+        "s-port1",
+        0.0,
+        6.87,
+        "今でもわしは撃つぞ。なら、なんじゃ。もうええ、おどれの負けじゃ。"
+      ],
+      "text": "足場ごと、とかしちゃる！　ぐっ……！　手を離せ。足まで焼けるぞ！",
+      "lang_code": "Japanese",
+      "ref_text": "今でもわしは撃つぞ。なら、なんじゃ。もうええ、おどれの負けじゃ。",
+      "temperature": 0.845,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "k-storm1": {
+      "seed": 5511,
+      "base": [
+        "k-port2",
+        11.03,
+        15.62,
+        "やっぱり、おまえに海軍は任せらんねえな。"
+      ],
+      "text": "そいつはな、海まで続いてんだよ。　くっ、はあっ！　おまえこそ、くびまでこおるぜ。",
+      "lang_code": "Japanese",
+      "ref_text": "やっぱり、おまえに海軍は任せらんねえな。",
+      "temperature": 0.845,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "k-port4": {
+      "seed": 9181,
+      "text": "なあ、サカズキ。オハラの、あの船さ。　あらら。まだ、なんにも聞いちゃいねえよ。　もういい。やっぱり、おまえに、かいぐんは任せらんねえな。　とどめは、どうした。　ああ。おれは、もう乗らねえよ。",
+      "language": "Japanese",
+      "instruct": "一个48岁日本男性，用地道的日语说影视对白。嗓音低沉有磁性，音质温润而略沙，胸腔共鸣里有一缕有气无力的鼻音，慵懒随性。前两句带着似笑非笑的口气，尾音偶尔拖长，停半拍。到谈起海军，笑意突然消失，声音收低变冷。避免逐字朗诵，以成年人的语气说完整的句子。日本剧场表演，棚录无噪音。",
+      "temperature": 0.794,
+      "top_k": 50,
+      "top_p": 0.98,
+      "repetition_penalty": 1.058,
+      "max_tokens": 428
+    },
+    "k-storm6": {
+      "seed": 8201,
+      "base": [
+        "k-room1",
+        0.0,
+        9.67,
+        "なあ、サカズキ。オハラの、あの船さ。あらら。まだ、なんにも聞いちゃいねえよ。"
+      ],
+      "text": "はあっ！　アイスエイジ！　アイスブロック、フェザントベック！　はあああっ！　うわっ！",
+      "lang_code": "Japanese",
+      "ref_text": "なあ、サカズキ。オハラの、あの船さ。あらら。まだ、なんにも聞いちゃいねえよ。",
+      "temperature": 0.862,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "k-storm2": {
+      "seed": 5398,
+      "base": [
+        "k-port2",
+        15.86,
+        21.95,
+        "とどめはどうした。ああ、おれはもう乗らねえよ。"
+      ],
+      "text": "はあ……はあ。　おまえこそ……首までこおるぜ。　とどめは、どうした？　ああ、俺は……もう、乗らねえよ。",
+      "lang_code": "Japanese",
+      "ref_text": "とどめはどうした。ああ、おれはもう乗らねえよ。",
+      "temperature": 0.784,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    },
+    "k-room2": {
+      "seed": 4018,
+      "text": "なあ、サカズキ。オハラの、あの船さ。　あらら。まだ、なんにも聞いちゃいねえよ。　もういい。やっぱり、おまえに海軍は任せらんねえな。　とどめは、どうした。　ああ。おれは、もう乗らねえよ。",
+      "language": "Japanese",
+      "instruct": "物静かな低い声の日本人男性、四十八歳。無精で余裕のある人物。声の質感は滑らかで少し鼻に抜ける。のんびりした抑揚、時々語尾を上げて飄々と冗談めかす。苦く笑ってから急に静かになる。独り言のように始め、最後は相手の目を見て低くきっぱり言う。ドラマの台詞。自然体の演技。速度は普通、短い間を入れる。録音はクリアで効果音なし。",
+      "temperature": 0.756,
+      "top_k": 50,
+      "top_p": 0.98,
+      "repetition_penalty": 1.058,
+      "max_tokens": 355
+    },
+    "s-port5": {
+      "seed": 3795,
+      "text": "今でも、わしは撃つぞ。　なら、なんじゃ。　もうええ。おどれの負けじゃ。　げんすいを決めに来たんじゃ。もう、決まった。　クザン。船が出るぞ。",
+      "language": "Japanese",
+      "instruct": "A Japanese man in his late fifties speaking intimate native Japanese dialogue in a gruff Hiroshima dialect. Big-bodied, very low and massive bass baritone, weathered with a gravelly and almost growling edge. Threatening, cold command delivered with barely any pitch excursion and great volume of air behind the words. Dark, dry, restrained with short downward attacks and endings. Close dialogue recording, no other voices.",
+      "temperature": 0.814,
+      "top_k": 50,
+      "top_p": 0.98,
+      "repetition_penalty": 1.058,
+      "max_tokens": 428
+    },
+    "s-storm0": {
+      "seed": 2111,
+      "base": [
+        "s-port1",
+        0.0,
+        3.52,
+        "今でもわしは撃つぞ！なら、なんじゃ！"
+      ],
+      "text": "りゅうせい……かざん！！　いぬがみ……ぐれん！！　うおおおっ！　ふんっ！",
+      "lang_code": "Japanese",
+      "ref_text": "今でもわしは撃つぞ！なら、なんじゃ！",
+      "temperature": 0.88,
+      "top_p": 0.95,
+      "top_k": 44,
+      "repetition_penalty": 1.51,
+      "max_tokens": 258
+    }
+  },
+  "edits": {
+    "K1": {
+      "source": "k-port2",
+      "in_sec": 0.066,
+      "out_sec": 4.41
+    },
+    "S1": {
+      "source": "s-port5",
+      "in_sec": 0.134,
+      "out_sec": 2.162
+    },
+    "K2": {
+      "source": "k-port2",
+      "in_sec": 5.02,
+      "out_sec": 9.055
+    },
+    "S2": {
+      "source": "s-port5",
+      "in_sec": 2.56,
+      "out_sec": 4.083
+    },
+    "K3": {
+      "source": "k-port2",
+      "in_sec": 9.218,
+      "out_sec": 15.86
+    },
+    "S3": {
+      "source": "s-match8",
+      "in_sec": 0.137,
+      "out_sec": 2.68
+    },
+    "K4": {
+      "source": "k-match8",
+      "in_sec": 0.026,
+      "out_sec": 3.15
+    },
+    "S4": {
+      "source": "s-match8",
+      "in_sec": 2.88,
+      "out_sec": 4.454
+    },
+    "K5": {
+      "source": "k-storm0",
+      "in_sec": 0.109,
+      "out_sec": 2.123
+    },
+    "K6": {
+      "source": "k-storm0",
+      "in_sec": 2.192,
+      "out_sec": 4.846
+    },
+    "S5": {
+      "source": "s-storm0",
+      "in_sec": 1.886,
+      "out_sec": 3.567
+    },
+    "S6": {
+      "source": "s-match7",
+      "in_sec": 0.09,
+      "out_sec": 3.08
+    },
+    "K7": {
+      "source": "k-storm4",
+      "in_sec": 1.267,
+      "out_sec": 4.27
+    },
+    "S7": {
+      "source": "s-storm7",
+      "in_sec": 0.148,
+      "out_sec": 3.041
+    },
+    "K8": {
+      "source": "k-port2",
+      "in_sec": 15.875,
+      "out_sec": 17.812
+    },
+    "S8": {
+      "source": "s-storm7",
+      "in_sec": 3.101,
+      "out_sec": 7.44
+    },
+    "S9": {
+      "source": "s-port0",
+      "in_sec": 11.778,
+      "out_sec": 14.31
+    },
+    "K9": {
+      "source": "k-match7",
+      "in_sec": 5.875,
+      "out_sec": 9.21
+    },
+    "k01": {
+      "source": "k-storm3",
+      "in_sec": 0.18,
+      "out_sec": 0.57
+    },
+    "s01": {
+      "source": "s-storm3",
+      "in_sec": 0.011,
+      "out_sec": 0.504
+    },
+    "k02": {
+      "source": "k-storm0",
+      "in_sec": 6.33,
+      "out_sec": 6.929
+    },
+    "k03": {
+      "source": "k-port2",
+      "in_sec": 4.715,
+      "out_sec": 5.71
+    },
+    "k04": {
+      "source": "k-storm4",
+      "in_sec": 4.367,
+      "out_sec": 5.713
+    },
+    "s02": {
+      "source": "s-storm2",
+      "in_sec": 0.22,
+      "out_sec": 1.147
+    },
+    "s03": {
+      "source": "s-storm1",
+      "in_sec": 2.02,
+      "out_sec": 2.83
+    },
+    "k05": {
+      "source": "k-storm1",
+      "in_sec": 4.185,
+      "out_sec": 4.991
+    },
+    "k06": {
+      "source": "k-storm4",
+      "in_sec": 5.697,
+      "out_sec": 6.694
+    },
+    "k07": {
+      "source": "k-port4",
+      "in_sec": 2.26,
+      "out_sec": 2.909
+    },
+    "k08": {
+      "source": "k-storm6",
+      "in_sec": 5.913,
+      "out_sec": 6.551
+    },
+    "s05": {
+      "source": "s-storm2",
+      "in_sec": 1.205,
+      "out_sec": 2.104
+    },
+    "k09": {
+      "source": "k-storm2",
+      "in_sec": 0.82,
+      "out_sec": 2.193
+    },
+    "k10": {
+      "source": "k-port4",
+      "in_sec": 8.422,
+      "out_sec": 9.265
+    },
+    "k11": {
+      "source": "k-port2",
+      "in_sec": 17.876,
+      "out_sec": 18.769
+    },
+    "k12": {
+      "source": "k-room2",
+      "in_sec": 0.014,
+      "out_sec": 0.847
+    }
+  }
+}

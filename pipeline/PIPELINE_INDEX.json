@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "standards_file": "pipeline/standards.json",
+  "architecture_doc": "pipeline/ARCHITECTURE.md",
+  "stages_count": 7,
+  "folders": {
+    "01_bible": 8,
+    "02_core_master": 6,
+    "03_storyboard_panels": 18,
+    "04_overlays_subtitles": 35,
+    "05_audio_master": 3,
+    "06_sandbox_lab": 9,
+    "07_deliverables": 6,
+    "_archive": 2
+  }
+}

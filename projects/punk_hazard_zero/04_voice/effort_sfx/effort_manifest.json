@@ -1,0 +1,22 @@
+{
+  "E01_kuzan_ice_block": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211205-ce94abf3-10e8-4713-9034-301cac60ef44.mp3",
+    "duration_s": 2.125,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/effort_sfx/E01_kuzan_ice_block.wav"
+  },
+  "E02_akainu_dai_funka": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211206-204a9afd-75d7-434a-b96d-67e0fa3a19a9.mp3",
+    "duration_s": 2.09,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/effort_sfx/E02_akainu_dai_funka.wav"
+  },
+  "E03_kuzan_ice_saber": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211206-f044e0a3-05a1-4fae-a9b8-f0171ebd5fbf.mp3",
+    "duration_s": 2.09,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/effort_sfx/E03_kuzan_ice_saber.wav"
+  },
+  "E04_akainu_meigo_fixed": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612211207-8ca98bb3-d9a6-4612-8a99-7e4807758901.mp3",
+    "duration_s": 2.241,
+    "wav": "/Users/apple/Projects/OnePiece-3D/projects/punk_hazard_zero/04_voice/effort_sfx/E04_akainu_meigo_fixed.wav"
+  }
+}

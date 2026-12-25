@@ -1,0 +1,746 @@
+{
+  "sha256": "0b34ee00497b3267009a856fdc4689b872c1d8bc6d51f3d46ff5a87a459bf6aa",
+  "file": "PunkHazard-V10-Kling45-review.mp4",
+  "width": 848,
+  "height": 480,
+  "seconds": 525,
+  "frames": 12600,
+  "fps": 24,
+  "audio": false,
+  "subtitles": [
+    "zho",
+    "jpn"
+  ],
+  "lines": 66,
+  "chapters": [
+    {
+      "n": 1,
+      "at": 0,
+      "stop": 45,
+      "label": "旧版试剪"
+    },
+    {
+      "n": 2,
+      "at": 45,
+      "stop": 90,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 3,
+      "at": 90,
+      "stop": 135,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 4,
+      "at": 135,
+      "stop": 180,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 5,
+      "at": 180,
+      "stop": 225,
+      "label": "静态分镜及上轮可灵"
+    },
+    {
+      "n": 6,
+      "at": 225,
+      "stop": 270,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 7,
+      "at": 270,
+      "stop": 315,
+      "label": "静态分镜"
+    },
+    {
+      "n": 8,
+      "at": 315,
+      "stop": 360,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 9,
+      "at": 360,
+      "stop": 405,
+      "label": "静态分镜"
+    },
+    {
+      "n": 10,
+      "at": 405,
+      "stop": 450,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 11,
+      "at": 450,
+      "stop": 490,
+      "label": "可灵新回片"
+    },
+    {
+      "n": 12,
+      "at": 490,
+      "stop": 525,
+      "label": "静态分镜"
+    }
+  ],
+  "decoded_frames": 12600,
+  "shots": [
+    {
+      "start": 0,
+      "stop": 45,
+      "source": "04_segment_trials/duel-v07-p27/S01-V09.2-local-45s.mp4",
+      "kind": "old",
+      "id": "S01"
+    },
+    {
+      "start": 45,
+      "stop": 90,
+      "source": "04_segment_trials/duel-v10-kling-p33/S02.mp4",
+      "kind": "new",
+      "id": "S02"
+    },
+    {
+      "start": 90,
+      "stop": 135,
+      "source": "04_segment_trials/duel-v10-kling-p33/S03.mp4",
+      "kind": "new",
+      "id": "S03"
+    },
+    {
+      "start": 135,
+      "stop": 180,
+      "source": "04_segment_trials/duel-v10-kling-p33/S04.mp4",
+      "kind": "new",
+      "id": "S04"
+    },
+    {
+      "start": 180,
+      "stop": 182.25,
+      "source": "06_panels/duel_v07/ice-shell.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 182.25,
+      "stop": 184,
+      "source": "06_panels/storyboard_v03_02/Q06a1_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 184,
+      "stop": 185.5,
+      "source": "06_panels/storyboard_v05_03/F06a1_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 185.5,
+      "stop": 187,
+      "source": "06_panels/storyboard_v03_02/Q06b2_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 187,
+      "stop": 188.25,
+      "source": "06_panels/storyboard_v03_02/Q06b3_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 188.25,
+      "stop": 190,
+      "source": "06_panels/storyboard_v05_03/F11a4_D11.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 190,
+      "stop": 191,
+      "source": "06_panels/storyboard_v05_03/F06b3_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 191,
+      "stop": 192.25,
+      "source": "06_panels/storyboard_v03_02/Q06b4_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 192.25,
+      "stop": 194.25,
+      "source": "06_panels/storyboard_v03_02/Q06a2_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 194.25,
+      "stop": 196.75,
+      "source": "06_panels/storyboard_v05_03/F06b2_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 196.75,
+      "stop": 199.5,
+      "source": "06_panels/storyboard_v05_03/F06b1_D06.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 199.5,
+      "stop": 203,
+      "source": "04_segment_trials/duel-v10-core-p33/inputs/S05-original.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 203,
+      "stop": 215,
+      "source": "04_segment_trials/duel-v10-core-p33/S05-Kling4.5.mp4",
+      "kind": "legacy",
+      "id": "S05"
+    },
+    {
+      "start": 215,
+      "stop": 217.25,
+      "source": "06_panels/storyboard_v05_03/F07b1_D07.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 217.25,
+      "stop": 219,
+      "source": "06_panels/storyboard_v05_03/F10b2_D10.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 219,
+      "stop": 221,
+      "source": "06_panels/storyboard_v05_03/F10b1_D10.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 221,
+      "stop": 225,
+      "source": "06_panels/duel_v07/inlet.png",
+      "kind": "board",
+      "id": "S05"
+    },
+    {
+      "start": 225,
+      "stop": 270,
+      "source": "04_segment_trials/duel-v10-kling-p33/S06.mp4",
+      "kind": "new",
+      "id": "S06"
+    },
+    {
+      "start": 270,
+      "stop": 271.75,
+      "source": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 271.75,
+      "stop": 273,
+      "source": "06_panels/storyboard_v05_03/F08a1_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 273,
+      "stop": 275.25,
+      "source": "06_panels/storyboard_v03_02/Q08a2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 275.25,
+      "stop": 278.5,
+      "source": "06_panels/storyboard_v03_02/Q08a3_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 278.5,
+      "stop": 281.75,
+      "source": "06_panels/storyboard_v03_02/Q08b2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 281.75,
+      "stop": 284.75,
+      "source": "06_panels/storyboard_v03_02/Q08b3_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 284.75,
+      "stop": 289,
+      "source": "06_panels/storyboard_v03_02/Q08a2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 289,
+      "stop": 291,
+      "source": "06_panels/storyboard_v05_03/F09a1_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 291,
+      "stop": 294.5,
+      "source": "06_panels/storyboard_v05_03/F09a3_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 294.5,
+      "stop": 297.5,
+      "source": "06_panels/storyboard_v03_02/Q08b4_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 297.5,
+      "stop": 300.75,
+      "source": "06_panels/storyboard_v05_03/F08b2_D08.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 300.75,
+      "stop": 304.5,
+      "source": "06_panels/storyboard_v05_03/F09b2_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 304.5,
+      "stop": 308.25,
+      "source": "06_panels/storyboard_v05_03/F09b3_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 308.25,
+      "stop": 310.5,
+      "source": "06_panels/storyboard_v05_03/F09b4_D09.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 310.5,
+      "stop": 312,
+      "source": "06_panels/storyboard_v05_03/F10a2_D10.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 312,
+      "stop": 315,
+      "source": "06_panels/duel_v07/pillar.png",
+      "kind": "board",
+      "id": "S07"
+    },
+    {
+      "start": 315,
+      "stop": 360,
+      "source": "04_segment_trials/duel-v10-kling-p33/S08.mp4",
+      "kind": "new",
+      "id": "S08"
+    },
+    {
+      "start": 360,
+      "stop": 361.25,
+      "source": "06_panels/storyboard_v05_03/F11a2_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 361.25,
+      "stop": 362.5,
+      "source": "06_panels/storyboard_v03_02/Q11a3_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 362.5,
+      "stop": 364,
+      "source": "06_panels/storyboard_v05_03/F11b2_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 364,
+      "stop": 365.5,
+      "source": "06_panels/storyboard_v05_03/F11b1_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 365.5,
+      "stop": 367,
+      "source": "06_panels/storyboard_v03_02/Q11b2_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 367,
+      "stop": 368.25,
+      "source": "06_panels/storyboard_v03_02/Q11b1_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 368.25,
+      "stop": 370.75,
+      "source": "06_panels/storyboard_v05_03/F11a4_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 370.75,
+      "stop": 371.75,
+      "source": "06_panels/storyboard_v05_03/F11b4_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 371.75,
+      "stop": 374,
+      "source": "06_panels/storyboard_v05_03/F12a2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 374,
+      "stop": 376.75,
+      "source": "06_panels/storyboard_v05_03/F12a4_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 376.75,
+      "stop": 378.75,
+      "source": "06_panels/storyboard_v05_03/F11b3_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 378.75,
+      "stop": 380.75,
+      "source": "06_panels/storyboard_v03_02/Q12a1_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 380.75,
+      "stop": 382.75,
+      "source": "06_panels/storyboard_v05_03/H12c1_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 382.75,
+      "stop": 383.5,
+      "source": "06_panels/storyboard_v03_02/Q12a3_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 383.5,
+      "stop": 386,
+      "source": "06_panels/storyboard_v05_03/F12a2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 386,
+      "stop": 389,
+      "source": "06_panels/storyboard_v05_03/H12c2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 389,
+      "stop": 391.75,
+      "source": "06_panels/storyboard_v03_02/Q11b3_D11.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 391.75,
+      "stop": 394,
+      "source": "06_panels/storyboard_v03_02/Q12b1_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 394,
+      "stop": 395.5,
+      "source": "06_panels/storyboard_v03_02/Q12b2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 395.5,
+      "stop": 397,
+      "source": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 397,
+      "stop": 399.25,
+      "source": "06_panels/storyboard_v05_03/H12c3_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 399.25,
+      "stop": 402,
+      "source": "06_panels/storyboard_v05_03/H12c2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 402,
+      "stop": 405,
+      "source": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "kind": "board",
+      "id": "S09"
+    },
+    {
+      "start": 405,
+      "stop": 450,
+      "source": "04_segment_trials/duel-v10-kling-p33/S10.mp4",
+      "kind": "new",
+      "id": "S10"
+    },
+    {
+      "start": 450,
+      "stop": 490,
+      "source": "04_segment_trials/duel-v10-kling-p33/S11.mp4",
+      "kind": "new",
+      "id": "S11"
+    },
+    {
+      "start": 490,
+      "stop": 491,
+      "source": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 491,
+      "stop": 492,
+      "source": "06_panels/storyboard_v05_03/F15a1_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 492,
+      "stop": 494,
+      "source": "06_panels/storyboard_v05_03/F15a2_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 494,
+      "stop": 496,
+      "source": "06_panels/storyboard_v05_03/F15a3_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 496,
+      "stop": 498,
+      "source": "06_panels/storyboard_v05_03/F15a4_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 498,
+      "stop": 500.5,
+      "source": "06_panels/storyboard_v05_03/F15b1_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 500.5,
+      "stop": 502.5,
+      "source": "06_panels/storyboard_v05_03/F15b2_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 502.5,
+      "stop": 505.5,
+      "source": "06_panels/storyboard_v05_03/F15b3_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 505.5,
+      "stop": 508,
+      "source": "06_panels/storyboard_v05_03/F15b4_D15.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 508,
+      "stop": 512.75,
+      "source": "06_panels/storyboard_v05_03/F16a1_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 512.75,
+      "stop": 514.5,
+      "source": "06_panels/storyboard_v05_03/F16a2_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 514.5,
+      "stop": 517,
+      "source": "06_panels/storyboard_v05_03/F16a3_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 517,
+      "stop": 518.5,
+      "source": "06_panels/storyboard_v05_03/F16a4_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 518.5,
+      "stop": 520.5,
+      "source": "06_panels/storyboard_v05_03/F16b1_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 520.5,
+      "stop": 522.75,
+      "source": "06_panels/storyboard_v05_03/F16b2_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 522.75,
+      "stop": 523.75,
+      "source": "06_panels/storyboard_v05_03/F16b3_D16.png",
+      "kind": "board",
+      "id": "S12"
+    },
+    {
+      "start": 523.75,
+      "stop": 525,
+      "source": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "kind": "board",
+      "id": "S12"
+    }
+  ],
+  "boundaries": [
+    {
+      "at": 45,
+      "before": "S02",
+      "luma_change": 1.48,
+      "min_luma": 113.32
+    },
+    {
+      "at": 90,
+      "before": "S03",
+      "luma_change": 10.4,
+      "min_luma": 119.19
+    },
+    {
+      "at": 135,
+      "before": "S04",
+      "luma_change": 11.17,
+      "min_luma": 96.12
+    },
+    {
+      "at": 180,
+      "before": "S05",
+      "luma_change": 5.12,
+      "min_luma": 86.94
+    },
+    {
+      "at": 225,
+      "before": "S06",
+      "luma_change": 7.16,
+      "min_luma": 119.76
+    },
+    {
+      "at": 270,
+      "before": "S07",
+      "luma_change": 9.43,
+      "min_luma": 108.85
+    },
+    {
+      "at": 315,
+      "before": "S08",
+      "luma_change": 5.66,
+      "min_luma": 78.06
+    },
+    {
+      "at": 360,
+      "before": "S09",
+      "luma_change": 8.3,
+      "min_luma": 114.78
+    },
+    {
+      "at": 405,
+      "before": "S10",
+      "luma_change": 1.72,
+      "min_luma": 93.19
+    },
+    {
+      "at": 450,
+      "before": "S11",
+      "luma_change": 1.56,
+      "min_luma": 93.53
+    },
+    {
+      "at": 490,
+      "before": "S12",
+      "luma_change": 2.26,
+      "min_luma": 103.05
+    }
+  ],
+  "dark": [
+    [
+      7657,
+      7657,
+      1
+    ]
+  ],
+  "long_hold": [
+    [
+      4026,
+      4050,
+      25
+    ],
+    [
+      4292,
+      4318,
+      27
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "ph-v12-p40-s33-oss_framepack_hy13b",
+  "segment": "S33",
+  "scene": "D17",
+  "family": "RunPod 开源基线 · FramePack-F1 / HunyuanVideo 13B",
+  "label": "开源基线 FramePack-F1 · 混元13B (480p)",
+  "model": "runpod-hub/lllyasviel-framepack-f1-hunyuan13b",
+  "payload_local": {
+    "platform": "RunPod Serverless (Self-Hosted RTX 4090 · Scale-to-Zero)",
+    "endpoint_id": "s1t2wpzmsezj0j",
+    "repo": "prilojject/runpod-framepack",
+    "variant": "f1",
+    "width": 832,
+    "height": 480,
+    "total_second_length": 5,
+    "steps": 25,
+    "use_teacache": true,
+    "image_url": "inputs/img1_opening.jpg"
+  },
+  "result": {
+    "status": "completed",
+    "cost": "0.003",
+    "file": "S33-OSS-04-FramePack-F1-Hunyuan13B.mp4",
+    "sha256": "c812da6ac62538b1bd8d0260ee9b0d2952ab39977ebf366c86d87b2641ad613b",
+    "stream": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "r_frame_rate": "30/1",
+      "duration": "4.833333",
+      "nb_frames": "145",
+      "audio": false,
+      "audio_issue": "开源基座无原生音轨"
+    }
+  }
+}

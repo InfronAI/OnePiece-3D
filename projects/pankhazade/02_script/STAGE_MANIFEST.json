@@ -1,0 +1,11 @@
+{
+  "stage_code": "A-02",
+  "stage_id": "script_beats",
+  "title": "剧本分幕与台词表",
+  "preset_id": "toei_cel_2d_sakuga",
+  "status": "pending",
+  "locked": false,
+  "qa_gate": "分幕完整、旁白单行 <= 32 字防排版溢出、起承转合无剧情断层。",
+  "created_at": "2026-12-21T18:06:14+08:00",
+  "entries": []
+}

@@ -1,0 +1,67 @@
+{
+  "HalfStep_Action.mp3": {
+    "LUFS": -16.7,
+    "LRA": 11.1,
+    "dBTP": -1.6
+  },
+  "HalfStep_After.mp3": {
+    "LUFS": -16.6,
+    "LRA": 10.5,
+    "dBTP": -1.8
+  },
+  "HalfStep_Cast.flac": {
+    "LUFS": -16.8,
+    "LRA": 13.3,
+    "dBTP": -2.0
+  },
+  "HalfStep_Cast.mp3": {
+    "LUFS": -16.8,
+    "LRA": 13.3,
+    "dBTP": -1.5
+  },
+  "HalfStep_Cut.mp3": {
+    "LUFS": -16.7,
+    "LRA": 10.9,
+    "dBTP": -2.0
+  },
+  "HalfStep_Field.mp3": {
+    "LUFS": -16.8,
+    "LRA": 20.2,
+    "dBTP": -1.7
+  },
+  "HalfStep_JP.flac": {
+    "LUFS": -16.6,
+    "LRA": 11.6,
+    "dBTP": -1.7
+  },
+  "HalfStep_JP.mp3": {
+    "LUFS": -16.6,
+    "LRA": 11.6,
+    "dBTP": -1.7
+  },
+  "HalfStep_Ninth.mp3": {
+    "LUFS": -16.6,
+    "LRA": 12.0,
+    "dBTP": -1.9
+  },
+  "HalfStep_Port.mp3": {
+    "LUFS": -16.6,
+    "LRA": 10.6,
+    "dBTP": -1.5
+  },
+  "HalfStep_Tenth.mp3": {
+    "LUFS": -16.7,
+    "LRA": 13.6,
+    "dBTP": -1.9
+  },
+  "HalfStep_Then.mp3": {
+    "LUFS": -16.7,
+    "LRA": 18.1,
+    "dBTP": -1.5
+  },
+  "HalfStep_Watch.mp3": {
+    "LUFS": -16.7,
+    "LRA": 13.9,
+    "dBTP": -1.6
+  }
+}

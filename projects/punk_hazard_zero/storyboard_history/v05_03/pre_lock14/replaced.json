@@ -1,0 +1,322 @@
+[
+  {
+    "kind": "generated",
+    "engine": "imagegen",
+    "label": "内置 ImageGen",
+    "api": "image_gen.imagegen",
+    "provider": "OpenAI",
+    "model": null,
+    "params": {
+      "transparent_background": false
+    },
+    "original": "exec-b66648f3-0f68-4624-aa85-758b5ac90c5c.png",
+    "prompt": "Create one single very wide landscape 16:9, full-color 2×2 production storyboard sheet. Exactly FOUR distinct equal landscape 16:9 paintings, aligned as four quarters with straight seams dead center at 50% width and 50% height. Edge-to-edge quadrants touching, no margins, gutters, inset, closeup overlay, labels, letters, typography, speech balloons, titles, dialogue, subtitle, or watermark. Every panel a finished image, not a sketch.\n原创剧情《十日决斗》场景设定为《海贼王》中的庞克哈萨德，按剧本重绘全新的构图。手绘日本剧场版的原创静态美术分镜。线条有轻重，饱满赛璐璐硬边阴影，真实重量和夸张透视，手绘背景有远近空气层次，主角脸型忠实。用人物的视线、手势、环境讲故事。不要照搬输入图的构图，不要复用上一格，不要每格都画双人正脸。避免字形、血腥、割裂身体和多余肢体。\n输入图仅为风格与造型参考。图1 潮线上的残骸的造型、动作或场景。 图2 伏低蓄势的造型、动作或场景。 图3 肩沉肘收的造型、动作或场景。 图4 掌中凝刃的造型、动作或场景。\n本段连续性　库赞黑色细卷发、深肤长脸、紫衬衫黄领带白马甲白长裤；萨卡斯基黑短发方下颌、暗红双排西装、橙色花领粉蔷薇、深色手套。二人身高相近，都很高大，库赞清瘦，萨卡斯基魁梧。两人全程不戴帽、不戴眼罩、不披大衣（不论参考图是否戴着），卷发和短发露出，衣服破损，早已筋疲力尽。库赞右袖破损露肩，赤犬右耳边一道旧伤、翻领结冰。库赞的左裤管自膝下为空，靠水和布遮挡，不展示伤口。\n本场重点　机位极低，库赞仰卧，赤犬在其旁单膝跪，左掌撑地，右拳举着，库赞微弱掌心冰碎掉，拳光照在他脸上。\n以下每段只取其中一个最鲜明的瞬间，各画一格，台词与字幕仅供理解表演，画面上不要写出来。\nTOP LEFT 左上 / 贴滩静镜 · 谁先起来 ：浪退得很慢。先露出来的是一截红袖子。萨卡斯基侧过脸，咳出一口水，撑起半身。库赞仰躺着，想把右肘垫到身下，肘尖却在湿砂里滑了出去。\nTOP RIGHT 右上 / 库赞视点 · 掌声又来 ：啪。萨卡斯基左掌落在库赞耳边。砂粒打在库赞眼皮上，他条件反射地偏了一下头。上方，右拳由暗红烧亮。两个人都太熟悉接下来那一声了。\nBOTTOM LEFT 左下 / 掌心切眼睛 · 最后一寸冰 ：库赞掌心勉强顶起一寸冰刃。他的手往上抬，冰尖就碎了。碎屑落在自己脸上。他看了看空掉的手，第一次把后脑勺完全放回砂上。\nBOTTOM RIGHT 右下 / 固定双人近景 · 六秒，前三秒 ：从这里起，六秒不切。萨卡斯基撑地的小臂占住近处一边，库赞的脸在臂弯里。头三秒，一股细水绕过小指，慢慢填满左手的指缝。拳头的红光爬过库赞的下巴。",
+    "completed": "2026-12-22T08:45:49+00:00",
+    "status": "ready",
+    "inputs": [
+      "canvas_media/PH_art06_X24_场景氛围.png",
+      "canvas_media/PH_art06_X13_打斗节奏.png",
+      "canvas_media/PH_art06_X14_打斗节奏.png",
+      "canvas_media/PH_art06_X06_打斗节奏.png"
+    ],
+    "input_sha256": [
+      "520b1a4e052e7f3fefa9ea41bd40976c5389d93500839aae4804d233878f2a45",
+      "59d3fe21a2f3542a60df8e6b3f0a0a9c1e6b25937a9ba11df40a7a8401476323",
+      "d924b8a242b564df1c7ea3669ad0e7adb70fd0fdb0d5e2d671ebb5e770551fb0",
+      "0b7cad789869cf22236c216c844fa27e69652f2c3659b8c3a608c5a6628a8c39"
+    ],
+    "refs": [
+      "X24",
+      "X13",
+      "X14",
+      "X06"
+    ],
+    "output": "06_panels/storyboard_v05_03/F14a4_D14.png",
+    "sheet": {
+      "file": "storyboard_history/v05_03/boards/F14a.png",
+      "sha256": "036ee26d240d077e922bf1bbba4c68583254e01d2c941523ff52027a9e999e4b",
+      "index": 4,
+      "rect": [
+        842,
+        477,
+        830,
+        464
+      ],
+      "layout": [
+        2,
+        2
+      ]
+    },
+    "collection": "06_panels/storyboard_v05_03/index.html",
+    "collection_title": "十日决斗 · 剧本 V05",
+    "sequence": "storyboard_v05_03",
+    "board_order": 138,
+    "code": "F14a4",
+    "title": "六秒，前三秒",
+    "scene": "D14",
+    "scene_title": "收拳",
+    "scene_range": "04:07–04:31",
+    "script_excerpt": "从这里起，六秒不切。萨卡斯基撑地的小臂占住近处一边，库赞的脸在臂弯里。头三秒，一股细水绕过小指，慢慢填满左手的指缝。拳头的红光爬过库赞的下巴。",
+    "script_revision": 5,
+    "source_draft": true,
+    "script_key": "e45d1d00b60ae164dc3471122996b5d2fbdd0bf45ede83dca91101b48b7396b0",
+    "art_revision": 9,
+    "shot_scale": "固定双人近景",
+    "start_seconds": 254.0,
+    "end_seconds": 257.0,
+    "suggested_time": "04:14–04:17",
+    "description": "固定双人近景 · 六秒，前三秒",
+    "note": "固定双人近景 · 六秒，前三秒",
+    "asset_kind": "剧情分镜候选",
+    "asset_category": "画面",
+    "input_usage": "美术参考用于造型、光色和场景。对白和画面均按动作强化稿 V05 校对。",
+    "drawn_from_revision": 4,
+    "original_script_excerpt": "从这里起，六秒不切。萨卡斯基撑地的小臂占住近处一边，库赞的脸在臂弯里。头三秒，一股细水绕过小指，慢慢填满左手的指缝。拳头的红光爬过库赞的下巴。",
+    "action_insert": false,
+    "size": [
+      830,
+      464
+    ],
+    "sha256": "a3c8372e5bfa3edf61d117bca25db20fff0badd649eb0444a4bed866ba31648b"
+  },
+  {
+    "kind": "generated",
+    "engine": "imagegen",
+    "label": "内置 ImageGen",
+    "api": "image_gen.imagegen",
+    "provider": "OpenAI",
+    "model": null,
+    "params": {
+      "transparent_background": false
+    },
+    "original": "exec-4d065370-844a-4dfc-ae79-54798df42b2a.png",
+    "prompt": "Please paint a wide cinematic Japanese 2D cel art board. One LANDSCAPE 16:9 sheet with exactly four equal 16:9 images, strict 2x2 seamless grid. Exact straight vertical and horizontal seams in the very middle. No black bars, captions, writing, typography or decorative borders. No fifth frame. Each cut is ONE new drawing. Minimize motion streaks.\n《十日决斗》庞克哈萨德，海贼王青雉与赤犬对决。出全新静态剧情分镜，浓烈手绘剧场版质感，分层硬边赛璐璐明暗，粗细变化的墨线，复杂手绘海岛景深。强调力的来向、肌肉绷紧、汗珠和变形，选接触瞬间最有张力的姿势，清晰的肢体剪影和透视，对比安静空隙。禁止血腥、暴露伤口、额外人物和多余手指。注意主体清晰，绝不能用火光盖住身体。\n美术参考只指导造型、环境和笔触。参考图1 取X01 正面压低眉眼 参考图2 取X10 侧面与花领 参考图3 取X07 横移低闪 参考图4 取X23 冰火潮界\n海军大将库赞身形清瘦高挑，肤色较深，蓬松黑色卷发、冷峻长脸、白色无袖西装马甲白长裤和黑皮鞋、紫衬衣黄领带。萨卡斯基高壮，方下巴黑短寸，暗红西装裤和红西装配橙色花领，粉蔷薇。都不穿大衣。久战后衣服破旧，库赞肩头撕开。两人都绝对不戴帽子或者眼罩，额头露出，忽略参考图上的帽子和眼罩。\n四个画格必须满足的构图和连续性：连续性关键修正。所有画面赤犬无帽，青雉绝无眼罩。左上：只画青雉低下的侧脸和弯着的腰，黑卷发和耳朵，耳边一缕冷风，他在等拳。绝对不能出现任何拳头或手臂。绝无火。右上、左下、右下，三个格子同一幅完全固定的近景机位。库赞仰躺在左半幅浅水黑滩上，头在左边，萨卡斯基在右边单膝跪地从上方俯看他，左掌撑在他脑袋旁边，另一只拳头停在上空，库赞始终平躺。右上库赞脸部被拳火照亮，眼闭，被一圈红光笼罩，左下他仰躺说话，睁开眼睛，赤犬拳头仍没落下；右下他平躺看向正在缓慢张开的右拳，小指先松，火逐渐熄灭，不要坐起来。\n从下面剧本中提取瞬间。绝对不要写任何字，台词不进入画面。\nTOP LEFT 左上 贴耳跟拍 库赞折腰，头往右肩里一藏，先替那只岩拳让出了位置。汗顺着耳廓滑下来。空了半拍。耳边没有热，只有一声风响。\nTOP RIGHT 右上 同一机位 第四秒，红光照进两只眼睛。第五秒，库赞闭了一下眼。\nBOTTOM LEFT 左下 正反近景 库赞嘴唇动了一次。第二次，声音才出来，轻得几乎被潮水盖住。\n库赞「……是我输了。」\n萨卡斯基的眼皮很轻地跳了一下。举在半空的拳头没有追下去。\nBOTTOM RIGHT 右下 手部下摇 右拳的小指先松开。然后是无名指。黑下来的熔壳一片片掉进浅水，嗤嗤地响。库赞脸上的红色退尽。",
+    "completed": "2026-12-22T08:55:18+00:00",
+    "status": "ready",
+    "inputs": [
+      "canvas_media/PH_art06_X01_人物造型.png",
+      "canvas_media/PH_art06_X10_人物造型.png",
+      "canvas_media/PH_art06_X07_打斗节奏.png",
+      "canvas_media/PH_art06_X23_场景氛围.png"
+    ],
+    "input_sha256": [
+      "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+      "5d27f2db518d94f7b9ede959d80e26445b5b388d254ef9c5c31c46273653b3a9",
+      "45b7dcc98257c9fa918734893439d5bfc500350e78784add30ae7522c3dd3e33",
+      "8707d68aeeb9cf33046e9cd7bb2df03387a1ca33599cfcc0690d7b6f2b65e365"
+    ],
+    "refs": [
+      "X01",
+      "X10",
+      "X07",
+      "X23"
+    ],
+    "output": "06_panels/storyboard_v05_03/F14b1_D14.png",
+    "sheet": {
+      "file": "storyboard_history/v05_03/boards/P02c.png",
+      "sha256": "84c8659b29e7cd1462576e615e4b751d254b7e5f5bc935ef67275385eedda1d9",
+      "index": 2,
+      "rect": [
+        842,
+        0,
+        830,
+        464
+      ],
+      "layout": [
+        2,
+        2
+      ]
+    },
+    "collection": "06_panels/storyboard_v05_03/index.html",
+    "collection_title": "十日决斗 · 剧本 V05",
+    "sequence": "storyboard_v05_03",
+    "board_order": 139,
+    "code": "F14b1",
+    "title": "六秒，后三秒",
+    "scene": "D14",
+    "scene_title": "收拳",
+    "scene_range": "04:07–04:31",
+    "script_excerpt": "第四秒，红光照进两只眼睛。第五秒，库赞闭了一下眼。",
+    "script_revision": 5,
+    "source_draft": true,
+    "script_key": "e45d1d00b60ae164dc3471122996b5d2fbdd0bf45ede83dca91101b48b7396b0",
+    "art_revision": 9,
+    "shot_scale": "同一机位",
+    "start_seconds": 257.0,
+    "end_seconds": 258.5,
+    "suggested_time": "04:17–04:18.5",
+    "description": "同一机位 · 六秒，后三秒",
+    "note": "同一机位 · 六秒，后三秒",
+    "asset_kind": "剧情分镜候选",
+    "asset_category": "画面",
+    "input_usage": "美术参考用于造型、光色和场景。对白和画面均按动作强化稿 V05 校对。",
+    "drawn_from_revision": 5,
+    "original_script_excerpt": "第四秒，红光照进两只眼睛。第五秒，库赞闭了一下眼。",
+    "action_insert": false,
+    "size": [
+      830,
+      464
+    ],
+    "sha256": "06311f49b8b9fe16259ffb9236c644a62b1eaf20642d4aa577122499e8803f02"
+  },
+  {
+    "kind": "generated",
+    "engine": "imagegen",
+    "label": "内置 ImageGen",
+    "api": "image_gen.imagegen",
+    "provider": "OpenAI",
+    "model": null,
+    "params": {
+      "transparent_background": false
+    },
+    "original": "exec-d6bf65d6-bbd2-403a-958e-7285b091ed7d.png",
+    "prompt": "Please paint a wide cinematic Japanese 2D cel art board. One LANDSCAPE 16:9 sheet with exactly four equal 16:9 images, strict 2x2 seamless grid. Exact straight vertical and horizontal seams in the very middle. No black bars, captions, writing, typography or decorative borders. No fifth frame. Each cut is ONE new drawing. Minimize motion streaks.\n《十日决斗》庞克哈萨德，海贼王青雉与赤犬对决。出全新静态剧情分镜，浓烈手绘剧场版质感，分层硬边赛璐璐明暗，粗细变化的墨线，复杂手绘海岛景深。强调力的来向、肌肉绷紧、汗珠和变形，选接触瞬间最有张力的姿势，清晰的肢体剪影和透视，对比安静空隙。禁止血腥、暴露伤口、额外人物和多余手指。注意主体清晰，绝不能用火光盖住身体。\n美术参考只指导造型、环境和笔触。参考图1 取X01 正面压低眉眼 参考图2 取X10 侧面与花领 参考图3 取X07 横移低闪 参考图4 取X23 冰火潮界\n海军大将库赞身形清瘦高挑，肤色较深，蓬松黑色卷发、冷峻长脸、白色无袖西装马甲白长裤和黑皮鞋、紫衬衣黄领带。萨卡斯基高壮，方下巴黑短寸，暗红西装裤和红西装配橙色花领，粉蔷薇。都不穿大衣。久战后衣服破旧，库赞肩头撕开。两人都绝对不戴帽子或者眼罩，额头露出，忽略参考图上的帽子和眼罩。\n四幅不连续的动作静帧，必须分清衣服和手套。青雉穿紫色，青雉两手都是肤色裸手。赤犬穿红色，赤犬双手穿黑手套。冰滩海水，晨光，远处断桥。\n左上只画两个人的鞋和手，特写。赤犬红袖伸出的一只黑手套手背朝上压在水里，上面踩着一只白裤管的黑皮鞋，水花四溅。\n右上是赤犬的背后越肩镜位，赤犬从画面右上角垂下一只红衣袖，黑色皮手套的大手，向下伸去。下方紫衣白马甲的库赞坐在水里抬眼看向他，左手五指张开，皮肤清晰可见，两人指尖相差一寸。\n左下只画两人局部近景。库赞的紫色衣袖连着一只肤色裸拳覆盖透明结晶薄冰，只有这一只赤手，碰撞赤犬的下巴。嘴唇挤歪，头被打得后仰，一道竖直的白色裂痕贯穿透明冰壳。饱满的碰撞力度。不要画黑手套。\n右下库赞仰躺在左下方闭着双眼，赤犬从右边俯下身盯着他，黑色皮手套撑在他耳边的地上，红光打在库赞的脸上。\n从下面剧本中提取瞬间。绝对不要写任何字，台词不进入画面。\nTOP LEFT 水面极近景 啪。萨卡斯基左掌压进浅水。库赞左脚前掌正踩在他手背上，一圈水从鞋边挤出去。两人的倒影里，右肩、肘、腰都和第一天对得上。\nTOP RIGHT 反打近景 萨卡斯基原本还握着拳。看见那只费力摊开的手，他喉头动了一下，也伸出自己的手。库赞瞳孔里，花领正一点点靠近。他右腕贴着肋骨，在那里结起一层看不见的冰。\nBOTTOM LEFT 下颌侧面 拳头抵住下颌，停三格。萨卡斯基的下唇被挤到牙齿上，瞳孔缩成一点。头向后甩，肩膀还被花领拽在原地。一道细裂从拳面走到库赞腕上。咔。\nBOTTOM RIGHT 原机位持续 镜头仍不动。萨卡斯基撑地的左臂忽然往下一沉，右拳也跟着低了一寸。库赞闭着眼，没有再偏头。萨卡斯基左手五指抠进砂里，硬把那一寸撑了回去。 第六秒，库赞睁眼直视他。水从耳边退走。那声轰响始终没来。",
+    "completed": "2026-12-22T08:55:39+00:00",
+    "status": "ready",
+    "inputs": [
+      "canvas_media/PH_art06_X01_人物造型.png",
+      "canvas_media/PH_art06_X10_人物造型.png",
+      "canvas_media/PH_art06_X07_打斗节奏.png",
+      "canvas_media/PH_art06_X23_场景氛围.png"
+    ],
+    "input_sha256": [
+      "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+      "5d27f2db518d94f7b9ede959d80e26445b5b388d254ef9c5c31c46273653b3a9",
+      "45b7dcc98257c9fa918734893439d5bfc500350e78784add30ae7522c3dd3e33",
+      "8707d68aeeb9cf33046e9cd7bb2df03387a1ca33599cfcc0690d7b6f2b65e365"
+    ],
+    "refs": [
+      "X01",
+      "X10",
+      "X07",
+      "X23"
+    ],
+    "output": "06_panels/storyboard_v05_03/H14c3_D14.png",
+    "sheet": {
+      "file": "storyboard_history/v05_03/boards/P03c.png",
+      "sha256": "35daa2239e7a051eacc7fc931e8865476afa3ab7675160e8d8fff13cf07c17fd",
+      "index": 4,
+      "rect": [
+        842,
+        477,
+        830,
+        464
+      ],
+      "layout": [
+        2,
+        2
+      ]
+    },
+    "collection": "06_panels/storyboard_v05_03/index.html",
+    "collection_title": "十日决斗 · 剧本 V05",
+    "sequence": "storyboard_v05_03",
+    "board_order": 140,
+    "code": "H14c3",
+    "title": "只差一寸",
+    "scene": "D14",
+    "scene_title": "收拳",
+    "scene_range": "04:07–04:31",
+    "script_excerpt": "镜头仍不动。萨卡斯基撑地的左臂忽然往下一沉，右拳也跟着低了一寸。库赞闭着眼，没有再偏头。萨卡斯基左手五指抠进砂里，硬把那一寸撑了回去。 第六秒，库赞睁眼直视他。水从耳边退走。那声轰响始终没来。",
+    "script_revision": 5,
+    "source_draft": true,
+    "script_key": "e45d1d00b60ae164dc3471122996b5d2fbdd0bf45ede83dca91101b48b7396b0",
+    "art_revision": 9,
+    "shot_scale": "原机位持续",
+    "start_seconds": 258.5,
+    "end_seconds": 260.0,
+    "suggested_time": "04:18.5–04:20",
+    "description": "原机位持续 · 只差一寸",
+    "note": "原机位持续 · 只差一寸",
+    "asset_kind": "剧情分镜候选",
+    "asset_category": "画面",
+    "input_usage": "美术参考用于造型、光色和场景。对白和画面均按动作强化稿 V05 校对。",
+    "drawn_from_revision": 5,
+    "original_script_excerpt": "镜头仍不动。萨卡斯基撑地的左臂忽然往下一沉，右拳也跟着低了一寸。库赞闭着眼，没有再偏头。萨卡斯基左手五指抠进砂里，硬把那一寸撑了回去。 第六秒，库赞睁眼直视他。水从耳边退走。那声轰响始终没来。",
+    "action_insert": true,
+    "size": [
+      830,
+      464
+    ],
+    "sha256": "5aa2d80b224f19a738f64c661a51d3b76381d9330127dac4ff2e8c932b6d3f6a"
+  },
+  {
+    "kind": "generated",
+    "engine": "imagegen",
+    "label": "内置 ImageGen",
+    "api": "image_gen.imagegen",
+    "provider": "OpenAI",
+    "model": null,
+    "params": {
+      "transparent_background": false
+    },
+    "original": "exec-4d065370-844a-4dfc-ae79-54798df42b2a.png",
+    "prompt": "Please paint a wide cinematic Japanese 2D cel art board. One LANDSCAPE 16:9 sheet with exactly four equal 16:9 images, strict 2x2 seamless grid. Exact straight vertical and horizontal seams in the very middle. No black bars, captions, writing, typography or decorative borders. No fifth frame. Each cut is ONE new drawing. Minimize motion streaks.\n《十日决斗》庞克哈萨德，海贼王青雉与赤犬对决。出全新静态剧情分镜，浓烈手绘剧场版质感，分层硬边赛璐璐明暗，粗细变化的墨线，复杂手绘海岛景深。强调力的来向、肌肉绷紧、汗珠和变形，选接触瞬间最有张力的姿势，清晰的肢体剪影和透视，对比安静空隙。禁止血腥、暴露伤口、额外人物和多余手指。注意主体清晰，绝不能用火光盖住身体。\n美术参考只指导造型、环境和笔触。参考图1 取X01 正面压低眉眼 参考图2 取X10 侧面与花领 参考图3 取X07 横移低闪 参考图4 取X23 冰火潮界\n海军大将库赞身形清瘦高挑，肤色较深，蓬松黑色卷发、冷峻长脸、白色无袖西装马甲白长裤和黑皮鞋、紫衬衣黄领带。萨卡斯基高壮，方下巴黑短寸，暗红西装裤和红西装配橙色花领，粉蔷薇。都不穿大衣。久战后衣服破旧，库赞肩头撕开。两人都绝对不戴帽子或者眼罩，额头露出，忽略参考图上的帽子和眼罩。\n四个画格必须满足的构图和连续性：连续性关键修正。所有画面赤犬无帽，青雉绝无眼罩。左上：只画青雉低下的侧脸和弯着的腰，黑卷发和耳朵，耳边一缕冷风，他在等拳。绝对不能出现任何拳头或手臂。绝无火。右上、左下、右下，三个格子同一幅完全固定的近景机位。库赞仰躺在左半幅浅水黑滩上，头在左边，萨卡斯基在右边单膝跪地从上方俯看他，左掌撑在他脑袋旁边，另一只拳头停在上空，库赞始终平躺。右上库赞脸部被拳火照亮，眼闭，被一圈红光笼罩，左下他仰躺说话，睁开眼睛，赤犬拳头仍没落下；右下他平躺看向正在缓慢张开的右拳，小指先松，火逐渐熄灭，不要坐起来。\n从下面剧本中提取瞬间。绝对不要写任何字，台词不进入画面。\nTOP LEFT 左上 贴耳跟拍 库赞折腰，头往右肩里一藏，先替那只岩拳让出了位置。汗顺着耳廓滑下来。空了半拍。耳边没有热，只有一声风响。\nTOP RIGHT 右上 同一机位 第四秒，红光照进两只眼睛。第五秒，库赞闭了一下眼。\nBOTTOM LEFT 左下 正反近景 库赞嘴唇动了一次。第二次，声音才出来，轻得几乎被潮水盖住。\n库赞「……是我输了。」\n萨卡斯基的眼皮很轻地跳了一下。举在半空的拳头没有追下去。\nBOTTOM RIGHT 右下 手部下摇 右拳的小指先松开。然后是无名指。黑下来的熔壳一片片掉进浅水，嗤嗤地响。库赞脸上的红色退尽。",
+    "completed": "2026-12-22T08:55:18+00:00",
+    "status": "ready",
+    "inputs": [
+      "canvas_media/PH_art06_X01_人物造型.png",
+      "canvas_media/PH_art06_X10_人物造型.png",
+      "canvas_media/PH_art06_X07_打斗节奏.png",
+      "canvas_media/PH_art06_X23_场景氛围.png"
+    ],
+    "input_sha256": [
+      "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+      "5d27f2db518d94f7b9ede959d80e26445b5b388d254ef9c5c31c46273653b3a9",
+      "45b7dcc98257c9fa918734893439d5bfc500350e78784add30ae7522c3dd3e33",
+      "8707d68aeeb9cf33046e9cd7bb2df03387a1ca33599cfcc0690d7b6f2b65e365"
+    ],
+    "refs": [
+      "X01",
+      "X10",
+      "X07",
+      "X23"
+    ],
+    "output": "06_panels/storyboard_v05_03/F14b2_D14.png",
+    "sheet": {
+      "file": "storyboard_history/v05_03/boards/P02c.png",
+      "sha256": "84c8659b29e7cd1462576e615e4b751d254b7e5f5bc935ef67275385eedda1d9",
+      "index": 3,
+      "rect": [
+        0,
+        477,
+        830,
+        464
+      ],
+      "layout": [
+        2,
+        2
+      ]
+    },
+    "collection": "06_panels/storyboard_v05_03/index.html",
+    "collection_title": "十日决斗 · 剧本 V05",
+    "sequence": "storyboard_v05_03",
+    "board_order": 141,
+    "code": "F14b2",
+    "title": "认输",
+    "scene": "D14",
+    "scene_title": "收拳",
+    "scene_range": "04:07–04:31",
+    "script_excerpt": "库赞嘴唇动了一次。第二次，声音才出来，轻得几乎被潮水盖住。\n库赞「……是我输了。」\n萨卡斯基的眼皮很轻地跳了一下。举在半空的拳头没有追下去。",
+    "script_revision": 5,
+    "source_draft": true,
+    "script_key": "e45d1d00b60ae164dc3471122996b5d2fbdd0bf45ede83dca91101b48b7396b0",
+    "art_revision": 9,
+    "shot_scale": "正反近景",
+    "start_seconds": 260.0,
+    "end_seconds": 262.5,
+    "suggested_time": "04:20–04:22.5",
+    "description": "正反近景 · 认输",
+    "note": "正反近景 · 认输",
+    "asset_kind": "剧情分镜候选",
+    "asset_category": "画面",
+    "input_usage": "美术参考用于造型、光色和场景。对白和画面均按动作强化稿 V05 校对。",
+    "drawn_from_revision": 5,
+    "original_script_excerpt": "库赞嘴唇动了一次。第二次，声音才出来，轻得几乎被潮水盖住。\n库赞「……是我输了。」\n萨卡斯基的眼皮很轻地跳了一下。举在半空的拳头没有追下去。",
+    "action_insert": false,
+    "size": [
+      830,
+      464
+    ],
+    "sha256": "338795774ed077ad0d95d83c58ad621230d0804b5d85433d7d0b5ee8fa90dc5f"
+  }
+]

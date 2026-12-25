@@ -1,0 +1,32 @@
+[
+  {
+    "code": "K3",
+    "group": "赤犬的造型",
+    "title": "帽檐之下",
+    "kind": "人物造型",
+    "note": "试一条硬切的阴影，帽檐下只露出一侧眼睛。",
+    "medium": "九十年代赛璐璐",
+    "engine": "sd55",
+    "label": "Seedream 5.5",
+    "api": "https://media.onerouter.pro/v1/images/generations",
+    "model": "bytedance/seedream-5.5/text-to-image",
+    "params": {
+      "n": 1,
+      "size": "2K",
+      "provider": {
+        "service_tier": "standard"
+      }
+    },
+    "inputs": [],
+    "prompt": "A single wide 16:9 still image for a film art department exploring a duel at a remote naval outpost on a volcanic island. Akainu (Sakazuki) from One Piece, an adult naval admiral in his fifties. Wide muscular build, square jaw, deep brow crease and severe eyes in shadow under a plain white marine baseball cap with dark visor, close-cropped black hair, wine-red double-breasted suit over an open tropical shirt, a red rose on his lapel. An ivory admirals coat with heavy gold epaulettes draped on his shoulders.\nAn intense hand-inked theatrical anime close-up with a 1990s two-layer cel aesthetic. A sharp shadow from the visor cuts his whole brow in half, one eye barely visible. A torn petal from the lapel rose crosses his cheek in the wind. Empty sulphur-yellow sky, deep wine-colored shadow shapes, fierce minimal facial expression, thick angular contour, spare thin accent lines, one precisely placed highlight on the jaw. Clean flat planes, photographed cel imperfections, tactile airbrushed background.\nOne finished composition running to every edge. No collage or split panels, no letters, no calligraphy, no labels, no captions, no insignia, no marks or logos.",
+    "status": "error",
+    "created": "2026-12-21T22:52:38+08:00",
+    "request_id": "20261221145239415563807Rn4Zefcl",
+    "completed": "2026-12-21T22:53:08+08:00",
+    "upstream": "byteplus",
+    "returned_model": "bytedance/seedream-5.5/text-to-image",
+    "error": "Infron 任务未完成 · failed",
+    "reason": "BytePlus 提示输出可能涉及版权限制，未提供图片或费用。未重试原提示词。",
+    "provider_code": "OutputImageSensitiveContentDetected.PolicyViolation"
+  }
+]

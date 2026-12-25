@@ -1,0 +1,746 @@
+{
+  "version": "V06-02",
+  "plan_key": "b7660f81aaa61788dbabae8eaab6cbba82d8ff178cf2a650b1efeec41a73f7f1",
+  "fps": 24,
+  "submitted": false,
+  "models": {
+    "seedance": {
+      "label": "Seedance 2.0",
+      "model": "bytedance/seedance-2.0/reference-to-video",
+      "mode": "多图参考",
+      "description": "按 @图片 顺序指定剧情、造型和环境，帧序只由剧情决定。",
+      "platform": "Infron",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/bytedance/seedance-2.0/reference-to-video/api-reference"
+    },
+    "kling": {
+      "label": "可灵 4.0",
+      "model": "kling/kling-4.0/image-to-video",
+      "mode": "关键帧驱动",
+      "description": "用首帧引导，有衔接分镜时另传尾帧。画幅随首帧。",
+      "platform": "Infron",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+    },
+    "horse": {
+      "label": "HappyHorse 1.1",
+      "model": "happyhorse/happyhorse1.1/reference-to-video",
+      "mode": "多图角色参考",
+      "description": "角色外形优先，后接动作及场景参考。按说话顺序分配表演。",
+      "platform": "Infron",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/happyhorse/happyhorse1.1/reference-to-video/api-reference"
+    },
+    "veo": {
+      "label": "Veo 3.1",
+      "model": "google/veo3.1/image-to-video",
+      "mode": "首帧驱动",
+      "description": "本项目上轮已用单图 image_url 出片，本版沿用该字段。",
+      "platform": "Infron",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/google/veo3.1/image-to-video/api-reference"
+    },
+    "wan": {
+      "label": "万相 3.0",
+      "model": "wan/wan3.0/image-to-video",
+      "mode": "首尾帧衔接",
+      "description": "相邻分镜作首尾约束，单格时只给首帧。",
+      "platform": "Infron",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/wan/wan3.0/image-to-video/api-reference"
+    },
+    "h3": {
+      "label": "MiniMax H3",
+      "model": "minimax/minimax-h3/image-to-video",
+      "mode": "首尾帧表演",
+      "description": "动作以落点为准。单格只约束起幅，音轨另配。",
+      "platform": "Infron",
+      "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+      "docs": "https://api.infron.ai/models/minimax/minimax-h3/image-to-video/api-reference"
+    }
+  },
+  "clips": [
+    {
+      "start": 0,
+      "title": "水珠悬停",
+      "entry": "锈红缆桩逆光，湿绳绕着桩身",
+      "action": "绳股吃力，一根细丝先下弯再弹直",
+      "exit": "水珠脱离细丝，短暂悬在半空",
+      "camera": "85 mm 固定在纤维和水珠上。沿绳的斜线接到船尾",
+      "sound": "细丝干响，远处引擎已起",
+      "cast": "",
+      "join": "cut",
+      "id": "D01-01",
+      "index": 1,
+      "lead": 1,
+      "scene": "D01",
+      "stop": 10,
+      "seconds": 1.0,
+      "timecode": "00:00.0–00:01.0",
+      "in_frame": 0,
+      "out_frame": 24,
+      "key": 1,
+      "boards": [
+        1
+      ],
+      "audio": [],
+      "art": [
+        {
+          "rel": "canvas_media/PH_art06_X17_场景氛围.png",
+          "caption": "X17 外港俯瞰",
+          "code": "X17",
+          "role": "仅参考空间与光色，不加入人物或动作"
+        }
+      ],
+      "light": "画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。",
+      "head": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨",
+      "prev": null,
+      "next": "D01-02",
+      "start_from": null,
+      "end_board": null,
+      "source_range": [
+        0,
+        14
+      ],
+      "composition": {
+        "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "code": "V2·D01-01",
+        "lens": "微距",
+        "caption": "水珠悬停",
+        "source": "F01a1"
+      },
+      "performers": [],
+      "director_note": "缆桩留在画左。用绳子的拉力引出人。",
+      "profiles": {
+        "seedance": {
+          "inputs": [
+            {
+              "code": "V2·D01-01",
+              "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+              "caption": "水珠悬停",
+              "role": "本镜动作构图，人物和道具依此图",
+              "slot": "{{image_1}}",
+              "tag": "@图片1"
+            },
+            {
+              "rel": "canvas_media/PH_art06_X17_场景氛围.png",
+              "caption": "X17 外港俯瞰",
+              "code": "X17",
+              "role": "仅参考空间与光色，不加入人物或动作",
+              "slot": "{{image_2}}",
+              "tag": "@图片2"
+            }
+          ],
+          "payload": {
+            "model": "bytedance/seedance-2.0/reference-to-video",
+            "resolution": "720p",
+            "duration": "4",
+            "image_urls": [
+              "{{image_1}}",
+              "{{image_2}}"
+            ],
+            "aspect_ratio": "16:9",
+            "generate_audio": true,
+            "n": 1,
+            "seed": 620001,
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。\n@图片1 水珠悬停（本镜动作构图，人物和道具依此图）。@图片2 X17 外港俯瞰（仅参考空间与光色，不加入人物或动作）\n只拍环境与物件，人物不入镜。只展示指定景别内的局部，不补全画外人物。\n85 mm 固定在纤维和水珠上。沿绳的斜线接到船尾。一镜到底。0秒，锈红缆桩逆光，湿绳绕着桩身。随即，绳股吃力，一根细丝先下弯再弹直。到1秒，水珠脱离细丝，短暂悬在半空。\n声音　细丝干响，远处引擎已起。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 3.0
+        },
+        "kling": {
+          "inputs": [
+            {
+              "code": "V2·D01-01",
+              "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+              "caption": "水珠悬停",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "kling/kling-4.0/image-to-video",
+            "resolution": "720p",
+            "duration": 3,
+            "start_image_url": "{{image_1}}",
+            "dynamic_range": "sdr",
+            "prompt": "按首帧空间关系延展。首帧　锈红缆桩逆光，湿绳绕着桩身。\n主体运动　绳股吃力，一根细丝先下弯再弹直。在1秒收势于水珠脱离细丝，短暂悬在半空。\n摄影　85 mm 固定在纤维和水珠上。沿绳的斜线接到船尾，单镜不切。外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。只拍环境与物件，人物不入镜。只展示指定景别内的局部，不补全画外人物。\n细丝干响，远处引擎已起。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至3秒结束。"
+          },
+          "request_seconds": 3,
+          "trim_tail": 2.0
+        },
+        "horse": {
+          "inputs": [
+            {
+              "rel": "canvas_media/PH_art06_X17_场景氛围.png",
+              "caption": "X17 外港俯瞰",
+              "code": "X17",
+              "role": "仅参考空间与光色，不加入人物或动作",
+              "slot": "{{image_1}}",
+              "tag": "参考图1"
+            },
+            {
+              "code": "V2·D01-01",
+              "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+              "caption": "水珠悬停",
+              "role": "本镜动作构图，人物和道具依此图",
+              "slot": "{{image_2}}",
+              "tag": "参考图2"
+            }
+          ],
+          "payload": {
+            "model": "happyhorse/happyhorse1.1/reference-to-video",
+            "resolution": "720p",
+            "duration": 3,
+            "image_urls": [
+              "{{image_1}}",
+              "{{image_2}}"
+            ],
+            "aspect_ratio": "16:9",
+            "n": 1,
+            "seed": 720001,
+            "prompt": "参考图1 X17 外港俯瞰（仅参考空间与光色，不加入人物或动作）。参考图2 水珠悬停（本镜动作构图，人物和道具依此图）。\n外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。只拍环境与物件，人物不入镜。只展示指定景别内的局部，不补全画外人物。\n保持受力方向，85 mm 固定在纤维和水珠上。沿绳的斜线接到船尾。只用1秒完成这个动作。锈红缆桩逆光，湿绳绕着桩身，绳股吃力，一根细丝先下弯再弹直，落在「水珠脱离细丝，短暂悬在半空」。\n细丝干响，远处引擎已起。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至3秒结束。"
+          },
+          "request_seconds": 3,
+          "trim_tail": 2.0
+        },
+        "veo": {
+          "inputs": [
+            {
+              "code": "V2·D01-01",
+              "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+              "caption": "水珠悬停",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "google/veo3.1/image-to-video",
+            "resolution": "720p",
+            "duration": "4s",
+            "image_url": "{{image_1}}",
+            "aspect_ratio": "16:9",
+            "generate_audio": true,
+            "prompt": "Single continuous take. Maintain the supplied cel drawing, anatomy and screen direction.\n外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。只拍环境与物件，人物不入镜。只展示指定景别内的局部，不补全画外人物。\nCamera — 85 mm 固定在纤维和水珠上。沿绳的斜线接到船尾。Start — 锈红缆桩逆光，湿绳绕着桩身。Motion — 绳股吃力，一根细丝先下弯再弹直。At 1s — 水珠脱离细丝，短暂悬在半空。\nSound — 细丝干响，远处引擎已起。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 3.0
+        },
+        "wan": {
+          "inputs": [
+            {
+              "code": "V2·D01-01",
+              "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+              "caption": "水珠悬停",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "wan/wan3.0/image-to-video",
+            "resolution": "720P",
+            "duration": 2,
+            "start_image_url": "{{image_1}}",
+            "aspect_ratio": "16:9",
+            "seed": 920001,
+            "generate_audio": true,
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。只拍环境与物件，人物不入镜。只展示指定景别内的局部，不补全画外人物。起幅为锈红缆桩逆光，湿绳绕着桩身。按首帧空间关系延展。\n镜头运动　85 mm 固定在纤维和水珠上。沿绳的斜线接到船尾。主体运动　绳股吃力，一根细丝先下弯再弹直。1秒时画面稳定在水珠脱离细丝，短暂悬在半空。\n音效与对白　细丝干响，远处引擎已起。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至2秒结束。"
+          },
+          "request_seconds": 2,
+          "trim_tail": 1.0
+        },
+        "h3": {
+          "inputs": [
+            {
+              "code": "V2·D01-01",
+              "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+              "caption": "水珠悬停",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "minimax/minimax-h3/image-to-video",
+            "resolution": "768P",
+            "duration": 4,
+            "start_image_url": "{{image_1}}",
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。只拍环境与物件，人物不入镜。只展示指定景别内的局部，不补全画外人物。\n85 mm 固定在纤维和水珠上。沿绳的斜线接到船尾。按首帧空间关系延展。按顺序完成一拍，0秒 锈红缆桩逆光，湿绳绕着桩身 → 绳股吃力，一根细丝先下弯再弹直 → 1秒 水珠脱离细丝，短暂悬在半空。\n声音设计　细丝干响，远处引擎已起。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 3.0
+        }
+      },
+      "default": "seedance"
+    },
+    {
+      "start": 10,
+      "title": "水兵解扣",
+      "entry": "栈桥在左，船尾向右离岸，水兵压低身子",
+      "action": "右手探进最后一扣，船一走，余绳从掌心滑向腕骨",
+      "exit": "他喊出声，左手松开绳尾去找舷沿",
+      "camera": "顺绳抬到歪帽和眼睛，右肩、肘、手腕同时可见",
+      "sound": "引擎压近，呼救切入",
+      "cast": "M",
+      "join": "cut",
+      "id": "D01-02",
+      "index": 2,
+      "lead": 2,
+      "scene": "D01",
+      "stop": 23,
+      "seconds": 1.3,
+      "timecode": "00:01.0–00:02.3",
+      "in_frame": 24,
+      "out_frame": 55,
+      "key": 2,
+      "boards": [
+        2
+      ],
+      "audio": [
+        {
+          "id": "L01",
+          "zh": "水兵「等一下！」",
+          "ja": "水兵「待ってください！」",
+          "start": 11,
+          "stop": 23,
+          "source_start": 14,
+          "source_stop": 30,
+          "continued": false,
+          "carries": false
+        }
+      ],
+      "art": [
+        {
+          "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "code": "M01",
+          "caption": "M01 歪帽新兵",
+          "role": "水兵造型，手型和服饰依此图"
+        }
+      ],
+      "light": "画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。",
+      "head": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨",
+      "prev": "D01-01",
+      "next": "D01-03",
+      "start_from": null,
+      "end_board": null,
+      "source_range": [
+        14,
+        30
+      ],
+      "composition": {
+        "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+        "code": "V2·D01-02",
+        "lens": "中远景",
+        "caption": "水兵解扣",
+        "source": "F01a2"
+      },
+      "performers": [
+        {
+          "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "caption": "M01 歪帽新兵",
+          "code": "M01",
+          "actor": "M",
+          "name": "水兵",
+          "features": "歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。",
+          "role": "水兵造型，手型和服饰依此图",
+          "gesture": "右手伸进活扣，左手起先捏住绳尾，再松开去撑船舷。白袖只卷到前臂。"
+        }
+      ],
+      "director_note": "先看清水兵在用哪只手解扣。",
+      "profiles": {
+        "seedance": {
+          "inputs": [
+            {
+              "code": "V2·D01-02",
+              "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+              "caption": "水兵解扣",
+              "role": "本镜动作构图，人物和道具依此图",
+              "slot": "{{image_1}}",
+              "tag": "@图片1"
+            },
+            {
+              "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+              "code": "M01",
+              "caption": "M01 歪帽新兵",
+              "role": "水兵造型，手型和服饰依此图",
+              "slot": "{{image_2}}",
+              "tag": "@图片2"
+            }
+          ],
+          "payload": {
+            "model": "bytedance/seedance-2.0/reference-to-video",
+            "resolution": "720p",
+            "duration": "4",
+            "image_urls": [
+              "{{image_1}}",
+              "{{image_2}}"
+            ],
+            "aspect_ratio": "16:9",
+            "generate_audio": true,
+            "n": 1,
+            "seed": 620002,
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。\n@图片1 水兵解扣（本镜动作构图，人物和道具依此图）。@图片2 M01 歪帽新兵（水兵造型，手型和服饰依此图）\n水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右手伸进活扣，左手起先捏住绳尾，再松开去撑船舷。白袖只卷到前臂。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\n顺绳抬到歪帽和眼睛，右肩、肘、手腕同时可见。一镜到底。0秒，栈桥在左，船尾向右离岸，水兵压低身子。随即，右手探进最后一扣，船一走，余绳从掌心滑向腕骨。到1.3秒，他喊出声，左手松开绳尾去找舷沿。\n声音　引擎压近，呼救切入。日语只说一次，角色名不念。水兵「待ってください！」无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1.3秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 2.7
+        },
+        "kling": {
+          "inputs": [
+            {
+              "code": "V2·D01-02",
+              "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+              "caption": "水兵解扣",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "kling/kling-4.0/image-to-video",
+            "resolution": "720p",
+            "duration": 3,
+            "start_image_url": "{{image_1}}",
+            "dynamic_range": "sdr",
+            "prompt": "按首帧空间关系延展。首帧　栈桥在左，船尾向右离岸，水兵压低身子。\n主体运动　右手探进最后一扣，船一走，余绳从掌心滑向腕骨。在1.3秒收势于他喊出声，左手松开绳尾去找舷沿。\n摄影　顺绳抬到歪帽和眼睛，右肩、肘、手腕同时可见，单镜不切。外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右手伸进活扣，左手起先捏住绳尾，再松开去撑船舷。白袖只卷到前臂。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\n引擎压近，呼救切入。日语只说一次，角色名不念。水兵「待ってください！」无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1.3秒后只保留末态的呼吸或环境微动，直至3秒结束。"
+          },
+          "request_seconds": 3,
+          "trim_tail": 1.7
+        },
+        "horse": {
+          "inputs": [
+            {
+              "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+              "code": "M01",
+              "caption": "M01 歪帽新兵",
+              "role": "水兵造型，手型和服饰依此图",
+              "slot": "{{image_1}}",
+              "tag": "character1"
+            },
+            {
+              "code": "V2·D01-02",
+              "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+              "caption": "水兵解扣",
+              "role": "本镜动作构图，人物和道具依此图",
+              "slot": "{{image_2}}",
+              "tag": "参考图2"
+            }
+          ],
+          "payload": {
+            "model": "happyhorse/happyhorse1.1/reference-to-video",
+            "resolution": "720p",
+            "duration": 3,
+            "image_urls": [
+              "{{image_1}}",
+              "{{image_2}}"
+            ],
+            "aspect_ratio": "16:9",
+            "n": 1,
+            "seed": 720002,
+            "prompt": "character1 M01 歪帽新兵（水兵造型，手型和服饰依此图）。参考图2 水兵解扣（本镜动作构图，人物和道具依此图）。\n外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右手伸进活扣，左手起先捏住绳尾，再松开去撑船舷。白袖只卷到前臂。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\n保持受力方向，顺绳抬到歪帽和眼睛，右肩、肘、手腕同时可见。只用1.3秒完成这个动作。栈桥在左，船尾向右离岸，水兵压低身子，右手探进最后一扣，船一走，余绳从掌心滑向腕骨，落在「他喊出声，左手松开绳尾去找舷沿」。\n引擎压近，呼救切入。日语只说一次，角色名不念。水兵「待ってください！」无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1.3秒后只保留末态的呼吸或环境微动，直至3秒结束。"
+          },
+          "request_seconds": 3,
+          "trim_tail": 1.7
+        },
+        "veo": {
+          "inputs": [
+            {
+              "code": "V2·D01-02",
+              "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+              "caption": "水兵解扣",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "google/veo3.1/image-to-video",
+            "resolution": "720p",
+            "duration": "4s",
+            "image_url": "{{image_1}}",
+            "aspect_ratio": "16:9",
+            "generate_audio": true,
+            "prompt": "Single continuous take. Maintain the supplied cel drawing, anatomy and screen direction.\n外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右手伸进活扣，左手起先捏住绳尾，再松开去撑船舷。白袖只卷到前臂。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\nCamera — 顺绳抬到歪帽和眼睛，右肩、肘、手腕同时可见。Start — 栈桥在左，船尾向右离岸，水兵压低身子。Motion — 右手探进最后一扣，船一走，余绳从掌心滑向腕骨。At 1.3s — 他喊出声，左手松开绳尾去找舷沿。\nSound — 引擎压近，呼救切入。日语只说一次，角色名不念。水兵「待ってください！」无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1.3秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 2.7
+        },
+        "wan": {
+          "inputs": [
+            {
+              "code": "V2·D01-02",
+              "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+              "caption": "水兵解扣",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "wan/wan3.0/image-to-video",
+            "resolution": "720P",
+            "duration": 2,
+            "start_image_url": "{{image_1}}",
+            "aspect_ratio": "16:9",
+            "seed": 920002,
+            "generate_audio": true,
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右手伸进活扣，左手起先捏住绳尾，再松开去撑船舷。白袖只卷到前臂。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。起幅为栈桥在左，船尾向右离岸，水兵压低身子。按首帧空间关系延展。\n镜头运动　顺绳抬到歪帽和眼睛，右肩、肘、手腕同时可见。主体运动　右手探进最后一扣，船一走，余绳从掌心滑向腕骨。1.3秒时画面稳定在他喊出声，左手松开绳尾去找舷沿。\n音效与对白　引擎压近，呼救切入。日语只说一次，角色名不念。水兵「待ってください！」无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1.3秒后只保留末态的呼吸或环境微动，直至2秒结束。"
+          },
+          "request_seconds": 2,
+          "trim_tail": 0.7
+        },
+        "h3": {
+          "inputs": [
+            {
+              "code": "V2·D01-02",
+              "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+              "caption": "水兵解扣",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "minimax/minimax-h3/image-to-video",
+            "resolution": "768P",
+            "duration": 4,
+            "start_image_url": "{{image_1}}",
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右手伸进活扣，左手起先捏住绳尾，再松开去撑船舷。白袖只卷到前臂。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\n顺绳抬到歪帽和眼睛，右肩、肘、手腕同时可见。按首帧空间关系延展。按顺序完成一拍，0秒 栈桥在左，船尾向右离岸，水兵压低身子 → 右手探进最后一扣，船一走，余绳从掌心滑向腕骨 → 1.3秒 他喊出声，左手松开绳尾去找舷沿。\n声音设计　引擎压近，呼救切入。对白由剪辑铺设连续声轨，人物按本拍表演，不合成台词。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1.3秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 2.7
+        }
+      },
+      "default": "seedance"
+    },
+    {
+      "start": 23,
+      "title": "右腕受力",
+      "entry": "水兵还想把右手抽回来",
+      "action": "活扣在右腕收死，指节绷开，力从前臂一路拽到肩窝",
+      "exit": "右臂被拖直，左掌悬在栏边",
+      "camera": "从船舷外反看水兵，绳到右腕的斜线始终在画内，眼神最后落到左下的水缝",
+      "sound": "麻股绞紧，呼吸断半拍",
+      "cast": "M",
+      "join": "cut",
+      "id": "D01-03",
+      "index": 3,
+      "lead": 3,
+      "scene": "D01",
+      "stop": 33,
+      "seconds": 1.0,
+      "timecode": "00:02.3–00:03.3",
+      "in_frame": 55,
+      "out_frame": 79,
+      "key": 3,
+      "boards": [
+        3
+      ],
+      "audio": [],
+      "art": [
+        {
+          "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "code": "M01",
+          "caption": "M01 歪帽新兵",
+          "role": "水兵造型，手型和服饰依此图"
+        }
+      ],
+      "light": "画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。",
+      "head": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨",
+      "prev": "D01-02",
+      "next": "D01-04",
+      "start_from": null,
+      "end_board": null,
+      "source_range": [
+        30,
+        40
+      ],
+      "composition": {
+        "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+        "code": "V2·D01-03",
+        "lens": "中近景",
+        "caption": "右腕受力",
+        "source": "F01a3"
+      },
+      "performers": [
+        {
+          "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+          "caption": "M01 歪帽新兵",
+          "code": "M01",
+          "actor": "M",
+          "name": "水兵",
+          "features": "歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。",
+          "role": "水兵造型，手型和服饰依此图",
+          "gesture": "右腕两圈湿麻绳，绳尾拉向栈桥。左腕无绳，左掌尚未落地。"
+        }
+      ],
+      "director_note": "右腕被勒，身体随之失衡。",
+      "profiles": {
+        "seedance": {
+          "inputs": [
+            {
+              "code": "V2·D01-03",
+              "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+              "caption": "右腕受力",
+              "role": "本镜动作构图，人物和道具依此图",
+              "slot": "{{image_1}}",
+              "tag": "@图片1"
+            },
+            {
+              "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+              "code": "M01",
+              "caption": "M01 歪帽新兵",
+              "role": "水兵造型，手型和服饰依此图",
+              "slot": "{{image_2}}",
+              "tag": "@图片2"
+            }
+          ],
+          "payload": {
+            "model": "bytedance/seedance-2.0/reference-to-video",
+            "resolution": "720p",
+            "duration": "4",
+            "image_urls": [
+              "{{image_1}}",
+              "{{image_2}}"
+            ],
+            "aspect_ratio": "16:9",
+            "generate_audio": true,
+            "n": 1,
+            "seed": 620003,
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。\n@图片1 右腕受力（本镜动作构图，人物和道具依此图）。@图片2 M01 歪帽新兵（水兵造型，手型和服饰依此图）\n水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右腕两圈湿麻绳，绳尾拉向栈桥。左腕无绳，左掌尚未落地。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\n从船舷外反看水兵，绳到右腕的斜线始终在画内，眼神最后落到左下的水缝。一镜到底。0秒，水兵还想把右手抽回来。随即，活扣在右腕收死，指节绷开，力从前臂一路拽到肩窝。到1秒，右臂被拖直，左掌悬在栏边。\n声音　麻股绞紧，呼吸断半拍。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 3.0
+        },
+        "kling": {
+          "inputs": [
+            {
+              "code": "V2·D01-03",
+              "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+              "caption": "右腕受力",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "kling/kling-4.0/image-to-video",
+            "resolution": "720p",
+            "duration": 3,
+            "start_image_url": "{{image_1}}",
+            "dynamic_range": "sdr",
+            "prompt": "按首帧空间关系延展。首帧　水兵还想把右手抽回来。\n主体运动　活扣在右腕收死，指节绷开，力从前臂一路拽到肩窝。在1秒收势于右臂被拖直，左掌悬在栏边。\n摄影　从船舷外反看水兵，绳到右腕的斜线始终在画内，眼神最后落到左下的水缝，单镜不切。外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右腕两圈湿麻绳，绳尾拉向栈桥。左腕无绳，左掌尚未落地。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\n麻股绞紧，呼吸断半拍。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至3秒结束。"
+          },
+          "request_seconds": 3,
+          "trim_tail": 2.0
+        },
+        "horse": {
+          "inputs": [
+            {
+              "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+              "code": "M01",
+              "caption": "M01 歪帽新兵",
+              "role": "水兵造型，手型和服饰依此图",
+              "slot": "{{image_1}}",
+              "tag": "character1"
+            },
+            {
+              "code": "V2·D01-03",
+              "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+              "caption": "右腕受力",
+              "role": "本镜动作构图，人物和道具依此图",
+              "slot": "{{image_2}}",
+              "tag": "参考图2"
+            }
+          ],
+          "payload": {
+            "model": "happyhorse/happyhorse1.1/reference-to-video",
+            "resolution": "720p",
+            "duration": 3,
+            "image_urls": [
+              "{{image_1}}",
+              "{{image_2}}"
+            ],
+            "aspect_ratio": "16:9",
+            "n": 1,
+            "seed": 720003,
+            "prompt": "character1 M01 歪帽新兵（水兵造型，手型和服饰依此图）。参考图2 右腕受力（本镜动作构图，人物和道具依此图）。\n外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右腕两圈湿麻绳，绳尾拉向栈桥。左腕无绳，左掌尚未落地。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\n保持受力方向，从船舷外反看水兵，绳到右腕的斜线始终在画内，眼神最后落到左下的水缝。只用1秒完成这个动作。水兵还想把右手抽回来，活扣在右腕收死，指节绷开，力从前臂一路拽到肩窝，落在「右臂被拖直，左掌悬在栏边」。\n麻股绞紧，呼吸断半拍。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至3秒结束。"
+          },
+          "request_seconds": 3,
+          "trim_tail": 2.0
+        },
+        "veo": {
+          "inputs": [
+            {
+              "code": "V2·D01-03",
+              "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+              "caption": "右腕受力",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "google/veo3.1/image-to-video",
+            "resolution": "720p",
+            "duration": "4s",
+            "image_url": "{{image_1}}",
+            "aspect_ratio": "16:9",
+            "generate_audio": true,
+            "prompt": "Single continuous take. Maintain the supplied cel drawing, anatomy and screen direction.\n外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右腕两圈湿麻绳，绳尾拉向栈桥。左腕无绳，左掌尚未落地。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\nCamera — 从船舷外反看水兵，绳到右腕的斜线始终在画内，眼神最后落到左下的水缝。Start — 水兵还想把右手抽回来。Motion — 活扣在右腕收死，指节绷开，力从前臂一路拽到肩窝。At 1s — 右臂被拖直，左掌悬在栏边。\nSound — 麻股绞紧，呼吸断半拍。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 3.0
+        },
+        "wan": {
+          "inputs": [
+            {
+              "code": "V2·D01-03",
+              "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+              "caption": "右腕受力",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "wan/wan3.0/image-to-video",
+            "resolution": "720P",
+            "duration": 2,
+            "start_image_url": "{{image_1}}",
+            "aspect_ratio": "16:9",
+            "seed": 920003,
+            "generate_audio": true,
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右腕两圈湿麻绳，绳尾拉向栈桥。左腕无绳，左掌尚未落地。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。起幅为水兵还想把右手抽回来。按首帧空间关系延展。\n镜头运动　从船舷外反看水兵，绳到右腕的斜线始终在画内，眼神最后落到左下的水缝。主体运动　活扣在右腕收死，指节绷开，力从前臂一路拽到肩窝。1秒时画面稳定在右臂被拖直，左掌悬在栏边。\n音效与对白　麻股绞紧，呼吸断半拍。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至2秒结束。"
+          },
+          "request_seconds": 2,
+          "trim_tail": 1.0
+        },
+        "h3": {
+          "inputs": [
+            {
+              "code": "V2·D01-03",
+              "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+              "caption": "右腕受力",
+              "role": "起幅分镜",
+              "slot": "{{image_1}}",
+              "tag": "首帧"
+            }
+          ],
+          "payload": {
+            "model": "minimax/minimax-h3/image-to-video",
+            "resolution": "768P",
+            "duration": 4,
+            "start_image_url": "{{image_1}}",
+            "prompt": "外景 · 庞克哈萨德，研究所外港 · 第一日清晨。画左金色轮廓光照到湿钢板和绳股，海面反冷蓝。手绘赛璐璐，硬边色块，墨线有轻重。水兵。歪白帽、黑碎发、蓝领结与卷起的白袖。手掌较窄、肤色偏暖，双手裸露。右腕两圈湿麻绳，绳尾拉向栈桥。左腕无绳，左掌尚未落地。手腕接同一人的前臂和袖口，手指各自分明，左右手、肤色、衣料和手套保持一致。\n从船舷外反看水兵，绳到右腕的斜线始终在画内，眼神最后落到左下的水缝。按首帧空间关系延展。按顺序完成一拍，0秒 水兵还想把右手抽回来 → 活扣在右腕收死，指节绷开，力从前臂一路拽到肩窝 → 1秒 右臂被拖直，左掌悬在栏边。\n声音设计　麻股绞紧，呼吸断半拍。无对白。无字幕、配乐、叠字或额外转场。严禁重复动作和进入下一剧情。1秒后只保留末态的呼吸或环境微动，直至4秒结束。"
+          },
+          "request_seconds": 4,
+          "trim_tail": 3.0
+        }
+      },
+      "default": "seedance"
+    }
+  ]
+}

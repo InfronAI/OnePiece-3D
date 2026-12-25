@@ -1,0 +1,65 @@
+{
+  "plan_key": "b7660f81aaa61788dbabae8eaab6cbba82d8ff178cf2a650b1efeec41a73f7f1",
+  "stage": "short_shots",
+  "version": "03",
+  "submitted": 3,
+  "completed": 0,
+  "approved": false,
+  "requests": [
+    {
+      "status": "failed",
+      "model": "bytedance/seedance-2.5/image-to-video",
+      "billed": null,
+      "reserved": "4.50",
+      "requested_resolution": "1080p",
+      "seconds": 6,
+      "inputs": [
+        "M01"
+      ],
+      "book": "acting/trials.json",
+      "sha256": "64a818e31ff014bf5ce1f2c748c047abcfb9d1731362f4fad762a451da26e6dc",
+      "reason": "服务端点达到用量上限，已暂停"
+    },
+    {
+      "status": "failed",
+      "model": "bytedance/seedance-2.5/reference-to-video",
+      "billed": null,
+      "reserved": "22.50",
+      "requested_resolution": "1080p",
+      "seconds": 30,
+      "inputs": [
+        "F01a1",
+        "F02b2",
+        "M01"
+      ],
+      "book": "m01/trials.json",
+      "sha256": "7f3b2a93b70b18139fecde1068c62d27fb6acd83c6588d46b227842bee9d17db",
+      "reason": "服务端点达到用量上限，已暂停"
+    },
+    {
+      "status": "failed",
+      "model": "bytedance/seedance-2.5/image-to-video",
+      "billed": null,
+      "reserved": "22.50",
+      "requested_resolution": "1080p",
+      "seconds": 30,
+      "inputs": [
+        "F01a1",
+        "F02b2"
+      ],
+      "book": "trials.json",
+      "sha256": "f9063aa5abf2450c8391e8b3f54546f96729f77a06e63097b057f1a3d6b74328",
+      "reason": "版权检查未通过"
+    }
+  ],
+  "baseline": {
+    "name": "可灵 4.5 Preview",
+    "source": "../opening30_ab_v02/direct.mp4",
+    "sha256": "5c1d6b3cafd33fc24c5e500087f900bc6a392c99e5d112ffee3596bcef1be547",
+    "inputs": [
+      "F01a1",
+      "F02b2"
+    ]
+  },
+  "label": "M01 水兵造型 · 试拍记录"
+}

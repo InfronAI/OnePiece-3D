@@ -1,0 +1,765 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>十日决斗 · 全岛对决 · V11</title>
+<style>
+*{box-sizing:border-box}html{background:#0b1117;color:#d6e1ec;font:15px/1.7 system-ui,"PingFang SC",sans-serif;scroll-padding-top:1rem;--ice:#91d8e9;--hot:#ff9d73;--dim:#99aec0;--border:#2c3a46}body,figure,h1,h2,h3,p{margin:0}a{text-decoration:none;color:var(--ice)}a:hover,summary:hover,.hit:hover strong{color:white}button{font:inherit;cursor:pointer}main{max-width:1260px;margin:auto;padding:38px clamp(18px,4vw,54px) 80px}em,time,i{font:12px/1.6 Menlo,monospace;letter-spacing:.04em;color:var(--ice)}.intro{background:linear-gradient(90deg,#0f1b26 1%,#0f1b26ee 27%,#0f1b2688 56%,#0f1b2615 87%),url(../../06_panels/duel_v11/wing.png) center 37%/cover;padding:clamp(20px,4vw,46px);border-radius:14px}.intro p{max-width:515px;color:#e5edf4;text-shadow:0 1px 4px #111;font-size:15px;margin:7px 0 22px}.intro a,.go,#filter{display:inline-block;border:1px solid #89bfd054;border-radius:7px;padding:7px 13px;background:#0b171fc9;font-size:13px}.intro a:first-child{background:var(--ice);color:#0f2131;font-weight:650}.intro a{margin:4px 6px 0 0}h1{font-size:clamp(35px,5vw,58px);letter-spacing:.09em;line-height:1.36;margin-top:8px;color:white}.intro b{font-size:14px;color:#f5bb98}.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:32px;margin-top:30px}nav{position:sticky;top:18px;align-self:start;overflow:auto;max-height:95vh}nav a{display:block;font-size:13px;padding:7px 8px;color:#c3d1db;border-radius:6px}nav time{color:#90aabd;margin-right:10px}#filter{color:var(--ice);width:100%;margin-bottom:10px}nav a.active,nav a:hover,#filter[aria-pressed=true]{background:#192a37;color:#fff}article{border-bottom:1px solid var(--border);padding-bottom:27px;margin-bottom:31px}header{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:14px}.go{white-space:nowrap}h2{font-size:23px;letter-spacing:.04em;color:#f2f6ff}.pair,.paper{display:grid;grid-template-columns:1fr 1fr;gap:14px}.zoom{display:block;position:relative;cursor:zoom-in}img{display:block;width:100%;height:auto;border-radius:7px}.zoom i{position:absolute;bottom:7px;left:7px;background:#050b10cc;color:white;border-radius:4px;padding:2px 7px}figcaption{padding:9px 0 0;color:var(--dim);font-size:13px}figcaption b{color:#e5edf4;margin-right:8px}.hits{background:#121d26;border-radius:8px;margin-top:15px}.hit,.quiet{padding:11px 15px;display:grid;gap:12px;align-items:baseline;font-size:13px}.hit{grid-template-columns:54px minmax(210px,32%) auto;color:#becdd8}.hit+.hit{border-top:1px solid #253745}.hit strong,.mark{color:var(--hot)}summary{cursor:pointer;padding:14px 0 0;color:var(--ice);font-size:14px}summary span{color:var(--dim);float:right;font-size:12px}.paper{gap:22px;margin-top:14px}.scene h3{font-size:16px;margin-bottom:8px}.scene small{display:block;font-size:12px;font-weight:400;color:var(--dim)}.scene p{display:grid;grid-template-columns:56px 1fr;font-size:14px;line-height:1.85;padding:6px 0;scroll-margin:18vh 0 0}.scene time{font-size:11px;color:#87a2b6;padding-top:3px}.scene p:target{background:#30271f;outline:6px solid #30271f}.mark{display:block}.line{color:var(--ice)}#sources{color:var(--dim);font-size:14px}#sources p{margin:12px 0}dialog{background:#071017;border:1px solid var(--border);border-radius:10px;padding:9px;color:white;max-width:94vw}dialog::backdrop{background:#000c}dialog img{max-height:80vh;object-fit:contain}dialog div{display:flex;align-items:center;gap:1.5em;justify-content:space-between;padding:8px}dialog button{background:transparent;border:none;color:var(--ice)}.filtered [data-combat="0"]{display:none}
+@media(max-width:970px){.layout{display:block}nav{position:static;display:flex;gap:7px;margin-bottom:22px;padding-bottom:9px}nav a,#filter{white-space:nowrap;margin:0;background:#152331}nav time{display:none}.hit{grid-template-columns:55px 1fr}.hit span{grid-column:2}.intro{background-position:52% center}}@media(max-width:650px){main{padding-top:16px}.intro{padding-top:135px;background:linear-gradient(#0f1b2610,#0f1b26a8 28%,#0f1b26 57%),url(../../06_panels/duel_v11/wing.png) center top/100% auto no-repeat}.intro em{color:white;font-size:11px}.intro p{font-size:14px}.go{font-size:11px;padding:6px}.pair,.paper{gap:10px}.paper{grid-template-columns:1fr}.hit{gap:5px}.hit,.quiet{padding:10px}.hit span{grid-column:1/3}figcaption span{display:block}.zoom i{font-size:10px;bottom:3px;left:3px}.scene p{grid-template-columns:54px 1fr}header em{font-size:10px}summary span{display:none}}
+#skills{margin:0 0 34px;border-bottom:1px solid var(--border);padding-bottom:24px;--soft:#192834}
+.overline{font:12px/1.6 Menlo,monospace;letter-spacing:.07em;color:var(--ice);margin-bottom:4px}
+#skills>p,.notes9 p{font-size:14px;color:#bdcdda;max-width:57em;margin:7px 0 14px}
+#skills .sub9{font-size:12px;color:var(--dim);margin:14px 0 0}
+#skills .notes9 summary{font-size:14px}
+.switches{display:flex;align-items:center;gap:7px;margin:15px 0;flex-wrap:wrap}
+.switches a{margin-left:auto;font-size:12px}.switches button{color:#b9cfde;background:transparent;border-radius:7px;border:1px solid #40515e;padding:5px 14px;font-size:13px}
+.switches button[aria-pressed=true]{background:#b5e4f1;color:#10232e;border-color:#b5e4f1;font-weight:600}
+.switches button[data-show=hot][aria-pressed=true]{background:#f1b496;border-color:#f1b496}
+.skill{border-bottom:1px solid #273846;display:grid;grid-template-columns:minmax(140px,1fr) 1.72fr minmax(215px,1.4fr);align-items:start;column-gap:20px;padding:14px 12px;font-size:14px}
+.skill.heading{color:#9db6c8;font-size:12px;padding:7px 12px}
+.skill .name h3{font-size:16px;letter-spacing:.035em;color:#f6f9fb;line-height:1.5}
+.skill small{display:block;color:#91a9bd;font-size:11px;line-height:1.45;margin:4px 0 0}
+#moves .sep{color:var(--accent);font-size:14px;letter-spacing:.06em;padding:8px 12px;margin-top:4px;border-left:3px solid var(--accent);background:#15252f}
+#moves .sep.hot{background:#271f1b}#moves .sep small{font:12px Menlo,monospace;float:right;margin-top:4px}
+.cold{--accent:var(--ice)}.hot{--accent:var(--hot)}
+.rivals{display:grid;gap:4px}.rivals a{color:#d2e2ed;display:flex;align-items:baseline;gap:8px;border-radius:4px;padding:3px 7px;background:#14212b;font-size:12px}
+.rivals a time{font-size:11px;color:var(--accent);min-width:56px}
+.rivals a small{color:var(--accent);margin:0 0 0 auto;font-size:13px}
+.rivals a:hover{background:var(--soft);outline:1px solid var(--accent)}
+#moves[data-filter=cold] .hot,#moves[data-filter=hot] .cold{display:none}
+.scene p{grid-template-columns:61px minmax(0,1fr)}.scene time{font-size:11px}.hit{grid-template-columns:64px minmax(215px,32%) auto}
+.skillreturn{font-size:12px;display:inline-block;margin-top:15px}.navhome{color:var(--ice);font-weight:600;border-bottom:1px solid var(--border)}
+@media(max-width:970px){.hit{grid-template-columns:64px 1fr}.hit span{grid-column:2}.skill{grid-template-columns:1fr 1.7fr 1.45fr;gap:10px}}
+@media(max-width:680px){.skill{display:block;padding:13px 5px}.skill.heading{display:none}.skill .name{display:flex;flex-wrap:wrap;gap:4px 10px}.intro9{display:block;margin:4px 0 9px;font-size:13px}.intro9 small{display:inline-block;margin-left:6px}.rivals a{padding:7px 10px}.switches a{margin:0 0 0 3px}.switches button{padding:5px 10px}.hit span{grid-column:1/3}.scene p{grid-template-columns:59px 1fr}}
+#calls{margin:0 0 30px;background:#111e29;border:1px solid #283f50;border-radius:12px;padding:0 19px}
+#calls summary{padding:16px 0 14px;font-size:18px;color:#edf7ff;font-weight:640}
+#calls summary span{float:right;display:inline-block;font-weight:450;padding-top:3px;color:var(--ice);font-size:13px}
+#calls p{margin:4px 0 16px;font-size:13.5px;color:#b1c4d2}
+#callrows{margin-bottom:15px}
+#callrows[data-cast=ice] [data-person=lava],#callrows[data-cast=lava] [data-person=ice]{display:none}
+.ice{--voice:#8eddf5}.lava{--voice:#ffab81}
+.call,.callhead{display:grid;align-items:center;grid-template-columns:86px 51px 1fr 1.65fr 64px;gap:9px;padding:9px 6px;color:#d5e0ee;font-size:14px;border-bottom:1px solid #293d4b}
+.callhead{color:#869eae;font-size:12px;margin-top:8px}
+.callhead span:last-child{text-align:right}
+.call b{font-size:14px;font-weight:520}
+.call time{color:#dbeaf0}
+.call time small{display:block;color:#91aaba;font-size:10px}
+.call .cast,.call [lang=ja]{color:var(--voice)}
+.call [lang=ja]{font-size:14.5px}
+.call .cast{font-weight:600}
+.call>small{font:12px Menlo,monospace;text-align:right;color:#9db6c3}
+.call:hover,.call:focus-visible{background:#1c3141}
+.pick{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.pick button{background:#112230;border:1px solid #40515e;color:#deeffd;border-radius:6px;padding:4px 12px;font-size:13px}
+.pick button[aria-pressed=true]{background:var(--ice);color:#111e2b}
+.pick a{margin-left:auto;font-size:13px}
+p.utterance .said{display:block;color:var(--voice);font-size:14px;font-weight:450}
+.scene p.utterance{color:var(--voice);scroll-margin-top:35vh}
+.scene p.utterance:target{outline-color:#223446;background:#223446}
+.utterance b{font-weight:620}
+.reading #calls,.reading #callnav{display:none}
+@media(max-width:690px){#calls{padding:0 12px}.call,.callhead{grid-template-columns:65px 39px 1fr 45px;gap:2px 5px;padding:8px 0;font-size:12px}.call time{grid-row:1/3;font-size:11px}.call time small{font-size:9px}.call b{font-size:13px;grid-column:3/5;grid-row:1}.call [lang=ja]{font-size:12px;grid-column:2/5;grid-row:2}.call>small{grid-column:4;grid-row:1;font-size:10px}.callhead{display:none}#calls summary{font-size:16px}#calls summary span{font-size:12px}.pick button{padding:4px 7px}.pick a{font-size:12px}}
+
+.reading #readerbar{position:sticky;top:0;z-index:5;background:#0b1117f7;backdrop-filter:blur(6px);padding:10px 0;border-bottom:1px solid #334553;margin-bottom:18px;display:flex;align-items:center;justify-content:space-between;gap:9px;color:var(--dim);font-size:12px}
+#readerbar button{border:1px solid #47606e;color:#cce0e9;background:#152638;padding:5px 11px;border-radius:6px;font-size:13px}
+.reading #skills,.reading #filter,.reading #S01,.reading #S12,.reading nav a[href="#S01"],.reading nav a[href="#S12"],.reading article :is(.pair,.hits,summary,.skillreturn){display:none}
+.reading :is(article,#sources){scroll-margin-top:65px}
+.reading .paper{display:block;width:min(100%,730px);margin:0 auto}.reading article{padding-bottom:20px;margin-bottom:28px}
+.reading .scene p{font-size:16px;line-height:1.98;grid-template-columns:72px 1fr}.reading .scene time{font-size:12px;padding-top:7px}
+.reading .scene h3{margin-top:24px}.reading .scene small{display:inline-block;margin-left:9px}
+.reading .scene p:has(.mark){background:linear-gradient(90deg,#30231b8c,transparent);border-left:2px solid #eb8956;margin:10px -11px;padding:10px}
+.reading .mark{font-size:14px;letter-spacing:.06em}
+.reading article header{border-bottom:1px solid var(--border);padding:0 0 14px}
+.reading #sources{margin-top:26px}.reading a.navhome{background:#1b2d3b}
+.reading .line span{font-size:1.05em;font-weight:600}
+#next9{display:none}.reading #next9{display:flex;gap:15px;margin:10px 0 35px;flex-wrap:wrap}
+@media(max-width:650px){.reading .scene p{font-size:15.5px;grid-template-columns:53px minmax(0,1fr)}.reading .scene time{font-size:10px}.reading .scene small{display:block;margin-left:0}.reading .go{font-size:11px}#readerbar span{display:none}}
+
+.edition,.extras,#artcue{display:flex;align-items:center;gap:15px;font-size:13px}.edition{justify-content:space-between;color:var(--dim);border-bottom:1px solid var(--border);padding-bottom:15px;font-size:12px}
+.lead{display:grid;grid-template-columns:1fr 1.92fr;gap:32px;align-items:center;margin:26px 0 17px}.blurb b{color:var(--hot);font-size:13px}.blurb p{line-height:1.92;margin:12px 0 23px;font-size:15px}.blurb .first{background:var(--ice);color:#11232d;font-weight:600}.extras{margin:14px 0;flex-wrap:wrap}.splash img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0e1b22;border-radius:9px}.splash a.zoom{display:block}
+#artcue{margin-top:12px;line-height:1.6;gap:10px}#artcue b{color:white;font-size:15px;white-space:nowrap}#artcue i{margin-left:auto;white-space:nowrap}#artcopy{color:#b3c3d0}
+.keystrip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;padding:4px 0 28px;border-bottom:1px solid var(--border)}
+.keystrip button{overflow:hidden;color:#b2c5d3;background:#121e28;border:1px solid #31404a;border-radius:7px;padding:0 0 6px;font-size:13px}.keystrip img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 5px;opacity:.7}.keystrip button:hover img,.keystrip button[aria-pressed=true] img{opacity:1}.keystrip button[aria-pressed=true]{border-color:var(--ice);color:var(--ice);background:#1a343e}
+.prompt textarea,.prompt pre{font:14px/1.85 system-ui;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 18px;background:#081018;color:#e1e7ec;max-width:100%;border-radius:6px;border:1px solid #2a414e}.prompt textarea{width:100%;min-height:55vh;resize:vertical;margin-bottom:8px}.prompt button{background:var(--ice);color:#11232d;border:0;border-radius:6px;padding:6px 12px}.reading .prompt{display:none}.reading .go[href^="#prompt"]{display:none}
+@media(max-width:925px){.lead{grid-template-columns:1fr;gap:16px}.blurb p{max-width:640px}.keystrip{display:flex;overflow:auto;gap:8px}.keystrip button{min-width:112px}.edition{font-size:11px}.extras{margin:12px 0 0}#artcue{flex-wrap:wrap}#artcopy{width:100%;order:4}.keystrip{padding-bottom:13px}}
+</style></head><body><main>
+<div class="edition"><span>PUNK HAZARD　 /　 庞克哈萨德</span><a href="../duel-v10/index.html">对照剧本 V10 ↗</a></div>
+<div class="lead"><div class="blurb"><em>V11　/　全岛对决　·　分段 P35</em><h1>十日决斗</h1><b>08:45　·　24 场　·　12 段　·　22 次攻防</b>
+<p>军舰驶过防波堤前，两个人都在等。它一离开，整片海就被举到了天上。十天里，他们打出了一条海峡、两种气候，谁也没能把谁逼退。直到萨卡斯基听清了库赞每次出刀时，鞋跟擦过地面的那一声。</p><a class="go join first" href="../../04_segment_trials/duel-v11-kling-p35/index.html">全片试剪 · 08:45 ↗</a> <a class="go" href="#duel">连读决斗 ↓</a> <a class="go" href="duel.pdf">七幅画 PDF</a> <a class="go" href="screenplay.pdf">图文剧本 PDF</a>
+<div class="extras"><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=2">剧情分段 ↗</a><a href="#calls">日语喊招</a><a href="#skills">十二招对照</a><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D04">剧本创作 ↗</a></div></div>
+<div class="splash"><a class="zoom" id="primary" target="_blank" data-caption="03:27　断翼开海" href="../../06_panels/duel_v11/wing.png"><img id="coverpic" src="../../06_panels/duel_v11/wing.png" alt="断翼开海"></a>
+<a id="artcue" href="#c9"><time id="arttime">03:27</time><b id="arttitle">断翼开海</b><span id="artcopy">库赞把另一边翅膀也送了进去。这回，他要借犬齿撬开整条山谷。</span><i>读这场 ↘</i></a></div></div>
+<div class="keystrip" aria-label="七张场面概念图"><button data-keyart="0" aria-pressed="false"><img alt="" src="../../06_panels/duel_v11/sea.png"><span>海在头顶</span></button><button data-keyart="1" aria-pressed="false"><img alt="" src="../../06_panels/duel_v11/pursuit.png"><span>扑空</span></button><button data-keyart="2" aria-pressed="false"><img alt="" src="../../06_panels/duel_v11/caldera.png"><span>山在球里</span></button><button data-keyart="3" aria-pressed="true"><img alt="" src="../../06_panels/duel_v11/wing.png"><span>断翼开海</span></button><button data-keyart="4" aria-pressed="false"><img alt="" src="../../06_panels/duel_v11/punch.png"><span>纸薄的一拳</span></button><button data-keyart="5" aria-pressed="false"><img alt="" src="../../06_panels/duel_v11/eye.png"><span>风眼</span></button><button data-keyart="6" aria-pressed="false"><img alt="" src="../../06_panels/duel_v11/palm.png"><span>整座岛，握拳</span></button></div><div class="layout"><nav><button id="filter" aria-pressed="false">只看有技能对拼的段落</button><a id="callnav" class="navhome" href="#calls">日语喊招　34 句</a><a class="navhome" href="#skills">十二招对照表</a><a data-combat="0" href="#S01"><time>00:00</time> 松手 · 最后一艘船</a><a data-combat="1" href="#S02"><time>00:45</time> 海在头顶</a><a data-combat="1" href="#S03"><time>01:30</time> 在海底仰泳</a><a data-combat="1" href="#S04"><time>02:15</time> 一座火山，一颗冰球</a><a data-combat="1" href="#S05"><time>03:00</time> 断翼开海</a><a data-combat="1" href="#S06"><time>03:45</time> 第三声</a><a data-combat="0" href="#S07"><time>04:30</time> 同一片阴凉</a><a data-combat="1" href="#S08"><time>05:15</time> 打出一座风眼</a><a data-combat="1" href="#S09"><time>06:00</time> 整座岛，握拳</a><a data-combat="1" href="#S10"><time>06:45</time> 右脚</a><a data-combat="0" href="#S11"><time>07:30</time> 一寸</a><a data-combat="0" href="#S12"><time>08:10</time> 两副担架</a><a href="#sources">参考出处与创作说明</a></nav>
+<div><details id="calls"><summary>喊招台词　<span>日语 · 34 句</span></summary><p>点一行，读这一声落在哪个动作上。时间从全片开头算，小字是段内起点。中文供阅读，日语供表演。</p>
+ <div class="pick"><button data-cast="all" aria-pressed="true">全部</button><button data-cast="ice" aria-pressed="false">青雉</button><button data-cast="lava" aria-pressed="false">赤犬</button><a href="喊招台词.csv" download>下载台词表 ↓</a></div>
+ <div class="callhead"><span>全片时间</span><span>人物</span><span>中文招名</span><span>日语读法</span><span>时长</span></div>
+ <div id="callrows"><a class="call lava" href="#shout1" data-person="lava">
+    <time>01:05<small>S02　+20s</small></time><span class="cast">赤犬</span>
+    <b>流星——火山！</b><span lang="ja">りゅうせい……かざん！</span><small>1.9s　↘</small></a><a class="call ice" href="#shout2" data-person="ice">
+    <time>01:07.5<small>S02　+22.5s</small></time><span class="cast">青雉</span>
+    <b>冰块——双棘矛！</b><span lang="ja">アイスブロック……パルチザン！</span><small>2.3s　↘</small></a><a class="call ice" href="#shout3" data-person="ice">
+    <time>01:16<small>S02　+31s</small></time><span class="cast">青雉</span>
+    <b>冰河——时代！</b><span lang="ja">アイス……エイジ！</span><small>1.7s　↘</small></a><a class="call lava" href="#shout4" data-person="lava">
+    <time>01:20.2<small>S02　+35.2s</small></time><span class="cast">赤犬</span>
+    <b>大——喷火！</b><span lang="ja">だい……ふんか！</span><small>1.2s　↘</small></a><a class="call lava" href="#shout5" data-person="lava">
+    <time>01:31.1<small>S03　+1.1s</small></time><span class="cast">赤犬</span>
+    <b>犬啮红莲！</b><span lang="ja">いぬがみぐれん！</span><small>1.4s　↘</small></a><a class="call ice" href="#shout6" data-person="ice">
+    <time>01:32.8<small>S03　+2.8s</small></time><span class="cast">青雉</span>
+    <b>冰冻时光胶囊！</b><span lang="ja">アイスタイムカプセル！</span><small>1.9s　↘</small></a><a class="call lava" href="#shout7" data-person="lava">
+    <time>01:49<small>S03　+19s</small></time><span class="cast">赤犬</span>
+    <b>大喷火！</b><span lang="ja">だいふんか！</span><small>1.2s　↘</small></a><a class="call lava" href="#shout8" data-person="lava">
+    <time>02:07<small>S03　+37s</small></time><span class="cast">赤犬</span>
+    <b>流星火山！</b><span lang="ja">りゅうせいかざん！</span><small>1.7s　↘</small></a><a class="call ice" href="#shout9" data-person="ice">
+    <time>02:17.4<small>S04　+2.4s</small></time><span class="cast">青雉</span>
+    <b>双棘矛！</b><span lang="ja">パルチザン！</span><small>1.1s　↘</small></a><a class="call ice" href="#shout10" data-person="ice">
+    <time>02:41<small>S04　+26s</small></time><span class="cast">青雉</span>
+    <b>冰球！</b><span lang="ja">アイスボール！</span><small>1.3s　↘</small></a><a class="call lava" href="#shout11" data-person="lava">
+    <time>02:42.9<small>S04　+27.9s</small></time><span class="cast">赤犬</span>
+    <b>冥狗！</b><span lang="ja">めいごう！</span><small>0.9s　↘</small></a><a class="call ice" href="#shout12" data-person="ice">
+    <time>03:08.7<small>S05　+8.7s</small></time><span class="cast">青雉</span>
+    <b>冰军刀！</b><span lang="ja">アイスサーベル！</span><small>1.1s　↘</small></a><a class="call lava" href="#shout13" data-person="lava">
+    <time>03:10<small>S05　+10s</small></time><span class="cast">赤犬</span>
+    <b>冥狗！</b><span lang="ja">めいごう！</span><small>0.8s　↘</small></a><a class="call ice" href="#shout14" data-person="ice">
+    <time>03:23.4<small>S05　+23.4s</small></time><span class="cast">青雉</span>
+    <b>冰块——暴雉嘴！</b><span lang="ja">アイスブロック……フェザントベック！</span><small>2.2s　↘</small></a><a class="call lava" href="#shout15" data-person="lava">
+    <time>03:25.8<small>S05　+25.8s</small></time><span class="cast">赤犬</span>
+    <b>犬啮——红莲！</b><span lang="ja">いぬがみ……ぐれん！</span><small>1.4s　↘</small></a><a class="call ice" href="#shout16" data-person="ice">
+    <time>03:52.4<small>S06　+7.4s</small></time><span class="cast">青雉</span>
+    <b>双棘矛！</b><span lang="ja">パルチザン！</span><small>1.1s　↘</small></a><a class="call lava" href="#shout17" data-person="lava">
+    <time>03:55.3<small>S06　+10.3s</small></time><span class="cast">赤犬</span>
+    <b>大喷火！</b><span lang="ja">だいふんか！</span><small>1.1s　↘</small></a><a class="call ice" href="#shout18" data-person="ice">
+    <time>04:07.5<small>S06　+22.5s</small></time><span class="cast">青雉</span>
+    <b>冰军刀！</b><span lang="ja">アイスサーベル！</span><small>1.1s　↘</small></a><a class="call ice" href="#shout19" data-person="ice">
+    <time>04:15<small>S06　+30s</small></time><span class="cast">青雉</span>
+    <b>冰冻时光胶囊！</b><span lang="ja">アイスタイムカプセル！</span><small>1.8s　↘</small></a><a class="call ice" href="#shout20" data-person="ice">
+    <time>05:15<small>S08　+0s</small></time><span class="cast">青雉</span>
+    <b>冰拳！</b><span lang="ja">アイスグローブ！</span><small>1.1s　↘</small></a><a class="call lava" href="#shout21" data-person="lava">
+    <time>05:16.2<small>S08　+1.2s</small></time><span class="cast">赤犬</span>
+    <b>大喷火！</b><span lang="ja">だいふんか！</span><small>1s　↘</small></a><a class="call ice" href="#shout22" data-person="ice">
+    <time>05:24<small>S08　+9s</small></time><span class="cast">青雉</span>
+    <b>冰冻时刻！</b><span lang="ja">アイスタイム！</span><small>1.4s　↘</small></a><a class="call lava" href="#shout23" data-person="lava">
+    <time>05:27.7<small>S08　+12.7s</small></time><span class="cast">赤犬</span>
+    <b>冥狗！</b><span lang="ja">めいごう！</span><small>0.8s　↘</small></a><a class="call lava" href="#shout24" data-person="lava">
+    <time>05:36<small>S08　+21s</small></time><span class="cast">赤犬</span>
+    <b>流星火山！</b><span lang="ja">りゅうせいかざん！</span><small>1.4s　↘</small></a><a class="call ice" href="#shout25" data-person="ice">
+    <time>05:38.4<small>S08　+23.4s</small></time><span class="cast">青雉</span>
+    <b>暴雉嘴！</b><span lang="ja">フェザントベック！</span><small>1.1s　↘</small></a><a class="call ice" href="#shout26" data-person="ice">
+    <time>05:40.2<small>S08　+25.2s</small></time><span class="cast">青雉</span>
+    <b>冰河时代！</b><span lang="ja">アイスエイジ！</span><small>1.2s　↘</small></a><a class="call lava" href="#shout27" data-person="lava">
+    <time>05:41.9<small>S08　+26.9s</small></time><span class="cast">赤犬</span>
+    <b>大喷火！</b><span lang="ja">だいふんか！</span><small>1s　↘</small></a><a class="call lava" href="#shout28" data-person="lava">
+    <time>06:01<small>S09　+1s</small></time><span class="cast">赤犬</span>
+    <b>犬啮红莲！</b><span lang="ja">いぬがみぐれん！</span><small>1.4s　↘</small></a><a class="call ice" href="#shout29" data-person="ice">
+    <time>06:09.5<small>S09　+9.5s</small></time><span class="cast">青雉</span>
+    <b>冰军刀！</b><span lang="ja">アイスサーベル！</span><small>1.3s　↘</small></a><a class="call lava" href="#shout30" data-person="lava">
+    <time>06:11<small>S09　+11s</small></time><span class="cast">赤犬</span>
+    <b>冥狗！</b><span lang="ja">めいごう！</span><small>0.8s　↘</small></a><a class="call ice" href="#shout31" data-person="ice">
+    <time>06:21<small>S09　+21s</small></time><span class="cast">青雉</span>
+    <b>冰冻时光胶囊！</b><span lang="ja">アイスタイムカプセル！</span><small>1.8s　↘</small></a><a class="call ice" href="#shout32" data-person="ice">
+    <time>06:47.5<small>S10　+2.5s</small></time><span class="cast">青雉</span>
+    <b>冰球！</b><span lang="ja">アイスボール！</span><small>1.1s　↘</small></a><a class="call lava" href="#shout33" data-person="lava">
+    <time>06:48.8<small>S10　+3.8s</small></time><span class="cast">赤犬</span>
+    <b>大喷火！</b><span lang="ja">だいふんか！</span><small>1.1s　↘</small></a><a class="call ice" href="#shout34" data-person="ice">
+    <time>07:13.5<small>S10　+28.5s</small></time><span class="cast">青雉</span>
+    <b>冰——拳！</b><span lang="ja">アイス……グローブ！</span><small>1.4s　↘</small></a></div>
+ <p>同一轮流星火山持续落下、冰球继续收紧时，不重复喊招。第十天，库赞把最后一口气留给了「グローブ」。</p></details><section id="skills">
+ <div class="overline">对招索引　 /　剧本 V11</div>
+ <h2>十二招，二十二次攻防</h2>
+ <p>青雉八招，赤犬四招。双方有 14 次具名招式正面对拼，另有 8 次借地形和能力变化拆招。点右侧时间，直接读到交手那一拍。</p>
+ <a class="join go" href="#duel">连读决斗　00:45 – 08:10　↓</a><div class="switches" role="group" aria-label="按人物查看招式"><button type="button" data-show="all" aria-pressed="true">全部 12</button><button type="button" data-show="cold" aria-pressed="false">青雉 8</button><button type="button" data-show="hot" aria-pressed="false">赤犬 4</button><a href="#sources">统计范围与出处</a></div>
+ <div id="moves">
+ <div class="skill heading"><div>招式　/　原名</div><div>如何出手</div><div>交锋时间　/　对手如何接招</div></div>
+ <h3 class="sep cold">青雉　·　库赞 <small>08</small></h3><div class="skill cold" data-name="双棘矛">
+   <div class="name"><h3>双棘矛</h3><small lang="ja">アイス塊「両棘矛」</small></div>
+   <div class="intro9">双矛交叉。一支刺穿，另一支击尾改向。上可串走火雨，下可借喷口反弹，横飞封住瀑布。<small>漫画 397 话</small></div>
+   <div class="rivals"><a href="#c1" data-type="对拼" title="两支矛串走漫天岩弹，赤犬早把第三拳送进了海床。"><time>01:07.5</time> <span>流星火山</span><small>↘</small></a><a href="#c5" data-type="对拼" title="一矛劈开脚底喷口，一矛借反冲凿穿火雨。余弹把码头从海里顶成一座火山。"><time>02:17.4</time> <span>流星火山</span><small>↘</small></a><a href="#c11" data-type="对拼" title="双矛把岩浆退路封进瀑布。赤犬背对敌人出拳，借反冲横渡海峡，一肩把人轰进西崖。"><time>03:56.5</time> <span>大喷火</span><small>↘</small></a></div>
+  </div><div class="skill cold" data-name="冰河时代">
+   <div class="name"><h3>冰河时代</h3><small lang="ja">氷河時代</small></div>
+   <div class="intro9">拽住回卷的海尖，霜线从人手一路跑到天边。第二次把风暴里所有水柱冻成斜轨。<small>漫画 319 话</small></div>
+   <div class="rivals"><a href="#c2" data-type="对拼" title="库赞把卷过岛顶的海冻成一面闸。赤犬托着整片海往上再打一拳，五指扣住天。"><time>01:21.5</time> <span>大喷火</span><small>↘</small></a><a href="#c17" data-type="对拼" title="冰轨托起火雨，巨拳抵住冰轨。赤犬抬肘，库赞开翼。云海被捅穿，风眼里只剩救生圈落水。"><time>05:43</time> <span>大喷火</span><small>↘</small></a></div>
+  </div><div class="skill cold" data-name="冰冻时光胶囊">
+   <div class="name"><h3>冰冻时光胶囊</h3><small lang="ja">アイスタイムカプセル</small></div>
+   <div class="intro9">寒气顺着湿痕贴地追击。先逆着岩犬追到掌根，后来只封住黑壳，熔流仍在下面转弯。<small>漫画 397 话</small></div>
+   <div class="rivals"><a href="#c3" data-type="对拼" title="犬牙刚合拢，霜已经沿犬背攀回主人手上。碎成一场雨的库赞从下方游了回来。"><time>01:32.3</time> <span>犬啮红莲</span><small>↘</small></a><a href="#c13" data-type="反制" title="寒气封住熔河表皮。黑壳下，拇指悄悄给最细的那一股改了道。"><time>04:14.5</time> <span>熔岩暗渠</span><small>↘</small></a><a href="#c20" data-type="反制" title="俯瞰全岛，四条熔河先合，南边第五条拦住后路。合围的中心在库赞身后半步。"><time>06:21</time> <span>五道熔河</span><small>↘</small></a></div>
+  </div><div class="skill cold" data-name="冰球">
+   <div class="name"><h3>冰球</h3><small lang="ja">アイスBALL</small></div>
+   <div class="intro9">从山脚和云顶向中间合围，冻住整座喷发的山。再使时球口倒转，反被熔岩从里面灌满。<small>漫画 567 话</small></div>
+   <div class="rivals"><a href="#c6" data-type="对拼" title="赤犬贯穿七层冰，指尖只差一寸。拉远才看见，球里还冻着一整座喷发的山。"><time>02:42.5</time> <span>冥狗</span><small>↘</small></a><a href="#c7" data-type="续招" title="球壳挤扁一具空形。萨卡斯基已经掏空山根，连球带山滚向西岸。"><time>03:00</time> <span>熔岩潜行</span><small>↘</small></a><a href="#c21" data-type="对拼" title="第一夜的冰球又合上了。赤犬松开五指，把整座火山倒过来，喷口朝下。"><time>06:49</time> <span>大喷火</span><small>↘</small></a></div>
+  </div><div class="skill cold" data-name="冰军刀">
+   <div class="name"><h3>冰军刀</h3><small lang="ja">アイスサーベル</small></div>
+   <div class="intro9">叶上吐出刀锋，手腕翻转，冰刃顺山体裂缝长到峰顶。刀鸣掩护脚下的真正杀招。<small>漫画 320 话</small></div>
+   <div class="rivals"><a href="#c8" data-type="对拼" title="赤犬刺穿的是冰身。库赞从裂缝里面握住刀，让整座山从自己两侧滚过。"><time>03:08</time> <span>冥狗</span><small>↘</small></a><a href="#c12" data-type="反制" title="刀响，鞋跟擦地，冰脊翻海。第三次硬接时，赤犬听懂了第二声。"><time>04:07</time> <span>熔岩护臂</span><small>↘</small></a><a href="#c19" data-type="对拼" title="赤犬让出左肩挨刀，听见鞋跟擦地才动手。指尖直刺三条旧熔岩岬的交点。"><time>06:11</time> <span>冥狗</span><small>↘</small></a></div>
+  </div><div class="skill cold" data-name="暴雉嘴">
+   <div class="name"><h3>暴雉嘴</h3><small lang="ja">アイス塊「暴雉嘴」</small></div>
+   <div class="intro9">从整场暴雨中抽走水，化作巨雉。断翼借坠势挑穿犬颚，第二次主动收翼放过火雨。<small>漫画 572 话</small></div>
+   <div class="rivals"><a href="#c9" data-type="对拼" title="岩犬咬碎左翼。库赞把右翼也送进去，卡住下颌，借下坠的重量把山谷劈成海峡。"><time>03:27</time> <span>犬啮红莲</span><small>↘</small></a><a href="#c16" data-type="对拼" title="这次左翼在咬合前自己收起。绕岛追来的火雨一颗没落下，全飞回了右岸。"><time>05:38.4</time> <span>流星火山</span><small>↘</small></a></div>
+  </div><div class="skill cold" data-name="冰拳">
+   <div class="name"><h3>冰拳</h3><small lang="ja">氷拳（アイスグローブ）</small></div>
+   <div class="intro9">冰在指骨上贴紧。先用拳压掀起一圈海，再用仅存的脚抵住整片冰架发力。<small>漫画 1087 话</small></div>
+   <div class="rivals"><a href="#c14" data-type="对拼" title="柱心只剩纸薄的一线白。声响追上海军军舰时，岛外一圈海已经站了起来。"><time>05:17</time> <span>大喷火</span><small>↘</small></a><a href="#c22" data-type="反制" title="左脚没能踏出第三声。右脚跟一扣，西岸冰山一座接一座撞上他的拳头。"><time>07:15</time> <span>熔岩护臂</span><small>↘</small></a></div>
+  </div><div class="skill cold" data-name="冰冻时刻">
+   <div class="name"><h3>冰冻时刻</h3><small lang="ja">アイスタイム</small></div>
+   <div class="intro9">以碎臂抱紧对方的身体，寒气从肋下爬到下颌，接触的水墙也一同冻结。<small>漫画 320 话</small></div>
+   <div class="rivals"><a href="#c15" data-type="对拼" title="库赞抱住对手冻住环海巨浪。赤犬从自己空掉的肘窝脱身，朝冰环打出一个针孔。"><time>05:24</time> <span>冥狗</span><small>↘</small></a></div>
+  </div>
+ <h3 class="sep hot">赤犬　·　萨卡斯基 <small>04</small></h3><div class="skill hot" data-name="流星火山">
+   <div class="name"><h3>流星火山</h3><small lang="ja">流星火山</small></div>
+   <div class="intro9">交替向云端抛拳，翻顶后如火雨坠落。低发先打海床，再使时借风绕岛追背。<small>漫画 564 话</small></div>
+   <div class="rivals"><a href="#c1" data-type="对拼" title="两支矛串走漫天岩弹，赤犬早把第三拳送进了海床。"><time>01:07.5</time> <span>双棘矛</span><small>↘</small></a><a href="#c5" data-type="对拼" title="一矛劈开脚底喷口，一矛借反冲凿穿火雨。余弹把码头从海里顶成一座火山。"><time>02:17.4</time> <span>双棘矛</span><small>↘</small></a><a href="#c16" data-type="对拼" title="这次左翼在咬合前自己收起。绕岛追来的火雨一颗没落下，全飞回了右岸。"><time>05:38.4</time> <span>暴雉嘴</span><small>↘</small></a></div>
+  </div><div class="skill hot" data-name="大喷火">
+   <div class="name"><h3>大喷火</h3><small lang="ja">大噴火</small></div>
+   <div class="intro9">黑壳叠压，拳心高热。上挑托海，反打山壁抢身位，末次张手沿球壁改向。<small>漫画 554 话</small></div>
+   <div class="rivals"><a href="#c2" data-type="对拼" title="库赞把卷过岛顶的海冻成一面闸。赤犬托着整片海往上再打一拳，五指扣住天。"><time>01:21.5</time> <span>冰河时代</span><small>↘</small></a><a href="#c4" data-type="反制" title="冰板逐层架高拳路。赤犬就着冰板做炮膛，让整顶冰天长满火山口。"><time>01:52</time> <span>层冰偏转</span><small>↘</small></a><a href="#c11" data-type="对拼" title="双矛把岩浆退路封进瀑布。赤犬背对敌人出拳，借反冲横渡海峡，一肩把人轰进西崖。"><time>03:56.5</time> <span>双棘矛</span><small>↘</small></a><a href="#c14" data-type="对拼" title="柱心只剩纸薄的一线白。声响追上海军军舰时，岛外一圈海已经站了起来。"><time>05:17</time> <span>冰拳</span><small>↘</small></a><a href="#c17" data-type="对拼" title="冰轨托起火雨，巨拳抵住冰轨。赤犬抬肘，库赞开翼。云海被捅穿，风眼里只剩救生圈落水。"><time>05:43</time> <span>冰河时代</span><small>↘</small></a><a href="#c21" data-type="对拼" title="第一夜的冰球又合上了。赤犬松开五指，把整座火山倒过来，喷口朝下。"><time>06:49</time> <span>冰球</span><small>↘</small></a></div>
+  </div><div class="skill hot" data-name="犬啮红莲">
+   <div class="name"><h3>犬啮红莲</h3><small lang="ja">犬噛紅蓮</small></div>
+   <div class="intro9">岩脊连成犬身，攻击先追真人，再咬翼根，最后被冰壁上的倒影带偏。<small>TV 477 集命名</small></div>
+   <div class="rivals"><a href="#c3" data-type="对拼" title="犬牙刚合拢，霜已经沿犬背攀回主人手上。碎成一场雨的库赞从下方游了回来。"><time>01:32.3</time> <span>冰冻时光胶囊</span><small>↘</small></a><a href="#c9" data-type="对拼" title="岩犬咬碎左翼。库赞把右翼也送进去，卡住下颌，借下坠的重量把山谷劈成海峡。"><time>03:27</time> <span>暴雉嘴</span><small>↘</small></a><a href="#c18" data-type="反制" title="岩犬追着倒影咬穿冰墙，库赞藏在薄冰下掀翻了半条山脊。"><time>06:02.5</time> <span>弧形冰镜</span><small>↘</small></a></div>
+  </div><div class="skill hot" data-name="冥狗">
+   <div class="name"><h3>冥狗</h3><small lang="ja">冥狗（めいごう）</small></div>
+   <div class="intro9">熔岩沿肩臂急刺，压成一线热锋。先穿冰层，后穿山体，最后埋入三道熔岩岬的交点。<small>漫画 575 话</small></div>
+   <div class="rivals"><a href="#c6" data-type="对拼" title="赤犬贯穿七层冰，指尖只差一寸。拉远才看见，球里还冻着一整座喷发的山。"><time>02:42.5</time> <span>冰球</span><small>↘</small></a><a href="#c8" data-type="对拼" title="赤犬刺穿的是冰身。库赞从裂缝里面握住刀，让整座山从自己两侧滚过。"><time>03:08</time> <span>冰军刀</span><small>↘</small></a><a href="#c15" data-type="对拼" title="库赞抱住对手冻住环海巨浪。赤犬从自己空掉的肘窝脱身，朝冰环打出一个针孔。"><time>05:24</time> <span>冰冻时刻</span><small>↘</small></a><a href="#c19" data-type="对拼" title="赤犬让出左肩挨刀，听见鞋跟擦地才动手。指尖直刺三条旧熔岩岬的交点。"><time>06:11</time> <span>冰军刀</span><small>↘</small></a></div>
+  </div></div>
+ <p class="sub9">时间指剧本里的对招点。同一招若跨段持续，分别列出两次变化。第 7 次是冰球继续收紧。见闻色预判、武装色防御、自然系元素化和地形变化另写在动作中。</p>
+ <details class="notes9"><summary>从演出分析到剧本<span>三处关键变化</span></summary>
+ <p><a href="#c2">01:21.5　仰拍沉船的龙骨</a>　外海是第二道海平线，港底是悬在天上的船底。赤犬顶起冰天，顺势攀了上去。</p>
+ <p><a href="#c9">03:27　那片左翼</a>　第一次犬牙咬住左翼。到<a href="#c16">第九夜</a>，库赞却自己收了翼，追兵沿着原路扑回主人身上。</p>
+ <p><a href="#c12">04:07　等第三声</a>　铛、沙、轰。第十日只听到两声，<a href="#c20">左脚已经锁死</a>。等到库赞换右脚，<a href="#c22">西岸的冰架才撞上来</a>。</p>
+ <p><a href="../../04_segment_trials/duel-v08-models-p30/study.html">打开《日本动漫打斗演出深度分析》 ↗</a></p></details>
+ </section><article id="S01" data-combat="0"><header><div><em>S01　/　00:00 — 00:45　·　45 秒</em><h2>松手 · 最后一艘船</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S01">看试拍 ↗</a> <a class="go" href="#promptS01">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F01a1_D01.png" target="_blank" data-caption="00:00 · 引绳上的水珠"><img alt="外港向右离岸，细麻绳压在粗缆下。" src="../../06_panels/storyboard_v05_03/F01a1_D01.png"><i>首　00:00</i></a><figcaption><b>引绳上的水珠</b><span>外港向右离岸，细麻绳压在粗缆下。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F03a3_D03.png" target="_blank" data-caption="00:45 · 望向下一座岛"><img alt="军舰退出决斗区，萨卡斯基朝右握拳。" src="../../06_panels/storyboard_v05_03/F03a3_D03.png"><i>尾　00:45</i></a><figcaption><b>望向下一座岛</b><span>军舰退出决斗区，萨卡斯基朝右握拳。</span></figcaption></figure></div><div class="hits"><p class="quiet">一条引绳留住了最后一艘撤离军舰。两位即将争夺元帅之位的大将在救人时分毫不差。等船开远，库赞才问起那艘没能回来的避难船。</p></div>
+  <details><summary>V11 剧本　D01 / D02　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D01">D01　松手</a><small>外景 · 庞克哈萨德外港 · 第一日清晨</small></h3><p><time>00:00</time><span>水珠沿锈桩旁的麻绳往下跑，在最低处停住。拉开。左岸，两件白大衣并排迎风。右边，最后一艘军舰正撤离决斗区。船尾水兵探出白栏看岸上，手里的黄麻绳漏收了半圈。远处，一道涌浪穿过防波堤。</span></p><p class="line"><time></time><span>水兵「那两位……谁赢了谁当元帅？」</span></p><p><time>00:02.3</time><span>最后一双靴子跨过船舷，落在甲板上。卫兵伸手一扳。空跳板绕船侧铰轴翻起，贴舷落锁。水兵这才低头。</span></p><p class="line"><time></time><span>水手长（画外）「看决斗呢！最后一艘船了，收绳！」</span></p><p><time>00:04.6</time><span>短笛。黑轮胎向右离开岸桩。粗缆已解，细引绳的岸头却卡在桩脚崩口里。切回白栏。同一只松绳眼从水兵左掌滑下，他右手捞空，五指穿过绳眼，圈落到右袖上。</span></p><p><time>00:06.4</time><span>船还在走。先是绳腹拉直，接着袖下的滑结收上来。绳和布之间那弯天光越来越细，灭了。卷袖两边挤出白褶。右肘猛地扯直，肩撞栏，左手抠掉一片白漆。</span></p><p><time>00:08</time><span>水兵吸不到气，第二口才喊出来。轮机声顿低，船还在滑。</span></p><p class="line"><time></time><span>水兵「等一下！」</span></p><p><time>00:09.5</time><span>库赞沿绳看船底，萨卡斯基看水兵的肩。两道白影已过锈桩，身后六步积水这才炸开。</span></p><p><time>00:10.5</time><span>库赞翻下岸梯，左手扣梯，鞋底蹬住横档。右指点水。一粒飞沫悬住。银线擦着浪背窜到船底，厚冰把船尾和石岸连成一体。黑轮胎不动了。余波追上来，浪唇冻在白帽上方。</span></p><p><time>00:12.6</time><span>萨卡斯基贴冰横刹，靴底卡住轮胎下的冰棱。探身过栏，左掌托住水兵右肘，往岸回送半掌。绳腹松垂。水兵刚吐出气，头顶咔地一声，整道冰檐连根折下。</span></p><p><time>00:14</time><span>阴影盖眼。赤犬脚跟碾进冰面，拧腰送肩，右拳的黑壳下亮起四道橙线。斜上挑。拳锋压在冰檐外缘，冰里先透出红，重击声随后才到。断冰翻出船舷。左手一寸没挪。</span></p><p><time>00:16.6</time><span>热光收尽。黑手套捏住垂下的绳腹，攥断。岸侧长头落冰，袖侧短尾留在滑结下。保持同一侧景，绳眼仍只有一个。</span></p><p><time>00:18.7</time><span>他用右拇指把滑结往回顶。水兵并指，自己往船里抽手。松圈滑过腕骨、指节、中指尖，和手隔开一道蓝水，才掉在冰上。</span></p><p><time>00:21</time><span>赤犬的右掌在水兵掌下摊开。四指跟着伸直，小指还蜷着。他等。小指终于抬起，他才撤掉托肘的左手。</span></p><p class="line"><time></time><span>萨卡斯基「手指。动给我看。」</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D02">D02　四天</a><small>外景 · 岸梯旁 · 第一日清晨</small></h3><p><time>00:24</time><span>赤犬蹬回左岸。库赞见他落稳才攀梯上岸。冰台从船侧剥落，轮机重新加速。右船尾，水兵左手扶正帽子，转身朝画左，方才被勒的右手颤了一下，稳稳举到眉边。</span></p><p><time>00:27</time><span>从水兵右肩后看。赤犬还礼，库赞抬抬滴水的手。直到两人的手都举起来，水兵才放下手，退回白栏里。</span></p><p><time>00:29</time><span>赤犬挑出手套缝里的一根麻丝，看着它笑了一声。</span></p><p class="line"><time></time><span>萨卡斯基「战国先生推你当元帅，你躲了他三天。」</span></p><p><time>00:32.1</time><span>库赞折起拇指，懒洋洋地朝他举了四根手指。</span></p><p class="line"><time></time><span>库赞「四天。」</span></p><p><time>00:33.5</time><span>手放下来。刚才四指遮着的地方，只剩一条越来越细的白尾流。汽笛拖长。库赞嘴角还挂着笑，眼睛已经不笑了。</span></p><p class="line"><time></time><span>库赞「我问一句。你答得好，我就退出。」</span></p><p><time>00:37.2</time><span>从两人身后移到侧面。库赞在画右，回头看左边的人。他拧了一下湿袖口，水落在刚才那片白漆旁。</span></p><p class="line"><time></time><span>库赞「奥哈拉。就因为船上可能有学者，你连避难船也打沉了。」</span></p><p><time>00:41.7</time><span>萨卡斯基的视线越过那艘船，停在海平线上另一座岛。手套上的麻丝被风带走，拇指扣紧。</span></p><p class="line"><time></time><span>萨卡斯基「放跑一个，下座岛怎么办？」</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS01"><summary>S01　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/storyboard_v05_03/F01a1_D01.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/storyboard_v05_03/F03a3_D03.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=1">打开 S01 的正式分段与参考图 ↗</a><textarea readonly aria-label="S01 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+一条引绳留住了最后一艘撤离军舰。两位即将争夺元帅之位的大将在救人时分毫不差。等船开远，库赞才问起那艘没能回来的避难船。
+画左是锈桩和银梯，画右是白船尾，水兵一直在黑轮胎正上方的白栏内。成年水兵短黑发，白帽微歪，深蓝领巾，双袖各卷两折。一股黄麻绳只有一个活动绳眼。收绳时不切反打，白栏缺漆处和袖下滑结始终入画。两位大将都披白色金肩章大衣。库赞绿眼罩在额头，紫衬衫、黄领带、白马甲。萨卡斯基白帽、黑手套、左胸粉玫瑰。开场细引绳压在粗缆下。先听见求停，才见两人启动。
+外景 · 庞克哈萨德外港 · 第一日清晨
+【0 秒】水珠沿锈桩旁的麻绳往下跑，在最低处停住。拉开。左岸，两件白大衣并排迎风。右边，最后一艘军舰正撤离决斗区。船尾水兵探出白栏看岸上，手里的黄麻绳漏收了半圈。远处，一道涌浪穿过防波堤。
+水兵「あの二人……勝った方がげんすいに？」
+【2.3 秒】最后一双靴子跨过船舷，落在甲板上。卫兵伸手一扳。空跳板绕船侧铰轴翻起，贴舷落锁。水兵这才低头。
+水手长（画外）「決闘見物か！ 最後の船だ。綱を取れ！」
+【4.6 秒】短笛。黑轮胎向右离开岸桩。粗缆已解，细引绳的岸头却卡在桩脚崩口里。切回白栏。同一只松绳眼从水兵左掌滑下，他右手捞空，五指穿过绳眼，圈落到右袖上。
+【6.4 秒】船还在走。先是绳腹拉直，接着袖下的滑结收上来。绳和布之间那弯天光越来越细，灭了。卷袖两边挤出白褶。右肘猛地扯直，肩撞栏，左手抠掉一片白漆。
+【8 秒】水兵吸不到气，第二口才喊出来。轮机声顿低，船还在滑。
+水兵「待ってください！」
+【9.5 秒】库赞沿绳看船底，萨卡斯基看水兵的肩。两道白影已过锈桩，身后六步积水这才炸开。
+【10.5 秒】库赞翻下岸梯，左手扣梯，鞋底蹬住横档。右指点水。一粒飞沫悬住。银线擦着浪背窜到船底，厚冰把船尾和石岸连成一体。黑轮胎不动了。余波追上来，浪唇冻在白帽上方。
+【12.6 秒】萨卡斯基贴冰横刹，靴底卡住轮胎下的冰棱。探身过栏，左掌托住水兵右肘，往岸回送半掌。绳腹松垂。水兵刚吐出气，头顶咔地一声，整道冰檐连根折下。
+【14 秒】阴影盖眼。赤犬脚跟碾进冰面，拧腰送肩，右拳的黑壳下亮起四道橙线。斜上挑。拳锋压在冰檐外缘，冰里先透出红，重击声随后才到。断冰翻出船舷。左手一寸没挪。
+【16.6 秒】热光收尽。黑手套捏住垂下的绳腹，攥断。岸侧长头落冰，袖侧短尾留在滑结下。保持同一侧景，绳眼仍只有一个。
+【18.7 秒】他用右拇指把滑结往回顶。水兵并指，自己往船里抽手。松圈滑过腕骨、指节、中指尖，和手隔开一道蓝水，才掉在冰上。
+【21 秒】赤犬的右掌在水兵掌下摊开。四指跟着伸直，小指还蜷着。他等。小指终于抬起，他才撤掉托肘的左手。
+萨卡斯基「指だ。動かしてみろ。」
+外景 · 岸梯旁 · 第一日清晨
+【24 秒】赤犬蹬回左岸。库赞见他落稳才攀梯上岸。冰台从船侧剥落，轮机重新加速。右船尾，水兵左手扶正帽子，转身朝画左，方才被勒的右手颤了一下，稳稳举到眉边。
+【27 秒】从水兵右肩后看。赤犬还礼，库赞抬抬滴水的手。直到两人的手都举起来，水兵才放下手，退回白栏里。
+【29 秒】赤犬挑出手套缝里的一根麻丝，看着它笑了一声。
+萨卡斯基「センゴクさんがげんすいに推したら、みっかも逃げたのう。」
+【32.1 秒】库赞折起拇指，懒洋洋地朝他举了四根手指。
+库赞「よっかだよ。」
+【33.5 秒】手放下来。刚才四指遮着的地方，只剩一条越来越细的白尾流。汽笛拖长。库赞嘴角还挂着笑，眼睛已经不笑了。
+库赞「一つ聞かせろ。答え次第で、おれが降りる。」
+【37.2 秒】从两人身后移到侧面。库赞在画右，回头看左边的人。他拧了一下湿袖口，水落在刚才那片白漆旁。
+库赞「オハラで、学者がいるかもしれねェってだけで、避難船を沈めたな。」
+【41.7 秒】萨卡斯基的视线越过那艘船，停在海平线上另一座岛。手套上的麻丝被风带走，拇指扣紧。
+萨卡斯基「一人逃がせば、次の島はどうなるんじゃ。」
+收在：萨卡斯基朝画右望过黑手套，看向军舰后方的小岛。拇指最后扣住拳头。汽笛渐远。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><div id="readerbar" hidden><a href="#calls" id="endread">←　喊招台词</a><span>连读决斗　·　00:45 — 08:10</span><button id="exitread">恢复图文</button></div><article id="S02" data-combat="1"><header><div><em>S02　/　00:45 — 01:30　·　45 秒</em><h2>海在头顶</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S02">看试拍 ↗</a> <a class="go" href="#promptS02">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F03a3_D03.png" target="_blank" data-caption="00:45 · 望向下一座岛"><img alt="军舰退出决斗区，萨卡斯基朝右握拳。" src="../../06_panels/storyboard_v05_03/F03a3_D03.png"><i>首　00:45</i></a><figcaption><b>望向下一座岛</b><span>军舰退出决斗区，萨卡斯基朝右握拳。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/duel_v11/sea.png" target="_blank" data-caption="01:30 · 海在头顶"><img alt="港底抬头能见到沉船龙骨。岸上的拳头托住整片海。" src="../../06_panels/duel_v11/sea.png"><i>尾　01:30</i></a><figcaption><b>海在头顶</b><span>港底抬头能见到沉船龙骨。岸上的拳头托住整片海。</span></figcaption></figure></div><div class="hits"><a class="hit" href="#c1"><time>01:07.5</time><strong>01　双棘矛 × 流星火山</strong><span>两支矛串走漫天岩弹，赤犬早把第三拳送进了海床。</span></a><a class="hit" href="#c2"><time>01:21.5</time><strong>02　冰河时代 × 大喷火</strong><span>库赞把卷过岛顶的海冻成一面闸。赤犬托着整片海往上再打一拳，五指扣住天。</span></a></div>
+  <details><summary>V11 剧本　D03 / D04　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D03">D03　过了堤再打</a><small>外景 · 外港岔口与两岸桥台 · 第一日清晨</small></h3><p><time>00:45</time><span>特写，黑手套的食指勾着。焦点穿过指弯，最后那条军舰离防波堤尽头还差半个船身。</span></p><p class="line"><time></time><span>库赞「追啊。你有军舰。」</span></p><p><time>00:47.5</time><span>库赞摘下眼罩指向白尾流。还是刚才纠正天数的口气。</span></p><p class="line"><time></time><span>库赞「再来一次，你还开炮吗？」</span></p><p><time>00:50.6</time><span>萨卡斯基瞥了一眼船尾。刚才那个白帽子还在长久地向岸上挥手。</span></p><p class="line"><time></time><span>萨卡斯基「会。」</span></p><p><time>00:51.9</time><span>库赞把眼罩收进内袋。岸梯上方两只铁钩焊在同一段横栏上。他挂好大衣，紫衬里卷了个角。手抹过去，没抹平。</span></p><p class="line"><time></time><span>库赞「那我就不能让你当元帅了。」</span></p><p><time>00:55.6</time><span>萨卡斯基把帽子扣到第二只钩上，再拿大衣盖住。两件空袖子朝同一边飘。他先迈步，却伸出左臂拦了库赞一下。</span></p><p class="line"><time></time><span>萨卡斯基「输的人，退出。」</span></p><p><time>00:58</time><span>库赞低头看那条胳膊。船尾没入外堤背后，汽笛变闷。手放了下去。</span></p><p><time>00:59</time><span>从正上方向上拔。两人从岔口往相反方向蹬出去。沿桥一排排路灯先后弯腰，中间那两滩足印溅起的水还没落地。</span></p><p><time>01:02</time><span>拉到能看全两公里跨海桥。两岸起重机林立，找不到人。很近的一声答话。</span></p><p class="line"><time></time><span>库赞「好。」</span></p><p><time>01:03.7</time><span>切右岸。萨卡斯基沉下右肩。切左岸。库赞双手还在裤袋里。他身后的整排窗户同时映出红光。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D04">D04　海在头顶</a><small>外景 · 跨海桥、外海军舰与旧航道 · 第一日朝阳</small></h3><p><time>01:05</time><span>萨卡斯基左、右两拳交替上冲。镜头跟着第二拳升到云上，几十颗燃着的黑拳已排成弧，第一排翻过最高点。喊到尾音，他忽然压低拳口。</span></p><p class="line utterance lava" id="shout1"><time>1.9s</time><span><b>萨卡斯基「流星——火山！」</b><span class="said" lang="ja">りゅうせい……かざん！</span></span></p><p id="c1"><time>01:07.5</time><span><b class="mark">对拼 01　双棘矛 × 流星火山</b>左岸。库赞的两指刚离开裤袋，两支蓝矛已经从桥下超越他。一支串穿落拳，另一支横撞矛尾。整串火山弹贴着云底横扫，擦亮半边天。</span></p><p class="line utterance ice" id="shout2"><time>2.3s</time><span><b>库赞「冰块——双棘矛！」</b><span class="said" lang="ja">アイスブロック……パルチザン！</span></span></p><p><time>01:10</time><span>赤犬没抬头。第三拳在海面下急行，沿途浮标从右往左挨个沉没。库赞看见自己脚下那只也沉了。瞳孔一缩。</span></p><p><time>01:12.5</time><span>外堤之外，白帽水兵刚要放下望远镜。镜里，岛后多了一条海平线。那条线还在往上走。</span></p><p><time>01:14</time><span>镜头掉进骤然露底的旧航道。海床鼓爆，巨浪越过塔吊往回卷，卷走了港底一艘锈穿的沉船。头顶变黑。整片海朝左岸兜头扣下。</span></p><p><time>01:16</time><span>库赞一步踏出桥沿，一手勾住回卷的浪尖，五指猛合。白线顺弧面跑完一整圈，最后一湾海水在他睫毛前停住。人吊在冰天底下，朝右一甩手。</span></p><p class="line utterance ice" id="shout3"><time>1.7s</time><span><b>库赞「冰河——时代！」</b><span class="said" lang="ja">アイス……エイジ！</span></span></p><p><time>01:18.5</time><span>冰层沿右岸压下，最高的吊臂先弯，紧接着十几台一起跪倒。冰里那艘沉船的螺旋桨，比桥上的人还高出半片天。</span></p><p><time>01:20.2</time><span>萨卡斯基两脚犁开桥面，几乎坐到脚跟。喉头一滚，声音和右拳一起拔高。右岸从烟囱后升起一条通红的山脉，抡了上去。</span></p><p class="line utterance lava" id="shout4"><time>1.2s</time><span><b>萨卡斯基「大——喷火！」</b><span class="said" lang="ja">だい……ふんか！</span></span></p><p id="c2"><time>01:21.5</time><span><b class="mark">对拼 02　冰河时代 × 大喷火</b>拳面抵住冰天。停三格。没有爆光。先是拳峰上的黑壳挤得层层叠起，然后沉船舷窗从船首一路碎到船尾。</span></p><p><time>01:24</time><span>从战舰望回去。整顶海又往上跳了一次。水兵下意识缩脖子，半拍后冲击才把镜筒磕上他的帽檐。</span></p><p><time>01:27</time><span>回到裸露的港底，仰看两岸。巨拳竖撑冰盖，裂纹透出朝阳。碎冰落尽，巨拳的五根指头忽然分开，扣住裂口。库赞抬眼。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS02"><summary>S02　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/storyboard_v05_03/F03a3_D03.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/duel_v11/sea.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=2">打开 S02 的正式分段与参考图 ↗</a><textarea readonly aria-label="S02 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+一艘军舰刚驶过堤口，两个人便分赴两岸。前两拳夺走库赞的视线，真正的一拳把海从脚底掀起来。
+开战后相距两公里，只让能力跨过海湾。先给远处舰上水兵看第二道海平线，接裸露港底仰拍，沉船与吊机同框定高。扣住浪尖、压下冰天、山拳上冲依次看清。岸梯外侧是避风港，不在抬起的内湾里。 两人从第二段挂衣后不再戴帽或披大衣。库赞紫衬衫白马甲黄领带，赤犬花领红西装黑手套。 本段喊招按段内秒数安排，赤犬20–21.9，青雉22.5–24.8，青雉31–32.7，赤犬35.2–36.4。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。
+承接上段：萨卡斯基朝画右望过黑手套，看向军舰后方的小岛。拇指最后扣住拳头。汽笛渐远。
+外景 · 外港岔口与两岸桥台 · 第一日清晨
+【0 秒】特写，黑手套的食指勾着。焦点穿过指弯，最后那条军舰离防波堤尽头还差半个船身。
+库赞「追えばいい。軍艦があるだろ。」
+【2.5 秒】库赞摘下眼罩指向白尾流。还是刚才纠正天数的口气。
+库赞「もう一度あの時に戻っても、撃つのか。」
+【5.6 秒】萨卡斯基瞥了一眼船尾。刚才那个白帽子还在长久地向岸上挥手。
+萨卡斯基「撃つ。」
+【6.9 秒】库赞把眼罩收进内袋。岸梯上方两只铁钩焊在同一段横栏上。他挂好大衣，紫衬里卷了个角。手抹过去，没抹平。
+库赞「なら、お前を元帥にはさせられねェな。」
+【10.6 秒】萨卡斯基把帽子扣到第二只钩上，再拿大衣盖住。两件空袖子朝同一边飘。他先迈步，却伸出左臂拦了库赞一下。
+萨卡斯基「負けた方が降りる。」
+【13 秒】库赞低头看那条胳膊。船尾没入外堤背后，汽笛变闷。手放了下去。
+【14 秒】从正上方向上拔。两人从岔口往相反方向蹬出去。沿桥一排排路灯先后弯腰，中间那两滩足印溅起的水还没落地。
+【17 秒】拉到能看全两公里跨海桥。两岸起重机林立，找不到人。很近的一声答话。
+库赞「ああ。」
+【18.7 秒】切右岸。萨卡斯基沉下右肩。切左岸。库赞双手还在裤袋里。他身后的整排窗户同时映出红光。
+外景 · 跨海桥、外海军舰与旧航道 · 第一日朝阳
+【20 秒】萨卡斯基左、右两拳交替上冲。镜头跟着第二拳升到云上，几十颗燃着的黑拳已排成弧，第一排翻过最高点。喊到尾音，他忽然压低拳口。
+萨卡斯基「りゅうせい……かざん！」
+【22.5 秒】左岸。库赞的两指刚离开裤袋，两支蓝矛已经从桥下超越他。一支串穿落拳，另一支横撞矛尾。整串火山弹贴着云底横扫，擦亮半边天。
+库赞「アイスブロック……パルチザン！」
+【25 秒】赤犬没抬头。第三拳在海面下急行，沿途浮标从右往左挨个沉没。库赞看见自己脚下那只也沉了。瞳孔一缩。
+【27.5 秒】外堤之外，白帽水兵刚要放下望远镜。镜里，岛后多了一条海平线。那条线还在往上走。
+【29 秒】镜头掉进骤然露底的旧航道。海床鼓爆，巨浪越过塔吊往回卷，卷走了港底一艘锈穿的沉船。头顶变黑。整片海朝左岸兜头扣下。
+【31 秒】库赞一步踏出桥沿，一手勾住回卷的浪尖，五指猛合。白线顺弧面跑完一整圈，最后一湾海水在他睫毛前停住。人吊在冰天底下，朝右一甩手。
+库赞「アイス……エイジ！」
+【33.5 秒】冰层沿右岸压下，最高的吊臂先弯，紧接着十几台一起跪倒。冰里那艘沉船的螺旋桨，比桥上的人还高出半片天。
+【35.2 秒】萨卡斯基两脚犁开桥面，几乎坐到脚跟。喉头一滚，声音和右拳一起拔高。右岸从烟囱后升起一条通红的山脉，抡了上去。
+萨卡斯基「だい……ふんか！」
+【36.5 秒】拳面抵住冰天。停三格。没有爆光。先是拳峰上的黑壳挤得层层叠起，然后沉船舷窗从船首一路碎到船尾。
+【39 秒】从战舰望回去。整顶海又往上跳了一次。水兵下意识缩脖子，半拍后冲击才把镜筒磕上他的帽檐。
+【42 秒】回到裸露的港底，仰看两岸。巨拳竖撑冰盖，裂纹透出朝阳。碎冰落尽，巨拳的五根指头忽然分开，扣住裂口。库赞抬眼。
+收在：从港底仰看，锈船冻在左上，巨拳托住右半片天。两人缩成桥上的两个点。裂纹抵达指关节。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S03" data-combat="1"><header><div><em>S03　/　01:30 — 02:15　·　45 秒</em><h2>在海底仰泳</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S03">看试拍 ↗</a> <a class="go" href="#promptS03">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/duel_v11/sea.png" target="_blank" data-caption="01:30 · 海在头顶"><img alt="港底抬头能见到沉船龙骨。岸上的拳头托住整片海。" src="../../06_panels/duel_v11/sea.png"><i>首　01:30</i></a><figcaption><b>海在头顶</b><span>港底抬头能见到沉船龙骨。岸上的拳头托住整片海。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F07a1_D07.png" target="_blank" data-caption="02:15 · 月下火雨"><img alt="岩拳砸断桥面。下一拍从同一缺口看见脚底还有一轮火光。" src="../../06_panels/storyboard_v05_03/F07a1_D07.png"><i>尾　02:15</i></a><figcaption><b>月下火雨</b><span>岩拳砸断桥面。下一拍从同一缺口看见脚底还有一轮火光。</span></figcaption></figure></div><div class="hits"><a class="hit" href="#c3"><time>01:32.3</time><strong>03　冰冻时光胶囊 × 犬啮红莲</strong><span>犬牙刚合拢，霜已经沿犬背攀回主人手上。碎成一场雨的库赞从下方游了回来。</span></a><a class="hit" href="#c4"><time>01:52</time><strong>04　层冰偏转 × 大喷火</strong><span>冰板逐层架高拳路。赤犬就着冰板做炮膛，让整顶冰天长满火山口。</span></a></div>
+  <details><summary>V11 剧本　D05 / D06　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D05">D05　在海底仰泳</a><small>外景 · 倒海下方与锈船残骸 · 第一日上午</small></h3><p><time>01:30</time><span>接那只大手。萨卡斯基把整条岩臂当攀索，抽身没进熔浆，沿手背冲上去。裂口边先露出他咬紧的牙。</span></p><p><time>01:31.1</time><span>他翻腕一拧。扣进冰里的指节接连炸开，连成一排獠牙。黑红长吻贴着冰天底面奔向倒悬的白衣人。</span></p><p class="line utterance lava" id="shout5"><time>1.4s</time><span><b>萨卡斯基「犬啮红莲！」</b><span class="said" lang="ja">いぬがみぐれん！</span></span></p><p id="c3"><time>01:32.3</time><span><b class="mark">对拼 03　冰冻时光胶囊 × 犬啮红莲</b>库赞脚下的冰先碎了。犬口把他的上半身和半截船楼一口叼走。牙缝里一只冰雕的眼睛还留在原处。</span></p><p><time>01:32.8</time><span>眼睛碎成盐粒。喊声从岩犬身后追上来。一缕寒气早沿犬身熔出的水沟逆行，钻进萨卡斯基还扣着冰的手腕。</span></p><p class="line utterance ice" id="shout6"><time>1.9s</time><span><b>库赞「冰冻时光胶囊！」</b><span class="said" lang="ja">アイスタイムカプセル！</span></span></p><p><time>01:35</time><span>赤犬半身探出犬背，手已冻死在天上。坠落的水珠逐颗长出手指、衣褶、卷发。库赞从下往上倒着游过来，手掌直取他的脸。</span></p><p><time>01:38</time><span>赤犬猛咬牙，把手腕化成岩浆留在冰里。脚下喷出的岩浆断开，身体直坠。上方的蓝手扑空，手指顺势转向下方。冻住的犬身沿中线劈开。</span></p><p><time>01:41</time><span>港底固定低机位。整条冻硬的犬颚紧追坠下的人，像一座山倒栽下来。萨卡斯基在空中翻身，双腿化作两股喷流，横移出牙缝。</span></p><p><time>01:44</time><span>犬牙插进旧船坞，地面翘起。两侧仓库顶浪一样起伏。赤犬沿掀起的斜面冲回右岸，转身，左手接住刚凝回来的右腕。</span></p><p><time>01:47</time><span>仰角。库赞从裂口跃回冰面。光从他脚下斜照下来。萨卡斯基顺着那道光看见冰层最薄的一线。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D06">D06　火山口朝哪边开</a><small>外景 · 港上冰穹与云层 · 第一日午后至入夜</small></h3><p><time>01:49</time><span>右岸。萨卡斯基蹬碎脚下的斜坡，拧肩直送右拳。新生的拳头比刚才小得多，起初只融穿一个圆孔。孔里映出库赞的脸。</span></p><p class="line utterance lava" id="shout7"><time>1.2s</time><span><b>萨卡斯基「大喷火！」</b><span class="said" lang="ja">だいふんか！</span></span></p><p id="c4"><time>01:52</time><span><b class="mark">对拼 04　层冰偏转 × 大喷火</b>库赞脚掌斜碾。脚下几十层透明冰板依次掀起，像百叶窗逐片合拢。拳尖撞穿头一片，第二片把它托高。第三片上已经看不到拳头。</span></p><p><time>01:55</time><span>冰面突然安静。库赞低头。每片冰板底下都有一条越来越亮的红线，尽头全指着他的背。</span></p><p><time>01:58</time><span>远景锁住那艘冻船。赤犬收拳。留在夹层里的熔岩一齐冲出，整片冰盖变成朝上喷发的火山群。船头被削走，船尾还没来得及倾。</span></p><p><time>02:01</time><span>追着库赞被炸散的白影上云。云顶清亮得刺眼。几片冰屑重新拼出一只手，手拖出身体。他摸了一把脸，指腹一道红。</span></p><p><time>02:04</time><span>从他肩后俯冲。一排排喷口正顺着冰板转向，把他能落脚的地方逐一封死。偏偏桥心留着一块月牙形的黑。</span></p><p><time>02:07</time><span>深井底般的右岸。赤犬左拳右拳接连灌入冰下的喷口。每一下回声都从另一个地方传来。最后一声拖长到云顶。</span></p><p class="line utterance lava" id="shout8"><time>1.7s</time><span><b>萨卡斯基「流星火山！」</b><span class="said" lang="ja">りゅうせいかざん！</span></span></p><p><time>02:10</time><span>匹配切三次同一块冰面。日影转过、余晖熄掉、月亮升上来。冰壳烧穿，海从外侧回灌。黑色月牙下，那片被故意留下的桥还在。</span></p><p><time>02:13</time><span>月光下数十拳掉头坠下。第一颗削断桥面，月牙翻起。镜头从缺口往下钻，下面还有一轮亮得发红的月亮。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS03"><summary>S03　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/duel_v11/sea.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/storyboard_v05_03/F07a1_D07.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=3">打开 S03 的正式分段与参考图 ↗</a><textarea readonly aria-label="S03 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+萨卡斯基沿岩臂登天。犬口合拢时，猎物已经从雨里反咬回来。赤犬把库赞的盾变成一排朝他开的炮口。
+先让攀住冰顶的拳开成爪，再长成犬颚。青雉的冰身碎裂，霜沿水迹逆袭。熔岩由右下往上打进斜冰夹层，冰板依次喷发，回到断桥缺口看下方的热光。 两人从第二段挂衣后不再戴帽或披大衣。库赞紫衬衫白马甲黄领带，赤犬花领红西装黑手套。 本段喊招按段内秒数安排，赤犬1.1–2.5，青雉2.8–4.7，赤犬19–20.2，赤犬37–38.7。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。
+承接上段：从港底仰看，锈船冻在左上，巨拳托住右半片天。两人缩成桥上的两个点。裂纹抵达指关节。
+外景 · 倒海下方与锈船残骸 · 第一日上午
+【0 秒】接那只大手。萨卡斯基把整条岩臂当攀索，抽身没进熔浆，沿手背冲上去。裂口边先露出他咬紧的牙。
+【1.1 秒】他翻腕一拧。扣进冰里的指节接连炸开，连成一排獠牙。黑红长吻贴着冰天底面奔向倒悬的白衣人。
+萨卡斯基「いぬがみぐれん！」
+【2.3 秒】库赞脚下的冰先碎了。犬口把他的上半身和半截船楼一口叼走。牙缝里一只冰雕的眼睛还留在原处。
+【2.8 秒】眼睛碎成盐粒。喊声从岩犬身后追上来。一缕寒气早沿犬身熔出的水沟逆行，钻进萨卡斯基还扣着冰的手腕。
+库赞「アイスタイムカプセル！」
+【5 秒】赤犬半身探出犬背，手已冻死在天上。坠落的水珠逐颗长出手指、衣褶、卷发。库赞从下往上倒着游过来，手掌直取他的脸。
+【8 秒】赤犬猛咬牙，把手腕化成岩浆留在冰里。脚下喷出的岩浆断开，身体直坠。上方的蓝手扑空，手指顺势转向下方。冻住的犬身沿中线劈开。
+【11 秒】港底固定低机位。整条冻硬的犬颚紧追坠下的人，像一座山倒栽下来。萨卡斯基在空中翻身，双腿化作两股喷流，横移出牙缝。
+【14 秒】犬牙插进旧船坞，地面翘起。两侧仓库顶浪一样起伏。赤犬沿掀起的斜面冲回右岸，转身，左手接住刚凝回来的右腕。
+【17 秒】仰角。库赞从裂口跃回冰面。光从他脚下斜照下来。萨卡斯基顺着那道光看见冰层最薄的一线。
+外景 · 港上冰穹与云层 · 第一日午后至入夜
+【19 秒】右岸。萨卡斯基蹬碎脚下的斜坡，拧肩直送右拳。新生的拳头比刚才小得多，起初只融穿一个圆孔。孔里映出库赞的脸。
+萨卡斯基「だいふんか！」
+【22 秒】库赞脚掌斜碾。脚下几十层透明冰板依次掀起，像百叶窗逐片合拢。拳尖撞穿头一片，第二片把它托高。第三片上已经看不到拳头。
+【25 秒】冰面突然安静。库赞低头。每片冰板底下都有一条越来越亮的红线，尽头全指着他的背。
+【28 秒】远景锁住那艘冻船。赤犬收拳。留在夹层里的熔岩一齐冲出，整片冰盖变成朝上喷发的火山群。船头被削走，船尾还没来得及倾。
+【31 秒】追着库赞被炸散的白影上云。云顶清亮得刺眼。几片冰屑重新拼出一只手，手拖出身体。他摸了一把脸，指腹一道红。
+【34 秒】从他肩后俯冲。一排排喷口正顺着冰板转向，把他能落脚的地方逐一封死。偏偏桥心留着一块月牙形的黑。
+【37 秒】深井底般的右岸。赤犬左拳右拳接连灌入冰下的喷口。每一下回声都从另一个地方传来。最后一声拖长到云顶。
+萨卡斯基「りゅうせいかざん！」
+【40 秒】匹配切三次同一块冰面。日影转过、余晖熄掉、月亮升上来。冰壳烧穿，海从外侧回灌。黑色月牙下，那片被故意留下的桥还在。
+【43 秒】月光下数十拳掉头坠下。第一颗削断桥面，月牙翻起。镜头从缺口往下钻，下面还有一轮亮得发红的月亮。
+收在：夜，第一枚坠弹砸断跨桥。断处下方正对一座向上喷火的圆口。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S04" data-combat="1"><header><div><em>S04　/　02:15 — 03:00　·　45 秒</em><h2>一座火山，一颗冰球</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S04">看试拍 ↗</a> <a class="go" href="#promptS04">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F07a1_D07.png" target="_blank" data-caption="02:15 · 月下火雨"><img alt="岩拳砸断桥面。下一拍从同一缺口看见脚底还有一轮火光。" src="../../06_panels/storyboard_v05_03/F07a1_D07.png"><i>首　02:15</i></a><figcaption><b>月下火雨</b><span>岩拳砸断桥面。下一拍从同一缺口看见脚底还有一轮火光。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/duel_v11/caldera.png" target="_blank" data-caption="03:00 · 山在球里"><img alt="熔岩还在喷，冰已在山外合拢。注意球底那条红线。" src="../../06_panels/duel_v11/caldera.png"><i>尾　03:00</i></a><figcaption><b>山在球里</b><span>熔岩还在喷，冰已在山外合拢。注意球底那条红线。</span></figcaption></figure></div><div class="hits"><a class="hit" href="#c5"><time>02:17.4</time><strong>05　双棘矛 × 流星火山</strong><span>一矛劈开脚底喷口，一矛借反冲凿穿火雨。余弹把码头从海里顶成一座火山。</span></a><a class="hit" href="#c6"><time>02:42.5</time><strong>06　冰球 × 冥狗</strong><span>赤犬贯穿七层冰，指尖只差一寸。拉远才看见，球里还冻着一整座喷发的山。</span></a></div>
+  <details><summary>V11 剧本　D07 / D08　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D07">D07　两个月亮</a><small>外景 · 断桥下与整片内湾 · 第一夜</small></h3><p><time>02:15</time><span>库赞站在断梁最窄处，仰头是月亮与坠落的岩拳，俯身是脚下烧红的圆口。下方先喷。他的白马甲被掀得盖过后脑。</span></p><p id="c5"><time>02:17.4</time><span><b class="mark">对拼 05　双棘矛 × 流星火山</b>他在飞起时反手朝下掷出双矛。一支横穿喷口，把上涌的岩柱犁成两股。另一支借这两股力弹射上去，凿穿迎面落下来的第一颗。</span></p><p class="line utterance ice" id="shout9"><time>1.1s</time><span><b>库赞「双棘矛！」</b><span class="said" lang="ja">パルチザン！</span></span></p><p><time>02:20</time><span>紧贴矛尖冲入火雨，紧跟着的两颗巨大岩拳把孔堵死。只见库赞把肩头一侧，整个人挤成一线白霜，从两拳的夹缝蹿出去。</span></p><p><time>02:23</time><span>剩下的火雨照样落下。俯看，海面依次炸出数百个白环，连成向内收的圆。圆心，萨卡斯基向下竖起一根食指。</span></p><p><time>02:26</time><span>环内海水一齐往下陷。海床下面熔成一片的地层破开，岩浆顶着整座旧码头隆起。岸边水尺向下狂退，停在零以下。</span></p><p><time>02:29</time><span>远在山背，几扇没碎的厂窗同时照亮。火山从原来停船的地方长了出来。萨卡斯基站在上升的山颠，眼睛平视云层。</span></p><p><time>02:32</time><span>云上忽然掉下细雨。赤犬摊手。一粒冰雹在掌心弹了两跳。镜头凑近，里面冻着极小的气泡。</span></p><p><time>02:34.5</time><span>绕山半周才看清。被喷出海面的水雾没有散，整片云正沿山腰收口。库赞穿过云背，手掌弯成半圆。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D08">D08　一座火山，一颗冰球</a><small>外景 · 新生火山及山外冰脊 · 第一夜</small></h3><p><time>02:37</time><span>跟住一滴雨从云顶直坠，穿过山腰，落到炽亮的熔岩河。水滴没有蒸发，底下先交织出雪花的六条棱。</span></p><p><time>02:39</time><span>火山顶，赤犬跨步抢向还没闭合的云缝。突然一滑。鞋底一小块冰，映着刚才他甩脱的那圈霜纹。</span></p><p><time>02:41</time><span>外侧冰脊，库赞轻轻合拢手指。喊声压低。雾圈从山脚和云顶同时凝成透明球壳。两半相接的一圈寒气贴海扫出去，压平所有浪尖。</span></p><p class="line utterance ice" id="shout10"><time>1.3s</time><span><b>库赞「冰球！」</b><span class="said" lang="ja">アイスボール！</span></span></p><p id="c6"><time>02:42.5</time><span><b class="mark">对拼 06　冰球 × 冥狗</b>最后半圈还没合拢。萨卡斯基抢在里面，五指并拢，黑尖从肩头一闪即逝。</span></p><p><time>02:42.9</time><span>赤犬咬出后半声。锐到几乎看不见的红指贯穿七层冰壁。指尖冒出一寸，朝库赞的喉结弹去。</span></p><p class="line utterance lava" id="shout11"><time>0.9s</time><span><b>萨卡斯基「冥狗！」</b><span class="said" lang="ja">めいごう！</span></span></p><p><time>02:45</time><span>库赞只斜了下头。发梢断了两根。红指在两人之间迅速冷透，咔地折断。山内那一只手还停在出招的位置。</span></p><p><time>02:48</time><span>急退到港口外。整个画面刚才只是一粒冰上的反光。观众第一次看全，整座喷发中的活火山，连同停在空中的岩浆喷泉，都封在一颗冰球里。</span></p><p><time>02:52</time><span>只听几声薄冰相碰。球内最后一束焰光从山顶收回山腹。库赞把抬了许久的手放下，关节冻得张不开。</span></p><p><time>02:55</time><span>一线橙光从山顶往下走。库赞的眼睛追着它，越追越快。那条线越过海平面还在走。</span></p><p><time>02:58</time><span>冰球底部极轻地响了一下。整座山在球里，往上浮了一寸。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS04"><summary>S04　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/storyboard_v05_03/F07a1_D07.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/duel_v11/caldera.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=4">打开 S04 的正式分段与参考图 ↗</a><textarea readonly aria-label="S04 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+赤犬上下夹攻，把一座山从海底顶起来。库赞借蒸起的云，连人带山封在冰球里。
+从桥面同一缺口看天上坠拳和脚底火口。青雉借喷流反射，沿外侧云壁收球。赤犬的冥狗先占满画面，退到港外才看清它仅在球面冒出一寸。 两人无帽无大衣。库赞的白马甲向后撕出长片，萨卡斯基玫瑰仍在左胸。 本段喊招按段内秒数安排，青雉2.4–3.5，青雉26–27.3，赤犬27.9–28.8。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。
+承接上段：夜，第一枚坠弹砸断跨桥。断处下方正对一座向上喷火的圆口。
+外景 · 断桥下与整片内湾 · 第一夜
+【0 秒】库赞站在断梁最窄处，仰头是月亮与坠落的岩拳，俯身是脚下烧红的圆口。下方先喷。他的白马甲被掀得盖过后脑。
+【2.4 秒】他在飞起时反手朝下掷出双矛。一支横穿喷口，把上涌的岩柱犁成两股。另一支借这两股力弹射上去，凿穿迎面落下来的第一颗。
+库赞「パルチザン！」
+【5 秒】紧贴矛尖冲入火雨，紧跟着的两颗巨大岩拳把孔堵死。只见库赞把肩头一侧，整个人挤成一线白霜，从两拳的夹缝蹿出去。
+【8 秒】剩下的火雨照样落下。俯看，海面依次炸出数百个白环，连成向内收的圆。圆心，萨卡斯基向下竖起一根食指。
+【11 秒】环内海水一齐往下陷。海床下面熔成一片的地层破开，岩浆顶着整座旧码头隆起。岸边水尺向下狂退，停在零以下。
+【14 秒】远在山背，几扇没碎的厂窗同时照亮。火山从原来停船的地方长了出来。萨卡斯基站在上升的山颠，眼睛平视云层。
+【17 秒】云上忽然掉下细雨。赤犬摊手。一粒冰雹在掌心弹了两跳。镜头凑近，里面冻着极小的气泡。
+【19.5 秒】绕山半周才看清。被喷出海面的水雾没有散，整片云正沿山腰收口。库赞穿过云背，手掌弯成半圆。
+外景 · 新生火山及山外冰脊 · 第一夜
+【22 秒】跟住一滴雨从云顶直坠，穿过山腰，落到炽亮的熔岩河。水滴没有蒸发，底下先交织出雪花的六条棱。
+【24 秒】火山顶，赤犬跨步抢向还没闭合的云缝。突然一滑。鞋底一小块冰，映着刚才他甩脱的那圈霜纹。
+【26 秒】外侧冰脊，库赞轻轻合拢手指。喊声压低。雾圈从山脚和云顶同时凝成透明球壳。两半相接的一圈寒气贴海扫出去，压平所有浪尖。
+库赞「アイスボール！」
+【27.5 秒】最后半圈还没合拢。萨卡斯基抢在里面，五指并拢，黑尖从肩头一闪即逝。
+【27.9 秒】赤犬咬出后半声。锐到几乎看不见的红指贯穿七层冰壁。指尖冒出一寸，朝库赞的喉结弹去。
+萨卡斯基「めいごう！」
+【30 秒】库赞只斜了下头。发梢断了两根。红指在两人之间迅速冷透，咔地折断。山内那一只手还停在出招的位置。
+【33 秒】急退到港口外。整个画面刚才只是一粒冰上的反光。观众第一次看全，整座喷发中的活火山，连同停在空中的岩浆喷泉，都封在一颗冰球里。
+【37 秒】只听几声薄冰相碰。球内最后一束焰光从山顶收回山腹。库赞把抬了许久的手放下，关节冻得张不开。
+【40 秒】一线橙光从山顶往下走。库赞的眼睛追着它，越追越快。那条线越过海平面还在走。
+【43 秒】冰球底部极轻地响了一下。整座山在球里，往上浮了一寸。
+收在：左下方库赞立在冰脊。球内火山仍在喷，细红裂纹一直延到球底。下缘刚与山根分离。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S05" data-combat="1"><header><div><em>S05　/　03:00 — 03:45　·　45 秒</em><h2>断翼开海</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S05">看试拍 ↗</a> <a class="go" href="#promptS05">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/duel_v11/caldera.png" target="_blank" data-caption="03:00 · 山在球里"><img alt="熔岩还在喷，冰已在山外合拢。注意球底那条红线。" src="../../06_panels/duel_v11/caldera.png"><i>首　03:00</i></a><figcaption><b>山在球里</b><span>熔岩还在喷，冰已在山外合拢。注意球底那条红线。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/duel_v07/inlet.png" target="_blank" data-caption="03:45 · 岛屿分开"><img alt="第四日拂晓，冰崖在左，火岸在右，海水穿过中间。" src="../../06_panels/duel_v07/inlet.png"><i>尾　03:45</i></a><figcaption><b>岛屿分开</b><span>第四日拂晓，冰崖在左，火岸在右，海水穿过中间。</span></figcaption></figure></div><div class="hits"><a class="hit" href="#c7"><time>03:00</time><strong>07　冰球收紧 × 熔岩潜行</strong><span>球壳挤扁一具空形。萨卡斯基已经掏空山根，连球带山滚向西岸。</span></a><a class="hit" href="#c8"><time>03:08</time><strong>08　冰军刀 × 冥狗</strong><span>赤犬刺穿的是冰身。库赞从裂缝里面握住刀，让整座山从自己两侧滚过。</span></a><a class="hit" href="#c9"><time>03:27</time><strong>09　暴雉嘴 × 犬啮红莲</strong><span>岩犬咬碎左翼。库赞把右翼也送进去，卡住下颌，借下坠的重量把山谷劈成海峡。</span></a></div>
+  <details><summary>V11 剧本　D09 / D10　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D09">D09　把山连根拔起</a><small>外景 · 冰球内与西岸山梁 · 第一夜至第二日</small></h3><p id="c7"><time>03:00</time><span><b class="mark">对拼 07　冰球收紧 × 熔岩潜行</b>库赞猛地五指交握。球壳往里缩，山尖斜折。透明冰里赫然留下一个红衣人的完整空腔。沿他并拢的五指一路往下看，山底已经空了。</span></p><p><time>03:02.5</time><span>轰声从西岸脚下追来。赤犬顺着自己熔穿的岩层钻到球底，一肩向上。整颗冰球脱离山根，滚向库赞。山腰的云被卷进球底，挤成一道白带。</span></p><p><time>03:05</time><span>库赞迎着滚来的黑色山影直冲。他拔下口边一片冻硬的碎叶，呵了一口白气。球的倒影已经压到他额头。</span></p><p id="c8"><time>03:08</time><span><b class="mark">对拼 08　冰军刀 × 冥狗</b>山底一簇熔浆超过滚动的冰壁，细长黑指从红里弹出，直奔他的眼窝。库赞闭上左眼，身体往指尖那边倒了半寸。</span></p><p><time>03:08.7</time><span>碎叶吐出一线蓝光。库赞刀脊贴着岩指往上送，擦过眉骨。右眼直盯前面那条从峰顶一直裂到底的红线。</span></p><p class="line utterance ice" id="shout12"><time>1.1s</time><span><b>库赞「冰军刀！」</b><span class="said" lang="ja">アイスサーベル！</span></span></p><p><time>03:10</time><span>萨卡斯基吼出招名，五指骤然岔开。第一指剖开白马甲的侧缝，第二指刺穿胸口，第三指卡住刀背。胸腔里透出天光。人已化冰。</span></p><p class="line utterance lava" id="shout13"><time>0.8s</time><span><b>萨卡斯基「冥狗！」</b><span class="said" lang="ja">めいごう！</span></span></p><p><time>03:12</time><span>裂缝里睁开那只刚才闭上的左眼。真正的刀锋沿着裂缝，从山脚一口气长到山顶。库赞拧腕，刀背翻正。</span></p><p><time>03:15</time><span>一声极短的拔刀音。冰球连山分成两瓣，从他左右擦身滚过。衣摆被带得先朝左甩，再向右猛抽。他刚迈出一步，脚下山梁沉了下去。</span></p><p><time>03:18</time><span>远望。两半山各砸进一条山谷。两道尘浪相向合拢，遮掉一夜。到第二日傍晚，尘里落下第一滴黑雨。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D10">D10　把另一边也送进去</a><small>外景 · 两半山之间的雨峡 · 第三夜</small></h3><p><time>03:20</time><span>同一滴黑雨的位置，暴雨已连成帘。库赞立在西边冰崖，指缝外的雨被冻成羽毛。远处萨卡斯基沿东山一脚踏出，山口朝他身后喷开。</span></p><p><time>03:23.4</time><span>库赞甩开右臂。整场暴雨中间突然少了一大块。镜头跟一根羽毛往后退，退出三道山梁还没退到翼尖。巨雉俯冲，两翅下的风把谷底的雾犁开。</span></p><p class="line utterance ice" id="shout14"><time>2.2s</time><span><b>库赞「冰块——暴雉嘴！」</b><span class="said" lang="ja">アイスブロック……フェザントベック！</span></span></p><p><time>03:25.8</time><span>萨卡斯基朝左挥拳。东山的熔岩顺着山脊一节节拱起来，熔岩犬从最前一座峰张嘴跃出。犬眼朝下扫，躲过雉喙。</span></p><p class="line utterance lava" id="shout15"><time>1.4s</time><span><b>萨卡斯基「犬啮——红莲！」</b><span class="said" lang="ja">いぬがみ……ぐれん！</span></span></p><p id="c9"><time>03:27</time><span><b class="mark">对拼 09　暴雉嘴 × 犬啮红莲</b>侧面钉住断桥。犬牙扎进左翼根。停两格。扑的一声，左半边天碎成雪。失重的冰雉翻滚着往下掉，库赞也被扯得踉跄。</span></p><p><time>03:30</time><span>赤犬已经收肘，准备把它掼进海里。切库赞。他顺着踉跄转了整整一圈，手腕一翻，把剩下那只翅膀也递到犬嘴里。</span></p><p><time>03:32</time><span>犬齿合拢前，右翼卷成一根硬楔，卡住下颌。雉身借坠势兜了个倒弧，嘴尖从犬喉底直贯上颚。红光从每一道蓝色羽缝里穿出来。</span></p><p><time>03:35</time><span>下坠的分量全落在萨卡斯基那条还没收回的手臂上。他右膝猛砸下去，山顶比膝盖先陷。犬首被自己的主人和冰雉一同拽进谷底。</span></p><p><time>03:38</time><span>从山背看，峰顶的小雪突然齐齐跳了一寸。黑场两格。山从中间向两边错开。夹在里面的雷声这才冲到海上。</span></p><p><time>03:41</time><span>海水从两端冲进裂谷，在岛心撞出冲天白浪。俯看白浪落尽，已是第四日拂晓。左边冰崖滴水成柱，右边熔岩入海结出黑滩。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS05"><summary>S05　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/duel_v11/caldera.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/duel_v07/inlet.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=5">打开 S05 的正式分段与参考图 ↗</a><textarea readonly aria-label="S05 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+赤犬掏空山根推山而来。库赞循裂缝剖山，再把断翼送入犬口。两半山砸出的谷被拉开成海峡。
+由冰球底部的裂纹导向冰军刀。昼夜转换留在山尘和雨中。第三夜，冰雉从左往右俯冲，左翼先断，剩下的右翼由下往上挑颌。让翼尖飞过两座山后才落地。 两人无帽无大衣。库赞的白马甲向后撕出长片，萨卡斯基玫瑰仍在左胸。 本段喊招按段内秒数安排，青雉8.7–9.8，赤犬10–10.8，青雉23.4–25.6，赤犬25.8–27.2。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。
+承接上段：左下方库赞立在冰脊。球内火山仍在喷，细红裂纹一直延到球底。下缘刚与山根分离。
+外景 · 冰球内与西岸山梁 · 第一夜至第二日
+【0 秒】库赞猛地五指交握。球壳往里缩，山尖斜折。透明冰里赫然留下一个红衣人的完整空腔。沿他并拢的五指一路往下看，山底已经空了。
+【2.5 秒】轰声从西岸脚下追来。赤犬顺着自己熔穿的岩层钻到球底，一肩向上。整颗冰球脱离山根，滚向库赞。山腰的云被卷进球底，挤成一道白带。
+【5 秒】库赞迎着滚来的黑色山影直冲。他拔下口边一片冻硬的碎叶，呵了一口白气。球的倒影已经压到他额头。
+【8 秒】山底一簇熔浆超过滚动的冰壁，细长黑指从红里弹出，直奔他的眼窝。库赞闭上左眼，身体往指尖那边倒了半寸。
+【8.7 秒】碎叶吐出一线蓝光。库赞刀脊贴着岩指往上送，擦过眉骨。右眼直盯前面那条从峰顶一直裂到底的红线。
+库赞「アイスサーベル！」
+【10 秒】萨卡斯基吼出招名，五指骤然岔开。第一指剖开白马甲的侧缝，第二指刺穿胸口，第三指卡住刀背。胸腔里透出天光。人已化冰。
+萨卡斯基「めいごう！」
+【12 秒】裂缝里睁开那只刚才闭上的左眼。真正的刀锋沿着裂缝，从山脚一口气长到山顶。库赞拧腕，刀背翻正。
+【15 秒】一声极短的拔刀音。冰球连山分成两瓣，从他左右擦身滚过。衣摆被带得先朝左甩，再向右猛抽。他刚迈出一步，脚下山梁沉了下去。
+【18 秒】远望。两半山各砸进一条山谷。两道尘浪相向合拢，遮掉一夜。到第二日傍晚，尘里落下第一滴黑雨。
+外景 · 两半山之间的雨峡 · 第三夜
+【20 秒】同一滴黑雨的位置，暴雨已连成帘。库赞立在西边冰崖，指缝外的雨被冻成羽毛。远处萨卡斯基沿东山一脚踏出，山口朝他身后喷开。
+【23.4 秒】库赞甩开右臂。整场暴雨中间突然少了一大块。镜头跟一根羽毛往后退，退出三道山梁还没退到翼尖。巨雉俯冲，两翅下的风把谷底的雾犁开。
+库赞「アイスブロック……フェザントベック！」
+【25.8 秒】萨卡斯基朝左挥拳。东山的熔岩顺着山脊一节节拱起来，熔岩犬从最前一座峰张嘴跃出。犬眼朝下扫，躲过雉喙。
+萨卡斯基「いぬがみ……ぐれん！」
+【27 秒】侧面钉住断桥。犬牙扎进左翼根。停两格。扑的一声，左半边天碎成雪。失重的冰雉翻滚着往下掉，库赞也被扯得踉跄。
+【30 秒】赤犬已经收肘，准备把它掼进海里。切库赞。他顺着踉跄转了整整一圈，手腕一翻，把剩下那只翅膀也递到犬嘴里。
+【32 秒】犬齿合拢前，右翼卷成一根硬楔，卡住下颌。雉身借坠势兜了个倒弧，嘴尖从犬喉底直贯上颚。红光从每一道蓝色羽缝里穿出来。
+【35 秒】下坠的分量全落在萨卡斯基那条还没收回的手臂上。他右膝猛砸下去，山顶比膝盖先陷。犬首被自己的主人和冰雉一同拽进谷底。
+【38 秒】从山背看，峰顶的小雪突然齐齐跳了一寸。黑场两格。山从中间向两边错开。夹在里面的雷声这才冲到海上。
+【41 秒】海水从两端冲进裂谷，在岛心撞出冲天白浪。俯看白浪落尽，已是第四日拂晓。左边冰崖滴水成柱，右边熔岩入海结出黑滩。
+收在：第四天，水从南北两个缺口灌入。白浪落下，左冰崖、右火岸，中间新海峡。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S06" data-combat="1"><header><div><em>S06　/　03:45 — 04:30　·　45 秒</em><h2>第三声</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S06">看试拍 ↗</a> <a class="go" href="#promptS06">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/duel_v07/inlet.png" target="_blank" data-caption="03:45 · 岛屿分开"><img alt="第四日拂晓，冰崖在左，火岸在右，海水穿过中间。" src="../../06_panels/duel_v07/inlet.png"><i>首　03:45</i></a><figcaption><b>岛屿分开</b><span>第四日拂晓，冰崖在左，火岸在右，海水穿过中间。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/storyboard_v03_02/Q08a1_D08.png" target="_blank" data-caption="04:30 · 一人一边"><img alt="两人拖着脚走向同一座斜断墩。双方都没有力气追击。" src="../../06_panels/storyboard_v03_02/Q08a1_D08.png"><i>尾　04:30</i></a><figcaption><b>一人一边</b><span>两人拖着脚走向同一座斜断墩。双方都没有力气追击。</span></figcaption></figure></div><div class="hits"><a class="hit" href="#c10"><time>03:47.5</time><strong>10　浪脊冰桥 × 海床熔流</strong><span>一步生桥，一步塌桥。冰下那个人已经比冰上的人快了半步。</span></a><a class="hit" href="#c11"><time>03:56.5</time><strong>11　双棘矛 × 大喷火</strong><span>双矛把岩浆退路封进瀑布。赤犬背对敌人出拳，借反冲横渡海峡，一肩把人轰进西崖。</span></a><a class="hit" href="#c12"><time>04:07</time><strong>12　冰军刀 × 熔岩护臂</strong><span>刀响，鞋跟擦地，冰脊翻海。第三次硬接时，赤犬听懂了第二声。</span></a><a class="hit" href="#c13"><time>04:14.5</time><strong>13　冰冻时光胶囊 × 熔岩暗渠</strong><span>寒气封住熔河表皮。黑壳下，拇指悄悄给最细的那一股改了道。</span></a></div>
+  <details><summary>V11 剧本　D11 / D12　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D11">D11　谁先把脚落下去</a><small>外景 · 新海峡与东岸断崖 · 第四日</small></h3><p><time>03:45</time><span>从冰雉断羽落海的高度横飞。库赞踏着一根羽毛冲出西崖，第一步落下，整条浪脊结成桥。第二步，人已经在海峡中央。</span></p><p id="c10"><time>03:47.5</time><span><b class="mark">对拼 10　浪脊冰桥 × 海床熔流</b>水下平行跟拍。萨卡斯基化进从东岸流下的熔岩河，贴海床抢在那一步前面。冰桥长一截，后头就塌一截。镜头从桥底穿出来，前面只剩半个脚掌的冰。</span></p><p><time>03:50</time><span>库赞凌空翻身，把最后那截冰蹬进海里。萨卡斯基从白汽里冲出，仰脸恰好撞见两道尖影。左肩先化开一个洞。</span></p><p><time>03:52.4</time><span>库赞两手交剪。第一矛穿过洞钉进后方悬崖，第二矛紧贴岩壁偏折。赤犬身后，整壁瀑布同时凝住，把那条熔岩退路封进厚冰。</span></p><p class="line utterance ice" id="shout16"><time>1.1s</time><span><b>库赞「双棘矛！」</b><span class="said" lang="ja">パルチザン！</span></span></p><p><time>03:55.3</time><span>萨卡斯基猛转过背，把胸口亮给库赞，右拳却打向自己的山。拳焰在两道冰矛中间压成一张薄薄的红饼。</span></p><p class="line utterance lava" id="shout17"><time>1.1s</time><span><b>萨卡斯基「大喷火！」</b><span class="said" lang="ja">だいふんか！</span></span></p><p id="c11"><time>03:56.5</time><span><b class="mark">对拼 11　双棘矛 × 大喷火</b>侧拍，层层瀑冰在原地鼓起。反冲把赤犬弹了回去，快到声音追不上人。库赞刚缩瞳，额角已被肩峰撞碎。一条白线贯到西崖深处。</span></p><p><time>03:59</time><span>只跟一片碎冰飞过海峡，钻进整座山的阴影。山壁里，一只蓝眼和这片冰一起向右转。赤犬在空中还没稳住。</span></p><p><time>04:02</time><span>西崖从那只眼睛底下整面剥离。库赞用整座冰崖扇了回去。赤犬架臂吃下，消失在海峡对岸。远处几座山尖接连被削平。</span></p><p><time>04:05</time><span>雪粉落下。赤犬挡在脸前的手臂后面露出一只眼睛。冰崖掀起前，库赞的左鞋跟在岸边擦出过一小道白痕。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D12">D12　刀响，擦地，山起</a><small>外景 · 海峡北口至旧桥侧岸 · 第五至九日</small></h3><p id="c12"><time>04:07</time><span><b class="mark">对拼 12　冰军刀 × 熔岩护臂</b>第五日。岸上只剩半截黄漆标桩。库赞扬起碎冰，萨卡斯基抬起熔岩护臂。两个人中间隔着涨潮的海。</span></p><p><time>04:07.5</time><span>库赞挥刀。锋芒沿着整条潮线竖起，在东山与护臂撞响。铛。左鞋跟后擦半步。沙。海床翘出一排巨齿，轰，把赤犬和他身后的岸一起掀走。</span></p><p class="line utterance ice" id="shout18"><time>1.1s</time><span><b>库赞「冰军刀！」</b><span class="said" lang="ja">アイスサーベル！</span></span></p><p><time>04:11</time><span>同一标桩，第六日，露在水外的只剩桩头。铛，沙。赤犬预先翻上高处，仍被第二排巨齿击中。轰。慢半拍，整座山头才像一顶打翻的帽子落进海里。</span></p><p id="c13"><time>04:14.5</time><span><b class="mark">对拼 13　冰冻时光胶囊 × 熔岩暗渠</b>第七日，桩头冻在半空。刀还没响，赤犬手掌已贴进滚烫的黑砂，五道熔流悄悄钻往西岸。</span></p><p><time>04:15</time><span>库赞指尖沿冰一弹，霜线飞过整片滩涂。连片熔流从表面转黑。铛，沙，轰。冰脊再次扫空东岸。</span></p><p class="line utterance ice" id="shout19"><time>1.8s</time><span><b>库赞「冰冻时光胶囊！」</b><span class="said" lang="ja">アイスタイムカプセル！</span></span></p><p><time>04:18</time><span>水下跟着最细的一股红，看它在冷硬的黑壳底下悄悄拐弯。岸上，赤犬的拇指在沙里也拐了一样的弯。</span></p><p><time>04:21</time><span>第八日黄昏。刀响。萨卡斯基闭上眼，手指在地上等。擦地声刚起，拇指就扣下去。冰脊终于落了空。看见这一幕的只有镜头。</span></p><p><time>04:24</time><span>第九日。侧移掠过三道冷却的熔岩岬，间距一模一样。镜头落到那双黑鞋。一只鞋跟已经磨穿，库赞把脚从冰里拔出来，踉跄一步。</span></p><p><time>04:27</time><span>热浪和暴雪从两边追来。远处斜墩只有一小块荫。两个人拖着脚从相反方向走过去，谁也没有绕到另一边的力气。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS06"><summary>S06　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/duel_v07/inlet.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/storyboard_v03_02/Q08a1_D08.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=6">打开 S06 的正式分段与参考图 ↗</a><textarea readonly aria-label="S06 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+隔着海打了几天，赤犬听懂三个声音。他用一次次被掀翻的代价，换来预判库赞退步的时机。
+沿海峡侧跟冰桥和海床。第五、六、七日用同一段黄漆标桩对切。刀响、左鞋跟擦地、整片冰床翻起，每次间隔相同。第八日先听见擦地声才扣动拇指。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 本段喊招按段内秒数安排，青雉7.4–8.5，赤犬10.3–11.4，青雉22.5–23.6，青雉30–31.8。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。
+承接上段：第四天，水从南北两个缺口灌入。白浪落下，左冰崖、右火岸，中间新海峡。
+外景 · 新海峡与东岸断崖 · 第四日
+【0 秒】从冰雉断羽落海的高度横飞。库赞踏着一根羽毛冲出西崖，第一步落下，整条浪脊结成桥。第二步，人已经在海峡中央。
+【2.5 秒】水下平行跟拍。萨卡斯基化进从东岸流下的熔岩河，贴海床抢在那一步前面。冰桥长一截，后头就塌一截。镜头从桥底穿出来，前面只剩半个脚掌的冰。
+【5 秒】库赞凌空翻身，把最后那截冰蹬进海里。萨卡斯基从白汽里冲出，仰脸恰好撞见两道尖影。左肩先化开一个洞。
+【7.4 秒】库赞两手交剪。第一矛穿过洞钉进后方悬崖，第二矛紧贴岩壁偏折。赤犬身后，整壁瀑布同时凝住，把那条熔岩退路封进厚冰。
+库赞「パルチザン！」
+【10.3 秒】萨卡斯基猛转过背，把胸口亮给库赞，右拳却打向自己的山。拳焰在两道冰矛中间压成一张薄薄的红饼。
+萨卡斯基「だいふんか！」
+【11.5 秒】侧拍，层层瀑冰在原地鼓起。反冲把赤犬弹了回去，快到声音追不上人。库赞刚缩瞳，额角已被肩峰撞碎。一条白线贯到西崖深处。
+【14 秒】只跟一片碎冰飞过海峡，钻进整座山的阴影。山壁里，一只蓝眼和这片冰一起向右转。赤犬在空中还没稳住。
+【17 秒】西崖从那只眼睛底下整面剥离。库赞用整座冰崖扇了回去。赤犬架臂吃下，消失在海峡对岸。远处几座山尖接连被削平。
+【20 秒】雪粉落下。赤犬挡在脸前的手臂后面露出一只眼睛。冰崖掀起前，库赞的左鞋跟在岸边擦出过一小道白痕。
+外景 · 海峡北口至旧桥侧岸 · 第五至九日
+【22 秒】第五日。岸上只剩半截黄漆标桩。库赞扬起碎冰，萨卡斯基抬起熔岩护臂。两个人中间隔着涨潮的海。
+【22.5 秒】库赞挥刀。锋芒沿着整条潮线竖起，在东山与护臂撞响。铛。左鞋跟后擦半步。沙。海床翘出一排巨齿，轰，把赤犬和他身后的岸一起掀走。
+库赞「アイスサーベル！」
+【26 秒】同一标桩，第六日，露在水外的只剩桩头。铛，沙。赤犬预先翻上高处，仍被第二排巨齿击中。轰。慢半拍，整座山头才像一顶打翻的帽子落进海里。
+【29.5 秒】第七日，桩头冻在半空。刀还没响，赤犬手掌已贴进滚烫的黑砂，五道熔流悄悄钻往西岸。
+【30 秒】库赞指尖沿冰一弹，霜线飞过整片滩涂。连片熔流从表面转黑。铛，沙，轰。冰脊再次扫空东岸。
+库赞「アイスタイムカプセル！」
+【33 秒】水下跟着最细的一股红，看它在冷硬的黑壳底下悄悄拐弯。岸上，赤犬的拇指在沙里也拐了一样的弯。
+【36 秒】第八日黄昏。刀响。萨卡斯基闭上眼，手指在地上等。擦地声刚起，拇指就扣下去。冰脊终于落了空。看见这一幕的只有镜头。
+【39 秒】第九日。侧移掠过三道冷却的熔岩岬，间距一模一样。镜头落到那双黑鞋。一只鞋跟已经磨穿，库赞把脚从冰里拔出来，踉跄一步。
+【42 秒】热浪和暴雪从两边追来。远处斜墩只有一小块荫。两个人拖着脚从相反方向走过去，谁也没有绕到另一边的力气。
+收在：第九日暮。白色暴雪、红色热浪同时逼近。两个人走向仅剩的小块柱荫。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S07" data-combat="0"><header><div><em>S07　/　04:30 — 05:15　·　45 秒</em><h2>同一片阴凉</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S07">看试剪 ↗</a> <a class="go" href="#promptS07">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/storyboard_v03_02/Q08a1_D08.png" target="_blank" data-caption="04:30 · 一人一边"><img alt="两人拖着脚走向同一座斜断墩。双方都没有力气追击。" src="../../06_panels/storyboard_v03_02/Q08a1_D08.png"><i>首　04:30</i></a><figcaption><b>一人一边</b><span>两人拖着脚走向同一座斜断墩。双方都没有力气追击。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/duel_v07/pillar.png" target="_blank" data-caption="05:15 · 一柱之隔"><img alt="库赞右拳与萨卡斯基左拳都已收至身后。柱身还未断。" src="../../06_panels/duel_v07/pillar.png"><i>尾　05:15</i></a><figcaption><b>一柱之隔</b><span>库赞右拳与萨卡斯基左拳都已收至身后。柱身还未断。</span></figcaption></figure></div><div class="hits"><p class="quiet">两个人把岛打成两个季节，还得为同一寸阴凉挪脚。萨卡斯基把奥哈拉的问题问了回去。</p></div>
+  <details><summary>V11 剧本　D13 / D14　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D13">D13　那边归你</a><small>外景 · 内港断墩背风处 · 第九日暮</small></h3><p><time>04:30</time><span>库赞把背交给混凝土。衬衫沿着粗石往上搓，人一路滑到底。咚。隔壁也咚了一声。萨卡斯基坐稳了还架着拳，过了一会儿才记得放下。</span></p><p><time>04:33</time><span>两只手同时撑地。库赞屁股离地一寸，后脑勺磕回石头。那头传过来一声短促的鼻音。接着又咚的一声。库赞咧嘴，嘴角破了，疼得吸了口气。</span></p><p><time>04:36</time><span>贴着地平移。雪被风卷来，碰到石墩就化水。库赞一路往阴影里蹭，碰到了从石头另一侧探过来的一只靴跟。两只脚都缩了回去。</span></p><p class="line"><time></time><span>库赞「热死了……」</span></p><p><time>04:39</time><span>镜头绕过那两只靴子。萨卡斯基闭着眼，花衬衣湿透了，领子黏在颈上。</span></p><p class="line"><time></time><span>萨卡斯基「往左挪。那边归你。」</span></p><p><time>04:42</time><span>库赞探头看了看左手边，往右又蹭一寸。那边哼了一声，竟也让了一寸。镜头飞快后退。左边半座岛白得睁不开眼，右边火山一座接一座。两种天色交界处，只够摆下两双鞋。</span></p><p><time>04:45</time><span>四秒不切。左边两口短喘，右边一口长气。第三秒两边同时吸气。第四秒两对肩膀一齐沉下去。</span></p><p><time>04:49</time><span>暮色褪尽。萨卡斯基摊开攥了一路的左手。手套破口处，拇指在砂里悄悄划了一道弯，停在库赞那只左鞋跟后面。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D14">D14　那天的手</a><small>外景 · 断墩与高架桥柱 · 第九日深夜</small></h3><p><time>04:51</time><span>侧面固定。石头把两人隔开。库赞的手指还在膝上敲着方才那两口短喘。</span></p><p class="line"><time></time><span>萨卡斯基「奥哈拉那天，萨乌罗想救人。谁冻住了他？」</span></p><p><time>04:55</time><span>最后一下没落下去。库赞摊开手，掌心压着一颗小石子，抠了两次才抠出来。</span></p><p class="line"><time></time><span>库赞「我。」</span></p><p><time>04:58</time><span>石子落进水里。萨卡斯基睁开眼。</span></p><p class="line"><time></time><span>萨卡斯基「上头再叫你开炮呢？」</span></p><p><time>05:01</time><span>库赞张开五指，小指晚了半拍。透过指缝，外堤还有一线水是蓝的。</span></p><p class="line"><time></time><span>库赞「我叫那小子放下炮口。开船去追。」</span></p><p><time>05:05</time><span>他用冻过萨乌罗的那只手按住断墩，滑下去半寸，再按，撑着自己站起来。</span></p><p class="line"><time></time><span>库赞「所以，这道命令得归我下。」</span></p><p><time>05:08</time><span>另一边也站起来。两串脚步沿着斜墩两侧走向前方。越走越急。前面最后一根完整的圆柱挡在路中间。柱上的铁箍先蒙霜，另一端淌下一线热铁。</span></p><p><time>05:11</time><span>两个人一齐矮身。左边库赞右拳收至髋侧，右边萨卡斯基后脚碾地，左拳一圈圈结出黑岩。月亮被柱顶截成两半。熟悉的两口短喘只响了一口。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS07"><summary>S07　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/storyboard_v03_02/Q08a1_D08.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/duel_v07/pillar.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=7">打开 S07 的正式分段与参考图 ↗</a><textarea readonly aria-label="S07 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+两个人把岛打成两个季节，还得为同一寸阴凉挪脚。萨卡斯基把奥哈拉的问题问了回去。
+给足两声落座，先看两双撞上的鞋，再缓缓后退到全岛。两人都避开对方的视线。斜墩供人坐，前方另一根细高直柱才是下一轮碰撞的位置。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。
+承接上段：第九日暮。白色暴雪、红色热浪同时逼近。两个人走向仅剩的小块柱荫。
+外景 · 内港断墩背风处 · 第九日暮
+【0 秒】库赞把背交给混凝土。衬衫沿着粗石往上搓，人一路滑到底。咚。隔壁也咚了一声。萨卡斯基坐稳了还架着拳，过了一会儿才记得放下。
+【3 秒】两只手同时撑地。库赞屁股离地一寸，后脑勺磕回石头。那头传过来一声短促的鼻音。接着又咚的一声。库赞咧嘴，嘴角破了，疼得吸了口气。
+【6 秒】贴着地平移。雪被风卷来，碰到石墩就化水。库赞一路往阴影里蹭，碰到了从石头另一侧探过来的一只靴跟。两只脚都缩了回去。
+库赞「あっついなぁ……」
+【9 秒】镜头绕过那两只靴子。萨卡斯基闭着眼，花衬衣湿透了，领子黏在颈上。
+萨卡斯基「左へ寄れ。そっちがお前の陣地じゃ。」
+【12 秒】库赞探头看了看左手边，往右又蹭一寸。那边哼了一声，竟也让了一寸。镜头飞快后退。左边半座岛白得睁不开眼，右边火山一座接一座。两种天色交界处，只够摆下两双鞋。
+【15 秒】四秒不切。左边两口短喘，右边一口长气。第三秒两边同时吸气。第四秒两对肩膀一齐沉下去。
+【19 秒】暮色褪尽。萨卡斯基摊开攥了一路的左手。手套破口处，拇指在砂里悄悄划了一道弯，停在库赞那只左鞋跟后面。
+外景 · 断墩与高架桥柱 · 第九日深夜
+【21 秒】侧面固定。石头把两人隔开。库赞的手指还在膝上敲着方才那两口短喘。
+萨卡斯基「オハラで人を助けようとしたサウロを、凍らせたのは誰じゃ。」
+【25 秒】最后一下没落下去。库赞摊开手，掌心压着一颗小石子，抠了两次才抠出来。
+库赞「おれだ。」
+【28 秒】石子落进水里。萨卡斯基睁开眼。
+萨卡斯基「また上から撃てと言われたら、どうする。」
+【31 秒】库赞张开五指，小指晚了半拍。透过指缝，外堤还有一线水是蓝的。
+库赞「あいつに砲を下げさせる。船を出して、追うんだ。」
+【35 秒】他用冻过萨乌罗的那只手按住断墩，滑下去半寸，再按，撑着自己站起来。
+库赞「だから、その命令はおれが出す。」
+【38 秒】另一边也站起来。两串脚步沿着斜墩两侧走向前方。越走越急。前面最后一根完整的圆柱挡在路中间。柱上的铁箍先蒙霜，另一端淌下一线热铁。
+【41 秒】两个人一齐矮身。左边库赞右拳收至髋侧，右边萨卡斯基后脚碾地，左拳一圈圈结出黑岩。月亮被柱顶截成两半。熟悉的两口短喘只响了一口。
+收在：两人分站柱子两面，库赞右拳、赤犬左拳收紧。只听见一口短喘。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S08" data-combat="1"><header><div><em>S08　/　05:15 — 06:00　·　45 秒</em><h2>打出一座风眼</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S08">看试拍 ↗</a> <a class="go" href="#promptS08">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/duel_v07/pillar.png" target="_blank" data-caption="05:15 · 一柱之隔"><img alt="库赞右拳与萨卡斯基左拳都已收至身后。柱身还未断。" src="../../06_panels/duel_v07/pillar.png"><i>首　05:15</i></a><figcaption><b>一柱之隔</b><span>库赞右拳与萨卡斯基左拳都已收至身后。柱身还未断。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/duel_v11/eye.png" target="_blank" data-caption="06:00 · 风眼"><img alt="断桥还在天上转。风暴中央两人只隔三步，水面没有风。" src="../../06_panels/duel_v11/eye.png"><i>尾　06:00</i></a><figcaption><b>风眼</b><span>断桥还在天上转。风暴中央两人只隔三步，水面没有风。</span></figcaption></figure></div><div class="hits"><a class="hit" href="#c14"><time>05:17</time><strong>14　冰拳 × 大喷火</strong><span>柱心只剩纸薄的一线白。声响追上海军军舰时，岛外一圈海已经站了起来。</span></a><a class="hit" href="#c15"><time>05:24</time><strong>15　冰冻时刻 × 冥狗</strong><span>库赞抱住对手冻住环海巨浪。赤犬从自己空掉的肘窝脱身，朝冰环打出一个针孔。</span></a><a class="hit" href="#c16"><time>05:38.4</time><strong>16　暴雉嘴 × 流星火山</strong><span>这次左翼在咬合前自己收起。绕岛追来的火雨一颗没落下，全飞回了右岸。</span></a><a class="hit" href="#c17"><time>05:43</time><strong>17　冰河时代 × 大喷火</strong><span>冰轨托起火雨，巨拳抵住冰轨。赤犬抬肘，库赞开翼。云海被捅穿，风眼里只剩救生圈落水。</span></a></div>
+  <details><summary>V11 剧本　D15 / D16　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D15">D15　那一拳迟了半拍</a><small>外景 · 高架桥末柱至海峡上空 · 第九日深夜</small></h3><p><time>05:15</time><span>接没吸完的那口气。库赞脚掌踩碎石缝，白霜螺旋缠上右拳。拳刚离腰，最后一字已经冲出口。月光从柱心一线裂缝漏过来。</span></p><p class="line utterance ice" id="shout20"><time>1.1s</time><span><b>库赞「冰拳！」</b><span class="said" lang="ja">アイスグローブ！</span></span></p><p><time>05:16.2</time><span>赤犬左拳迎上。腕骨一节节压进黑色岩壳，后脚猛蹬，鞋底在混凝土上留下一整块烧红的橡胶。</span></p><p class="line utterance lava" id="shout21"><time>1s</time><span><b>萨卡斯基「大喷火！」</b><span class="said" lang="ja">だいふんか！</span></span></p><p id="c14"><time>05:17</time><span><b class="mark">对拼 14　冰拳 × 大喷火</b>柱心两面同时凹进去。拳头之间剩一张纸厚的白。停三格。两个人的脸被挤得变形。头发、花领、碎石全往拳心吸。声音抽空。</span></p><p><time>05:19</time><span>从外海军舰看，庞克哈萨德的灯全灭了。海面沿岛周突然矮了一圈。水兵的白帽往天上一跳。</span></p><p><time>05:21</time><span>轰。船窗向里鼓。回到拳心，桥柱抹成白粉，一圈直立的海水已经跑到天边。两人被反震扯开的手臂夹着成千片滚烫的碎铁。</span></p><p id="c15"><time>05:24</time><span><b class="mark">对拼 15　冰冻时刻 × 冥狗</b>库赞用碎裂的手臂抱住那股岩浆，膝盖顶住赤犬肋下。喊声贴耳响起。冰沿肋骨攀到下巴，再飞上身后的水墙。整圈海浪保持奔跑的形状冻死。</span></p><p class="line utterance ice" id="shout22"><time>1.4s</time><span><b>库赞「冰冻时刻！」</b><span class="said" lang="ja">アイスタイム！</span></span></p><p><time>05:26.5</time><span>正面近景。冰中赤犬眼珠不动。库赞肩后却有一小片火光。镜头转过来，被抱住的左臂从肘窝处空了。</span></p><p><time>05:27.7</time><span>熔浆绕过库赞的肩背，在正后方凝回赤犬咬紧的半张脸。喊声短促。指尖擦穿紫衬衫，库赞提前碎开的肋下透出红光。一线暗红贯向冰环。</span></p><p class="line utterance lava" id="shout23"><time>0.8s</time><span><b>萨卡斯基「冥狗！」</b><span class="said" lang="ja">めいごう！</span></span></p><p><time>05:30</time><span>最远处的冰墙先出现一个针孔。停一拍。整圈冰从那个孔开始，一格一格往上翻。库赞从赤犬臂弯里散成一阵铺天盖地的雪。</span></p><p><time>05:33</time><span>后退穿出雪墙。冷空气贴着海向里冲，右岸热浪从中间顶起来。碎桥、海水、黑灰顺着环壁开始旋转。桥柱原来立着的地方升起一股极细的风。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D16">D16　风眼</a><small>外景 · 环岛风墙至旧泊位浅滩 · 第九夜至第十日破晓</small></h3><p><time>05:36</time><span>萨卡斯基仰天连轰。岩拳进入旋风，绕岛一圈后从库赞背后回来。最前一颗熔成犬吻，朝上次撕下的左翼根部咬去。</span></p><p class="line utterance lava" id="shout24"><time>1.4s</time><span><b>萨卡斯基「流星火山！」</b><span class="said" lang="ja">りゅうせいかざん！</span></span></p><p id="c16"><time>05:38.4</time><span><b class="mark">对拼 16　暴雉嘴 × 流星火山</b>库赞张臂唤雉。刚让敌人看清左翼，左肘骤收。那片翼主动折起。犬吻一口咬空，后面整列岩拳从翼下穿过去，直扑右岸。</span></p><p class="line utterance ice" id="shout25"><time>1.1s</time><span><b>库赞「暴雉嘴！」</b><span class="said" lang="ja">フェザントベック！</span></span></p><p><time>05:40.2</time><span>岩拳擦过海面，身后水柱冲起。库赞反掌拍下，喝到末音，亿万飞沫同时凝成斜向上的冰轨，托起还在向前冲的火雨。</span></p><p class="line utterance ice" id="shout26"><time>1.2s</time><span><b>库赞「冰河时代！」</b><span class="said" lang="ja">アイスエイジ！</span></span></p><p><time>05:41.9</time><span>赤犬迎着自己打回来的整片火山雨，没退。他右脚一沉，腰带肩转，一拳凿进最前面那颗。前臂黑壳一层层剥光。</span></p><p class="line utterance lava" id="shout27"><time>1s</time><span><b>萨卡斯基「大喷火！」</b><span class="said" lang="ja">だいふんか！</span></span></p><p id="c17"><time>05:43</time><span><b class="mark">对拼 17　冰河时代 × 大喷火</b>画面压成一张黑白剪影。所有岩拳叠在赤犬拳面上，冰轨弯到极限。赤犬一抬肘，库赞同时振开收起的左翼。海峡里的水陡然朝天竖起。</span></p><p><time>05:46</time><span>贴住一只黄白救生圈。先是水从圈心射上天，再是一节桥梁。升到云外，云海无声隆起。一瞬，中央蓝天直通海底，圆洞向四周撕到看不见边。</span></p><p><time>05:50</time><span>长镜头沿洞壁直坠。成排桥拱、冰山尖、熔岩瀑布都在绕它转。左边的雪被扯进右边的灰里，交界处一层接一层闪出汽白。</span></p><p><time>05:53</time><span>中心的一点光由月白走成金黄。黄白救生圈打着转落回原地。海面上一声很轻的噗通。风还在撕远山，这里却连头发都不动。</span></p><p><time>05:56</time><span>镜头降到水面。太阳从断桥缺口穿来。库赞在左，萨卡斯基在右，隔着三步，双手撑膝。救生圈在两人中间缓缓转了半圈。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS08"><summary>S08　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/duel_v07/pillar.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/duel_v11/eye.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=8">打开 S08 的正式分段与参考图 ↗</a><textarea readonly aria-label="S08 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+两拳只隔一线，反震让环岛海水站立。第一场被咬断的左翼再次展开，把整个风暴掏出一个眼。
+拳头接触停三格，先拍远方的海凹下去，再让声浪追上船窗。赤犬左肘元素化脱开冰封。冰雉主动收翼让火雨穿过，再张翼抛高。通过救生圈回到水面，风墙仍在转。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 本段喊招按段内秒数安排，青雉0–1.1，赤犬1.2–2.2，青雉9–10.4，赤犬12.7–13.5，赤犬21–22.4，青雉23.4–24.5，青雉25.2–26.4，赤犬26.9–27.9。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。
+承接上段：两人分站柱子两面，库赞右拳、赤犬左拳收紧。只听见一口短喘。
+外景 · 高架桥末柱至海峡上空 · 第九日深夜
+【0 秒】接没吸完的那口气。库赞脚掌踩碎石缝，白霜螺旋缠上右拳。拳刚离腰，最后一字已经冲出口。月光从柱心一线裂缝漏过来。
+库赞「アイスグローブ！」
+【1.2 秒】赤犬左拳迎上。腕骨一节节压进黑色岩壳，后脚猛蹬，鞋底在混凝土上留下一整块烧红的橡胶。
+萨卡斯基「だいふんか！」
+【2 秒】柱心两面同时凹进去。拳头之间剩一张纸厚的白。停三格。两个人的脸被挤得变形。头发、花领、碎石全往拳心吸。声音抽空。
+【4 秒】从外海军舰看，庞克哈萨德的灯全灭了。海面沿岛周突然矮了一圈。水兵的白帽往天上一跳。
+【6 秒】轰。船窗向里鼓。回到拳心，桥柱抹成白粉，一圈直立的海水已经跑到天边。两人被反震扯开的手臂夹着成千片滚烫的碎铁。
+【9 秒】库赞用碎裂的手臂抱住那股岩浆，膝盖顶住赤犬肋下。喊声贴耳响起。冰沿肋骨攀到下巴，再飞上身后的水墙。整圈海浪保持奔跑的形状冻死。
+库赞「アイスタイム！」
+【11.5 秒】正面近景。冰中赤犬眼珠不动。库赞肩后却有一小片火光。镜头转过来，被抱住的左臂从肘窝处空了。
+【12.7 秒】熔浆绕过库赞的肩背，在正后方凝回赤犬咬紧的半张脸。喊声短促。指尖擦穿紫衬衫，库赞提前碎开的肋下透出红光。一线暗红贯向冰环。
+萨卡斯基「めいごう！」
+【15 秒】最远处的冰墙先出现一个针孔。停一拍。整圈冰从那个孔开始，一格一格往上翻。库赞从赤犬臂弯里散成一阵铺天盖地的雪。
+【18 秒】后退穿出雪墙。冷空气贴着海向里冲，右岸热浪从中间顶起来。碎桥、海水、黑灰顺着环壁开始旋转。桥柱原来立着的地方升起一股极细的风。
+外景 · 环岛风墙至旧泊位浅滩 · 第九夜至第十日破晓
+【21 秒】萨卡斯基仰天连轰。岩拳进入旋风，绕岛一圈后从库赞背后回来。最前一颗熔成犬吻，朝上次撕下的左翼根部咬去。
+萨卡斯基「りゅうせいかざん！」
+【23.4 秒】库赞张臂唤雉。刚让敌人看清左翼，左肘骤收。那片翼主动折起。犬吻一口咬空，后面整列岩拳从翼下穿过去，直扑右岸。
+库赞「フェザントベック！」
+【25.2 秒】岩拳擦过海面，身后水柱冲起。库赞反掌拍下，喝到末音，亿万飞沫同时凝成斜向上的冰轨，托起还在向前冲的火雨。
+库赞「アイスエイジ！」
+【26.9 秒】赤犬迎着自己打回来的整片火山雨，没退。他右脚一沉，腰带肩转，一拳凿进最前面那颗。前臂黑壳一层层剥光。
+萨卡斯基「だいふんか！」
+【28 秒】画面压成一张黑白剪影。所有岩拳叠在赤犬拳面上，冰轨弯到极限。赤犬一抬肘，库赞同时振开收起的左翼。海峡里的水陡然朝天竖起。
+【31 秒】贴住一只黄白救生圈。先是水从圈心射上天，再是一节桥梁。升到云外，云海无声隆起。一瞬，中央蓝天直通海底，圆洞向四周撕到看不见边。
+【35 秒】长镜头沿洞壁直坠。成排桥拱、冰山尖、熔岩瀑布都在绕它转。左边的雪被扯进右边的灰里，交界处一层接一层闪出汽白。
+【38 秒】中心的一点光由月白走成金黄。黄白救生圈打着转落回原地。海面上一声很轻的噗通。风还在撕远山，这里却连头发都不动。
+【41 秒】镜头降到水面。太阳从断桥缺口穿来。库赞在左，萨卡斯基在右，隔着三步，双手撑膝。救生圈在两人中间缓缓转了半圈。
+收在：第十日朝阳，风眼中央无风，两人相距三步俯身喘息。黄白救生圈刚落下。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S09" data-combat="1"><header><div><em>S09　/　06:00 — 06:45　·　45 秒</em><h2>整座岛，握拳</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S09">看试拍 ↗</a> <a class="go" href="#promptS09">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/duel_v11/eye.png" target="_blank" data-caption="06:00 · 风眼"><img alt="断桥还在天上转。风暴中央两人只隔三步，水面没有风。" src="../../06_panels/duel_v11/eye.png"><i>首　06:00</i></a><figcaption><b>风眼</b><span>断桥还在天上转。风暴中央两人只隔三步，水面没有风。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/duel_v11/palm.png" target="_blank" data-caption="06:45 · 整座岛，握拳"><img alt="从云上看清五条熔河。下一拍切左脚跟，大小两只手对位。" src="../../06_panels/duel_v11/palm.png"><i>尾　06:45</i></a><figcaption><b>整座岛，握拳</b><span>从云上看清五条熔河。下一拍切左脚跟，大小两只手对位。</span></figcaption></figure></div><div class="hits"><a class="hit" href="#c18"><time>06:02.5</time><strong>18　弧形冰镜 × 犬啮红莲</strong><span>岩犬追着倒影咬穿冰墙，库赞藏在薄冰下掀翻了半条山脊。</span></a><a class="hit" href="#c19"><time>06:11</time><strong>19　冰军刀 × 冥狗</strong><span>赤犬让出左肩挨刀，听见鞋跟擦地才动手。指尖直刺三条旧熔岩岬的交点。</span></a><a class="hit" href="#c20"><time>06:21</time><strong>20　冰冻时光胶囊 × 五道熔河</strong><span>俯瞰全岛，四条熔河先合，南边第五条拦住后路。合围的中心在库赞身后半步。</span></a></div>
+  <details><summary>V11 剧本　D17 / D18　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D17">D17　别看他的手</a><small>外景 · 风眼中的浅滩与冰壁 · 第十日晨</small></h3><p><time>06:00</time><span>一滴汗从赤犬鼻尖落下，水面映着库赞的左脚。眼睛近到占满画幅。汗珠还没碰到倒影，两人已同时从水面消失。</span></p><p><time>06:01</time><span>赤犬的右臂化进东边黑滩。整片火岸亮起来。岩犬沿扇形山脊伸颈，一口咬向冰墙上那道急速移动的白影。</span></p><p class="line utterance lava" id="shout28"><time>1.4s</time><span><b>萨卡斯基「犬啮红莲！」</b><span class="said" lang="ja">いぬがみぐれん！</span></span></p><p id="c18"><time>06:02.5</time><span><b class="mark">对拼 18　弧形冰镜 × 犬啮红莲</b>咬空。镜头横移，数里长的弧形冰壁上一连映出七个库赞，犬吻贯穿六道倒影。第七面空空荡荡，萨卡斯基猛然往下看。</span></p><p><time>06:05</time><span>库赞一直伏在冰面下面，隔着薄冰与犬喉平行滑行。两指向上一挑，数面斜镜接力掀起，把巨犬抛向山后。犬首坠下，半条山脊没了。</span></p><p><time>06:07.5</time><span>熔岩四散，露出赤犬背对他的左肩。破绽大得叫人起疑。库赞瞥了一眼那只还没转过来的手，左脚跟已经往后擦。</span></p><p><time>06:09.5</time><span>库赞拧腰出刀。铛。刀锋从他手里沿半环冰壁斩到山后，寒光一闪又回到前景。赤犬没躲，任刀口劈开左肩的岩壳。</span></p><p class="line utterance ice" id="shout29"><time>1.3s</time><span><b>库赞「冰军刀！」</b><span class="said" lang="ja">アイスサーベル！</span></span></p><p id="c19"><time>06:11</time><span><b class="mark">对拼 19　冰军刀 × 冥狗</b>赤犬从牙缝里吼出招名。右手借旋身刺穿刀脊，黑尖冲破霜幕。库赞仰头让开，指尖削走他一绺卷发，扎向空着的海床。</span></p><p class="line utterance lava" id="shout30"><time>0.8s</time><span><b>萨卡斯基「冥狗！」</b><span class="said" lang="ja">めいごう！</span></span></p><p><time>06:14</time><span>没等那声轰响，赤犬把耳朵贴近地面。沙。冰脊掀起的刹那，他已顺势向上跃出。库赞第一次看清他的视线，始终落在自己左脚。</span></p><p><time>06:17</time><span>高处俯视，赤犬五指扎下的位置正是三道旧熔岩岬的交点。西岸几公里外，埋在冰下几天的黑线一齐泛起暗红。</span></p><p><time>06:19</time><span>库赞掉头。脚下亮了一下，前面整道海岸也跟着亮了一下。他立刻收刀，掌心按进海里。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D18">D18　整座岛，握拳</a><small>外景 · 冰下熔脉、两岸及岛屿上空 · 第十日晨</small></h3><p id="c20"><time>06:21</time><span><b class="mark">对拼 20　冰冻时光胶囊 × 五道熔河</b>库赞一掌送出寒气。镜头潜到掌下，贴着白线追上第一条熔流。黑壳凝住，第二、第三条先后熄灭。怒吼的后半截被他自己咳断。</span></p><p class="line utterance ice" id="shout31"><time>1.8s</time><span><b>库赞「冰冻时光胶囊！」</b><span class="said" lang="ja">アイスタイムカプセル！</span></span></p><p><time>06:24</time><span>他抬手一看。结黑的只是上面一层。下面那股红光还在赶路，沿第七日烧出的暗渠穿过整座山。库赞立刻把另一只手也按下。</span></p><p><time>06:27</time><span>看似凝固的火岸从深处一层层鼓亮。每一条旧冰脊都替熔流挡住寒气，成了现成的拱顶。赤犬的手在水下慢慢弯起。</span></p><p><time>06:30</time><span>切库赞视点。地平线三处同时抬高，第四处从身后绕来。他脚下喷起一道冰崖，想带他直上云层。红线先攀上去，冰崖半空折断。</span></p><p><time>06:33</time><span>烟被高空风撕开。第一次从云层之上看见整座岛。东边的群山是腕，四道熔河从北面弯回来。库赞落下的位置，只有桥心一粒白。</span></p><p><time>06:37</time><span>赤犬藏在水下的拇指终于动了。海峡南口沸腾，另一道熔河逆着前四道包上来。镜头留在高空。五指竟然都绕过那粒白，合向它后面。</span></p><p><time>06:40</time><span>切近。库赞已经看见自己身后的空当。他强行把左脚往前送。鞋尖在烧软的冰上滑了一下，身体照旧向左找平衡。鞋跟擦地，沙。</span></p><p><time>06:43</time><span>切回全岛。五条熔河朝那半步同时一扣。万籁俱寂。停在还没有合死的瞬间。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS09"><summary>S09　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/duel_v11/eye.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/duel_v11/palm.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=9">打开 S09 的正式分段与参考图 ↗</a><textarea readonly aria-label="S09 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+赤犬肯挨一刀，只为听准那声擦地。库赞一直在封住熔流的表面，替他把底下的路留到了今天。
+盯住眼睛、左脚、赤犬拇指。地底红线穿过三道旧岬，四股从北边回卷，第五股从南边合拢。到最后才出全岛俯视。河流构成手势，不画出肉掌。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 本段喊招按段内秒数安排，赤犬1–2.4，青雉9.5–10.8，赤犬11–11.8，青雉21–22.8。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。
+承接上段：第十日朝阳，风眼中央无风，两人相距三步俯身喘息。黄白救生圈刚落下。
+外景 · 风眼中的浅滩与冰壁 · 第十日晨
+【0 秒】一滴汗从赤犬鼻尖落下，水面映着库赞的左脚。眼睛近到占满画幅。汗珠还没碰到倒影，两人已同时从水面消失。
+【1 秒】赤犬的右臂化进东边黑滩。整片火岸亮起来。岩犬沿扇形山脊伸颈，一口咬向冰墙上那道急速移动的白影。
+萨卡斯基「いぬがみぐれん！」
+【2.5 秒】咬空。镜头横移，数里长的弧形冰壁上一连映出七个库赞，犬吻贯穿六道倒影。第七面空空荡荡，萨卡斯基猛然往下看。
+【5 秒】库赞一直伏在冰面下面，隔着薄冰与犬喉平行滑行。两指向上一挑，数面斜镜接力掀起，把巨犬抛向山后。犬首坠下，半条山脊没了。
+【7.5 秒】熔岩四散，露出赤犬背对他的左肩。破绽大得叫人起疑。库赞瞥了一眼那只还没转过来的手，左脚跟已经往后擦。
+【9.5 秒】库赞拧腰出刀。铛。刀锋从他手里沿半环冰壁斩到山后，寒光一闪又回到前景。赤犬没躲，任刀口劈开左肩的岩壳。
+库赞「アイスサーベル！」
+【11 秒】赤犬从牙缝里吼出招名。右手借旋身刺穿刀脊，黑尖冲破霜幕。库赞仰头让开，指尖削走他一绺卷发，扎向空着的海床。
+萨卡斯基「めいごう！」
+【14 秒】没等那声轰响，赤犬把耳朵贴近地面。沙。冰脊掀起的刹那，他已顺势向上跃出。库赞第一次看清他的视线，始终落在自己左脚。
+【17 秒】高处俯视，赤犬五指扎下的位置正是三道旧熔岩岬的交点。西岸几公里外，埋在冰下几天的黑线一齐泛起暗红。
+【19 秒】库赞掉头。脚下亮了一下，前面整道海岸也跟着亮了一下。他立刻收刀，掌心按进海里。
+外景 · 冰下熔脉、两岸及岛屿上空 · 第十日晨
+【21 秒】库赞一掌送出寒气。镜头潜到掌下，贴着白线追上第一条熔流。黑壳凝住，第二、第三条先后熄灭。怒吼的后半截被他自己咳断。
+库赞「アイスタイムカプセル！」
+【24 秒】他抬手一看。结黑的只是上面一层。下面那股红光还在赶路，沿第七日烧出的暗渠穿过整座山。库赞立刻把另一只手也按下。
+【27 秒】看似凝固的火岸从深处一层层鼓亮。每一条旧冰脊都替熔流挡住寒气，成了现成的拱顶。赤犬的手在水下慢慢弯起。
+【30 秒】切库赞视点。地平线三处同时抬高，第四处从身后绕来。他脚下喷起一道冰崖，想带他直上云层。红线先攀上去，冰崖半空折断。
+【33 秒】烟被高空风撕开。第一次从云层之上看见整座岛。东边的群山是腕，四道熔河从北面弯回来。库赞落下的位置，只有桥心一粒白。
+【37 秒】赤犬藏在水下的拇指终于动了。海峡南口沸腾，另一道熔河逆着前四道包上来。镜头留在高空。五指竟然都绕过那粒白，合向它后面。
+【40 秒】切近。库赞已经看见自己身后的空当。他强行把左脚往前送。鞋尖在烧软的冰上滑了一下，身体照旧向左找平衡。鞋跟擦地，沙。
+【43 秒】切回全岛。五条熔河朝那半步同时一扣。万籁俱寂。停在还没有合死的瞬间。
+收在：保持岛屿俯瞰，西白东黑，四条熔河在上，第五条在下。五路还差一点合拢，下一拍对位切到鞋底。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S10" data-combat="1"><header><div><em>S10　/　06:45 — 07:30　·　45 秒</em><h2>右脚</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S10">看试拍 ↗</a> <a class="go" href="#promptS10">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/duel_v11/palm.png" target="_blank" data-caption="06:45 · 整座岛，握拳"><img alt="从云上看清五条熔河。下一拍切左脚跟，大小两只手对位。" src="../../06_panels/duel_v11/palm.png"><i>首　06:45</i></a><figcaption><b>整座岛，握拳</b><span>从云上看清五条熔河。下一拍切左脚跟，大小两只手对位。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F14a1_D14.png" target="_blank" data-caption="07:30 · 一起倒下"><img alt="花领脱手后左右换位，赤犬在左呛水，库赞在右仰倒。" src="../../06_panels/storyboard_v05_03/F14a1_D14.png"><i>尾　07:30</i></a><figcaption><b>一起倒下</b><span>花领脱手后左右换位，赤犬在左呛水，库赞在右仰倒。</span></figcaption></figure></div><div class="hits"><a class="hit" href="#c21"><time>06:49</time><strong>21　冰球 × 大喷火</strong><span>第一夜的冰球又合上了。赤犬松开五指，把整座火山倒过来，喷口朝下。</span></a><a class="hit" href="#c22"><time>07:15</time><strong>22　冰拳 × 熔岩护臂</strong><span>左脚没能踏出第三声。右脚跟一扣，西岸冰山一座接一座撞上他的拳头。</span></a></div>
+  <details><summary>V11 剧本　D19 / D20　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D19">D19　第十天，没有第三声</a><small>外景 · 风眼下的碎冰滩 · 第十日晨</small></h3><p><time>06:45</time><span>形状、角度一丝不动，硬切到鞋底。五道红痕成了五根手指，破开薄冰扣死左脚踝。肩还在转，膝盖却停了。库赞本能地往上一提，整个人被扯得对折。</span></p><p><time>06:47</time><span>等那一声冰脊翻起的轰响。没来。浅水里，赤犬左手的武装色锁住脚，右拳已经举到头顶。</span></p><p><time>06:47.5</time><span>库赞捧水怒喝。整片滩上的水倒抽回他掌心，又沿球面卷上去。镜头穿过透明冰层，赤犬瞳孔里映出第一夜那座山的轮廓。</span></p><p class="line utterance ice" id="shout32"><time>1.1s</time><span><b>库赞「冰球！」</b><span class="said" lang="ja">アイスボール！</span></span></p><p><time>06:48.8</time><span>萨卡斯基猛地压下整条右臂。结着硬壳的拳头中间先透出一条红线。低吼到最后，后背的红衣裂开。</span></p><p class="line utterance lava" id="shout33"><time>1.1s</time><span><b>萨卡斯基「大喷火！」</b><span class="said" lang="ja">だいふんか！</span></span></p><p id="c21"><time>06:49</time><span><b class="mark">对拼 21　冰球 × 大喷火</b>球壳合拢，咬住拳面。库赞猛转球身，要把这一拳顺弧面卸进外海。球下的沙被刨出半个圆，劲已经卸开一半。</span></p><p><time>06:50.7</time><span>赤犬突然松拳。熔浆从五指穿进球壁，沿内弧分五路滑到底。球里一座颠倒的火山，山口正对库赞动不了的那只脚。</span></p><p><time>06:52.5</time><span>切极远。大地往下陷了一块，白汽呈圆环冲飞。画面只剩库赞仰起的下巴。四格暗影。声音断掉。</span></p><p><time>06:54</time><span>一只湿透的黑鞋从汽里翻出来。鞋带扫水，三滴水飞起来。无声。</span></p><p><time>06:57</time><span>库赞摔上砂滩。左膝以下，湿透的空裤管贴住了砂。他照旧往左边使劲，胯只抬了一点，又跌回去。嘴张着，没吸进气。</span></p><p><time>07:01</time><span>萨卡斯基左手从岩浆里还原，握了两次才握紧。见库赞一只手摊在水面，掌心向上。他松拳，俯身伸出手。</span></p><p><time>07:04</time><span>从库赞眼睛里，看那朵几乎掉光花瓣的粉玫瑰越来越近。水面下，库赞把右腕悄悄贴回肋骨。右鞋跟往砂里钻了一点。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D20">D20　右脚</a><small>外景 · 浅滩、西岸冰架与外海 · 第十日晨</small></h3><p><time>07:07</time><span>水滴从破手套上落入掌心。库赞左手擦过伸来的手，一把抓住花领猛拽。萨卡斯基本能地一挺背，把人也带了起来。</span></p><p><time>07:09.5</time><span>右鞋打滑。库赞的膝盖眼看又要触地。咔。右鞋跟钩住一小片刚凝上的冰。极近，鞋跟往后擦了半步。沙。</span></p><p><time>07:12</time><span>赤犬猛低头。那半步换到了另一边。沿浅滩往西飞退，库赞鞋跟下那一小片冰，一直连到海平线尽头的浮冰架。</span></p><p><time>07:13.5</time><span>他拧腰。招名的前半声只是气。右拳从肋下钻出的一寸，后半声突然吼穿了嗓子。等了整整一场的第三声，轰。</span></p><p class="line utterance ice" id="shout34"><time>1.4s</time><span><b>库赞「冰——拳！」</b><span class="said" lang="ja">アイス……グローブ！</span></span></p><p id="c22"><time>07:15</time><span><b class="mark">对拼 22　冰拳 × 熔岩护臂</b>赤犬横起滚烫的护臂，冰拳撞停。指节碎裂。远处西岸那排冰山从最后一座开始，像追尾的列车，一座一座压到库赞背后。</span></p><p><time>07:18</time><span>最后一座撞实。花领被死死拽住，库赞扣肩顶开挡手，碎冰下的拳骨压上赤犬的下巴。停三格。下唇抵牙。脚下的影子突然消失。</span></p><p><time>07:20.5</time><span>从外海看，穿出风眼的白色拳风把灰云从岛心一直豁到天边。船上一线太阳横扫过一排仰起的脸，几顶帽子被吹得齐齐翻过去。</span></p><p><time>07:23</time><span>回切贴水俯拍。赤犬后背砸进海里，库赞也被花领扯过去。镜头跟随两人翻过半周。衣领从冰裂的指头间挣脱，两个人终于松手。</span></p><p><time>07:26</time><span>赤犬落在画左，呛出一大口水。右边库赞仰倒，前景冰块遮住左腿。余冰从右拳一片片滑落。阳光从断桥下穿来，落在两只空手之间。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS10"><summary>S10　完整提示词 <span>45 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/duel_v11/palm.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/storyboard_v05_03/F14a1_D14.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=10">打开 S10 的正式分段与参考图 ↗</a><textarea readonly aria-label="S10 完整提示词">整段 45 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+第一夜封山的冰球被赤犬从内部破解。左脚失去支撑，库赞用右脚扣住冰架，追回了第三声。
+从高空俯视等形切到左鞋。武装色接触锁定，赤犬右拳入球后才张开。伤势只拍空裤管和鞋。先听右鞋跟擦地，再看西岸冰架一座座撞过来。反击后在同一俯拍内换位。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 萨卡斯基左肩留刀痕。库赞断腿后只拍空左裤管，右鞋一直在。 本段喊招按段内秒数安排，青雉2.5–3.6，赤犬3.8–4.9，青雉28.5–29.9。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。
+承接上段：保持岛屿俯瞰，西白东黑，四条熔河在上，第五条在下。五路还差一点合拢，下一拍对位切到鞋底。
+外景 · 风眼下的碎冰滩 · 第十日晨
+【0 秒】形状、角度一丝不动，硬切到鞋底。五道红痕成了五根手指，破开薄冰扣死左脚踝。肩还在转，膝盖却停了。库赞本能地往上一提，整个人被扯得对折。
+【2 秒】等那一声冰脊翻起的轰响。没来。浅水里，赤犬左手的武装色锁住脚，右拳已经举到头顶。
+【2.5 秒】库赞捧水怒喝。整片滩上的水倒抽回他掌心，又沿球面卷上去。镜头穿过透明冰层，赤犬瞳孔里映出第一夜那座山的轮廓。
+库赞「アイスボール！」
+【3.8 秒】萨卡斯基猛地压下整条右臂。结着硬壳的拳头中间先透出一条红线。低吼到最后，后背的红衣裂开。
+萨卡斯基「だいふんか！」
+【4 秒】球壳合拢，咬住拳面。库赞猛转球身，要把这一拳顺弧面卸进外海。球下的沙被刨出半个圆，劲已经卸开一半。
+【5.7 秒】赤犬突然松拳。熔浆从五指穿进球壁，沿内弧分五路滑到底。球里一座颠倒的火山，山口正对库赞动不了的那只脚。
+【7.5 秒】切极远。大地往下陷了一块，白汽呈圆环冲飞。画面只剩库赞仰起的下巴。四格暗影。声音断掉。
+【9 秒】一只湿透的黑鞋从汽里翻出来。鞋带扫水，三滴水飞起来。无声。
+【12 秒】库赞摔上砂滩。左膝以下，湿透的空裤管贴住了砂。他照旧往左边使劲，胯只抬了一点，又跌回去。嘴张着，没吸进气。
+【16 秒】萨卡斯基左手从岩浆里还原，握了两次才握紧。见库赞一只手摊在水面，掌心向上。他松拳，俯身伸出手。
+【19 秒】从库赞眼睛里，看那朵几乎掉光花瓣的粉玫瑰越来越近。水面下，库赞把右腕悄悄贴回肋骨。右鞋跟往砂里钻了一点。
+外景 · 浅滩、西岸冰架与外海 · 第十日晨
+【22 秒】水滴从破手套上落入掌心。库赞左手擦过伸来的手，一把抓住花领猛拽。萨卡斯基本能地一挺背，把人也带了起来。
+【24.5 秒】右鞋打滑。库赞的膝盖眼看又要触地。咔。右鞋跟钩住一小片刚凝上的冰。极近，鞋跟往后擦了半步。沙。
+【27 秒】赤犬猛低头。那半步换到了另一边。沿浅滩往西飞退，库赞鞋跟下那一小片冰，一直连到海平线尽头的浮冰架。
+【28.5 秒】他拧腰。招名的前半声只是气。右拳从肋下钻出的一寸，后半声突然吼穿了嗓子。等了整整一场的第三声，轰。
+库赞「アイス……グローブ！」
+【30 秒】赤犬横起滚烫的护臂，冰拳撞停。指节碎裂。远处西岸那排冰山从最后一座开始，像追尾的列车，一座一座压到库赞背后。
+【33 秒】最后一座撞实。花领被死死拽住，库赞扣肩顶开挡手，碎冰下的拳骨压上赤犬的下巴。停三格。下唇抵牙。脚下的影子突然消失。
+【35.5 秒】从外海看，穿出风眼的白色拳风把灰云从岛心一直豁到天边。船上一线太阳横扫过一排仰起的脸，几顶帽子被吹得齐齐翻过去。
+【38 秒】回切贴水俯拍。赤犬后背砸进海里，库赞也被花领扯过去。镜头跟随两人翻过半周。衣领从冰裂的指头间挣脱，两个人终于松手。
+【41 秒】赤犬落在画左，呛出一大口水。右边库赞仰倒，前景冰块遮住左腿。余冰从右拳一片片滑落。阳光从断桥下穿来，落在两只空手之间。
+收在：花领脱手。萨卡斯基落在左边，库赞仰倒在右边。晨光沿两人之间的浅水照进来。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><article id="S11" data-combat="0"><header><div><em>S11　/　07:30 — 08:10　·　40 秒</em><h2>一寸</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S11">看试拍 ↗</a> <a class="go" href="#promptS11">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F14a1_D14.png" target="_blank" data-caption="07:30 · 一起倒下"><img alt="花领脱手后左右换位，赤犬在左呛水，库赞在右仰倒。" src="../../06_panels/storyboard_v05_03/F14a1_D14.png"><i>首　07:30</i></a><figcaption><b>一起倒下</b><span>花领脱手后左右换位，赤犬在左呛水，库赞在右仰倒。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F14b4_D14.png" target="_blank" data-caption="08:10 · 摸向胸袋"><img alt="红光已退。库赞坐在左侧，萨卡斯基回到右边，双膝跪地。" src="../../06_panels/storyboard_v05_03/F14b4_D14.png"><i>尾　08:10</i></a><figcaption><b>摸向胸袋</b><span>红光已退。库赞坐在左侧，萨卡斯基回到右边，双膝跪地。</span></figcaption></figure></div><div class="hits"><p class="quiet">赤犬听见库赞想说话，在分出胜负前先收住拳头。那股冲劲来不及停，只能送往身后的无人山口。</p></div>
+  <details><summary>V11 剧本　D21 / D22　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D21">D21　拐弯</a><small>外景 · 断桥下退潮线 · 第十日上午</small></h3><p><time>07:30</time><span>赤犬想撑起身，手腕一软，脸又磕回水里。身后被一拳分开的云还在分开。右边库赞咳了一下，耳旁冒出三个泡。</span></p><p><time>07:33</time><span>库赞右脚够到砂，手肘撑起身体。镜头贴着萨卡斯基绕过冰块，始终带住两人，直到冰岸回到左边，火岸回到右边。</span></p><p><time>07:36</time><span>萨卡斯基一只脚站住，另一膝拖着水挪过来。库赞右脚蹬了两下，再也结不起一块冰。他抬掌，指间勉强挤出一寸冰刃。</span></p><p><time>07:39</time><span>赤犬左掌按在他耳边，头顶右拳由暗转亮。东岸每一道暗下去的熔河都跟着亮了。那寸冰刃融成水，顺库赞的掌纹往下淌。</span></p><p><time>07:41</time><span>库赞嘴唇动了一下，只漏出一点气。四根手指已经松开，只有小指蜷在掌心。赤犬的眼睛从那只手移到他嘴边。</span></p><p><time>07:43</time><span>右肩已经送出。左臂猛地撑直，腰往回拧。拳面刹在眉心上一寸。镜头不动，越过他肩头，身后急冲而来的赤潮猛拐向无人山口，削平一整道峰顶。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D22">D22　等一下</a><small>外景 · 断桥下浅滩 · 第十日上午</small></h3><p><time>07:46</time><span>六秒不切。远处被削断的山峰还在往下落。近处只剩库赞的脸、挡在他脸前的拳和赤犬撑到发抖的左前臂。水从手套小指下那道凹槽慢慢淌过。</span></p><p><time>07:49</time><span>左臂脱力，右拳跟着低了半寸。萨卡斯基左指抠进砂里，又把自己硬撑了回去。</span></p><p><time>07:51</time><span>库赞的小指终于松开。右手落水。他重新吸了一口气。这次够了。</span></p><p><time>07:52.5</time><span>眼睛还直视着对方。</span></p><p class="line"><time></time><span>库赞「……是我输了。」</span></p><p><time>07:55</time><span>举着的拳头里，小指先松，再是无名指。熔壳一片片掉进浅水。红光退尽，黑手套从库赞脸边经过，拍在水里，溅了一滴在他眉毛上。</span></p><p><time>07:58</time><span>库赞盯着刚才还在眉心上方的拳头。</span></p><p class="line"><time></time><span>库赞「怎么停了？」</span></p><p><time>08:00.5</time><span>萨卡斯基想出声，先咳了一下，目光落到那张嘴上。</span></p><p class="line"><time></time><span>萨卡斯基「你有话要说。」</span></p><p><time>08:03.5</time><span>库赞把身体挪回冰沿边。萨卡斯基左手刚离地，两膝就重重跪进湿砂里。发现库赞也在看那两个坑，他别过脸去。</span></p><p><time>08:07</time><span>两人一左一右坐在晨光里。萨卡斯基用右手撑住身体，左拳抵上胸口，摸到玫瑰下那只凸起来的衣袋。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS11"><summary>S11　完整提示词 <span>40 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 40,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/storyboard_v05_03/F14a1_D14.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/storyboard_v05_03/F14b4_D14.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=11">打开 S11 的正式分段与参考图 ↗</a><textarea readonly aria-label="S11 完整提示词">整段 40 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+赤犬听见库赞想说话，在分出胜负前先收住拳头。那股冲劲来不及停，只能送往身后的无人山口。
+镜头跟人绕回冰左火右。把举着的手、开口的嘴和赤犬视线放进一幅画，保持眉前一寸。远山继续坍塌，近处只听喘息。认输在停拳之后。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 萨卡斯基左肩留刀痕。库赞断腿后只拍空左裤管，右鞋一直在。
+承接上段：花领脱手。萨卡斯基落在左边，库赞仰倒在右边。晨光沿两人之间的浅水照进来。
+外景 · 断桥下退潮线 · 第十日上午
+【0 秒】赤犬想撑起身，手腕一软，脸又磕回水里。身后被一拳分开的云还在分开。右边库赞咳了一下，耳旁冒出三个泡。
+【3 秒】库赞右脚够到砂，手肘撑起身体。镜头贴着萨卡斯基绕过冰块，始终带住两人，直到冰岸回到左边，火岸回到右边。
+【6 秒】萨卡斯基一只脚站住，另一膝拖着水挪过来。库赞右脚蹬了两下，再也结不起一块冰。他抬掌，指间勉强挤出一寸冰刃。
+【9 秒】赤犬左掌按在他耳边，头顶右拳由暗转亮。东岸每一道暗下去的熔河都跟着亮了。那寸冰刃融成水，顺库赞的掌纹往下淌。
+【11 秒】库赞嘴唇动了一下，只漏出一点气。四根手指已经松开，只有小指蜷在掌心。赤犬的眼睛从那只手移到他嘴边。
+【13 秒】右肩已经送出。左臂猛地撑直，腰往回拧。拳面刹在眉心上一寸。镜头不动，越过他肩头，身后急冲而来的赤潮猛拐向无人山口，削平一整道峰顶。
+外景 · 断桥下浅滩 · 第十日上午
+【16 秒】六秒不切。远处被削断的山峰还在往下落。近处只剩库赞的脸、挡在他脸前的拳和赤犬撑到发抖的左前臂。水从手套小指下那道凹槽慢慢淌过。
+【19 秒】左臂脱力，右拳跟着低了半寸。萨卡斯基左指抠进砂里，又把自己硬撑了回去。
+【21 秒】库赞的小指终于松开。右手落水。他重新吸了一口气。这次够了。
+【22.5 秒】眼睛还直视着对方。
+库赞「……おれの負けだ。」
+【25 秒】举着的拳头里，小指先松，再是无名指。熔壳一片片掉进浅水。红光退尽，黑手套从库赞脸边经过，拍在水里，溅了一滴在他眉毛上。
+【28 秒】库赞盯着刚才还在眉心上方的拳头。
+库赞「なんで止めた？」
+【30.5 秒】萨卡斯基想出声，先咳了一下，目光落到那张嘴上。
+萨卡斯基「何か言いかけちょったろう。」
+【33.5 秒】库赞把身体挪回冰沿边。萨卡斯基左手刚离地，两膝就重重跪进湿砂里。发现库赞也在看那两个坑，他别过脸去。
+【37 秒】两人一左一右坐在晨光里。萨卡斯基用右手撑住身体，左拳抵上胸口，摸到玫瑰下那只凸起来的衣袋。
+收在：库赞在左撑住，赤犬在右跪坐，右手撑砂，左手摸到胸袋。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><div id="next9"><a class="go" href="#S12">接着读尾声《两副担架》 ↗</a><a class="go" href="#skills">回到十二招对照表 ↑</a></div><article id="S12" data-combat="0"><header><div><em>S12　/　08:10 — 08:45　·　35 秒</em><h2>两副担架</h2></div><a class="go" href="../../04_segment_trials/duel-v11-kling-p35/index.html#S12">看试拍 ↗</a> <a class="go" href="#promptS12">展开本段提示词 ↓</a></header><div class="pair"><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F14b4_D14.png" target="_blank" data-caption="08:10 · 摸向胸袋"><img alt="红光已退。库赞坐在左侧，萨卡斯基回到右边，双膝跪地。" src="../../06_panels/storyboard_v05_03/F14b4_D14.png"><i>首　08:10</i></a><figcaption><b>摸向胸袋</b><span>红光已退。库赞坐在左侧，萨卡斯基回到右边，双膝跪地。</span></figcaption></figure><figure><a class="zoom" href="../../06_panels/storyboard_v05_03/F16b4_D16.png" target="_blank" data-caption="08:45 · 空袖"><img alt="挂在断栏上的两件大衣浮动，一圈水纹留在两只袖口中间。" src="../../06_panels/storyboard_v05_03/F16b4_D16.png"><i>尾　08:45</i></a><figcaption><b>空袖</b><span>挂在断栏上的两件大衣浮动，一圈水纹留在两只袖口中间。</span></figcaption></figure></div><div class="hits"><p class="quiet">赢的人发出第一道命令，输的人却改了它。两个人最后一次合力给船留了条水路。</p></div>
+  <details><summary>V11 剧本　D23 / D24　<span>展开查看动作与对白</span></summary><div class="paper"><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D23">D23　两副担架</a><small>外景 · 旧泊位与外海军舰值班台 · 第十日上午</small></h3><p><time>08:10</time><span>萨卡斯基从内袋摸出防水盒，掀开扣。电话虫先伸出一只眼，再伸出另一只。盒底落到露出水面的一块平石上。</span></p><p><time>08:12</time><span>他去摘听筒，破手套里的拇指一滑，听筒磕回壳上。再来一次。越使劲，手背上那根筋跳得越厉害。电话虫也缩了缩脖子。</span></p><p><time>08:14</time><span>一只结着白霜的手从左边伸进来，托稳听筒的另一头。两只手一起提起来。萨卡斯基眼睛朝左动了一下。线路接通。</span></p><p><time>08:16</time><span>他凑近听筒，肩膀还在抖。换了口气，第一道命令又短又清楚。</span></p><p class="line"><time></time><span>萨卡斯基「派艇来。带上军医。」</span></p><p><time>08:18</time><span>引擎声一下近了。军舰值班台前，接线员站起来，白帽撞在吊灯上，又歪到第一天的角度。握住听筒时，右手小指比其余四指慢一点。</span></p><p class="line"><time></time><span>水兵（电话里）「是！担架要几副？」</span></p><p><time>08:20.5</time><span>萨卡斯基看了一眼紧贴在砂上的空裤管，抬了抬下巴。</span></p><p class="line"><time></time><span>萨卡斯基「一副。」</span></p><p><time>08:22.5</time><span>库赞垂眼。水正漫过赤犬跪在砂里的两只膝盖。他用一根手指把听筒往自己嘴边掰了掰。</span></p><p class="line"><time></time><span>库赞「两副。听我的。」</span></p><p><time>08:25.5</time><span>值班台上，那支铅笔在纸上停了一会儿。回到岸边，萨卡斯基也低头看了看。他把听筒又往库赞那边推了一点。</span></p><p class="line"><time></time><span>萨卡斯基「……听他的。」</span></p><p><time>08:28.5</time><span>水兵笑了一下。铅笔在纸上添了第二横。值班台外，军医拎起药箱。</span></p></div><div class="scene"><h3><a href="/script.html?project=punk_hazard_zero&amp;motion=1#D24">D24　交班</a><small>外景 · 外海与旧泊位 · 第十日白昼</small></h3><p><time>08:30</time><span>听筒还在两人之间。库赞望着它，嘴角牵了一下。先像在打趣，说到「最后」时，才抬起眼睛。</span></p><p class="line"><time></time><span>库赞「这是我在海军下的最后一道命令了。」</span></p><p><time>08:32.8</time><span>他把听筒转过半圈，握柄朝向萨卡斯基。结霜的指尖等对方确实握住，才一根根松开。</span></p><p><time>08:34.5</time><span>库赞看着眼前这个还跪在水里的人，把称呼留到最后。</span></p><p class="line"><time></time><span>库赞「接下来归你了，元帅。」</span></p><p><time>08:37</time><span>萨卡斯基把听筒握正。冰舌正封住外堤，黑滩还在往前长。库赞把手指从水里抬起。对岸的冰松开一道缝。赤犬看他一眼，摊开手，熔流在堤前转向。</span></p><p><time>08:38.5</time><span>俯看。新生的冰川和火山之间，一条蓝水道恰够一艘艇通过。汽笛响起。那艘小艇顺着第一天军舰退出去的航迹倒着画了回来。</span></p><p><time>08:40.5</time><span>堤背，艇尾余波轻托起一截断栏。铁钩还卡在消波块里。挂在上面的两件大衣早已浸透，紫衬里上那个没抹平的褶子终于松了。</span></p><p><time>08:43</time><span>空袖口各打半个转，轻轻碰了一下，分开。两只袖子中间，一圈水纹荡开。最后一声水响。</span></p></div></div><a class="skillreturn" href="#skills">↑　返回对招索引</a></details><details class="prompt" id="promptS12"><summary>S12　完整提示词 <span>35 秒　/　480p　·　待审</span></summary>
+ <small>试拍参数仅作预览，未发送。首尾画面路径相对于本项目。</small><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 35,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/storyboard_v05_03/F14b4_D14.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/storyboard_v05_03/F16b4_D16.png&quot;
+}</pre><a href="/?project=punk_hazard_zero&amp;step=segments&amp;seq=12">打开 S12 的正式分段与参考图 ↗</a><textarea readonly aria-label="S12 完整提示词">整段 35 秒，连续表演，允许按动作和视线自然切镜。不要显示时间码、场次标记或字幕。
+在同一固定参照下交代运动方向。先拍接触和支点，再拍重心与惯性变化。切镜后延续受力方向，解除支撑后交代去向。
+庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。
+赢的人发出第一道命令，输的人却改了它。两个人最后一次合力给船留了条水路。
+开头救出的水兵接线，白帽歪斜，小指慢半拍。两岸持续冒烟结雪。两人分别松开水道两端，先看进港小艇，再看无人的两件大衣。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 萨卡斯基左肩留刀痕。库赞断腿后只拍空左裤管，右鞋一直在。
+承接上段：库赞在左撑住，赤犬在右跪坐，右手撑砂，左手摸到胸袋。
+外景 · 旧泊位与外海军舰值班台 · 第十日上午
+【0 秒】萨卡斯基从内袋摸出防水盒，掀开扣。电话虫先伸出一只眼，再伸出另一只。盒底落到露出水面的一块平石上。
+【2 秒】他去摘听筒，破手套里的拇指一滑，听筒磕回壳上。再来一次。越使劲，手背上那根筋跳得越厉害。电话虫也缩了缩脖子。
+【4 秒】一只结着白霜的手从左边伸进来，托稳听筒的另一头。两只手一起提起来。萨卡斯基眼睛朝左动了一下。线路接通。
+【6 秒】他凑近听筒，肩膀还在抖。换了口气，第一道命令又短又清楚。
+萨卡斯基「艇を出せ。軍医も乗せろ。」
+【8 秒】引擎声一下近了。军舰值班台前，接线员站起来，白帽撞在吊灯上，又歪到第一天的角度。握住听筒时，右手小指比其余四指慢一点。
+水兵（电话里）「はい！　担架はいくつ要りますか？」
+【10.5 秒】萨卡斯基看了一眼紧贴在砂上的空裤管，抬了抬下巴。
+萨卡斯基「一つじゃ。」
+【12.5 秒】库赞垂眼。水正漫过赤犬跪在砂里的两只膝盖。他用一根手指把听筒往自己嘴边掰了掰。
+库赞「二つだ。おれの言うことを聞け。」
+【15.5 秒】值班台上，那支铅笔在纸上停了一会儿。回到岸边，萨卡斯基也低头看了看。他把听筒又往库赞那边推了一点。
+萨卡斯基「……そいつの言う通りにせい。」
+【18.5 秒】水兵笑了一下。铅笔在纸上添了第二横。值班台外，军医拎起药箱。
+外景 · 外海与旧泊位 · 第十日白昼
+【20 秒】听筒还在两人之间。库赞望着它，嘴角牵了一下。先像在打趣，说到「最后」时，才抬起眼睛。
+库赞「これがおれの、海兵として最後の命令だ。」
+【22.8 秒】他把听筒转过半圈，握柄朝向萨卡斯基。结霜的指尖等对方确实握住，才一根根松开。
+【24.5 秒】库赞看着眼前这个还跪在水里的人，把称呼留到最后。
+库赞「あとは頼んだぜ、元帥。」
+【27 秒】萨卡斯基把听筒握正。冰舌正封住外堤，黑滩还在往前长。库赞把手指从水里抬起。对岸的冰松开一道缝。赤犬看他一眼，摊开手，熔流在堤前转向。
+【28.5 秒】俯看。新生的冰川和火山之间，一条蓝水道恰够一艘艇通过。汽笛响起。那艘小艇顺着第一天军舰退出去的航迹倒着画了回来。
+【30.5 秒】堤背，艇尾余波轻托起一截断栏。铁钩还卡在消波块里。挂在上面的两件大衣早已浸透，紫衬里上那个没抹平的褶子终于松了。
+【33 秒】空袖口各打半个转，轻轻碰了一下，分开。两只袖子中间，一圈水纹荡开。最后一声水响。
+收在：旧外堤背风处，断栏一头卡在消波块中。两个空袖口轻碰，水纹从中间散开。</textarea>
+ <button type="button" class="copy">复制完整提示词</button>　<a href="prompts.json" download>下载 12 段提示词</a></details></article><section id="sources"><h2>参考与改编</h2><p>本页按漫画正篇与电视动画中可核对的具名战斗招式统计。同招异译合并，游戏原创招式和推测中的觉醒未计入。犬啮红莲沿用动画命名。冰拳在漫画第 1087 话展示，本片把这种打法前置到十日决斗。倒海、封山、熔河合围等具体攻防和港口救援是本片原创演绎。</p><p><a target="_blank" rel="noopener" href="https://nandemoichiran.com/%E3%82%AF%E3%82%B6%E3%83%B3/">青雉 · 具名招式 ↗</a>　<a target="_blank" rel="noopener" href="https://nandemoichiran.com/%E3%82%B5%E3%82%AB%E3%82%BA%E3%82%AD/">赤犬 · 具名招式 ↗</a>　<a target="_blank" rel="noopener" href="https://www5b.biglobe.ne.jp/~ryu-tn/onepiece/skill/op.s.naval-o.html">漫画出场卷话 ↗</a>　<a target="_blank" rel="noopener" href="https://www.pirate-king.es/eng_ataques_lKuzan.html">冰拳与冰系用法 ↗</a>　<a target="_blank" rel="noopener" href="https://onepiece.ria10.com/anime4">犬噛紅蓮 · 动画命名 ↗</a>　<a target="_blank" rel="noopener" href="https://devil-fruit.sakura.ne.jp/magumagu-no-mi/">赤犬 · 日语读法 ↗</a>　<a target="_blank" rel="noopener" href="https://w.atwiki.jp/aniwotawiki/pages/701.html">青雉 · 日语读法 ↗</a>　<a target="_blank" rel="noopener" href="https://kaizokura.com/archives/skill.marine.html">海军招式索引 ↗</a></p><p><a href="https://one-piece.com/anime/462/index.html" target="_blank" rel="noopener">官方动画第 462 集 ↗</a>　青雉出手后，远处海浪的形状和整片水面的变化一起交代招式范围。第 2 段从海底仰看冻在头顶的沉船。</p><p><a href="https://one-piece.com/anime/463/index.html" target="_blank" rel="noopener">官方动画第 463 集 ↗</a>　参考赤犬熔岩拳的体积、岩壳和喷发方向。第 2 段用桥梁和吊机作尺度，攻击在高空相遇。</p><p><a href="https://one-piece.com/anime/474/index.html" target="_blank" rel="noopener">官方动画第 474 集 ↗</a>　赤犬用流星火山熔掉青雉冻住的海面，摧毁冰上立足点。第 4 段让双棘矛借喷口反冲向上穿过火雨。</p><p><a href="https://one-piece.com/anime/69144/" target="_blank" rel="noopener">官方动画第 1121 集 ↗</a>　库赞与卡普长期以军舰练拳。第 8 段借鉴拳力的表现，写两人隔柱同时发力，先见材料形变，后听冲击声。</p><p><a href="https://one-piece.com/anime/570/index.html" target="_blank" rel="noopener">官方动画第 570 集 ↗</a>　保留元帅之争的结果。港口救援、二十二次对拼的顺序和对白均为本片创作。</p><p>项目参考片 BV1MBmdzrEgv 约 00:27 的冰中剪影、00:53 的两岸构图，分别用于思考封锁和距离。对拼条目的名称用来辨识动作，其中包括为本片新写的变化。</p><p>本版新绘 7 幅概念图。4 幅更新了 13 个段落交接画面中的对应节点，3 幅用作段内动作参考。服装破损、月相与残桥细节以动作稿为准。剧本 V11 已同步至剧情分段 P35。旧试拍对应 V10。<a href="../../06_panels/duel_v11/manifest.json">概念图生成记录 ↗</a></p></section></div></div></main>
+<dialog id="viewer"><img alt="放大画面"><div><span></span><button>关闭 ✕</button></div></dialog>
+<script>
+const viewer=document.querySelector('#viewer'), filter=document.querySelector('#filter');
+for(const a of document.querySelectorAll('.zoom'))a.onclick=e=>{e.preventDefault();viewer.querySelector('img').src=a.href; viewer.querySelector('span').textContent=a.dataset.caption;viewer.showModal()};
+viewer.onclick=()=>viewer.close();
+function setFilter(on){ document.body.classList.toggle('filtered',on);filter.setAttribute('aria-pressed',String(on));filter.textContent=on?'显示全部 12 段':'只看有技能对拼的段落' }
+filter.onclick=()=>setFilter(!document.body.classList.contains('filtered'));
+const readScenes=Array.from(document.querySelectorAll('article')).slice(1,11)
+const bar=document.getElementById('readerbar');let previously=[];
+function reader(on){
+ if(document.body.classList.contains('reading')===on)return;
+ if(on){setFilter(false);previously=readScenes.map(a=>a.querySelector('details').open)}
+ document.body.classList.toggle('reading',on);bar.hidden=!on
+ readScenes.forEach((a,i)=>{a.querySelector('details').open=on||previously[i]})
+}
+document.getElementById('exitread').onclick=()=>{
+ const a=readScenes.find(x=>x.getBoundingClientRect().bottom>100)||readScenes.at(-1)
+ reader(false);a.querySelector('details').open=true
+ history.replaceState(null,'','#'+a.id);a.scrollIntoView()
+}
+document.querySelectorAll('.join').forEach(el=>el.onclick=()=>{if(location.hash==='#duel')locate()})
+function locate(){const k=location.hash.slice(1);
+ if(k==='duel'){reader(true);requestAnimationFrame(()=>document.getElementById('S02').scrollIntoView({block:'start'}));return}
+ if(k.startsWith('prompt')||['skills','calls','S01','S12','sources',''].includes(k)){reader(false);if(k==='S12')document.querySelector('#S12 details').open=true}
+ const t=document.getElementById(k);if(!t)return;const a=t.closest('article');if(a?.dataset.combat==='0')setFilter(false);let d=t.closest('details');if(d)d.open=true;requestAnimationFrame(()=>t.scrollIntoView({block:'start'}))}
+window.addEventListener('hashchange',locate);window.addEventListener('load',locate);
+document.querySelectorAll('.hit').forEach(h=>h.addEventListener('click',()=>{h.closest('article').querySelector('details').open=true;if(h.hash===location.hash)locate()}));
+const obs=new IntersectionObserver(ns=>{for(let n of ns)if(n.isIntersecting){document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+n.target.id))}},{rootMargin:'-5% 0px -78% 0px'});
+document.querySelectorAll('article,#skills,#sources,#calls').forEach(x=>obs.observe(x))
+const tabs=[...document.querySelectorAll('[data-show]')];
+tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(c=>c.setAttribute('aria-pressed',String(c===b)));document.getElementById('moves').dataset.filter=b.dataset.show}));
+document.querySelectorAll('.rivals a, .notes9 a').forEach(b=>b.addEventListener('click',()=>{if(b.hash===location.hash)locate()}));
+const cc=[...document.querySelectorAll('[data-cast]')];cc.forEach(b=>b.addEventListener('click',()=>{document.getElementById('callrows').dataset.cast=b.dataset.cast;cc.forEach(c=>c.setAttribute('aria-pressed',String(c===b)))}));
+document.querySelectorAll('a[href="#calls"],.call').forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)locate()}))
+
+const strip=Array.from(document.querySelectorAll('[data-keyart]')),keyframes=[{"file": "06_panels/duel_v11/sea.png", "time": "01:21.5", "title": "海在头顶", "caption": "站在裸露的港底，才能看见那只拳头托住了多少海水。", "link": "c2"}, {"file": "06_panels/duel_v11/pursuit.png", "time": "01:35", "title": "扑空", "caption": "犬牙之间留着一只冰做的眼睛。真正的库赞，已经从雨里游了回来。", "link": "c3"}, {"file": "06_panels/duel_v11/caldera.png", "time": "03:00", "title": "山在球里", "caption": "火山在球里上浮了一寸。萨卡斯基已经掏空了山根。", "link": "c7"}, {"file": "06_panels/duel_v11/wing.png", "time": "03:27", "title": "断翼开海", "caption": "库赞把另一边翅膀也送了进去。这回，他要借犬齿撬开整条山谷。", "link": "c9"}, {"file": "06_panels/duel_v11/punch.png", "time": "05:17", "title": "纸薄的一拳", "caption": "两张脸之间，一根桥柱被压成一线白。海面在远处陷下去。", "link": "c14"}, {"file": "06_panels/duel_v11/eye.png", "time": "06:00", "title": "风眼", "caption": "环岛的海水立了起来。风眼里，连头发都没动。", "link": "c17"}, {"file": "06_panels/duel_v11/palm.png", "time": "06:45", "title": "整座岛，握拳", "caption": "四道从北边，拇指从南边。五条熔河的终点在左脚跟后面。", "link": "c20"}];
+strip.forEach((el,i)=>el.onclick=()=>{
+const c=keyframes[i],by=id=>document.getElementById(id);
+strip.forEach(n=>n.setAttribute('aria-pressed',String(el===n)));
+by('coverpic').src=by('primary').href='../../'+c.file;by('coverpic').alt=c.title;by('primary').dataset.caption=c.time+'　'+c.title;
+by('artcue').href='#'+c.link;by('arttitle').textContent=c.title;by('arttime').textContent=c.time;by('artcopy').textContent=c.caption;
+});
+document.querySelectorAll('.copy').forEach(el=>el.onclick=async()=>{
+const area=el.parentElement.querySelector('textarea');
+try{await navigator.clipboard.writeText(area.value);el.textContent='已复制'}catch{area.select();el.textContent='已选中，请复制'}
+})
+</script></body></html>

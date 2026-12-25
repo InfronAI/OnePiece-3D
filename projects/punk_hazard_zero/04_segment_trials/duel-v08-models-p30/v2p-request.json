@@ -1,0 +1,78 @@
+{
+  "segment": "S02",
+  "title": "落岩与冻浪",
+  "model": "vega/vega-1.5-pro/reference-to-video",
+  "docs": "https://infron.ai/models/vega/vega-1.5-pro/reference-to-video/api-reference",
+  "source_revision": 30,
+  "script_revision": 8,
+  "art_revision": 10,
+  "part": "v2p",
+  "start_seconds": 25,
+  "request_seconds": 9,
+  "payload_local": {
+    "model": "vega/vega-1.5-pro/reference-to-video",
+    "duration": 9,
+    "resolution": "480p",
+    "generate_audio": true,
+    "aspect_ratio": "16:9",
+    "image_urls": [
+      "04_segment_trials/duel-v08-models-p30/inputs/b6bcdefe11797593.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/a712d8f3cdf7a96a.jpg"
+    ],
+    "prompt": "原创二维手绘动画电影，港口灾变的九秒环境特写。无人物。图1只参考外港海面的蓝色、远山与清晨低角度的橙色阳光，图2只参考旧桁架的锈铁材质。镜头在一座空钢桁桥外侧，侧向平视，桥从画面左端水平横跨至右端，最左第三处有一根桥墩作为固定参照，远景是高吊机。保持桥身完好、地平线稳定，不切镜。0到2秒，右上方一颗不规则的黑色火山石带着橙红裂缝旋转着朝左下掠过，拖着细烟，坠入桥墩旁海中，海水凹出深蓝的圆坑，先是一瞬闷静。2到4秒，凹坑回弹，拍出比桥塔高三倍的扇形巨浪，整道浪墙向右卷起，阳光透过最薄的浪唇，起重机作比例尺。4到7秒，桥墩结霜，一条银白色冻结前沿贴着浪壁从底部快速攀至浪冠，清楚看见线下是棱角坚硬的蓝色半透明冰，线上仍是滚动的水。7到9秒，卷起的浪头凝固在半空，极少数未冻住的飞沫顺着冰崖正面纷纷落下，摄影机拉远显出完整的桥和冰墙。大色块硬阴影、细密墨线、深青蓝的色彩。远处传来闷响，浪声在结晶时迅速降低，最后只听冰晶崩落。纯拟音无配乐，无字。"
+  },
+  "submitted_jpeg": [
+    "04_segment_trials/duel-v08-models-p30/inputs/b6bcdefe11797593.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/a712d8f3cdf7a96a.jpg"
+  ],
+  "jpeg_sha256": [
+    "140d50cb3be0a1cf5b22b54420353d7af862b6940b70d70ff80959ca3e8420af",
+    "d2d85f0c05770c7c13b4a413115f56aa723e27e58a4b05f286018a510df9095d"
+  ],
+  "input_sha256": [
+    "b6bcdefe11797593c8230fefdd4b8ba0f6c9b2e14123d8d623979fd44248b590",
+    "a712d8f3cdf7a96a3d84c01723f227422d035e4b21b7349b393b0785e65146e2"
+  ],
+  "prompt_sha256": "39975245dd4e7f0ad7e9fbc8d23bac17ee41ef16871697c648825efbaf5fddd4",
+  "kind": "独立环境空镜，按项目原创场景制作，不含人物。",
+  "originals": [
+    "canvas_media/PH_art06_X17_场景氛围.png",
+    "canvas_media/PH_art06_X19_场景氛围.png"
+  ],
+  "format_note": "图片按顺序转为 JPEG，以 Base64 发送。记录以项目相对路径代替长数据串。没有输入视频或音轨。",
+  "result": {
+    "status": "completed",
+    "cost": "0.8388",
+    "model": "vega/vega-1.5-pro/reference-to-video",
+    "usage": {
+      "completion_tokens": 0,
+      "duration": 9,
+      "generate_audio": true,
+      "resolution": "480p"
+    },
+    "served_model": "vega/vega-1.5-pro/reference-to-video",
+    "media": {
+      "video": {
+        "duration": "9.041667",
+        "codec_name": "h264",
+        "width": 854,
+        "height": 480,
+        "nb_frames": "217",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "pix_fmt": "yuv420p"
+      },
+      "audio": {
+        "duration": "9.056009",
+        "codec_name": "aac",
+        "nb_frames": "393",
+        "channels": 2,
+        "sample_rate": "44100",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000"
+      }
+    },
+    "file": "S02p-Vega-1.5-Pro-480p.mp4",
+    "sha256": "a1e6b3860f1a93cd59776b1294ee815291462ed55a6960f11ea30b3408c1ea46"
+  }
+}

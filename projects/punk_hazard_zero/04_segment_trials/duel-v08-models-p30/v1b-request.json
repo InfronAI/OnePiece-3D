@@ -1,0 +1,66 @@
+{
+  "segment": "S01",
+  "title": "松手 · 最后一艘船",
+  "model": "vega/vega-1.5-pro/reference-to-video",
+  "docs": "https://infron.ai/models/vega/vega-1.5-pro/reference-to-video/api-reference",
+  "source_revision": 30,
+  "script_revision": 8,
+  "art_revision": 10,
+  "part": "v1b",
+  "start_seconds": 26,
+  "request_seconds": 19,
+  "payload_local": {
+    "model": "vega/vega-1.5-pro/reference-to-video",
+    "prompt": "图1为开场构图，图2仅作收尾构图，图3固定库赞的脸、卷发与身材，图4固定萨卡斯基的脸、体格和红西装。图5是收绳水兵本人的脸、歪帽和制服。用同一个清晨的手绘动画光影衔接。镜头中人、船、水和衣物自然运动。全片日语原声、环境拟音，无配乐、旁白、字幕、文字或拼图。\n19秒。庞克哈萨德，第一日清晨。刚获救的水兵站在正离岸的军舰上，右袖已无绳，向岸上两人敬礼。船向右远去，远处汽笛、海风延续。自然的日语同期对白，五句各一次，留出换气停顿。硬边赛璐璐色块、暖金晨光。成年收绳水兵，短黑发、白帽微歪、白色海军水手服、深蓝翻领和领巾，双侧白袖卷两折至前臂，五指正常。库赞高瘦，绿眼罩推在额头，紫衬衣黄领带白马甲。萨卡斯基白帽红西装，左胸玫瑰，戴黑手套。都披金肩章大衣。\n【0–2.3秒】从水兵右肩后看见岸上的两人。赤犬还礼，库赞抬起滴水的手。水兵看到回应才放下右手。\n【2.3–5.6秒】萨卡斯基看着黑手套指缝间几丝麻毛，偏头笑了一下，向身侧的人打趣。\n萨卡斯基「センゴクさんがげんすいに推したら、みっかも逃げたのう。」\n【5.6–7秒】库赞懒懒地笑，拇指折在掌心，四根手指清楚并排举起。\n库赞「よっかだよ。」\n【7–12秒】越过他的肩，四指落下，露出远去的军舰。汽笛拖远，笑意消失。留出半拍安静。双人侧背交代同一轴线，库赞在画右，转头向左看萨卡斯基，萨卡斯基在画左，仍面向右方远海。\n库赞「一つ聞く。答え次第で、おれが降りる。」\n【12–16.1秒】青雉侧脸望向画左。绿色睡眠眼罩仍在额头，双眼完全露出。说到避难船时眼角收紧，等着答复。风擦过衣领。\n库赞「オハラで避難船を沈めたな。学者がいるかもってだけで。」\n【16.1–19秒】切赤犬朝画右的侧脸。短暂沉默，仍望向下一座岛。说到下一座岛时黑手套才慢慢攥紧。最后一个音落下，留下海风，贴合指定尾帧。\n萨卡斯基「一人逃がせば、次の島はどうなるんじゃ。」",
+    "duration": 19,
+    "resolution": "480p",
+    "generate_audio": true,
+    "image_urls": [
+      "04_segment_trials/duel-v08-models-p30/inputs/b0c0ef156415f786.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/cdfe654429f1dcef.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/f83d3dd3854e9095.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/05b4906fa5ef2eb5.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/bc03946305b71d93.jpg"
+    ],
+    "aspect_ratio": "16:9"
+  },
+  "source_prompt_sha256": "d53ce2fe11335fc832811b7c545a68baa98cc74b466329be1e708f5d43d4caeb",
+  "prompt_sha256": "f00fdfb0180c85f0c45a78000ff2af8e41d81ae18f3a3a6bdf758c478e0265cb",
+  "input_sha256": [
+    "b0c0ef156415f786e76ce2b947894fbf340a8dcdd7b0a04ab9f08d8cc046e754",
+    "cdfe654429f1dcef12c52d0e7a8c5576b53be4a20a6537909f0a3f1c91d225b1",
+    "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+    "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857",
+    "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c"
+  ],
+  "submitted_jpeg": [
+    "04_segment_trials/duel-v08-models-p30/inputs/b0c0ef156415f786.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/cdfe654429f1dcef.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/f83d3dd3854e9095.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/05b4906fa5ef2eb5.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/bc03946305b71d93.jpg"
+  ],
+  "jpeg_sha256": [
+    "4c6dca8baff47c498f3b3e112055724a7c13ee1ecba3d474ef8c5ff2d8c28cdb",
+    "a94690a7933422ff88dbdb4d43f25bfce39ce0e422e0a32dca0a741e385f931c",
+    "1dcc710a696317c6dd7b5caf653530bbd46c3ea1b2777a95ed79ce434e27188a",
+    "6e869f978952fdfdfea81356eea613bd813c3b3e9c8224a4e502c9529f3f019b",
+    "55adacbb566ebd7740fd00723dd7ecf1322cf2bbc371e87e1baad8392bf80804"
+  ],
+  "originals": [
+    "04_segment_trials/duel-v08-models-p30/inputs/S01-join.png",
+    "06_panels/storyboard_v05_03/F03a3_D03.png",
+    "canvas_media/PH_art06_X01_人物造型.png",
+    "canvas_media/PH_art06_X09_人物造型.png",
+    "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png"
+  ],
+  "format_note": "图片按顺序转为 JPEG，以 Base64 发送。记录以项目相对路径代替长数据串。没有输入视频或音轨。",
+  "result": {
+    "status": "failed",
+    "cost": null,
+    "model": "vega/vega-1.5-pro/reference-to-video",
+    "usage": {},
+    "served_model": "vega/vega-1.5-pro/reference-to-video",
+    "reason": "tencent vod task failed: [omitted] message=task failed with status: FAIL, message: The request failed because the output video may be related to copyright restrictions"
+  }
+}

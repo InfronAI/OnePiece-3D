@@ -1,0 +1,90 @@
+{
+  "version": "3.2",
+  "segment": "S01",
+  "mode": "V03.1 的本地运动与剪辑修订，岸侧铁梯来自项目 V02。未向模型发送请求。",
+  "sources": [
+    {
+      "rel": "04_segment_trials/S01-v03.1/V03.1 · 贴舷与回礼 · 手势精修.mp4",
+      "sha256": "202e54d00e2d1bcf0c4c8e947631643769261f67aa84909972b3db570038d60f"
+    },
+    {
+      "rel": "04_segment_trials/S01-v02/V02 · 可灵 4.5 · 480p · 救援精修.mp4",
+      "sha256": "e7edc804efeb1b394855ba0023f13cf38fab01e05185bad71476f07720cc3068"
+    }
+  ],
+  "tool": "C++17, FFmpeg, libx264",
+  "billed_usd": "0",
+  "audio_sha256": "SHA256=adc5406280c9505bd73e8fa75e94eccdcdbf1e7960de019fd6f52fe82465738a",
+  "edits": [
+    {
+      "frames": [
+        31,
+        109
+      ],
+      "change": "固定岸桩和桥角，先离岸拉直缆绳，再限制腕扣位移，保留水兵扑栏动作。"
+    },
+    {
+      "frames": [
+        109,
+        140
+      ],
+      "change": "浪掩指尖，水面先动，冰纹接上。"
+    },
+    {
+      "frames": [
+        206,
+        226
+      ],
+      "change": "先托臂回送，岸侧引缆出现弧垂。"
+    },
+    {
+      "frames": [
+        226,
+        249
+      ],
+      "change": "断缆时切到同一时间的腕扣局部，保留短绳落下。"
+    },
+    {
+      "frames": [
+        386,
+        446
+      ],
+      "change": "借用 V02 第 390 帧左侧栈桥，接回岸侧梯道。"
+    }
+  ],
+  "frame_basis": "[start, end), zero based, 24 fps",
+  "output": {
+    "rel": "04_segment_trials/S01-v03.2/V03.2 · 离岸与救援 · 受力修订.mp4",
+    "sha256": "2f72873b9bd550e492c9f0d90ac729244a20be0728805b994adc336141cedf5b",
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 800,
+        "height": 448,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "45.041667",
+        "nb_frames": "1081"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "45.022993",
+        "nb_frames": "1941"
+      }
+    ],
+    "format": {
+      "duration": "45.041667"
+    }
+  },
+  "review_page": "03_segments/S01-v03.2/index.html"
+}

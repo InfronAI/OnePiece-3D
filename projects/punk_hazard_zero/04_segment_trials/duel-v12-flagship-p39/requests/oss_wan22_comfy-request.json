@@ -1,0 +1,35 @@
+{
+  "name": "ph-v12-p40-s33-oss_wan22_comfy",
+  "segment": "S33",
+  "scene": "D17",
+  "family": "RunPod 开源基线 · Alibaba Wan 2.2 (ComfyUI 自部署)",
+  "label": "开源基线 Wan 2.2 14B ComfyUI (480p)",
+  "model": "runpod-hub/wlsdml1114-wan2.2-14b-comfyui",
+  "payload_local": {
+    "platform": "RunPod Serverless (Self-Hosted Hub · Scale-to-Zero)",
+    "endpoint_id": "b8ukxc6r120ips",
+    "repo": "wlsdml1114/generate_video",
+    "width": 832,
+    "height": 480,
+    "length": 129,
+    "steps": 10,
+    "cfg": 2.0,
+    "image_url": "inputs/img1_opening.jpg"
+  },
+  "result": {
+    "status": "completed",
+    "cost": "0.004",
+    "file": "S33-OSS-01-Wan2.2-ComfyUI-480p.mp4",
+    "sha256": "e3df2ae28c5ac9474057dc63459c499a74c84aac116ec503853f95d0b4986d89",
+    "stream": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "r_frame_rate": "32/1",
+      "duration": "8.031250",
+      "nb_frames": "257",
+      "audio": false,
+      "audio_issue": "开源基座无原生音轨"
+    }
+  }
+}

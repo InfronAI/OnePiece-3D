@@ -1,0 +1,511 @@
+{
+  "dip": {
+    "name": "ph-open30-01-dip",
+    "beats": [
+      "D01-05"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n库赞高瘦、浓黑卷发、额头青色眼罩、紫色长袖卷起、白马甲、黄领带、白披风金肩章，手指修长裸露。萨卡斯基方下巴，压低白帽，红色双排扣西服橙花领，左胸粉花，白披风金穗，两只手都戴黑皮手套。\n水线低机位中近景，绝不切手的特写。0到0.7秒库赞蹲在左岸，抬眼看绳；0.7到2秒右肩沉下，肘跟进，黄领带掠过胸前，只有右手食指中指并拢，指尖压破海面，水膜凹下，溅起两粒微小水珠。2到3秒他从水面抬眼望向画右的船，一颗气泡停在水下。后景的萨卡斯基此刻不动。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "02_short_shots/continuity_v02/art/D01-05a.png",
+      "end_image_url": "02_short_shots/continuity_v02/art/D01-05.png"
+    },
+    "input_map": [
+      {
+        "rel": "02_short_shots/continuity_v02/art/D01-05a.png",
+        "code": "D01-05a",
+        "sha256": "302db4feb36e41ce26a5d413dcdf93c745e56ca44f23fc498c86b0ff22ebc609"
+      },
+      {
+        "rel": "02_short_shots/continuity_v02/art/D01-05.png",
+        "code": "D01-05",
+        "sha256": "342a41c67474b22dc48da8e7409d522bd86346a51f0d86e633ea438533cc8a5f"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "release": {
+    "name": "ph-open30-01-release",
+    "beats": [
+      "D01-10"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n萨卡斯基方下巴，压低白帽，红色双排扣西服橙花领，左胸粉花，白披风金穗，两只手都戴黑皮手套。年轻水兵白帽蓝边，黑碎发，白卷袖蓝领巾。只有裸右腕有绳痕，左腕干净。\n双人近景稳住。0到0.5秒萨卡斯基左手手套托水兵右腕，水兵点一下头。0.5到1.8秒萨卡斯基右手拇指和食指拈着一根绳头轻轻往外挑，两圈松开，麻圈顺着手腕滑落出画，右腕上只剩浅红勒痕。2到3秒托住翻向掌心，水兵的手指仍蜷着。保留两个人的脸和手，全程不要起火。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "02_short_shots/continuity_v02/art/D01-10.png"
+    },
+    "input_map": [
+      {
+        "rel": "02_short_shots/continuity_v02/art/D01-10.png",
+        "code": "D01-10",
+        "sha256": "33ed50f6842aa15a7b7cde9be6d269efc06f5f3924bf7875799611fc1870dba9"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "pinky": {
+    "name": "ph-open30-01-pinky",
+    "beats": [
+      "D01-12"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n年轻水兵白帽蓝边，黑碎发，白卷袖蓝领巾。只有裸右腕有绳痕，左腕干净。\n逆光单人近景，水兵直盯自己留着红痕的右腕，左手在画外。先试着轻蜷右手小指，其余四指已经张开，0.9秒那根小指最后也伸直。水兵眼圈微红，难以置信地眨眼吐气，帽檐被风吹歪，抬起同一只右手去扶帽。保持清晰五指，有力的一小口吸气。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "06_panels/storyboard_v05_03/F01b4_D01.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F01b4_D01.png",
+        "code": "F01b4_D01",
+        "sha256": "bfa5f62ecc80899e4c70285c37c20895a653d5d6cf126dc2b8aaaadeb9ad67a1"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "hat": {
+    "name": "ph-open30-01-hat",
+    "beats": [
+      "D01-12",
+      "D02-01"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n年轻水兵白帽蓝边，黑碎发，白卷袖蓝领巾。只有裸右腕有绳痕，左腕干净。\n不切镜，从水兵张开的右手向眼睛移焦，确认五根手指都能动，表情由发怔到松口气。1秒时风掀起白帽，他下巴一收，带勒痕的同一只右手顺势去捉帽檐。后半段闭眼压帽捋正，水滴滑到鼻尖，衣袖随肘转动。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "06_panels/storyboard_v05_03/F01b4_D01.png",
+      "end_image_url": "06_panels/storyboard_v05_03/F02a1_D02.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F01b4_D01.png",
+        "code": "F01b4_D01",
+        "sha256": "bfa5f62ecc80899e4c70285c37c20895a653d5d6cf126dc2b8aaaadeb9ad67a1"
+      },
+      {
+        "rel": "06_panels/storyboard_v05_03/F02a1_D02.png",
+        "code": "F02a1_D02",
+        "sha256": "3657c16b61323f87095d4a7864bfcf543c94a5a9ec93d0cf7e42c75f224a54a0"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "reply": {
+    "name": "ph-open30-01-reply",
+    "beats": [
+      "D02-03"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n库赞高瘦、浓黑卷发、额头青色眼罩、紫色长袖卷起、白马甲、黄领带、白披风金肩章，手指修长裸露。萨卡斯基方下巴，压低白帽，红色双排扣西服橙花领，左胸粉花，白披风金穗，两只手都戴黑皮手套。\n从船上反打岸上，低角度，萨卡斯基右手黑手套轻碰帽檐一次，微点头后放下。库赞仍蹲着，右手抬离水面轻轻回礼，指尖一滴水掉下去。下方一片薄冰从钢板上崩落入水。1.6秒结束动作，两人的目光追随舰尾向画右。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "06_panels/storyboard_v05_03/F02a3_D02.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F02a3_D02.png",
+        "code": "F02a3_D02",
+        "sha256": "b1943d8323e7fb113c34c458b7f28f8e835391bf4fe10db1bab34c22790de82b"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "wake": {
+    "name": "ph-open30-01-wake",
+    "beats": [
+      "D02-04",
+      "D02-05"
+    ],
+    "profile": "k40",
+    "request_seconds": 4,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n库赞高瘦、浓黑卷发、额头青色眼罩、紫色长袖卷起、白马甲、黄领带、白披风金肩章，手指修长裸露。萨卡斯基方下巴，压低白帽，红色双排扣西服橙花领，左胸粉花，白披风金穗，两只手都戴黑皮手套。\n在二人背后静置全景，一镜到底。左下两人目送军舰向右远离。0到1.7秒船尾穿过第一道巨大拱管，白浪往岸边推开，两件白披风下缘被风掀起。1.7到4秒拱管位置恒定，舰体渐小，尾浪拉成长窄白线，码头倒影在波光里晃动。画外谈话，不让人物转身。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 4,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "06_panels/storyboard_v05_03/F02a4_D02.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F02a4_D02.png",
+        "code": "F02a4_D02",
+        "sha256": "b7b0de2e31234951d30e1a35d834e440026cea89f3041812c98eb7e3112e34b1"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "rise": {
+    "name": "ph-open30-01-rise",
+    "beats": [
+      "D02-06",
+      "D02-07"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n库赞高瘦、浓黑卷发、额头青色眼罩、紫色长袖卷起、白马甲、黄领带、白披风金肩章，手指修长裸露。萨卡斯基方下巴，压低白帽，红色双排扣西服橙花领，左胸粉花，白披风金穗，两只手都戴黑皮手套。\n双人腰上中近景，开镜库赞伸懒腰，左肘高举到脑后，右手拇指收在掌心，四根手指正对萨卡斯基。0到1.1秒他继续向上挺腰抬肩，头侧过来，漫不经心开口说「四日だよ。初日は見つかんなかっただけだ。」1.1到2.6秒竖起的四指向对方示意，手停在足够清楚的位置，只有四根伸直。萨卡斯基绷着脸，眼角斜瞥，半拍才有反应。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "06_panels/storyboard_v05_03/F02b1_D02.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F02b1_D02.png",
+        "code": "F02b1_D02",
+        "sha256": "d8513efbf31278fd72213ce86cc6c36fbe876a43358011a94e61cbd3cb3c1126"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "look": {
+    "name": "ph-open30-01-look",
+    "beats": [
+      "D02-08",
+      "D02-09"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n库赞高瘦、浓黑卷发、额头青色眼罩、紫色长袖卷起、白马甲、黄领带、白披风金肩章，手指修长裸露。萨卡斯基方下巴，压低白帽，红色双排扣西服橙花领，左胸粉花，白披风金穗，两只手都戴黑皮手套。\n0到0.6秒萨卡斯基头不动，只移眼珠看向库赞举着的四根手指，压着火气，低声问「上がわしを推した途端、こうして出てきた。」库赞闭口，左手从脑后放下，右手收回。0.6到2.5秒镜头沿正面中轴退到双人中景，库赞双手滑进裤袋，两人对视，远处军舰从肩间空隙驶入第二道拱管。末半秒留住空间，海风轻动衣角。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "06_panels/storyboard_v05_03/F02b1_D02.png",
+      "end_image_url": "06_panels/storyboard_v05_03/F02b2_D02.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F02b1_D02.png",
+        "code": "F02b1_D02",
+        "sha256": "d8513efbf31278fd72213ce86cc6c36fbe876a43358011a94e61cbd3cb3c1126"
+      },
+      {
+        "rel": "06_panels/storyboard_v05_03/F02b2_D02.png",
+        "code": "F02b2_D02",
+        "sha256": "3fe0d44bc52c7c5b993f885f719f4ea23f9b5b979ef9e2628432a12b4e641f02"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "show": {
+    "name": "ph-open30-02-show",
+    "beats": [
+      "D01-11"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n萨卡斯基方下巴，压低白帽，红色双排扣西服橙花领，左胸粉花，白披风金穗，两只手都戴黑皮手套。年轻水兵白帽蓝边，黑碎发，白卷袖蓝领巾。只有裸右腕有绳痕，左腕干净。\n固定机位，从已经解开绳结的这一帧继续，保留画面左右关系、胸口那朵粉色蔷薇和两张脸。0到0.7秒左侧军官轻轻抬起一直托着水兵右腕的黑手套，将水兵握起的裸右拳翻到掌心朝上。第一声低声日语「指だ。」嘴张一下，目光落向水兵指头。0.7到1.9秒再说「動かしてみろ。」他把上面那只戴黑手套的手慢慢展开，示范张开五指。水兵出神地看着手，努力张开右拳，五指逐渐展开。2到3秒军官看着指尖停顿，轻轻松开，水兵抬手去看。没有绳子，水兵只有一只右臂入镜，皮肤上保留细窄勒痕。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "screen_tests/short21_v01/pickups/loose.png"
+    },
+    "input_map": [
+      {
+        "rel": "screen_tests/short21_v01/pickups/loose.png",
+        "code": "解绳原片第 52 帧",
+        "sha256": "009058dc4bb37de04bde5f705b1ffb78e31e6574d50553be518e3e4f77a5e047",
+        "source": "build/infron/clips/ph-open30-01-release.mp4",
+        "frame": 52
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "steady": {
+    "name": "ph-open30-02-steady",
+    "beats": [
+      "D02-01",
+      "D02-02"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "庞克哈萨德研究所外港的清晨，左岸锈栈桥，右侧军舰，拱管通往海面。海蓝反光和斜照的金边。严格延续所给画稿的二维手绘赛璐璐笔触、骨相、比例与硬边暗部。人物转身时服饰随肩移动，眼睛手臂各归其人。\n年轻水兵白帽蓝边，黑碎发，白卷袖蓝领巾。只有裸右腕有绳痕，左腕干净。\n船尾特写，船上仅这一个蓝领巾水兵。0到0.7秒白帽蓝边，少年闭眼把帽檐扶正，留有淡红勒痕的右手拇指和食指松开。0.7到1.65秒他睁眼，吸一口气，缓缓立正，右手微颤，右肘顺势抬起，五指并齐，手掌侧面停在右眉角。1.65秒到3秒维持这个郑重的海军敬礼，短短停顿，海风吹起蓝领结。视点跟着船后退，视野开阔，水兵身后从头到尾都只有海水、桅杆和远在海对面的研究所。两位目送军舰的军官只是栈桥彼端极小的固定色点，远离船舷。镜头稳定，始终没有其他人经过。\n人物掌腕、前臂、袖口保持连续，每手五指。镜头中的每个动作只做一遍，结束时留一点风和海的运动。不要镜像、变装、重复身体、生成字幕或音乐。",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "start_image_url": "06_panels/storyboard_v05_03/F02a1_D02.png",
+      "end_image_url": "06_panels/storyboard_v05_03/F02a2_D02.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F02a1_D02.png",
+        "code": "F02a1_D02",
+        "sha256": "3657c16b61323f87095d4a7864bfcf543c94a5a9ec93d0cf7e42c75f224a54a0"
+      },
+      {
+        "rel": "06_panels/storyboard_v05_03/F02a2_D02.png",
+        "code": "F02a2_D02",
+        "sha256": "a0787f22d94529190b5a20107f81d30b62846437980d74d410add0b53fc46e5e"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "a4": {
+    "name": "ph-ab16p1-k40-a4",
+    "label": "可灵 4.0",
+    "profile": "k40",
+    "arm": "A4",
+    "first": 96,
+    "end": 120,
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "prompt": "单一外港，清晨，左岸锈钢栈桥与跨海拱管，右侧军舰向画右离岸。湿钢板暖金逆光，海面冷蓝，手绘二维赛璐璐，硬边阴影。保持原图线条和色相。唯一出镜者是同一个歪白帽、黑碎发、蓝领结、卷白袖的年轻水兵。双手裸露，手掌窄。只有右手会被活扣勒住，左手从头到尾无绳无痕。手腕连着前臂、肘和衣袖，各有五指。\n用完整3秒做一次慢动作，供剪辑变速。起幅与落点按两张图。沿同一方向发力，首尾都不留空。明确切入他的主观俯视，船舷向画右上倾斜。右腕仍被套牢，位置在画右。唯一动作是空着的左手从画左拍住白漆船舷，四指扣紧、指甲刮漆。掌根撑住，透过两臂看见狭窄水缝。\n只完成这一拍，末帧落在指定动作上。只出现一根缆绳。不要拍落水，不出现额外手臂、饰物、字幕、配乐或片尾。",
+      "resolution": "720p",
+      "duration": 3,
+      "start_image_url": "02_short_shots/continuity_v02/art/D01-03.png",
+      "end_image_url": "06_panels/storyboard_v05_03/F01a3_D01.png",
+      "dynamic_range": "sdr"
+    },
+    "input_map": [
+      {
+        "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+        "code": "D01-03",
+        "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "code": "F01a3",
+        "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0",
+        "size": [
+          830,
+          464
+        ]
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "line": {
+    "name": "ph-polish30-01-line",
+    "beats": [
+      "D01-01"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "prompt": "手绘二维动画电影，研究所外港，潮湿钢铁，金色低角度阳光，冷蓝海水，硬边赛璐璐阴影。严格匹配输入图的线宽、镜头轴线、左右关系、色彩和人体比例。\n100毫米微距，视点贴近码头锈色粗缆桩，麻绳从桩上向画面右方伸展。背景海面与拱管失焦。\n0到0.6秒，镜头沿着湿麻绳向右平移一小段，右方传来一次紧绷的震动，拧在一起的麻丝逐根绷直。0.6到1.1秒，一小滴向下坠的水珠被甩离绳子，阳光在水珠里一闪。焦点在前景，浪花拍过下方。余下时段水珠落出画面，主绳继续拉紧，不断开。\n单一连续动作，只做一次。每只手五指，肩肘腕和袖口解剖结构连续，布和头发的运动略晚于身体。环境声同步，无配乐、文字、转场特效。",
+      "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F01a1_D01.png",
+        "code": "F01a1_D01",
+        "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "call": {
+    "name": "ph-polish30-01-call",
+    "beats": [
+      "D01-02",
+      "D01-03"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "prompt": "手绘二维动画电影，研究所外港，潮湿钢铁，金色低角度阳光，冷蓝海水，硬边赛璐璐阴影。严格匹配输入图的线宽、镜头轴线、左右关系、色彩和人体比例。\n黑碎发年轻水兵，歪戴白帽蓝边，白衬衫卷袖，深蓝领结。两只裸手。左手靠近身体，只有伸向画面左下方的右手会受力。侧光从左后方来，军舰向画右离开岸边。\n单一向前的轨道运动，从外舷向水兵右肩迅速靠拢，保持海平线稳定。0到0.55秒，低头解绳，右手正探入一圈松绳，左手捏住绳头，突然受力，左手松开。0.55到1.45秒，右肘被拽直，他猛地抬脸向岸上的人喊日语「待ってください！」表情惊急，嘴唇顺着短促的音节开合一次，喊完咬牙。1.45到2.3秒，松绳滑过右手掌根变成右腕上的两圈活扣，肩被向画左下方扯出，白帽歪斜，镜头顺右臂推到尾图的惊愕近景。只有一根缆绳。\n单一连续动作，只做一次。每只手五指，肩肘腕和袖口解剖结构连续，布和头发的运动略晚于身体。环境声同步，无配乐、文字、转场特效。",
+      "start_image_url": "screen_tests/short21_v02/input/V01-f34.png",
+      "end_image_url": "02_short_shots/continuity_v02/art/D01-03.png"
+    },
+    "input_map": [
+      {
+        "rel": "screen_tests/short21_v02/input/V01-f34.png",
+        "code": "V01 · f34",
+        "sha256": "9b40c31443f9a9249e37ad50b32a118f83f4ca7b32ea471d872087c5ad0fb383",
+        "frame": 34,
+        "source": "screen_tests/short21_v01/clean.mp4",
+        "source_sha256": "17a6b5f427e1a5db916c1ccab3fdc301f1ae7459d33b340d93062422229ccd00"
+      },
+      {
+        "rel": "02_short_shots/continuity_v02/art/D01-03.png",
+        "code": "D01-03",
+        "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "cross": {
+    "name": "ph-polish30-01-cross",
+    "beats": [
+      "D01-06",
+      "D01-07"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "prompt": "手绘二维动画电影，研究所外港，潮湿钢铁，金色低角度阳光，冷蓝海水，硬边赛璐璐阴影。严格匹配输入图的线宽、镜头轴线、左右关系、色彩和人体比例。\n库赞在左侧，黑卷发、紫袖、白披风，蹲姿，右手压在冰上。画面右上方白帽蓝领水兵在船舷，只有右腕被缠。萨卡斯基白帽压低，方颌，暗红西服、左襟粉色蔷薇、橙花领、金肩章白披风，始终戴黑皮手套。船上同一位白帽蓝领年轻水兵，赤裸右腕有两圈绳扣。\n稳定广角，没有换景。0到0.65秒，海面一条薄冰追上船，船头一顿。0.65到1.8秒，红西服军官萨卡斯基从画左后方冲入，沿码头从库赞身后大步迈过去，上半身压低，白披风向他身后飘起。库赞为他侧身让出半个身位。1.8到2.5秒，萨卡斯基只用左手戴黑手套一把攥紧绳子，距离水兵右腕一掌。最后半秒压低重心，绳子绷紧，所有人保持受力方向。\n单一连续动作，只做一次。每只手五指，肩肘腕和袖口解剖结构连续，布和头发的运动略晚于身体。环境声同步，无配乐、文字、转场特效。",
+      "start_image_url": "02_short_shots/continuity_v02/art/D01-06.png",
+      "end_image_url": "06_panels/storyboard_v05_03/F01b1_D01.png"
+    },
+    "input_map": [
+      {
+        "rel": "02_short_shots/continuity_v02/art/D01-06.png",
+        "code": "D01-06",
+        "sha256": "e32f4dcd27931a47ed11fb4f3b6ad7e1e68dbb315aa604e039b8d7d2bad81894"
+      },
+      {
+        "rel": "06_panels/storyboard_v05_03/F01b1_D01.png",
+        "code": "F01b1_D01",
+        "sha256": "68e41ee30460b77685108044fc30f3ca90e19a56e7e1d8e4c5917bd7a9ead29e"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "snap": {
+    "name": "ph-polish30-01-snap",
+    "beats": [
+      "D01-08"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "prompt": "手绘二维动画电影，研究所外港，潮湿钢铁，金色低角度阳光，冷蓝海水，硬边赛璐璐阴影。严格匹配输入图的线宽、镜头轴线、左右关系、色彩和人体比例。\n萨卡斯基白帽压低，方颌，暗红西服、左襟粉色蔷薇、橙花领、金肩章白披风，始终戴黑皮手套。船上同一位白帽蓝领年轻水兵，赤裸右腕有两圈绳扣。\n略微俯拍，机位锁住拳头和绳子的交点，萨卡斯基的脸一直留在左上。0到0.55秒，左拳手套慢慢压低绳子，只有手套以左一小寸发红。0.55到0.95秒，左下方发橙红光的麻绳突然完全断成两截！绳纤维散开，一小滴岩浆向下坠。左侧绳头被拉力瞬间弹回画面左下，离开画面，露出背后海水。一小撮暗红火星沿着画面底边横着飞远。手套还抓着右半段短绳，靠近水兵的手腕清洁无火苗。1到3秒，手套松劲，身体向前挡住水兵。绳子永远只在画面下三分之一，完全远离脸和肩。\n单一连续动作，只做一次。每只手五指，肩肘腕和袖口解剖结构连续，布和头发的运动略晚于身体。环境声同步，无配乐、文字、转场特效。",
+      "start_image_url": "02_short_shots/continuity_v02/art/D01-08.png"
+    },
+    "input_map": [
+      {
+        "rel": "02_short_shots/continuity_v02/art/D01-08.png",
+        "code": "D01-08",
+        "sha256": "0c491d320a32d94b03b895ee1550b938e4d5e1c3f28be96c5b4967a71b17ff8f"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "cover": {
+    "name": "ph-polish30-01-cover",
+    "beats": [
+      "D01-08",
+      "D01-09"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "prompt": "手绘二维动画电影，研究所外港，潮湿钢铁，金色低角度阳光，冷蓝海水，硬边赛璐璐阴影。严格匹配输入图的线宽、镜头轴线、左右关系、色彩和人体比例。\n萨卡斯基白帽压低，方颌，暗红西服、左襟粉色蔷薇、橙花领、金肩章白披风，始终戴黑皮手套。船上同一位白帽蓝领年轻水兵，赤裸右腕有两圈绳扣。\n0到0.85秒近景，萨卡斯基左手握住缆绳，岸侧发红的绳股在拳头下面猛地崩断。游离端向画左下方远远抽回，留在画面底部，所有火星都贴着钢板弹开，绝不往上飞。0.85到1.1秒，空的海面，绳子已经退出左侧画外。1.1到2.35秒，同一机位顺着萨卡斯基抬头的动作轻推，男人猛地拧腰，右肩与白披风挡在水兵面前，只有逆风吹起金色流苏。背景水兵抱住自己右腕，张嘴急喘。2.35到3秒，肩穗落下。肩膀上始终只有金穗，绳子不得接近头部和肩膀。\n单一连续动作，只做一次。每只手五指，肩肘腕和袖口解剖结构连续，布和头发的运动略晚于身体。环境声同步，无配乐、文字、转场特效。",
+      "start_image_url": "02_short_shots/continuity_v02/art/D01-08.png",
+      "end_image_url": "screen_tests/short21_v02/input/V01-f258.png"
+    },
+    "input_map": [
+      {
+        "rel": "02_short_shots/continuity_v02/art/D01-08.png",
+        "code": "D01-08",
+        "sha256": "0c491d320a32d94b03b895ee1550b938e4d5e1c3f28be96c5b4967a71b17ff8f"
+      },
+      {
+        "rel": "screen_tests/short21_v02/input/V01-f258.png",
+        "code": "V01 · f258",
+        "sha256": "d88335be59676d2d4129759022389c908f723304cc4b01289b540e91420907ed",
+        "frame": 258,
+        "source": "screen_tests/short21_v01/clean.mp4",
+        "source_sha256": "17a6b5f427e1a5db916c1ccab3fdc301f1ae7459d33b340d93062422229ccd00"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "shield": {
+    "name": "ph-polish30-01-shield",
+    "beats": [
+      "D01-09"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "prompt": "手绘二维动画电影，研究所外港，潮湿钢铁，金色低角度阳光，冷蓝海水，硬边赛璐璐阴影。严格匹配输入图的线宽、镜头轴线、左右关系、色彩和人体比例。\n萨卡斯基白帽压低，方颌，暗红西服、左襟粉色蔷薇、橙花领、金肩章白披风，始终戴黑皮手套。船上同一位白帽蓝领年轻水兵，赤裸右腕有两圈绳扣。\n只拍断绳后冲过去保护水兵的反应镜头。全程保持干净画面。肩膀上没有任何绳子，断头已弹入下方画外。0到0.5秒军官拧腰挺起右肩，带起一阵气流，金穗从肩章外端向左上方扬起，白披风向后张开。0.5到1.4秒他沉肩站稳，眼睛移向右边，朝受惊水兵转回脸。水兵刚才抱紧自己右腕的小臂慢慢放松，嘴形从惊叫收成一小口喘气。1.4到3秒，军官垂眼回身去看水兵的手，肩章和披风顺势回落，镜头跟着视线轻轻下摇。\n单一连续动作，只做一次。每只手五指，肩肘腕和袖口解剖结构连续，布和头发的运动略晚于身体。环境声同步，无配乐、文字、转场特效。",
+      "start_image_url": "screen_tests/short21_v02/input/V01-f257.png"
+    },
+    "input_map": [
+      {
+        "rel": "screen_tests/short21_v02/input/V01-f257.png",
+        "code": "V01 · f257",
+        "sha256": "20e156de24e6f92912afad7eb8cb982411003faca133212a641c1816835b5de3",
+        "frame": 257,
+        "source": "screen_tests/short21_v01/clean.mp4",
+        "source_sha256": "17a6b5f427e1a5db916c1ccab3fdc301f1ae7459d33b340d93062422229ccd00"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  },
+  "question": {
+    "name": "ph-polish30-01-question",
+    "beats": [
+      "D02-08",
+      "D02-09"
+    ],
+    "profile": "k40",
+    "request_seconds": 3,
+    "payload_local": {
+      "model": "kling/kling-4.0/image-to-video",
+      "duration": 3,
+      "resolution": "720p",
+      "dynamic_range": "sdr",
+      "prompt": "手绘二维动画电影，研究所外港，潮湿钢铁，金色低角度阳光，冷蓝海水，硬边赛璐璐阴影。严格匹配输入图的线宽、镜头轴线、左右关系、色彩和人体比例。\n画左库赞，黑卷发、额上青色眼罩、紫色袖口、黄领带、白马甲白披风。画右萨卡斯基白帽、方颌、红西装、橙花领、左胸蔷薇、黑手套、金肩章白披风。\n正面双人中近景。先把焦点落在右侧军官的下半张脸，0.12秒起他盯住左侧的人快速低声开口说一次日语「上がわしを推した途端、こうして出てきた。」前半句下颌自然上下，1.35秒短促闭唇停顿，1.5到2.55秒后半句下巴微抬，句尾闭嘴。只有右边军官说话。左侧卷发者全程闭口看着他，微微挑眉。镜头徐徐后退半步，军舰清楚地缩进二人之间的拱管，披风下摆只随风动。\n单一连续动作，只做一次。每只手五指，肩肘腕和袖口解剖结构连续，布和头发的运动略晚于身体。环境声同步，无配乐、文字、转场特效。",
+      "start_image_url": "06_panels/storyboard_v05_03/F02b2_D02.png"
+    },
+    "input_map": [
+      {
+        "rel": "06_panels/storyboard_v05_03/F02b2_D02.png",
+        "code": "F02b2_D02",
+        "sha256": "3fe0d44bc52c7c5b993f885f719f4ea23f9b5b979ef9e2628432a12b4e641f02"
+      }
+    ],
+    "docs": "https://api.infron.ai/models/kling/kling-4.0/image-to-video/api-reference"
+  }
+}

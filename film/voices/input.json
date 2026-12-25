@@ -1,0 +1,73 @@
+{
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+  "revision": "5c390979e4b93af5f2932f90742ca99c7dd04687",
+  "package": "mlx-audio==0.6.12",
+  "method": "generate_voice_design",
+  "rate": 24000,
+  "recordings": {
+    "fire": {
+      "file": "fire.wav",
+      "samples": 412800,
+      "sha256": "3cdf41cdb602b4ccd7effa9f0a600ff6ae089e63dc0d79b9ec8280009d8705de",
+      "generation": {
+        "seed": 1778,
+        "text": "やきつくせぇっ！ ほのおのあめだぁっ！ くらいつけ、えんろう！ くだけちれぇっ！ ぶちぬけっ！ かみくだけ、えんろう！ あまいっ！ これで、おわりだぁっ！",
+        "language": "Japanese",
+        "instruct": "日本語の男性声優。四十代、重く低く太い、ざらついた声。戦闘の最中、腹の底から本気で怒鳴り、全力で必殺技を放つ。力強く短く叫ぶ。語尾を激しく張り上げる。",
+        "temperature": 0.83,
+        "top_k": 50,
+        "top_p": 0.99,
+        "repetition_penalty": 1.06,
+        "max_tokens": 368
+      }
+    },
+    "ice": {
+      "file": "ice.wav",
+      "samples": 480000,
+      "sha256": "6f28e15f975c0ac8277b5ff667e875b8fb3b63bd94ef7223ca496f01bace21aa",
+      "generation": {
+        "seed": 1778,
+        "text": "ふりそそげ、こおりのやり！ こおれ、うみよ！ つらぬけっ！ とじこめろ！ そらをさけ、しろがねのはやぶさ！ にがすかっ！ つらぬけぇっ！ もういちどだ、はやぶさ！ うみよ、こおれぇっ！",
+        "language": "Japanese",
+        "instruct": "アニメの男性声優。二十代後半、芯のある澄んだ中音域の男声。戦闘中、鋭く息を吸い、力を込めて短く叫ぶ。凛とした声で激しく、最後の音に強い力を乗せる。",
+        "temperature": 0.83,
+        "top_k": 50,
+        "top_p": 0.99,
+        "repetition_penalty": 1.06,
+        "max_tokens": 368
+      }
+    },
+    "fire-effort": {
+      "file": "fire-effort.wav",
+      "samples": 66720,
+      "sha256": "41d933d2e439b0aea5c45064081b268a48e17d83124a8d91ec6a75250dc61eb4",
+      "generation": {
+        "seed": 1778,
+        "text": "はっ！ ふっ！ くっ！ うあっ！ はぁぁっ！ せいっ！ てやぁっ！ ぐっ！ はあっ！",
+        "language": "Japanese",
+        "instruct": "A furious male Japanese action voice actor in his early forties. Very low, rough gravelly baritone. Shout at full volume with explosive breath and strain, attacking in an all-out battle. A powerful short yell with a sharp cutoff. Clean close mic.",
+        "temperature": 0.83,
+        "top_k": 50,
+        "top_p": 0.99,
+        "repetition_penalty": 1.06,
+        "max_tokens": 240
+      }
+    },
+    "ice-effort": {
+      "file": "ice-effort.wav",
+      "samples": 229200,
+      "sha256": "9deb0a7b648b04a93e5ed1ab227dd1376749ccc21d234440b3e41e6be610c42a",
+      "generation": {
+        "seed": 1778,
+        "text": "はっ！ ふっ！ くっ！ うあっ！ はぁぁっ！ せいっ！ てやぁっ！ ぐっ！ はあっ！",
+        "language": "Japanese",
+        "instruct": "Young adult Japanese male action voice actor, clear and strong, with a bright metallic ring to his midrange voice. Athletic, heroic, passionate and intense. Shout each short attack sharply and fast with fierce determination. Single actor, clean dry recording.",
+        "temperature": 0.83,
+        "top_k": 50,
+        "top_p": 0.99,
+        "repetition_penalty": 1.06,
+        "max_tokens": 240
+      }
+    }
+  }
+}

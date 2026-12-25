@@ -1,0 +1,384 @@
+{
+  "model": {
+    "selected": 33,
+    "completed": 39,
+    "rejected": 2,
+    "generation_usd": "92.608908"
+  },
+  "strait": {
+    "edit": {
+      "decisions": 4551,
+      "layered_frames": 199,
+      "model_takes": 32,
+      "geometry_frames": 0,
+      "held_or_direct_frames": 2156,
+      "intermediate_frames": 2158,
+      "distinct_source_frames": 2199
+    },
+    "mix": {
+      "sample_rate": 48000,
+      "samples_per_channel": 3640800,
+      "channels": 2,
+      "bit_depth": 16,
+      "peak_dbfs": -1.96,
+      "rms_dbfs": -15.81,
+      "integrated_lufs": -14.3,
+      "lra_lu": 3.6,
+      "true_peak_dbtp": -1.4
+    },
+    "score": {
+      "sample_rate": 48000,
+      "samples_per_channel": 3640800,
+      "channels": 2,
+      "bit_depth": 16,
+      "peak_dbfs": -2.44,
+      "rms_dbfs": -18.37,
+      "integrated_lufs": -16.0,
+      "lra_lu": 3.9,
+      "true_peak_dbtp": -2.0
+    },
+    "foley": {
+      "sample_rate": 48000,
+      "samples_per_channel": 3640800,
+      "channels": 2,
+      "bit_depth": 16,
+      "peak_dbfs": -1.51,
+      "rms_dbfs": -18.51,
+      "integrated_lufs": -16.9,
+      "lra_lu": 3.9,
+      "true_peak_dbtp": -0.5
+    },
+    "anime": {
+      "file": "Strait_anime.mp4",
+      "sha256": "d362de3285e21c634301b7c9d0d4f268b06fd75f10b10d0b965034bd15311b98",
+      "width": 1902,
+      "height": 1080,
+      "fps": 60,
+      "frames": 4551,
+      "picture_seconds": 75.85,
+      "action_shots": 57,
+      "black_frames": 237,
+      "first_black_frame": 4314,
+      "nonblack_mean_change": 10.309,
+      "integrated_lufs": -14.3,
+      "lra_lu": 3.6,
+      "true_peak_dbtp": -1.5,
+      "impact_luma_0_255": {
+        "frames": 52,
+        "mean_abs_error": 0.159,
+        "max_abs_error": 2.656,
+        "worst_frame": 557
+      },
+      "shot_errors_15hz": {
+        "rgb": 0.801,
+        "contrast": 2.731,
+        "tails_pp": 1.595,
+        "motion": 3.013,
+        "motion_center_pp": 2.648,
+        "heat_area_pp": 1.503,
+        "cold_area_pp": 1.337,
+        "heat_center_pp": 7.797,
+        "cold_center_pp": 7.129,
+        "detail": 1.283
+      }
+    },
+    "render": {
+      "file": "Strait.mp4",
+      "sha256": "f3dcabc837d6d106da70f3bd18f34e4823d5f33314510886470461cae45fb1e5",
+      "width": 1902,
+      "height": 1080,
+      "fps": 60,
+      "frames": 4551,
+      "picture_seconds": 75.85,
+      "action_shots": 57,
+      "black_frames": 237,
+      "first_black_frame": 4314,
+      "nonblack_mean_change": 9.426,
+      "integrated_lufs": -14.3,
+      "lra_lu": 3.6,
+      "true_peak_dbtp": -1.5,
+      "impact_luma_0_255": {
+        "frames": 52,
+        "mean_abs_error": 0.21,
+        "max_abs_error": 0.905,
+        "worst_frame": 562
+      },
+      "shot_errors_15hz": {
+        "rgb": 1.507,
+        "contrast": 1.921,
+        "tails_pp": 1.958,
+        "motion": 5.374,
+        "motion_center_pp": 2.934,
+        "heat_area_pp": 1.845,
+        "cold_area_pp": 1.775,
+        "heat_center_pp": 9.851,
+        "cold_center_pp": 7.57,
+        "detail": 1.763
+      }
+    },
+    "motion": {
+      "file": "Strait_motion.mp4",
+      "sha256": "24927aae53c3252c30f1b7e009589999b14de100224facd45ad32ccf8f913062",
+      "width": 952,
+      "height": 540,
+      "fps": 60,
+      "frames": 4551,
+      "picture_seconds": 75.85,
+      "action_shots": 57,
+      "black_frames": 237,
+      "first_black_frame": 4314,
+      "nonblack_mean_change": 4.824
+    },
+    "hevc": {
+      "file": "Strait_HEVC.mp4",
+      "sha256": "f415d3448db7922bba86c519ee0c0ce90215c4af886795abefbec414103edfd3",
+      "width": 1902,
+      "height": 1080,
+      "fps": 60,
+      "frames": 4551,
+      "picture_seconds": 75.85,
+      "action_shots": 57,
+      "black_frames": 237,
+      "first_black_frame": 4314,
+      "nonblack_mean_change": 10.234,
+      "video_frames": 4551,
+      "video_duration": 75.85,
+      "video_clock": "1/16000",
+      "keyframes": 16,
+      "keyframe_interval": 300,
+      "video_bps": 4804357,
+      "audio_packets": 3268,
+      "audio_bps": 94584,
+      "audio_duration": 75.882971,
+      "audio_clock": "1/44100",
+      "audio_duration_ticks": 3346439,
+      "bytes": 46603622,
+      "integrated_lufs": -14.3,
+      "lra_lu": 3.6,
+      "true_peak_dbtp": -1.0,
+      "impact_luma_0_255": {
+        "frames": 52,
+        "mean_abs_error": 0.163,
+        "max_abs_error": 2.636,
+        "worst_frame": 557
+      },
+      "shot_errors_15hz": {
+        "rgb": 0.808,
+        "contrast": 2.741,
+        "tails_pp": 1.602,
+        "motion": 3.049,
+        "motion_center_pp": 2.652,
+        "heat_area_pp": 1.505,
+        "cold_area_pp": 1.322,
+        "heat_center_pp": 7.798,
+        "cold_center_pp": 7.112,
+        "detail": 1.299
+      }
+    }
+  },
+  "clash": {
+    "edit": {
+      "decisions": 192,
+      "layered_frames": 0,
+      "model_takes": 1,
+      "geometry_frames": 37,
+      "held_or_direct_frames": 192,
+      "intermediate_frames": 0,
+      "distinct_source_frames": 192
+    },
+    "mix": {
+      "sample_rate": 48000,
+      "samples_per_channel": 384000,
+      "channels": 2,
+      "bit_depth": 16,
+      "peak_dbfs": -1.42,
+      "rms_dbfs": -18.47,
+      "integrated_lufs": -17.1,
+      "lra_lu": 4.6,
+      "true_peak_dbtp": -1.4
+    },
+    "anime": {
+      "file": "Clash_8s_anime.mp4",
+      "sha256": "e656b746abc9b183a14fd6f3259340337caff00b5e86d9c1b469a4ef303d8977",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 192,
+      "picture_seconds": 8.0,
+      "action_shots": 5,
+      "black_frames": 0,
+      "first_black_frame": null,
+      "nonblack_mean_change": 11.49,
+      "integrated_lufs": -17.1,
+      "lra_lu": 4.6,
+      "true_peak_dbtp": -1.5,
+      "contact_frame": 144,
+      "contact_frame_changes": [
+        85.38,
+        161.61,
+        129.48
+      ]
+    },
+    "render": {
+      "file": "Clash_8s.mp4",
+      "sha256": "d1a5be489393b37a77d743be37781939f327da56b3068c7c48c221267c450a41",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 192,
+      "picture_seconds": 8.0,
+      "action_shots": 5,
+      "black_frames": 0,
+      "first_black_frame": null,
+      "nonblack_mean_change": 11.287,
+      "integrated_lufs": -17.2,
+      "lra_lu": 4.6,
+      "true_peak_dbtp": -1.4,
+      "contact_frame": 144,
+      "contact_frame_changes": [
+        85.01,
+        160.86,
+        129.88
+      ]
+    },
+    "motion": {
+      "file": "Motion_8s.mp4",
+      "sha256": "a3fee67f0f038ff05b8b19a8378c7e8d50093e159a33039e976794fcbc16cce1",
+      "width": 960,
+      "height": 540,
+      "fps": 24,
+      "frames": 192,
+      "picture_seconds": 8.0,
+      "action_shots": 5,
+      "black_frames": 0,
+      "first_black_frame": null,
+      "nonblack_mean_change": 5.54
+    }
+  },
+  "japanese": {
+    "lines": 17,
+    "efforts": 7,
+    "editions": {
+      "Strait_JP.mp4": {
+        "file": "Strait_JP.mp4",
+        "sha256": "beec7e6609f46da0f4628a46b9998698164b7c6dbf53e30ab1226d66e3c42ea2",
+        "unmodified_video_from": "Strait_anime.mp4",
+        "frames": 4551,
+        "video_clock": "1/16000",
+        "keyframes": 238,
+        "audio_clock": "1/44100",
+        "audio_packets": 3268,
+        "audio_seconds": 75.882971,
+        "subtitle_cues": {
+          "zh": 17,
+          "ja": 17
+        },
+        "integrated_lufs": -14.3,
+        "lra_lu": 3.4,
+        "true_peak_dbtp": -1.6,
+        "aac_hash": "SHA256=ce0d2ad05cf2d692c8d83b26dcdbc18e53c341fecabdec92ca0bbcdb2620bd33"
+      },
+      "Strait_JP_HEVC.mp4": {
+        "file": "Strait_JP_HEVC.mp4",
+        "sha256": "79b02596ab7df950e49d677e11a5cbc17efbd4fbdeb0b13d072379bb95c9adb4",
+        "unmodified_video_from": "Strait_HEVC.mp4",
+        "frames": 4551,
+        "video_clock": "1/16000",
+        "keyframes": 16,
+        "audio_clock": "1/44100",
+        "audio_packets": 3268,
+        "audio_seconds": 75.882971,
+        "subtitle_cues": {
+          "zh": 17,
+          "ja": 17
+        },
+        "integrated_lufs": -14.3,
+        "lra_lu": 3.4,
+        "true_peak_dbtp": -1.6,
+        "aac_hash": "SHA256=ce0d2ad05cf2d692c8d83b26dcdbc18e53c341fecabdec92ca0bbcdb2620bd33"
+      }
+    },
+    "mixes": {
+      "audio/Strait_voice.wav": {
+        "sample_rate": 48000,
+        "samples_per_channel": 3640800,
+        "channels": 2,
+        "bit_depth": 16,
+        "peak_dbfs": -4.2,
+        "rms_dbfs": -23.01,
+        "integrated_lufs": -15.5,
+        "lra_lu": 10.6,
+        "true_peak_dbtp": -4.2
+      },
+      "Strait_JP.wav": {
+        "sample_rate": 48000,
+        "samples_per_channel": 3640800,
+        "channels": 2,
+        "bit_depth": 16,
+        "peak_dbfs": -1.63,
+        "rms_dbfs": -15.63,
+        "integrated_lufs": -14.2,
+        "lra_lu": 3.4,
+        "true_peak_dbtp": -1.5
+      }
+    }
+  },
+  "guide_reels": 16,
+  "shot_errors_15hz": {
+    "first": {
+      "rgb": 10.638,
+      "contrast": 11.127,
+      "tails_pp": 5.346,
+      "motion": 6.118,
+      "motion_center_pp": 3.415,
+      "heat_area_pp": 3.669,
+      "cold_area_pp": 3.657,
+      "heat_center_pp": 15.902,
+      "cold_center_pp": 13.424,
+      "detail": 3.303
+    },
+    "anime": {
+      "rgb": 0.801,
+      "contrast": 2.731,
+      "tails_pp": 1.595,
+      "motion": 3.013,
+      "motion_center_pp": 2.648,
+      "heat_area_pp": 1.503,
+      "cold_area_pp": 1.337,
+      "heat_center_pp": 7.797,
+      "cold_center_pp": 7.129,
+      "detail": 1.283
+    },
+    "render": {
+      "rgb": 1.507,
+      "contrast": 1.921,
+      "tails_pp": 1.958,
+      "motion": 5.374,
+      "motion_center_pp": 2.934,
+      "heat_area_pp": 1.845,
+      "cold_area_pp": 1.775,
+      "heat_center_pp": 9.851,
+      "cold_center_pp": 7.57,
+      "detail": 1.763
+    },
+    "hevc": {
+      "rgb": 0.808,
+      "contrast": 2.741,
+      "tails_pp": 1.602,
+      "motion": 3.049,
+      "motion_center_pp": 2.652,
+      "heat_area_pp": 1.505,
+      "cold_area_pp": 1.322,
+      "heat_center_pp": 7.798,
+      "cold_center_pp": 7.112,
+      "detail": 1.299
+    }
+  },
+  "units": {
+    "rgb": "shot mean absolute channel error on 0..255, not similarity",
+    "contrast": "absolute difference in luma standard deviation",
+    "motion": "mean absolute difference of within-shot frame change, 15 Hz",
+    "pp": "percentage points, centroids in normalized coordinates",
+    "sample": "96x54 area-downsampled RGB, shot means weighted by shot length, no black tail"
+  }
+}

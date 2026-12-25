@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>庞克哈萨德 · 美术初选 01</title>
+<link rel="stylesheet" href="../gallery.css">
+</head>
+<body>
+<header class="wrap">
+<div><small>PUNK HAZARD　 /　VISUAL DEVELOPMENT　 01</small>
+<h1>庞克哈萨德<span>青雉 × 赤犬　美术初选</span></h1></div>
+<div class="tools"><a href="../02/index.html">第二轮 · 扩抽 ↗</a><a href="../03/index.html">第三轮 · 8 个模型 ↗</a><a href="/?project=punk_hazard_zero&panel=assets" id="lib">项目资产库 ↗</a><a id="send" hidden target="_blank" rel="noopener">在资产库查看初选 ↗</a><button id="copy">复制清单</button><button id="export">导出初选</button></div>
+</header>
+<nav><div class="wrap"><div class="tabs" id="tabs"></div><button id="versions" data-filter="8">雨夜对比</button><button id="shortlist">已选 <strong>0</strong></button></div></nav>
+<main><p class="hint" id="hint"></p><div id="wall"></div></main>
+<footer class="wrap"><span id="store-note">仅在本机浏览器保存初选和批注。原项目的画风和审批保持不变。</span><a href="./prompts.json" target="_blank">生成提示词 ↗</a></footer>
+<dialog id="viewer"></dialog><output id="message" hidden></output>
+<script src="./routes.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const escapeText=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=name=>'../../canvas_media/'+encodeURIComponent(name);
+const topics=['全部路线','青雉','赤犬','场景空间','整体氛围','打斗风格','节奏'];
+const tags=[['青雉','赤犬'],['场景空间','整体氛围'],['打斗风格','节奏']];
+const night={...routes[0],id:'N',title:'铅海军港 · 雨夜',images:['PH_art01_A1_铅海军港_人物造型_v_7b9f1aa065b4.png'],
+  hero:'青雉的蓝围巾迎风扬起，赤犬把手按在玫瑰上。月光勾住衣摆，吊灯的暖光留在水面。',material:'沿用 A1 两张人物输入图，改变灯光、造型和手势'};
+const candidates=[...routes,night];
+const storeKey='onepiece.art.punk_hazard_zero.01';
+let state={chosen:[],notes:{}},topic=0,showing=[],current,notice;
+try{state=JSON.parse(localStorage.getItem(storeKey))||state;}catch{}
+const chosen=new Set(state.chosen);
+const notes=state.notes;
+const viewer=$('viewer'),shortlist=$('shortlist');
+if(location.protocol==='file:')$('lib').href='http://127.0.0.1:8787/?project=punk_hazard_zero&panel=assets';
+function message(t){clearTimeout(notice);$('message').textContent=t;$('message').hidden=false;notice=setTimeout(()=>$('message').hidden=true,2100);}
+function save(){
+  try{localStorage.setItem(storeKey,JSON.stringify({chosen:[...chosen],notes}));}
+  catch{$('store-note').textContent='浏览器无法保存，请导出清单。';}
+  shortlist.querySelector('strong').textContent=chosen.size;
+}
+function key(code,tag){return code+'·'+tag;}
+function syncPicks(){
+  const target=new URL($('lib').href);
+  for(const r of candidates)r.images.forEach((file,i)=>{
+    if(keep(r.id+(i+1)))target.searchParams.append('pick','canvas_media/'+file);
+  });
+  $('send').href=target.href;$('send').hidden=!target.searchParams.has('pick');
+}
+function keep(code){return [...chosen].some(t=>t.startsWith(code+'·'));}
+function picks(code,all=false){
+  const i=Number(code[1])-1;
+  return `<div class="picks">${tags[i].filter(t=>all||!topic||topic>=7||topics[topic]===t).map(tag=>{
+    const k=key(code,tag),on=chosen.has(k);
+    return `<button data-keep="${k}" aria-pressed="${on}" class="${on?'on':''}" title="把${code} 的${tag}列入初选">${tag}</button>`;
+  }).join('')}</div>`;
+}
+function description(r,i) {
+  const colors=`<div class="colorline" title="建议配色">${r.colors.map(hex=>`<i title="${hex}" style="background:${hex}"></i>`).join('')}</div>`;
+  const rhythm=`<div class="beats" title="按时长比例显示">${r.timing.map(([action,duration])=>`<span style="flex:${duration}" title="${action} · ${duration} 秒"></span>`).join('')}</div>`;
+  return [`<p>${r.hero}</p><p class="detail">${r.material}</p>`,`<p>${r.mood}</p>${colors}<p class="detail">${r.palette}</p>`,`<p>${r.motion}</p>${rhythm}<p class="detail">${r.beat}</p>`][i];
+}
+function tile(r,i){
+  const code=r.id+(i+1),name=r.images[i],record={code,name,r,i};showing.push(record);
+  const role=['双人造型','场景与光色',r.fight][i],heading=topic?r.title:role;
+  return `<article data-card="${code}" class="${keep(code)?'mark':''}">
+    <button class="photo" data-open="${code}" aria-label="放大 ${code} ${r.title} ${role}"><img src="${url(name)}" loading="${r.id==='A'||topic?'eager':'lazy'}" alt="${r.title} · ${role}"><span class="code">${code}</span><span class="bigger">放大 ↗</span></button>
+    <div class="desc">
+      <div class="cardname"><h3>${heading}</h3><span>${topic?role:i===0?r.medium:i===1?'空间 · 配色':'节奏建议'}</span></div>
+      ${description(r,i)}
+      <div class="cardfoot">${picks(code)}<button class="note-toggle ${notes[code]?'on':''}" data-note="${code}">${notes[code]?'已批注':'批注'}</button></div>
+      <textarea aria-label="${code} 批注" placeholder="想保留或调整哪些细节？" data-text="${code}" ${notes[code]?'':'hidden'}>${escapeText(notes[code])}</textarea>
+    </div></article>`;
+}
+function render(){
+  syncPicks();
+  showing=[];
+  $('tabs').innerHTML=topics.map((n,i)=>`<button data-filter="${i}" aria-pressed="${i===topic}">${n}</button>`).join('');
+  shortlist.setAttribute('aria-pressed',topic===7);
+  $('versions').setAttribute('aria-pressed',topic===8);
+  shortlist.querySelector('strong').textContent=chosen.size;
+  $('hint').textContent=topic===7?'跨组保留的方向和批注汇总在这里。再次点亮色标签即可取消。':topic?'可多选。点击图片查看完整原图，用左右方向键比较上一组和下一组。':'五条路线可混选。点击图片放大，点图下的标签保留喜欢的部分。所有时长均为节奏设想。';
+  if(topic===8){
+    $('hint').textContent='A1 和 N1 使用同一对人物原始参考。两版可分别保留，点开可查看输入图和提示词。';
+    $('wall').innerHTML=`<div class="grid variants">${tile(routes[0],0)}${tile(night,0)}</div>`;
+  }else if(topic===0){
+    $('wall').innerHTML=routes.map(r=>`<section class="group"><div class="heading"><div class="line"><div class="letter">${r.id}</div><h2>${r.title}<span>${r.medium}</span></h2></div><p>${r.logline}</p></div>
+      <div class="grid">${r.images.map((_,i)=>tile(r,i)).join('')}</div></section>`).join('');
+  }else{
+    const selected=candidates.flatMap(r=>r.images.map((_,i)=>({r,i}))).filter(({r,i})=>topic===7?keep(r.id+(i+1))||notes[r.id+(i+1)]:Math.floor((topic-1)/2)===i);
+    $('wall').innerHTML=selected.length?`<div class="grid compare ${topic<3?'people':''} ${topic===2?'aka':''}">${selected.map(({r,i})=>tile(r,i)).join('')}</div>`:'<div class="empty">还没有初选。回到「全部路线」，点图片下面的标签就能保留。</div>';
+  }
+}
+function focus(code){
+  current=showing.findIndex(o=>o.code===code);if(current<0)return;
+  const {r,name,i}=showing[current];
+  viewer.innerHTML=`<div class="modalnav"><strong>${code}　${r.title} · ${['人物造型','空间与氛围',r.fight][i]}</strong>
+  <div class="tools"><a href="${$('lib').href}&inspect=${encodeURIComponent('canvas_media/'+name)}" target="_blank" rel="noopener">来源与重新生成 ↗</a><a href="${url(name)}" target="_blank" rel="noopener">原图 ↗</a><button data-prev>← 上张</button><button data-next>下张 →</button><button data-close>关闭 ×</button></div></div>
+  <img src="${url(name)}" alt="${code}">
+  <section><div class="modaltext">${[r.hero,r.land+'。'+r.mood,r.beat+'。'+r.motion][i]}</div>${picks(code,true)}</section>`;
+  if(!viewer.open)viewer.showModal();viewer.scrollTop=0;
+}
+function step(offset){focus(showing[(current+offset+showing.length)%showing.length].code);}
+function setTopic(index){topic=index;render();window.scrollTo(0,0);}
+function repaint(code){
+  syncPicks();
+  document.querySelectorAll('[data-keep]').forEach(b=>{const on=chosen.has(b.dataset.keep);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+  document.querySelector(`[data-card="${code}"]`)?.classList.toggle('mark',keep(code));
+  if(topic===7&&!viewer.open)render();
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');
+  if(!b)return;
+  const d=b.dataset;
+  if(d.filter!==undefined)return setTopic(+d.filter);
+  if(b===shortlist)return setTopic(7);
+  if(d.open)return focus(d.open);
+  if('close'in d)return viewer.close();
+  if('prev'in d)return step(-1);
+  if('next'in d)return step(1);
+  if(d.keep){if(chosen.has(d.keep))chosen.delete(d.keep);else chosen.add(d.keep);save();repaint(d.keep.slice(0,2));return;}
+  if(d.note){const t=document.querySelector(`[data-text="${d.note}"]`);t.hidden=!t.hidden;if(!t.hidden)t.focus();}
+});
+document.addEventListener('input',e=>{
+  const code=e.target.dataset.text;if(!code)return;
+  notes[code]=e.target.value;
+  const b=document.querySelector(`[data-note="${code}"]`);
+  b.textContent=notes[code]?'已批注':'批注';b.classList.toggle('on',!!notes[code]);save();
+});
+viewer.addEventListener('close',()=>{if(topic===7)render();});
+document.addEventListener('keydown',e=>{
+  if(!viewer.open)return;
+  if(e.key==='ArrowLeft')step(-1);
+  if(e.key==='ArrowRight')step(1);
+});
+function summary(){
+  const out=['庞克哈萨德 · 第一轮美术初选',''];
+  for(const tag of topics.slice(1)){
+    const matches=candidates.filter(r=>chosen.has(key(r.id+(1+Math.floor((topics.indexOf(tag)-1)/2)),tag)));
+    if(matches.length)out.push(tag+'　'+matches.map(r=>r.id+(1+Math.floor((topics.indexOf(tag)-1)/2))+' '+r.title+' / '+(tag==='节奏'?r.beat:tag==='打斗风格'?r.fight:r.medium)).join('、'));
+  }
+  for (const [code,n] of Object.entries(notes).sort())if(n.trim())out.push('',code+'　'+n);
+  return out.length>2?out.join('\n'):'';
+}
+$('export').onclick=()=>{
+  const text=summary();if(!text)return message('先选一项，或写下批注。');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',text],{type:'text/plain;charset=utf-8'}));
+  a.download='庞克哈萨德_美术初选_01.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1200);
+};
+$('copy').onclick=async()=>{const t=summary();if(!t)return message('先选一项，或写下批注。');
+  try{await navigator.clipboard.writeText(t);message('已复制初选清单');}catch{message('请使用导出初选');}
+};
+function fromLink(){
+  if(viewer.open)viewer.close();
+  setTopic(location.hash==='#versions'||location.hash==='#N1'?8:location.hash==='#action'?5:0);
+  if(/^#([A-E][123]|N1)$/.test(location.hash))focus(location.hash.slice(1));
+}
+window.addEventListener('hashchange',fromLink);
+fromLink();
+</script>
+</body>
+</html>

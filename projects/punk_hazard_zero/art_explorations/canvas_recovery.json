@@ -1,0 +1,1337 @@
+{
+  "nodes": [
+    {
+      "kind": "image",
+      "id": "975bd8a66b464e2d838a24d33155ea6d",
+      "title": "整体氛围 · S05 (v1) · 冰川海啸 VS 大喷火",
+      "text": "让冷蓝和熔橙在画面中央相撞，最亮的白光只落在接触点。",
+      "group": "",
+      "groupName": "",
+      "rel": "06_panels/S05_ice_vs_magma_clash.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "06_panels/S05_ice_vs_magma_clash.png",
+      "x": 105.05824800876184,
+      "y": -180.83806236486785,
+      "tags": [
+        "project_charter",
+        "character_bible",
+        "keyframe_production"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "79b9525310fb4a82bef616a3e25b9a31",
+      "title": "人物造型 · 青雉 · 暗黑 3D CG 角色卡",
+      "text": "保留皮肤纹理、湿发和大衣褶皱，用冷光勾出指尖的冰霜。",
+      "group": "",
+      "groupName": "",
+      "rel": "03_bible/01_kuzan_3dcg_bible.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "03_bible/01_kuzan_3dcg_bible.png",
+      "x": -275.5248982705928,
+      "y": -184.90495762989784,
+      "tags": [
+        "project_charter",
+        "character_bible"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "40671b357ac8479ab082702808fa8f86",
+      "title": "场景空间 · 庞克哈萨德 · 战前双舰登岛环境",
+      "text": "用低云压住海面，远处山脊隐入海雾，军舰衬出岛屿的尺度。",
+      "group": "",
+      "groupName": "",
+      "rel": "03_bible/04_punk_hazard_3dcg_env.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "03_bible/04_punk_hazard_3dcg_env.png",
+      "x": -282.9634350710063,
+      "y": 113.48821285625024,
+      "tags": [
+        "project_charter",
+        "animatic_layout"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "script",
+      "id": "8e380dc075474e03b3edca7fcb1045eb",
+      "title": "硬核8镜第一波激战",
+      "text": "v7 硬核管线实拍 14.1s：0.98s 中位快切 + 18mm 鱼眼冰拳 + 贴脸砸胸格挡 + 甩镜过桥 + 4 次卡肉顿帧 + 5 次黑白冲击帧 + 152 BPM 超低音重击（实测 MAE 17.49 追平参考片）。",
+      "group": "",
+      "groupName": "",
+      "rel": "",
+      "scene": "N05",
+      "take": "",
+      "pacing": "normal",
+      "asset": "",
+      "x": 433,
+      "y": 299,
+      "tags": [
+        "script_beats",
+        "animatic_layout"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "trial",
+      "id": "69d157da6f3141a98c845caade849199",
+      "title": "镜头试拍",
+      "text": "",
+      "group": "",
+      "groupName": "",
+      "rel": "",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "",
+      "x": 890,
+      "y": 38,
+      "tags": [
+        "character_bible",
+        "animatic_layout"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "video",
+      "id": "adcc1387f3b140af9191fd40c33632e3",
+      "title": "原样片 · 硬核8镜第一波激战",
+      "text": "",
+      "group": "",
+      "groupName": "",
+      "rel": "02_script/node_samples/N05_00m50s_act2_hardcore_wave1.mp4",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "02_script/node_samples/N05_00m50s_act2_hardcore_wave1.mp4",
+      "x": 890,
+      "y": 474,
+      "tags": [
+        "script_beats",
+        "motion_and_sandbox"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "aa1c05347b5941f48b498aaab6679450",
+      "title": "A1 铅海军港 · 人物造型",
+      "text": "湿呢白披风、海盐、压旧的铜扣",
+      "group": "art01-A",
+      "groupName": "A　铅海军港 · 写实战争片",
+      "rel": "canvas_media/PH_art01_A1_铅海军港_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_A1_铅海军港_人物造型.png",
+      "x": 1420,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "81deb03eb107431e82391f6078270003",
+      "title": "N1 铅海军港 · 雨夜 · 人物造型",
+      "text": "A1 雨夜变体 · 改变光向、手势与大衣细节",
+      "group": "art01-A",
+      "groupName": "A　铅海军港 · 写实战争片",
+      "rel": "canvas_media/PH_art01_A1_铅海军港_人物造型_v_7b9f1aa065b4.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_A1_铅海军港_人物造型_v_7b9f1aa065b4.png",
+      "x": 1800,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "7c38002469e84fcbabc794f72bf40e48",
+      "title": "A2 铅海军港 · 场景氛围",
+      "text": "低机位的抛锚场，吊索把视线引向靠岸的船",
+      "group": "art01-A",
+      "groupName": "A　铅海军港 · 写实战争片",
+      "rel": "canvas_media/PH_art01_A2_铅海军港_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_A2_铅海军港_场景氛围.png",
+      "x": 2180,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "b45e9f08d7894a5cb277b6aa25bda591",
+      "title": "A3 铅海军港 · 打斗节奏",
+      "text": "近身拆招 · 6.0 秒压住 → 0.6 秒错身 → 2.4 秒看后果",
+      "group": "art01-A",
+      "groupName": "A　铅海军港 · 写实战争片",
+      "rel": "canvas_media/PH_art01_A3_铅海军港_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_A3_铅海军港_打斗节奏.png",
+      "x": 2560,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "c8cc39cdcfba4ab8a886643dbe02aed5",
+      "title": "B1 雪原留白 · 人物造型",
+      "text": "靛墨麻布、朱砂内衬、纸纤维般的霜",
+      "group": "art01-B",
+      "groupName": "B　雪原留白 · 水墨武侠",
+      "rel": "canvas_media/PH_art01_B1_雪原留白_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_B1_雪原留白_人物造型.png",
+      "x": 1420,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "80656c0523b44559a60624dc7ffcd7f7",
+      "title": "B2 雪原留白 · 场景氛围",
+      "text": "冰封盐湖只留一条能走的黑堤",
+      "group": "art01-B",
+      "groupName": "B　雪原留白 · 水墨武侠",
+      "rel": "canvas_media/PH_art01_B2_雪原留白_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_B2_雪原留白_场景氛围.png",
+      "x": 1800,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "496da77622aa4673aefeeeaafe00b736",
+      "title": "B3 雪原留白 · 打斗节奏",
+      "text": "一闪定胜负 · 7.0 秒留白 → 0.25 秒拔刃 → 4.0 秒落雪",
+      "group": "art01-B",
+      "groupName": "B　雪原留白 · 水墨武侠",
+      "rel": "canvas_media/PH_art01_B3_雪原留白_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_B3_雪原留白_打斗节奏.png",
+      "x": 2180,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "277bf05d8a9a4093bb08e9cb2573721c",
+      "title": "C1 红炉疾走 · 人物造型",
+      "text": "几何剪裁、硬边阴影、撞色护腕",
+      "group": "art01-C",
+      "groupName": "C　红炉疾走 · 高饱和赛璐璐",
+      "rel": "canvas_media/PH_art01_C1_红炉疾走_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_C1_红炉疾走_人物造型.png",
+      "x": 5941.805117497572,
+      "y": -626.2310240255534,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "adb463a288e94b39bdd45a1f18155427",
+      "title": "C2 红炉疾走 · 场景氛围",
+      "text": "废弃冶炼厂的轨道和竖井提供高低落差",
+      "group": "art01-C",
+      "groupName": "C　红炉疾走 · 高饱和赛璐璐",
+      "rel": "canvas_media/PH_art01_C2_红炉疾走_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_C2_红炉疾走_场景氛围.png",
+      "x": 6321.805117497572,
+      "y": -626.2310240255534,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "793f62977787492283769b79de2dba5e",
+      "title": "C3 红炉疾走 · 打斗节奏",
+      "text": "追逐与连击 · 0.4 秒 × 3 → 1.6 秒凌空 → 0.3 秒反击",
+      "group": "art01-C",
+      "groupName": "C　红炉疾走 · 高饱和赛璐璐",
+      "rel": "canvas_media/PH_art01_C3_红炉疾走_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_C3_红炉疾走_打斗节奏.png",
+      "x": 6701.805117497572,
+      "y": -626.2310240255534,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "2b115d160e8042609017e1c959300a80",
+      "title": "D1 铜潜深井 · 人物造型",
+      "text": "手缝帆布、黄铜铆钉、铸铁搪瓷和海玻璃",
+      "group": "art01-D",
+      "groupName": "D　铜潜深井 · 手工微缩奇幻",
+      "rel": "canvas_media/PH_art01_D1_铜潜深井_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_D1_铜潜深井_人物造型.png",
+      "x": 1420,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "fe88312fbf764e6490a0977b73f70d37",
+      "title": "D2 铜潜深井 · 场景氛围",
+      "text": "潮汐机房的圆闸与螺旋栈桥组成机关",
+      "group": "art01-D",
+      "groupName": "D　铜潜深井 · 手工微缩奇幻",
+      "rel": "canvas_media/PH_art01_D2_铜潜深井_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_D2_铜潜深井_场景氛围.png",
+      "x": 1800,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "b1d2b20cb0df4994b054097ad663e8dd",
+      "title": "D3 铜潜深井 · 打斗节奏",
+      "text": "机关与地形博弈 · 1.3 秒 × 2 → 停一拍 → 1.3 秒 × 2",
+      "group": "art01-D",
+      "groupName": "D　铜潜深井 · 手工微缩奇幻",
+      "rel": "canvas_media/PH_art01_D3_铜潜深井_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_D3_铜潜深井_打斗节奏.png",
+      "x": 2180,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "e8a6ec95932f4a73b5d129079e35925a",
+      "title": "E1 黑日神话 · 人物造型",
+      "text": "骨白礼袍、黑曜石、磨损的金饰",
+      "group": "art01-E",
+      "groupName": "E　黑日神话 · 古典油画与金箔",
+      "rel": "canvas_media/PH_art01_E1_黑日神话_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_E1_黑日神话_人物造型.png",
+      "x": 1420,
+      "y": 1495,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "421c34c6e88c457aaf2921dfd776a8d2",
+      "title": "E2 黑日神话 · 场景氛围",
+      "text": "半沉没的环形火山口与断裂石柱群",
+      "group": "art01-E",
+      "groupName": "E　黑日神话 · 古典油画与金箔",
+      "rel": "canvas_media/PH_art01_E2_黑日神话_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_E2_黑日神话_场景氛围.png",
+      "x": 1800,
+      "y": 1495,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "5b775df5ee414d738aaf1edb1fbfcb8b",
+      "title": "E3 黑日神话 · 打斗节奏",
+      "text": "以天灾对天灾 · 4 秒仰望 → 5 秒蓄势 → 1 秒吞没 → 3 秒余烬",
+      "group": "art01-E",
+      "groupName": "E　黑日神话 · 古典油画与金箔",
+      "rel": "canvas_media/PH_art01_E3_黑日神话_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art01_E3_黑日神话_打斗节奏.png",
+      "x": 2180,
+      "y": 1495,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "ed8a0de9d3914e2bb7ba1bb22771a61f",
+      "title": "F1 冰羽蔓延 · 能力特效",
+      "text": "沿甲板木纹横向生长，冰羽尖端先亮起来。",
+      "group": "art02-F",
+      "groupName": "F　冰的生长",
+      "rel": "canvas_media/PH_art02_F1_冰羽蔓延_能力特效.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_F1_冰羽蔓延_能力特效.jpg",
+      "x": 3060,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "2776ef2e6cb04260abe5eb9662ed4ca1",
+      "title": "F2 蓝白冰刃 · 能力特效",
+      "text": "保留三根长刃，观察近大远小的透视。",
+      "group": "art02-F",
+      "groupName": "F　冰的生长",
+      "rel": "canvas_media/PH_art02_F2_蓝白冰刃_能力特效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_F2_蓝白冰刃_能力特效.png",
+      "x": 3440,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "2f4f2ae59d4046a8ab4e0407dbcb70c7",
+      "title": "F3 凝浪如山 · 能力特效",
+      "text": "让冰的轮廓保留海浪卷曲的重量。",
+      "group": "art02-F",
+      "groupName": "F　冰的生长",
+      "rel": "canvas_media/PH_art02_F3_凝浪如山_能力特效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_F3_凝浪如山_能力特效.png",
+      "x": 3820,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "7580331226ec4652ba9604148488e542",
+      "title": "G1 暗壳红脉 · 能力特效",
+      "text": "用少量橙红裂隙交代积热，表面压暗。",
+      "group": "art02-G",
+      "groupName": "G　熔岩的重量",
+      "rel": "canvas_media/PH_art02_G1_暗壳红脉_能力特效.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_G1_暗壳红脉_能力特效.jpg",
+      "x": 3060,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "0885139bc6b94e10a73f1acf22e0178c",
+      "title": "G2 赤焰甩尾 · 能力特效",
+      "text": "熔岩像被甩出去的长鞭，末端分叉。",
+      "group": "art02-G",
+      "groupName": "G　熔岩的重量",
+      "rel": "canvas_media/PH_art02_G2_赤焰甩尾_能力特效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_G2_赤焰甩尾_能力特效.png",
+      "x": 3440,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "fac01ba9b2f4497098fa6395bb061216",
+      "title": "G3 玄武熔潮 · 能力特效",
+      "text": "把熔岩压成一排排推进的黑色岩墙。",
+      "group": "art02-G",
+      "groupName": "G　熔岩的重量",
+      "rel": "canvas_media/PH_art02_G3_玄武熔潮_能力特效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_G3_玄武熔潮_能力特效.png",
+      "x": 3820,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "02261cb984194106ab800fbaba9f1b11",
+      "title": "H1 触点白汽 · 打斗节奏",
+      "text": "极近景先看拳掌接触，蒸汽只开一道缝。",
+      "group": "art02-H",
+      "groupName": "H　冰火碰撞",
+      "rel": "canvas_media/PH_art02_H1_触点白汽_打斗节奏.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_H1_触点白汽_打斗节奏.jpg",
+      "x": 3060,
+      "y": 655,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "d9d747560a014c02b440c9ecfff6d35f",
+      "title": "H2 黑白撞帧 · 打斗节奏",
+      "text": "收掉颜色，用反白的剪影打出停顿。",
+      "group": "art02-H",
+      "groupName": "H　冰火碰撞",
+      "rel": "canvas_media/PH_art02_H2_黑白撞帧_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_H2_黑白撞帧_打斗节奏.png",
+      "x": 3440,
+      "y": 655,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "b263a8b5f6814da598fa1766286a9c42",
+      "title": "H3 潮汐裂环 · 打斗节奏",
+      "text": "俯视全岛，用一圈断裂的白浪表现余震。",
+      "group": "art02-H",
+      "groupName": "H　冰火碰撞",
+      "rel": "canvas_media/PH_art02_H3_潮汐裂环_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_H3_潮汐裂环_打斗节奏.png",
+      "x": 3820,
+      "y": 655,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "065d8a7ad7dd4018a3abcfca541c7e61",
+      "title": "I1 青雉 · 倦意 · 人物造型",
+      "text": "冰光从下颌反上来，眼神往画外走。",
+      "group": "art02-I",
+      "groupName": "I　人物表情与光位",
+      "rel": "canvas_media/PH_art02_I1_青雉_倦意_人物造型.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_I1_青雉_倦意_人物造型.jpg",
+      "x": 3060,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "35bf038b209f435c92f39dc75856cf10",
+      "title": "I2 赤犬 · 克制 · 人物造型",
+      "text": "把表情压在帽檐下面，只抬起一侧眼睛。",
+      "group": "art02-I",
+      "groupName": "I　人物表情与光位",
+      "rel": "canvas_media/PH_art02_I2_赤犬_克制_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_I2_赤犬_克制_人物造型.png",
+      "x": 3440,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "af5ef1803fd548d1b1aaf73fd847ad0f",
+      "title": "I3 同袍 · 决裂 · 人物造型",
+      "text": "把两张侧脸拉到同一高度，中间留一道海峡。",
+      "group": "art02-I",
+      "groupName": "I　人物表情与光位",
+      "rel": "canvas_media/PH_art02_I3_同袍_决裂_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art02_I3_同袍_决裂_人物造型.png",
+      "x": 3820,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "75aecf2088964178a90471276978687a",
+      "title": "J1 风中的长衣 · 人物造型",
+      "text": "看海风如何从肩章下掀起大衣，拉出一道长斜线。",
+      "group": "art03-J",
+      "groupName": "J　青雉的造型",
+      "rel": "canvas_media/PH_art03_J1_风中的长衣_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_J1_风中的长衣_人物造型.png",
+      "x": 4320,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "0f9af2837080434eaf765034586de9c1",
+      "title": "J2 潮湿的白 · 人物造型",
+      "text": "把冷色藏在白衣暗部，发梢和眼罩留下最亮的水光。",
+      "group": "art03-J",
+      "groupName": "J　青雉的造型",
+      "rel": "canvas_media/PH_art03_J2_潮湿的白_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_J2_潮湿的白_人物造型.png",
+      "x": 4700,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "09759930a004434db8b9fba321445ce1",
+      "title": "J3 下沉的目光 · 人物造型",
+      "text": "让百叶窗投影切过半张脸，眼神藏在暗处。",
+      "group": "art03-J",
+      "groupName": "J　青雉的造型",
+      "rel": "canvas_media/PH_art03_J3_下沉的目光_人物造型.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_J3_下沉的目光_人物造型.jpg",
+      "x": 5080,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "53fed6d582e84588afe6d0ceddb0e67f",
+      "title": "J4 候船的人 · 人物造型",
+      "text": "用弯背、长腿和低垂的肩膀做出松弛感。",
+      "group": "art03-J",
+      "groupName": "J　青雉的造型",
+      "rel": "canvas_media/PH_art03_J4_候船的人_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_J4_候船的人_人物造型.png",
+      "x": 5460,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "8ca577ebb87e40f4879e6d497c13a585",
+      "title": "K1 军礼服 · 人物造型",
+      "text": "看双排扣和厚垫肩能否让人物站着就有压迫感。",
+      "group": "art03-K",
+      "groupName": "K　赤犬与原创造型对照",
+      "rel": "canvas_media/PH_art03_K1_军礼服_人物造型.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_K1_军礼服_人物造型.jpg",
+      "x": 4320,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "1cae84dc481042c0b9ed666c8e7b9171",
+      "title": "K2 火山的背面 · 人物造型",
+      "text": "正背两种角度并置，比较红西装和白大衣的轮廓。",
+      "group": "art03-K",
+      "groupName": "K　赤犬与原创造型对照",
+      "rel": "canvas_media/PH_art03_K2_火山的背面_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_K2_火山的背面_人物造型.png",
+      "x": 4700,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "98c69e4360e946eca938ee538bc4836e",
+      "title": "K3 熔炉守望者 · 原创对照 · 人物造型",
+      "text": "原创造型对照，试试用黄铜面罩和旧皮革表现高热与威严。",
+      "group": "art03-K",
+      "groupName": "K　赤犬与原创造型对照",
+      "rel": "canvas_media/PH_art03_K3_熔炉守望者_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_K3_熔炉守望者_人物造型.png",
+      "x": 5080,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "f7dcb8df124c44e9a7c7a1d1903e3991",
+      "title": "K4 赤色制服 · 人物造型",
+      "text": "研究大衣、帽檐、领口三条斜线形成的硬轮廓。",
+      "group": "art03-K",
+      "groupName": "K　赤犬与原创造型对照",
+      "rel": "canvas_media/PH_art03_K4_赤色制服_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_K4_赤色制服_人物造型.png",
+      "x": 5460,
+      "y": 235,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "0a247d2eac5b4e5692e0531fcad6d4ee",
+      "title": "L1 环形船坞 · 场景氛围",
+      "text": "一圈圈台阶把人围在中央，边缘的脚手架能否作为退路。",
+      "group": "art03-L",
+      "groupName": "L　场景与空间",
+      "rel": "canvas_media/PH_art03_L1_排水船坞_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_L1_排水船坞_场景氛围.png",
+      "x": 4320,
+      "y": 655,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "abf87ed46f09425a83a2d9e9b108d7e2",
+      "title": "L2 浮冰教堂 · 场景氛围",
+      "text": "借冰柱上的搁浅船交代尺度，留一道天光给人物。",
+      "group": "art03-L",
+      "groupName": "L　场景与空间",
+      "rel": "canvas_media/PH_art03_L2_浮冰教堂_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_L2_浮冰教堂_场景氛围.png",
+      "x": 4700,
+      "y": 655,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "c0d4f66e771c43acb09c4203a69a2216",
+      "title": "L3 黑沙月湾 · 场景氛围",
+      "text": "两舰分守月牙两端，沙滩成为一条狭窄的通道。",
+      "group": "art03-L",
+      "groupName": "L　场景与空间",
+      "rel": "canvas_media/PH_art03_L3_黑沙月湾_场景氛围.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_L3_黑沙月湾_场景氛围.jpg",
+      "x": 5080,
+      "y": 655,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "f87c66b7a6934933a3a1154aed2772ea",
+      "title": "L4 吊桥尽头 · 场景氛围",
+      "text": "把前后景压成几层，试出走到尽头无路可退的感觉。",
+      "group": "art03-L",
+      "groupName": "L　场景与空间",
+      "rel": "canvas_media/PH_art03_L4_吊桥尽头_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_L4_吊桥尽头_场景氛围.png",
+      "x": 5460,
+      "y": 655,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "7b2a74dd56c644bdb52e7433103b704e",
+      "title": "M1 拔刀前一拍 · 打斗节奏",
+      "text": "两个远景剪影隔着大片留白对峙，只有拳头上一点红。",
+      "group": "art03-M",
+      "groupName": "M　打斗与节奏",
+      "rel": "canvas_media/PH_art03_M1_拔刀前一拍_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_M1_拔刀前一拍_打斗节奏.png",
+      "x": 4320,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "5fc69bde5f6d4f159ed116727dc09ee8",
+      "title": "M2 迎面突进 · 打斗节奏",
+      "text": "倾斜甲板压低视线，两条速度线在冰刀和熔拳间交会。",
+      "group": "art03-M",
+      "groupName": "M　打斗与节奏",
+      "rel": "canvas_media/PH_art03_M2_错身_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_M2_错身_打斗节奏.png",
+      "x": 4700,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "228d12cf165a44fa9ac591f4ed2b1aab",
+      "title": "M3 雨中格挡 · 打斗节奏",
+      "text": "雨滴从前臂弹开，试试贴身格挡的力度。",
+      "group": "art03-M",
+      "groupName": "M　打斗与节奏",
+      "rel": "canvas_media/PH_art03_M3_肘下封拳_打斗节奏.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_M3_肘下封拳_打斗节奏.jpg",
+      "x": 5080,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "d30063ac8cff4c2ab51ba473d5c17a98",
+      "title": "M4 退潮之后 · 打斗节奏",
+      "text": "两人一坐一立，远处的水墙继续落下。",
+      "group": "art03-M",
+      "groupName": "M　打斗与节奏",
+      "rel": "canvas_media/PH_art03_M4_退潮之后_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_M4_退潮之后_打斗节奏.png",
+      "x": 5460,
+      "y": 1075,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "5d41e58f38ad417092bf785e63436f47",
+      "title": "P1 旧眼罩 · 道具细节",
+      "text": "水珠映着远处的火，纤维边缘结了一圈细冰。",
+      "group": "art03-P",
+      "groupName": "P　微观材质与道具",
+      "rel": "canvas_media/PH_art03_P1_裂开的眼罩_道具细节.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_P1_裂开的眼罩_道具细节.jpg",
+      "x": 4320,
+      "y": 1495,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "1316ab5319eb4dec86ab14b6f8d5a640",
+      "title": "P2 灰中的玫瑰 · 道具细节",
+      "text": "花瓣边缘焦黑，火场的余光只照亮一根别针。",
+      "group": "art03-P",
+      "groupName": "P　微观材质与道具",
+      "rel": "canvas_media/PH_art03_P2_灰中的玫瑰_道具细节.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_P2_灰中的玫瑰_道具细节.png",
+      "x": 4700,
+      "y": 1495,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "4812e6d874bd468a95e36eadfe52ecb5",
+      "title": "P3 金线肩章 · 道具细节",
+      "text": "观察金线的绞合和垂坠，作为肩章受损前的参考。",
+      "group": "art03-P",
+      "groupName": "P　微观材质与道具",
+      "rel": "canvas_media/PH_art03_P3_半枚肩章_道具细节.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_P3_半枚肩章_道具细节.png",
+      "x": 5080,
+      "y": 1495,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "6f1f8b9e663c466ea2162ffa81faf2a5",
+      "title": "P4 冻住的指针 · 道具细节",
+      "text": "冰面下的罗盘，用细线交代金属与裂纹。",
+      "group": "art03-P",
+      "groupName": "P　微观材质与道具",
+      "rel": "canvas_media/PH_art03_P4_冻住的指针_道具细节.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_P4_冻住的指针_道具细节.jpg",
+      "x": 5460,
+      "y": 1495,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "ba85f062cf0d444ea7157eafc2f8355b",
+      "title": "Q1 雾里的硫黄 · 色彩氛围",
+      "text": "让灯塔保持深黑，远处的军舰逐渐融进黄雾。",
+      "group": "art03-Q",
+      "groupName": "Q　光色与气候",
+      "rel": "canvas_media/PH_art03_Q1_雾里的硫黄_色彩氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_Q1_雾里的硫黄_色彩氛围.png",
+      "x": 4320,
+      "y": 1915,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "39aee6ba95eb4f12b12ea106d2d7e6a8",
+      "title": "Q2 雪夜探照灯 · 色彩氛围",
+      "text": "试一束有体积的灯光，逆着飞雪划开蓝黑色空间。",
+      "group": "art03-Q",
+      "groupName": "Q　光色与气候",
+      "rel": "canvas_media/PH_art03_Q2_雪夜探照灯_色彩氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_Q2_雪夜探照灯_色彩氛围.png",
+      "x": 4700,
+      "y": 1915,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "ca3badc5914344e98248cc25569a7058",
+      "title": "Q3 夜海荧光 · 色彩氛围",
+      "text": "水里的青光从下方照亮船腹，天空留出整片暗部。",
+      "group": "art03-Q",
+      "groupName": "Q　光色与气候",
+      "rel": "canvas_media/PH_art03_Q3_赤潮荧光_色彩氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_Q3_赤潮荧光_色彩氛围.png",
+      "x": 5080,
+      "y": 1915,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "4dc9df8d00b743ca8be4c019ec603f53",
+      "title": "Q4 灰落如金 · 色彩氛围",
+      "text": "把爆炸后的灰烬拍得很安静，比较它和冷色方案的情绪。",
+      "group": "art03-Q",
+      "groupName": "Q　光色与气候",
+      "rel": "canvas_media/PH_art03_Q4_灰落如金_色彩氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art03_Q4_灰落如金_色彩氛围.png",
+      "x": 5460,
+      "y": 1915,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "6f71a69302c241cbae03ff59fc8c2b4d",
+      "title": "OP02 青雉举起冰刀",
+      "text": "青雉 · 大将时期。看眼罩位置、握刀手势和冰刃透光的边缘。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "x": 5960,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "ff28d759a5aa4a2fa147098e1a5738eb",
+      "title": "OP04 镜片里的暖光",
+      "text": "离队后 · 酒馆回忆。眼镜的反光盖住眼睛，嘴角和眉心仍然能读出情绪。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP04_72c32f86ad1689890115.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP04_72c32f86ad1689890115.png",
+      "x": 6340,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "1cbee5ee802541b8b75f173f831d7de2",
+      "title": "OP05 冷光下的侧影",
+      "text": "离队后 · 酒馆回忆。注意帽檐、卷发和毛领如何在低照度下分开。官网剧情提到他在与赤犬一战后离队。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP05_ac8bc271530862689e92.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP05_ac8bc271530862689e92.png",
+      "x": 6720,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "03c2723d33cb49b79da3a891b70a63f3",
+      "title": "OP06 离队后的全身造型",
+      "text": "官方角色资料 · 库赞。长外套、毛领、圆镜与深色长裤。与大将时期的眼罩和白色制服分开参考。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg",
+      "x": 7100,
+      "y": -185,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "8992b37184a24752bb748ac6d4b9fb49",
+      "title": "OP03 赤犬挥出熔岩",
+      "text": "赤犬 · 大将时期。红西装、胸前花饰与大衣同框。看岩浆如何遮住前臂。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "x": 5960,
+      "y": 135,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "1ea849f2d9cb4cb48e13db31c22d0093",
+      "title": "OP07 帽檐下的正脸",
+      "text": "元帅时期 · 新海军本部。用眼神、方形下颌和咬住雪茄的力度表现怒气。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg",
+      "x": 6340,
+      "y": 135,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "4241081731e24ef2af221b214908d0e8",
+      "title": "OP09 元帅时期的全身造型",
+      "text": "官方角色资料 · 萨卡斯基。看双排扣、金肩章和白大衣的轮廓。元帅制服和面部伤疤属于后期形象。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP09_79158ea9cf7ce70bf743.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP09_79158ea9cf7ce70bf743.png",
+      "x": 6720,
+      "y": 135,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "f6378b086930400084a7394bcfee2f20",
+      "title": "OP01 三大将同框",
+      "text": "马林梵多 · 顶上战争。左起黄猿、赤犬、青雉。对照两人的身高、肩线和大衣长度。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "x": 7100,
+      "y": 135,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "343ae05fb2b44ac586216dc180405b78",
+      "title": "OP10 贴脸对峙",
+      "text": "青雉与卡普 · 蜂巢岛。两张侧脸相向，逆光留在中间。看出手前的视线和距离。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP10_d6fa6e66164a91b39062.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP10_d6fa6e66164a91b39062.png",
+      "x": 5960,
+      "y": 455,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "4bfa87ced6644d3b9f27ced836403e34",
+      "title": "OP11 近身交错",
+      "text": "青雉与路飞 · 无人岛。前后两个侧脸背向，眼罩和拳头挤在窄小的画面里。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP11_73a50d0c5fe8c365feb5.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP11_73a50d0c5fe8c365feb5.jpg",
+      "x": 6340,
+      "y": 455,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "1c12850eb0844e4b922211bea14cbf58",
+      "title": "OP12 从背后迫近",
+      "text": "赤犬与白胡子 · 马林梵多。白胡子的暗影从背后压向赤犬，用前后景的体量差表现威胁。",
+      "group": "official",
+      "groupName": "官方原图 · 美术参考",
+      "rel": "canvas_media/official_OP12_346a59de6c31a4d46103.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP12_346a59de6c31a4d46103.jpg",
+      "x": 6720,
+      "y": 455,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    }
+  ],
+  "edges": [
+    {
+      "a": "975bd8a66b464e2d838a24d33155ea6d",
+      "b": "69d157da6f3141a98c845caade849199"
+    },
+    {
+      "a": "8e380dc075474e03b3edca7fcb1045eb",
+      "b": "69d157da6f3141a98c845caade849199"
+    },
+    {
+      "a": "adcc1387f3b140af9191fd40c33632e3",
+      "b": "69d157da6f3141a98c845caade849199"
+    }
+  ],
+  "assets": {}
+}

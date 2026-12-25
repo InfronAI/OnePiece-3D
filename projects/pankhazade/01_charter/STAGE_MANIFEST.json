@@ -1,0 +1,11 @@
+{
+  "stage_code": "A-01",
+  "stage_id": "project_charter",
+  "title": "立项与规格冻结",
+  "preset_id": "toei_cel_2d_sakuga",
+  "status": "pending",
+  "locked": false,
+  "qa_gate": "锁定画风路线、帧率、分辨率与预算硬上限。",
+  "created_at": "2026-12-21T18:06:14+08:00",
+  "entries": []
+}

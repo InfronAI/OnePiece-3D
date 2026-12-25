@@ -1,0 +1,333 @@
+{
+  "segment": "S33",
+  "scene": "D17",
+  "title": "右耳缺角 × 冥狗引爆海底三脉",
+  "script_revision": 12,
+  "art_revision": 11,
+  "plan_revision": 40,
+  "total_cost_usd": 17.5248,
+  "models": [
+    {
+      "slug": "seedance25",
+      "family": "ByteDance Seedance",
+      "label": "Seedance 2.5 (R2V)",
+      "model": "bytedance/seedance-2.5/reference-to-video",
+      "status": "failed",
+      "cost_usd": null,
+      "file": null,
+      "stream": null,
+      "reason": "The request failed because the output video may be related to copyright restrictions. Request id: 02179810982352800000000000000000000ffffc0a8fea43a7bdc: upstream.error.code=OutputVideoSensitiveContentDetected.PolicyViolation; The request failed because the output video may be related to copyright restrictions"
+    },
+    {
+      "slug": "kling45",
+      "family": "Kling AI (可灵)",
+      "label": "Kling 4.5 Preview (I2V)",
+      "model": "kling/kling-4.5-preview/image-to-video",
+      "status": "completed",
+      "cost_usd": "2.706",
+      "file": "S33-02-Kling-4.5-Preview-1080p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "11.041667",
+        "nb_frames": "265",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    },
+    {
+      "slug": "veo31",
+      "family": "Google Veo",
+      "label": "Google Veo 3.1 (R2V · 8s Max)",
+      "model": "google/veo3.1/reference-to-video",
+      "status": "completed",
+      "cost_usd": "2.56",
+      "file": "S33-03-Google-Veo-3.1-1080p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "8.000000",
+        "nb_frames": "192",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    },
+    {
+      "slug": "happyhorse11",
+      "family": "Alibaba HappyHorse",
+      "label": "HappyHorse 1.1 (R2V)",
+      "model": "happyhorse/happyhorse1.1/reference-to-video",
+      "status": "completed",
+      "cost_usd": "1.54",
+      "file": "S33-04-HappyHorse-1.1-1080p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "11.041667",
+        "nb_frames": "265",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    },
+    {
+      "slug": "wan30prime",
+      "family": "Alibaba Wan (通义万相)",
+      "label": "Wan 3.0 Prime (R2V)",
+      "model": "wan/wan3.0-prime/reference-to-video",
+      "status": "completed",
+      "cost_usd": "2.798389",
+      "file": "S33-05-Wan-3.0-Prime-1080p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "11.000000",
+        "nb_frames": "330",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    },
+    {
+      "slug": "happywanprime",
+      "family": "Alibaba HappyWan (长镜专线)",
+      "label": "HappyWan Prime (R2V)",
+      "model": "wan/happywan-prime/reference-to-video",
+      "status": "completed",
+      "cost_usd": "2.798389",
+      "file": "S33-06-HappyWan-Prime-1080p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "11.041667",
+        "nb_frames": "265",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    },
+    {
+      "slug": "minimaxh3",
+      "family": "MiniMax (海螺)",
+      "label": "MiniMax H3 (R2V · 2K)",
+      "model": "minimax/minimax-h3/reference-to-video",
+      "status": "completed",
+      "cost_usd": "1.59",
+      "file": "S33-07-MiniMax-H3-2K.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 2560,
+        "height": 1440,
+        "r_frame_rate": "24/1",
+        "duration": "11.541667",
+        "nb_frames": "277",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    },
+    {
+      "slug": "vega15pro",
+      "family": "Tencent / Wand Vega",
+      "label": "Vega 1.5 Pro (R2V)",
+      "model": "vega/vega-1.5-pro/reference-to-video",
+      "status": "failed",
+      "cost_usd": null,
+      "file": null,
+      "stream": null,
+      "reason": "tencent vod task failed: code=ContentModerationFailed message=task failed with status: FAIL, message: The request failed because the output video may be related to copyright restrictions"
+    },
+    {
+      "slug": "grok15",
+      "family": "xAI Grok Imagine Video",
+      "label": "Grok Imagine Video 1.5 (I2V · 720p Max)",
+      "model": "x-ai/grok-imagine-video-1.5/image-to-video",
+      "status": "completed",
+      "cost_usd": "1.24",
+      "file": "S33-09-Grok-Imagine-1.5-720p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "11.041667",
+        "nb_frames": "265",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    },
+    {
+      "slug": "oss_wan22_comfy",
+      "family": "RunPod 开源基线 · Alibaba Wan 2.2 (ComfyUI 自部署)",
+      "label": "开源基线 Wan 2.2 14B ComfyUI (480p)",
+      "model": "runpod-hub/wlsdml1114-wan2.2-14b-comfyui",
+      "status": "completed",
+      "cost_usd": "0.004",
+      "file": "S33-OSS-01-Wan2.2-ComfyUI-480p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "32/1",
+        "duration": "8.031250",
+        "nb_frames": "257",
+        "audio": false,
+        "audio_issue": "开源基座无原生音轨"
+      },
+      "reason": null
+    },
+    {
+      "slug": "oss_wan22_30step",
+      "family": "RunPod 开源基线 · Alibaba Wan 2.2 (30步无风控托管)",
+      "label": "开源基线 Wan 2.2 14B 30-Step (Safety Off)",
+      "model": "runpod-public/wan-2-2-i2v-720",
+      "status": "completed",
+      "cost_usd": "0.48",
+      "file": "S33-OSS-02-Wan2.2-30Step-RunPod.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "duration": "8.033333",
+        "nb_frames": "241",
+        "audio": false,
+        "audio_issue": "开源基座无原生音轨"
+      },
+      "reason": null
+    },
+    {
+      "slug": "oss_wan21_14b",
+      "family": "RunPod 开源基线 · Alibaba Wan 2.1 (14B 无风控托管)",
+      "label": "开源基线 Wan 2.1 14B I2V (Safety Off)",
+      "model": "runpod-public/wan-2-1-i2v-720",
+      "status": "completed",
+      "cost_usd": "0.30",
+      "file": "S33-OSS-03-Wan2.1-14B-RunPod.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1248,
+        "height": 688,
+        "r_frame_rate": "30/1",
+        "duration": "5.366016",
+        "nb_frames": "161",
+        "audio": false,
+        "audio_issue": "开源基座无原生音轨"
+      },
+      "reason": null
+    },
+    {
+      "slug": "oss_framepack_hy13b",
+      "family": "RunPod 开源基线 · FramePack-F1 / HunyuanVideo 13B",
+      "label": "开源基线 FramePack-F1 · 混元13B (480p)",
+      "model": "runpod-hub/lllyasviel-framepack-f1-hunyuan13b",
+      "status": "completed",
+      "cost_usd": "0.003",
+      "file": "S33-OSS-04-FramePack-F1-Hunyuan13B.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "30/1",
+        "duration": "4.833333",
+        "nb_frames": "145",
+        "audio": false,
+        "audio_issue": "开源基座无原生音轨"
+      },
+      "reason": null
+    },
+    {
+      "slug": "oss_anisora_v32",
+      "family": "方案 A · Bilibili Index-AniSora V3.2 (二次元作画特化)",
+      "label": "方案A · B站 Index-AniSora V3.2 番剧特化",
+      "model": "bilibili/Index-AniSora-V3.2-Wan2.2-I2V",
+      "status": "completed",
+      "cost_usd": "0.35",
+      "file": "S33-OSS-05-Index-AniSora-V3.2-RunPod.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "duration": "5.366667",
+        "nb_frames": "161",
+        "audio": false,
+        "audio_issue": "开源基座无原生音轨"
+      },
+      "reason": null
+    },
+    {
+      "slug": "oss_wan22_flf2v",
+      "family": "方案 A · Wan 2.2 14B FLF2V (首尾双关键帧分镜锁画)",
+      "label": "方案A · Wan 2.2 FLF2V 首尾双关键帧锁画 (480p)",
+      "model": "alibaba/Wan2.2-14B-FLF2V-KeyframeLock-480p",
+      "status": "completed",
+      "cost_usd": "0.005",
+      "file": "S33-OSS-06-Wan2.2-FLF2V-KeyframeLock-480p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "32/1",
+        "duration": "8.031250",
+        "nb_frames": "257",
+        "audio": false,
+        "audio_issue": "开源基座无原生音轨"
+      },
+      "reason": null
+    },
+    {
+      "slug": "oss_ltx25_director",
+      "family": "方案 B · Lightricks LTX-2.5 22B Uncensored Director AV",
+      "label": "方案B · LTX-2.5 22B 无审查双镜导演+原生音效 (448p)",
+      "model": "lightricks/LTX-2.5-22B-Director-Gemma4-Heretic-AV",
+      "status": "completed",
+      "cost_usd": "0.56",
+      "file": "S33-OSS-07-LTX2.5-22B-Director-AV-480p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 768,
+        "height": 448,
+        "r_frame_rate": "24/1",
+        "duration": "10.041667",
+        "nb_frames": "241",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    },
+    {
+      "slug": "oss_minimax_h3_r2va",
+      "family": "方案 B · MiniMax H3 SingularityV2 Open-Weights Uncensored R2VA",
+      "label": "方案B · 开源无审查 MiniMax H3 三图锁脸+原生音效 (480p)",
+      "model": "huchukato/MiniMax-H3-SingularityV2-Qwen3VL-32B-Heretic-R2VA",
+      "status": "completed",
+      "cost_usd": "0.59",
+      "file": "S33-OSS-08-MiniMax-H3-Uncensored-R2VA-480p.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "24/1",
+        "duration": "10.125000",
+        "nb_frames": "243",
+        "audio": true,
+        "audio_issue": ""
+      },
+      "reason": null
+    }
+  ]
+}

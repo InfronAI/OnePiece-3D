@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>庞克哈萨德 · 04 官方原图再创作</title>
+<link rel="stylesheet" href="../gallery.css">
+<link rel="stylesheet" href="../selection.css">
+<style>
+:root{--cool:#97cee7}
+header small,.hint strong{color:var(--cool)}
+.hint strong{font-weight:500;margin-right:.6em}
+#save,#place{border:1px solid #535459;color:#ddd;font:13px var(--sans);padding:8px 12px;border-radius:7px}
+#place{background:#efd19f;color:#241b0f;font-weight:600;border-color:#efd19f}
+#shortlist{margin-inline:3px}#shortlist[aria-pressed=true]{color:var(--gold)}
+#status{color:var(--cool);font-size:13px}#status.bad{color:#ffad8e}
+nav .wrap{gap:13px}nav select{max-width:164px}
+nav .tabs{gap:21px}
+.letter{font-size:25px}h2{letter-spacing:.02em}
+.heading p{font-size:13px;color:#a1adb8}
+.photo img{object-fit:contain}.photo .code{font-weight:600}
+.by{color:var(--cool);font-size:12px;line-height:1.5}
+.desc p{margin-bottom:8px}
+.refs{display:flex;gap:6px;align-items:center;margin-top:auto}
+.refs a{border:1px solid #383e44;border-radius:5px;padding:2px 6px;font:11px/1.7 var(--mono);color:#afcad8}
+.refs a:hover{border-color:var(--cool);color:white}.refs small{font-size:12px;color:#919ca7}
+.cardfoot{margin-top:0;align-items:center}.cardname h3{font-size:16px}
+dialog{margin:auto}dialog .modalnav{flex-wrap:wrap}
+dialog .modaltext{flex:1;min-width:190px}
+dialog .modalnav strong{font-size:15px}
+.pair{display:grid;align-items:center;grid-template-columns:minmax(0,1fr);gap:3px;background:#101114}
+.pair.compare{grid-template-columns:1fr 1fr}
+.pair img{display:block;object-fit:contain;width:100%;height:auto;max-height:68dvh}
+.pair.compare img{aspect-ratio:16/9}
+.pair figure{position:relative;margin:0;min-width:0}.pair figcaption{font:13px var(--mono);position:absolute;top:8px;left:8px;background:#0b101ccc;color:white;border-radius:5px;padding:4px 8px}
+#viewer .tools{flex-wrap:wrap}.switches{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.switches button,.switches a{font-size:12px;color:#b6c9d5;padding:6px 10px;border:1px solid #455260;border-radius:5px}
+.switches button[aria-pressed=true]{background:#1d343f;color:#d6f1ff;border-color:#7ab1ca}
+.switches a{color:var(--gold);border:0}
+#viewer section{flex-wrap:wrap}#viewer section+section{padding-top:0}
+@media(min-width:1280px){.group .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
+@media(min-width:701px) and (max-width:1279px){.group .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1170px){nav .wrap{flex-wrap:wrap;gap:0 10px;padding-bottom:6px}nav .wrap .tabs{flex-basis:100%}nav select{margin-left:0}#status{margin-right:auto}}
+@media(max-width:790px){.heading{gap:6px}.heading p{width:100%}.pair.compare{grid-template-columns:1fr}.pair.compare img{max-height:30dvh}nav .wrap{gap:5px 8px}#status{order:6;flex-basis:100%;font-size:12px}nav .wrap #model{max-width:24vw;padding:5px;font-size:12px}#save,#place{font-size:12px;padding:7px}#shortlist{margin-left:auto}nav .tabs{gap:15px}.modalnav .tools{gap:5px}}
+</style>
+</head>
+<body data-round="04">
+<header class="wrap"><div><small>PUNK HAZARD　 /　VISUAL DEVELOPMENT　 04</small>
+<h1>庞克哈萨德<span>官方原图再创作</span></h1></div>
+<div class="tools"><a href="../official/index.html#picks" target="_blank" rel="noopener">11 张输入原图 ↗</a><a id="board" target="_blank" rel="noopener">查看画布 ↗</a><button id="export">导出初选</button></div></header>
+<nav><div class="wrap"><div class="tabs" id="tabs"></div><select id="model" aria-label="按模型筛选"></select><span id="status" role="status">读取初选…</span><button id="shortlist">已选 <strong>0</strong></button><button id="save" disabled>保存初选</button><button id="place" disabled>选中上画布</button></div></nav>
+<main><p class="hint"><strong>24 张候选 · 6 组</strong>点图放大并与输入原图并排看，左右键切换。每张的提示词与用图组合都有区别。保存初选会记录勾选和批注，放上画布只会追加选中的新图。</p><div id="wall"></div></main>
+<footer class="wrap"><span>6 张内置 imagegen　·　18 张 Infron　·　Infron 回报 $1.305062（含 2 张替换稿）</span>
+<a href="../03/index.html">上一轮 ↗</a><a href="./prompts.json" target="_blank" rel="noopener">完整生成记录 ↗</a></footer>
+<dialog id="viewer" aria-label="候选和输入原图对照"></dialog>
+<script src="./cards.js"></script><script src="./review.js"></script>
+</body></html>

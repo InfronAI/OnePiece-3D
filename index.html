@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>裂海 · 分镜放映室</title>
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src 'self' file:; media-src 'self' file: blob:">
+<link rel="stylesheet" href="viewer/screen.css">
+<script defer src="out/timeline.js"></script>
+<script defer src="out/levels.js"></script>
+<script defer src="viewer/player.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 4v16M17 4v16" stroke-width="4"/></symbol>
+  <symbol id="i-step" viewBox="0 0 24 24"><path d="m5 5 10 7-10 7ZM19 5v14"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13 0 6 6m0-6-6 6"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="m13 3 4 4-4 4m4-4H7a4 4 0 0 0-4 4v2m8 8-4-4 4-4m-4 4h10a4 4 0 0 0 4-4v-2"/></symbol>
+  <symbol id="i-import" viewBox="0 0 24 24"><path d="M3 14v5h18v-5M12 4v11m-5-6 5-5 5 5"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 20h16"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 2v20M8 5H3v14h5m8 0h5V5h-5"/></symbol>
+</svg>
+<div class="room">
+ <header>
+  <div class="studio">
+   <svg class="mark" viewBox="0 0 44 38" aria-hidden="true"><path d="M2 28 24 2l-5 14h7L7 35l6-13Z" fill="#75dfff"/><path d="M42 10 20 36l5-14h-7L37 3l-6 13Z" fill="#ff713d"/></svg>
+   <b>裂海</b><span>分镜放映室</span>
+  </div>
+  <nav aria-label="影片"><button data-id="strait" aria-pressed="true">裂海长片</button><button data-id="clash">8 秒对冲</button></nav>
+  <div class="tools"><span class="warning">含快速闪光</span><button class="outline" id="load"><svg><use href="#i-import"/></svg>导入对照视频</button></div>
+  <input type="file" id="file" accept="video/*" hidden>
+ </header>
+ <main>
+  <section class="stage" aria-label="影片放映">
+   <div class="bar">
+    <div class="versions" role="group" aria-label="选择主画面">
+     <button id="anime" data-version="anime" aria-pressed="true">动画成片</button>
+     <button id="render" data-version="render" aria-pressed="false">3D 预演</button>
+    </div>
+    <div class="space"></div>
+    <div class="ref">
+     <svg aria-hidden="true"><use href="#i-compare"/></svg>
+     <select id="compare" aria-label="选择对照画面">
+      <option value="">单画面</option>
+      <option value="prev" id="prev" disabled hidden>对照第二版</option>
+      <option value="reference" id="original">对照原片</option>
+      <option value="alternate" id="alternate">对照 3D 预演</option>
+      <option value="motion">对照动作参考</option>
+      <option value="print" id="hevc" disabled hidden>对照 HEVC</option>
+      <option value="local" id="custom" disabled>对照本地视频</option>
+     </select>
+    </div>
+    <button id="layout" hidden aria-label="切换并排和划线对照" aria-pressed="false">并排</button>
+   </div>
+   <div id="player">
+    <div id="screen">
+     <video id="film" playsinline preload="metadata" aria-label="原创动画"></video>
+     <video id="other" muted playsinline preload="metadata" hidden aria-label="对照视频"></video>
+     <span class="tag" id="leftLabel" hidden></span>
+     <span class="tag" id="rightLabel" hidden></span>
+     <div id="subtitle" hidden lang="zh-CN"></div>
+     <div id="divider" hidden><span>‹ ›</span></div>
+     <input type="range" id="wipe" value="50" min="0" max="100" aria-label="拖动对照分界线" hidden>
+     <button id="start" aria-label="开始放映，含快速闪光"><svg><use href="#i-play"/></svg></button>
+     <p id="problem" role="alert" hidden></p>
+    </div>
+    <div class="bottom">
+     <div id="times"><div id="fill"></div><div id="ticks"></div><input id="seek" type="range" min="0" value="0" aria-label="播放位置"></div>
+     <div class="controls">
+      <button id="toggle" aria-label="播放或暂停" title="播放 / 暂停（空格）"><svg><use href="#i-play"/></svg></button>
+      <button id="prev" aria-label="上一帧" title="上一帧（←）"><svg style="transform:scaleX(-1)"><use href="#i-step"/></svg></button>
+      <button id="next" aria-label="下一帧" title="下一帧（→）"><svg><use href="#i-step"/></svg></button>
+      <code><span id="tc"></span><span id="dur"></span></code>
+      <div class="space"></div>
+      <label id="frameBox" title="输入帧号，回车定位"><span>F</span><input type="number" id="frame" inputmode="numeric" value="0" min="0" step="1" aria-label="跳到指定帧"></label>
+      <button id="loop" aria-pressed="false" title="循环当前镜头（L）" aria-label="循环当前镜头"><svg><use href="#i-loop"/></svg></button>
+      <select id="speed" title="播放倍速" aria-label="播放倍速"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1.0×</option><option value="1.5">1.5×</option><option value="2">2.0×</option></select>
+      <button id="volume" aria-label="静音或恢复声音" title="声音（M）"><svg><use href="#i-sound"/></svg></button>
+      <button id="full" aria-label="全屏" title="全屏（F）"><svg><use href="#i-full"/></svg></button>
+     </div>
+    </div>
+   </div>
+   <div id="comparisonControls" hidden>
+    <button id="diff" aria-pressed="false" title="切换差值叠加（D），相同区域显示为黑色">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.7" cy="12" r="7.2"/><circle cx="15.3" cy="12" r="7.2"/></svg>差值叠加
+    </button>
+    <span id="refname"></span><div class="space"></div>
+    <button id="audioSource" aria-pressed="false">听左侧声音</button>
+   </div>
+   <div class="info">
+    <div class="take">
+     <small id="shot"></small><h1 id="title"></h1>
+     <div class="space"></div>
+     <span id="source" title="当前画面的素材编号与源帧"></span>
+    </div>
+    <p id="action"></p>
+    <div class="row">
+      <button id="review" aria-expanded="false" aria-controls="scope" hidden>
+      <svg viewBox="0 0 24 24"><path d="M2 13h4l3-9 5 16 3-10 2 3h3"/></svg>逐帧对比
+      </button>
+      <label id="edition" title="选择日语配音、字幕或无台词版本" hidden>
+       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M6 11h3m3 0h6M6 15h6m3 0h3"/></svg>
+       <select id="language" aria-label="配音和字幕">
+        <option value="voice">日语配音</option>
+        <option value="zh">日语 · 中文字幕</option>
+        <option value="ja">日语 · 日文字幕</option>
+        <option value="score">无台词版</option>
+       </select>
+      </label>
+      <div class="space"></div>
+      <a id="guide" download>动作参考</a>
+      <a id="compact" download>HEVC 小体积版</a>
+      <a id="grab" download><svg><use href="#i-download"/></svg>高清成片</a>
+    </div>
+   </div>
+   <div id="scope" hidden>
+    <div class="curveHeader">
+     <select id="metric" aria-label="对比指标" hidden>
+       <option value="luma">亮度</option>
+       <option value="change">相邻帧差</option>
+     </select>
+     <span class="line refColor">原片 <b id="yRef"></b></span>
+     <span class="line cutColor"><span id="versionLabel">动画成片</span> <b id="yFilm"></b></span>
+     <span class="space"></span>
+     <button id="region" aria-pressed="false">放大单镜</button>
+    </div>
+    <div class="graph">
+     <canvas id="curves" aria-hidden="true"></canvas>
+     <div id="cursor"></div>
+     <input id="scan" type="range" min="0" max="4550" value="0" aria-label="在亮度图中定位">
+    </div>
+    <div class="caption"><span id="from"></span><span id="scaleCaption">帧均亮度 · 0 到 255</span><span id="to"></span></div>
+    <div id="audit" hidden>
+      <div class="readings">
+       <span><span id="difference">亮度差</span> <b id="deltaY"></b></span>
+       <span title="画面结构相似度，不能换算为复现百分比">SSIM <b id="similarity"></b></span>
+      </div>
+      <div class="jumps">
+       <button id="jumpY" title="定位本镜头平均亮度差值最大的画面">本镜最大亮度差</button>
+       <button id="jumpSSIM" title="定位本镜头结构相似度最低的画面">本镜最低 SSIM</button>
+      </div>
+      <span id="meterNote">数据来自原片与所选主画面。导入对照视频不会重算指标。</span>
+    </div>
+   </div>
+  </section>
+  <aside>
+   <div class="section"><b>镜头表</b><small id="count"></small><div class="space"></div><button id="locate">定位当前</button></div>
+   <div id="list" role="navigation" aria-label="按镜头定位"></div>
+  </aside>
+ </main>
+ <footer>
+  <span id="spec"></span><span>分 · 秒 · 帧</span>
+  <div class="space"></div><span>V 切换版本</span><span>空格 播放</span><span>← → 逐帧</span><span>L 循环单镜</span>
+ </footer>
+</div>
+</body>
+</html>

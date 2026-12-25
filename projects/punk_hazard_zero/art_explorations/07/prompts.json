@@ -1,0 +1,393 @@
+{
+  "title": "庞克哈萨德 · 技能动效候选",
+  "art_revision": 9,
+  "entries": [
+    {
+      "code": "K01",
+      "title": "双人 · 一滴未落",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art06_X01_人物造型.png",
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X18_场景氛围.png"
+      ],
+      "refs": [
+        "X01",
+        "X09",
+        "X18"
+      ],
+      "input_sha256": [
+        "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+        "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857",
+        "063278557c30ef0ee34cb228648d1b981cfbd0ac77063dabd8e3f1f40c5581a7"
+      ],
+      "prompt": "Make a new single full-bleed widescreen 16:9 horizontal Japanese anime theatrical key visual, one instant only. Premium hand-inked sakuga illustration with controlled variable brush contours, boldly simplified masses, vivid flat cel-shadow shapes, watercolor-painted industrial naval harbor background, cold steel blue and pale peach sunrise. The attached project stills are visual references for the same faces, costume and rendering. Compose a wholly new shot in the same project. Deliberate extreme perspective, energetic silhouette, crisp contours in focal area, selective graphic streaks in the peripheral background. White marine coat worn cape-style from the gold epaulets with hands free. No collage, no diagrams, no arrows, no typography, no title or text, no watermark, no inset, no panel divisions, no UI. No generic laser, magic circle, glow aura or 3D rendering. References 1 and 2 are the two character designs, 3 establishes industrial dock architecture. Both characters have distinct faces. Extraordinary SPEED. Low 20mm camera inches off a wet metal pier looking along it, explosive instant one heartbeat after a double sprint start. The athletic lean Kuzan (One Piece Aokiji, tall tight black curls, green sleep mask pushed on his brow, purple shirt, yellow tie, white vest and trousers) on the LEFT has already vaulted OVER a low rail and plunges diagonally down toward blue harbor water, long right arm reaching down, head and chest leading and legs streaming back. On the RIGHT the massive Sakazuki (One Piece Akainu, white navy cap, angular square jaw, burgundy suit with orange flower-patterned collar and pink rose, black gloves) has BLITZED into the near plane, chest almost parallel to the pier, right boot hammering steel grating, cutting toward the far-right frame edge. See the men from the front three-quarter. Their stern eyes sharp, all sleeves, collars and coat tails snap horizontally BACK toward a single distant vanishing point. Behind the men: two empty heel-sized wet impact fans still erupting from the starting line, airborne bolts, long dry brush speed strokes. In the sliver of empty space between them, one ordinary pin-sharp falling water bead in extreme foreground still hanging midair with an edge of frost. Characters dominate. Make the speed read through physical displacement and follow-through. No fire, no oversized ball or sphere, no other people, no fighting each other.",
+      "original": "exec-840a5074-066f-4047-8f6a-4922bf9b21cf.png",
+      "status": "ready",
+      "completed": "2026-12-23T11:22:05+00:00",
+      "note": "青雉越栏向下，赤犬贴桥向前。两处起步水花还悬在远处，人已越过前景水滴。用水滴和桥栏作速度参照。",
+      "description": "青雉越栏向下，赤犬贴桥向前。两处起步水花还悬在远处，人已越过前景水滴。用水滴和桥栏作速度参照。",
+      "output": "canvas_media/PH_art07_K01_技能动效.png",
+      "collection": "art_explorations/07/index.html",
+      "art_revision": 9,
+      "group": "冲刺",
+      "asset_category": "动作",
+      "asset_kind": "技能动效",
+      "phase": "低机位 · 同时起步",
+      "board_order": 1,
+      "collection_title": "技能动效",
+      "sha256": "33126e8cedca404ed3acd301d299b27b1df8a5990f171c887d08cbac58805ef9",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "code": "K02",
+      "title": "青雉 · 指尖入海",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art06_X01_人物造型.png",
+        "canvas_media/PH_art06_X06_打斗节奏.png",
+        "canvas_media/PH_art06_X07_打斗节奏.png"
+      ],
+      "refs": [
+        "X01",
+        "X06",
+        "X07"
+      ],
+      "input_sha256": [
+        "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+        "0b7cad789869cf22236c216c844fa27e69652f2c3659b8c3a608c5a6628a8c39",
+        "45b7dcc98257c9fa918734893439d5bfc500350e78784add30ae7522c3dd3e33"
+      ],
+      "prompt": "Make a new single full-bleed widescreen 16:9 horizontal Japanese anime theatrical key visual, one instant only. Premium hand-inked sakuga illustration with controlled variable brush contours, boldly simplified masses, vivid flat cel-shadow shapes, watercolor-painted industrial naval harbor background, cold steel blue and pale peach sunrise. The attached project stills are visual references for the same faces, costume and rendering. Compose a wholly new shot in the same project. Deliberate extreme perspective, energetic silhouette, crisp contours in focal area, selective graphic streaks in the peripheral background. White marine coat worn cape-style from the gold epaulets with hands free. No collage, no diagrams, no arrows, no typography, no title or text, no watermark, no inset, no panel divisions, no UI. No generic laser, magic circle, glow aura or 3D rendering. Reference 1 for adult Kuzan's face, 2 for his hand and frost material, 3 for his lean body proportions. One Piece Aokiji alone. A spectacular split-level waterline shot through a 19mm underwater lens beside a rusted harbor ladder. Top third: Kuzan's distinct, taut, intent face and black curled hair, green crosshatched sleep mask up on forehead, purple shirt, white vest, yellow tie and white epauletted coat streaming high above him. His LEFT hand grips the rung, lower body mostly hidden by pier. His ungloved RIGHT arm forms a single visibly connected diagonal from his shoulder through the ragged water surface toward camera, hand splayed down in the water, five naturally articulated fingers. We catch the EXACT instant that his fingers break the surface. One side of the curling splash is still fluid; along the leading edge of his fingers the water has FLASH-FROZEN. A fan of enormous branching ice faults explodes from that precise contact point across the bottom and toward the right edge of frame: thin white fernlike crystalline fronts outracing thick fractured blue glass-like plates, bubbles perfectly trapped inside ice, and long slivers of crushed ice spraying backwards. Strong graphic weight and serious eyes. Tight pressure creases where hand grips ladder. Surface and sub-surface clearly readable, one continuous sheet of water. No isolated giant floating hand, no weapon, no beams or neat rings, no other characters.",
+      "original": "exec-402ab3d1-1a75-40d6-b549-0991bf8a79bd.png",
+      "status": "ready",
+      "completed": "2026-12-23T11:23:41+00:00",
+      "note": "左手扣梯，右手破水。水花上半截仍在飞，贴着手指的下半截已结晶。先看手和水接触，再看冰纹从哪里长出。",
+      "description": "左手扣梯，右手破水。水花上半截仍在飞，贴着手指的下半截已结晶。先看手和水接触，再看冰纹从哪里长出。",
+      "output": "canvas_media/PH_art07_K02_技能动效.png",
+      "collection": "art_explorations/07/index.html",
+      "art_revision": 9,
+      "group": "冰封",
+      "asset_category": "动作",
+      "asset_kind": "技能动效",
+      "phase": "水线近景 · 能力起点",
+      "board_order": 2,
+      "collection_title": "技能动效",
+      "sha256": "100dcf68453d8ec7dea2c6cc00221dac9f7eb4acdaf5c649f0585f4d19512045",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "code": "K03",
+      "title": "青雉 · 一掌截浪",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art06_X01_人物造型.png",
+        "canvas_media/PH_art06_X07_打斗节奏.png",
+        "canvas_media/PH_art06_X18_场景氛围.png"
+      ],
+      "refs": [
+        "X01",
+        "X07",
+        "X18"
+      ],
+      "input_sha256": [
+        "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+        "45b7dcc98257c9fa918734893439d5bfc500350e78784add30ae7522c3dd3e33",
+        "063278557c30ef0ee34cb228648d1b981cfbd0ac77063dabd8e3f1f40c5581a7"
+      ],
+      "prompt": "Make a new single full-bleed widescreen 16:9 horizontal Japanese anime theatrical key visual, one instant only. Premium hand-inked sakuga illustration with controlled variable brush contours, boldly simplified masses, vivid flat cel-shadow shapes, watercolor-painted industrial naval harbor background, cold steel blue and pale peach sunrise. The attached project stills are visual references for the same faces, costume and rendering. Compose a wholly new shot in the same project. Deliberate extreme perspective, energetic silhouette, crisp contours in focal area, selective graphic streaks in the peripheral background. White marine coat worn cape-style from the gold epaulets with hands free. No collage, no diagrams, no arrows, no typography, no title or text, no watermark, no inset, no panel divisions, no UI. No generic laser, magic circle, glow aura or 3D rendering. A spectacular high oblique ultra-wide view along a harbor pier, a radically different scale from a close portrait. Reference 1 is Aokiji's face and costume, 2 shows his explosive low stance only, 3 is the arching steel infrastructure. The hero is the SIZE OF THE EFFECT, not a big face. At the lower left, small but identifiable One Piece Kuzan, his mint sleep mask, curly hair, purple shirt, white trousers and white coat with gold epaulets swept back, anchored to a rung of the wet dock, palm pressed against the sea. Only his fingers touch the water. From this exact point, a single continuous triangular fan of crystalline ice races right across dark blue ocean, like a vast windblown folding fan, hardening a ship's cresting wake IN MID CURL. Show water becoming pale fractured glacial plates in its propagation direction, with one vertical fin of frozen whitewater as high as a ship's superstructure, cobalt-blue depth, delicate frozen lace tips on the curl, sharp fractured facets and a mist line ripping sideways. A grey and white naval steamship with black tire fenders broadside on the right, upright, the fresh ice braces its stern against the iron pier supports, unbroken, unharmed. Show the wave being arrested against that mass in one instant. Keep the dock, ship and direction away from the dock intelligible, seagulls far away as scale, distant rows of industrial pipes. Zero fire, no swords, no human opponents, no sea monsters.",
+      "original": "exec-33bc699a-2fcc-4f45-b3e8-756b5b366635.png",
+      "status": "ready",
+      "completed": "2026-12-23T11:26:02+00:00",
+      "note": "冰面从一点扇形展开，把整道浪头凝在船侧。用军舰量浪高。此图看冰层覆盖范围，触水手位沿用 K02，船岸距离看 K04。",
+      "description": "冰面从一点扇形展开，把整道浪头凝在船侧。用军舰量浪高。此图看冰层覆盖范围，触水手位沿用 K02，船岸距离看 K04。",
+      "output": "canvas_media/PH_art07_K03_技能动效.png",
+      "collection": "art_explorations/07/index.html",
+      "art_revision": 9,
+      "group": "冰封",
+      "asset_category": "动作",
+      "asset_kind": "技能动效",
+      "phase": "港口全景 · 力量尺度",
+      "board_order": 3,
+      "collection_title": "技能动效",
+      "sha256": "3e66531c81bb3552d49bcd7e1050bfdc223f74b5326b655c286356f349383861",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "code": "K04",
+      "title": "赤犬 · 踏冰换步",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art06_X18_场景氛围.png"
+      ],
+      "refs": [
+        "X09",
+        "X13",
+        "X18"
+      ],
+      "input_sha256": [
+        "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857",
+        "59d3fe21a2f3542a60df8e6b3f0a0a9c1e6b25937a9ba11df40a7a8401476323",
+        "063278557c30ef0ee34cb228648d1b981cfbd0ac77063dabd8e3f1f40c5581a7"
+      ],
+      "prompt": "Make a new single full-bleed widescreen 16:9 horizontal Japanese anime theatrical key visual, one instant only. Premium hand-inked sakuga illustration with controlled variable brush contours, boldly simplified masses, vivid flat cel-shadow shapes, watercolor-painted industrial naval harbor background, cold steel blue and pale peach sunrise. The attached project stills are visual references for the same faces, costume and rendering. Compose a wholly new shot in the same project. Deliberate extreme perspective, energetic silhouette, crisp contours in focal area, selective graphic streaks in the peripheral background. White marine coat worn cape-style from the gold epaulets with hands free. No collage, no diagrams, no arrows, no typography, no title or text, no watermark, no inset, no panel divisions, no UI. No generic laser, magic circle, glow aura or 3D rendering. Image 1 provides Sakazuki's exact adult face and red tailoring; image 2 his massive build; image 3 industrial atmosphere. Readable SIDE ELEVATION of an impossible sprint, full body, one instant of physical weight. In front of a cool grey-blue harbor, the rusty STEEL landing of an industrial dock stops at the LEFT third of the image; across a clearly visible gap of open water sits the white flank and black tire buffer of a military ship just on the extreme RIGHT edge. A new thick triangular ICE SHELF is solidly rooted in an ice-encased piling and slopes slightly up toward the ship, spanning part of the gap, turquoise-blue sloping top face at deck height with a flat footing. Admiral Akainu of One Piece in profile sprints screen LEFT TO RIGHT over that shelf. His LEADING black boot lands with all his weight on the ice ledge MID GAP, a star of compression fractures and a low sharp explosion of shards shooting BACKWARD. His other boot is airborne clearly trailing to the left. Powerful fore-aft running pose, knees bent, torso angled forward low, focused face under the white teal-brim hat, forward black gloved hand reaching toward the ship, burgundy suit, orange flower collar, white gold fringed coat flattened by air straight out behind him. Dark speed daubs trailing, rippling metallic reflections, slightly panned distant machinery, razor sharp lead heel. Keep his body fully in frame, air and water and the heel-to-ice contact clearly visible; the point of this drawing is to show HOW the admiral crosses the gap. No other people, magma or flames.",
+      "original": "exec-3381e1c4-7090-4340-bae0-c9be4fdf8dce.png",
+      "status": "ready",
+      "completed": "2026-12-23T11:26:57+00:00",
+      "note": "船在右，桥在左。青雉冻出的冰面承住赤犬前脚，裂纹从鞋底发散，冰屑往后飞。这个支点能补上 V05 从桥头到船边的距离。",
+      "description": "船在右，桥在左。青雉冻出的冰面承住赤犬前脚，裂纹从鞋底发散，冰屑往后飞。这个支点能补上 V05 从桥头到船边的距离。",
+      "output": "canvas_media/PH_art07_K04_技能动效.png",
+      "collection": "art_explorations/07/index.html",
+      "art_revision": 9,
+      "group": "冲刺",
+      "asset_category": "动作",
+      "asset_kind": "技能动效",
+      "phase": "侧面全身 · 借力过隙",
+      "board_order": 4,
+      "collection_title": "技能动效",
+      "sha256": "f8a52558610529a454ac2c05a34f04a60902e8b7ddc01788e13c3b9b6c14db46",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "code": "K05",
+      "title": "赤犬 · 熔岩材质",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art06_X15_打斗节奏.png",
+        "canvas_media/PH_art06_X30_能力特效.png"
+      ],
+      "refs": [
+        "X09",
+        "X14",
+        "X15",
+        "X30"
+      ],
+      "input_sha256": [
+        "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857",
+        "d924b8a242b564df1c7ea3669ad0e7adb70fd0fdb0d5e2d671ebb5e770551fb0",
+        "1b2c12601bff2013a71857e2a2821f2813de740fff096f3f157151c679d66744",
+        "17b2769a8a384be53fae4fe902acafe27d82b31e05fc58dc2ca3b8bf67806414"
+      ],
+      "prompt": "Make a new single full-bleed widescreen 16:9 horizontal Japanese anime theatrical key visual, one instant only. Premium hand-inked sakuga illustration with controlled variable brush contours, boldly simplified masses, vivid flat cel-shadow shapes, watercolor-painted industrial naval harbor background, cold steel blue and pale peach sunrise. The attached project stills are visual references for the same faces, costume and rendering. Compose a wholly new shot in the same project. Deliberate extreme perspective, energetic silhouette, crisp contours in focal area, selective graphic streaks in the peripheral background. White marine coat worn cape-style from the gold epaulets with hands free. No collage, no diagrams, no arrows, no typography, no title or text, no watermark, no inset, no panel divisions, no UI. No generic laser, magic circle, glow aura or 3D rendering. Image 1 gives Sakazuki's face and cap, images 2 and 3 give his deep burgundy suit and his power arm, image 4 shows lava material only. New single illustration of One Piece Admiral Akainu using his magma for rescue at sea. A savage 18mm worm's-eye three-quarter view of a colossal UPWARD, OUTWARD right uppercut through a tilting uninhabited overhanging glacier crest at an industrial pier. Sakazuki's low bent stance, twisted waist, clearly visible gritted teeth and stern eyes in the lower left; he wears a white cap, deep burgundy double breasted suit with gold buttons, orange hibiscus collar, small pink rose, white epauletted coat billowing violently left. One unbroken silhouette from his own RIGHT shoulder to the right elbow to a lengthening foreshortened black-basalt forearm to a SINGLE gigantic clearly readable clenched lava FIST striking upward into the upper right; volcanic crust plates over white-hot tangerine cracks, a real curled thumb locking over four massive knuckles. LEFT hand stays human and black gloved near his waist, close to camera. The instant after CONTACT: a fan of jagged slate-blue ice slabs is sheared upwards AWAY FROM HIM; icy powder white against an ink-navy sky; sharp diagonal vent of white steam follows the collision seam and a few heavy molten teardrops trail DOWN behind the fist from inertia. Harbor cranes far below establish scale. Keep the face and force path clearly separated and legible. A rescue feat of strength, no opponent, no vessel in the line of force. Absolutely no fireball or detached hand, no ornamental fire aura.",
+      "original": "exec-991f42aa-cbe6-4862-a86c-c4828cbd367d.png",
+      "status": "ready",
+      "completed": "2026-12-23T11:22:53+00:00",
+      "note": "看黑岩外壳、亮橙色裂隙和拖在拳后的熔滴。这张画成了左拳，只取材质。救援时右拳破冰的动作以 K06 为准。",
+      "description": "看黑岩外壳、亮橙色裂隙和拖在拳后的熔滴。这张画成了左拳，只取材质。救援时右拳破冰的动作以 K06 为准。",
+      "output": "canvas_media/PH_art07_K05_技能动效.png",
+      "collection": "art_explorations/07/index.html",
+      "art_revision": 9,
+      "group": "岩浆",
+      "asset_category": "动作",
+      "asset_kind": "技能动效",
+      "phase": "仅看材质 · 出拳侧有误",
+      "board_order": 5,
+      "collection_title": "技能动效",
+      "sha256": "ca98df01bbac944d5111a14910b3debb4252991cb67822fc881e123c9da7d48f",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "code": "K06",
+      "title": "赤犬 · 右拳破冰",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X15_打斗节奏.png",
+        "canvas_media/PH_art06_X30_能力特效.png"
+      ],
+      "refs": [
+        "X09",
+        "X15",
+        "X30"
+      ],
+      "input_sha256": [
+        "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857",
+        "1b2c12601bff2013a71857e2a2821f2813de740fff096f3f157151c679d66744",
+        "17b2769a8a384be53fae4fe902acafe27d82b31e05fc58dc2ca3b8bf67806414"
+      ],
+      "prompt": "Make a new single full-bleed widescreen 16:9 horizontal Japanese anime theatrical key visual, one instant only. Premium hand-inked sakuga illustration with controlled variable brush contours, boldly simplified masses, vivid flat cel-shadow shapes, watercolor-painted industrial naval harbor background, cold steel blue and pale peach sunrise. The attached project stills are visual references for the same faces, costume and rendering. Compose a wholly new shot in the same project. Deliberate extreme perspective, energetic silhouette, crisp contours in focal area, selective graphic streaks in the peripheral background. White marine coat worn cape-style from the gold epaulets with hands free. No collage, no diagrams, no arrows, no typography, no title or text, no watermark, no inset, no panel divisions, no UI. No generic laser, magic circle, glow aura or 3D rendering. Admiral Akainu, one forceful controlled precision strike. REFERENCE 2 gives exact anatomical handedness and body orientation. Use a FRONT VIEW FROM BELOW, like reference 2. The enormous molten RIGHT fist is on the LEFT HALF OF THE IMAGE as the audience looks at him. His face is on the RIGHT HALF OF THE IMAGE. The pink rose stays on screen RIGHT breast below the face, OPPOSITE the punching arm. His normal left arm on screen right reaches DOWN and is cropped by the bottom right edge. One continuous right shoulder to bulging, bent elbow to dark basalt forearm and tight gigantic angular magma fist driving almost vertically upward, aiming toward the UPPER LEFT corner. The knuckles SLAM the bottom edge of a single massive turquoise overhanging iceberg — at that precise instant pieces of the slab explode UP and outward, tiny dark chips flank a blinding thin white contact seam, fan of white steam ejected sideways, orange molten drops shearing DOWN off the heel of the fist. Obvious torque and pressure at the bent elbow. Black volcanic plates with bright fissures follow the muscles of the forearm and knuckles just like the material in image 3, no free floating fire effects. Face in lower right tilted up, chin clenched, shadow from his white and teal cap, rose, white Marine coat lifting, red suit and hibiscus collar as in ref 1. Tiny harbor gantries and horizon down low for scale. Extremely graphic one-frame impact with ink-black wedge shadows, peach rim light, fierce pale blue backlight. No torso reversal. No other people or ships in harm's way.",
+      "original": "exec-16839fc8-827e-4401-8d11-3f285692dd02.png",
+      "status": "ready",
+      "completed": "2026-12-23T11:27:31+00:00",
+      "note": "右肩带动弯肘，拳背顶住冰脊，接触处先爆出一线白汽。碎冰向上掀，熔滴向下坠。开场出拳方向看这张。",
+      "description": "右肩带动弯肘，拳背顶住冰脊，接触处先爆出一线白汽。碎冰向上掀，熔滴向下坠。开场出拳方向看这张。",
+      "output": "canvas_media/PH_art07_K06_技能动效.png",
+      "collection": "art_explorations/07/index.html",
+      "art_revision": 9,
+      "group": "岩浆",
+      "asset_category": "动作",
+      "asset_kind": "技能动效",
+      "phase": "低角度 · 接触瞬间",
+      "board_order": 6,
+      "collection_title": "技能动效",
+      "sha256": "ddc09c699b21bfca51bb41b89e49eb5d425c7351293a7e9cd431010c56c31b73",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "code": "K07",
+      "title": "赤犬 · 余热一线",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art06_X30_能力特效.png"
+      ],
+      "refs": [
+        "X09",
+        "X14",
+        "X30"
+      ],
+      "input_sha256": [
+        "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857",
+        "d924b8a242b564df1c7ea3669ad0e7adb70fd0fdb0d5e2d671ebb5e770551fb0",
+        "17b2769a8a384be53fae4fe902acafe27d82b31e05fc58dc2ca3b8bf67806414"
+      ],
+      "prompt": "Make a new single full-bleed widescreen 16:9 horizontal Japanese anime theatrical key visual, one instant only. Premium hand-inked sakuga illustration with controlled variable brush contours, boldly simplified masses, vivid flat cel-shadow shapes, watercolor-painted industrial naval harbor background, cold steel blue and pale peach sunrise. The attached project stills are visual references for the same faces, costume and rendering. Compose a wholly new shot in the same project. Deliberate extreme perspective, energetic silhouette, crisp contours in focal area, selective graphic streaks in the peripheral background. White marine coat worn cape-style from the gold epaulets with hands free. No collage, no diagrams, no arrows, no typography, no title or text, no watermark, no inset, no panel divisions, no UI. No generic laser, magic circle, glow aura or 3D rendering. An almost silent intense macro shot of the same adult One Piece Sakazuki's ability controlled to a hair's breadth. Ref 1 face, ref 2 red cuff and black glove, ref 3 for dark cooled lava skin and orange crack quality. A wet, twisted, honey-brown three-strand HEMP ROPE droops downward from a rust-red bollard on a steel dock beside the water. Freeze the instant that ONLY the very tips of the gloved index and middle fingers of his right hand, attached to his red double breasted uniform sleeve, have turned into glowing volcanic stone at one point where they brush the rope. The uniformed man leans low behind his own right hand. His stern eyes shaded by the cap and unmistakable face, floral collar, rose and epaulets are in the upper right background, watching the contact point intently. Foreground in acute focus: black basalt crust across two fingertips broken by a single incandescent orange line; tiny ember separates just two frayed rope ends that are just beginning to fall under gravity, beautiful burnt flax filaments and one small wisp of white steam catches dawn light. Delicate control; intense restraint. The rest of his glove is cool black, the rope is limp, water beads hang in the lay of the rope, single fingertip-scale point of heat against cool marine shadows. Physically connected arm and hand, believable wrist. No other people, no restraints, no weapon, no big fireball or explosion.",
+      "original": "exec-90722505-1cf4-43a3-8b2b-80275e4aa612.png",
+      "status": "ready",
+      "completed": "2026-12-23T11:29:04+00:00",
+      "note": "从 K06 的整条熔岩右臂收至两枚指尖。手套其余部分冷却，焦麻在接触点散开。只参考局部温度和纤维，托臂关系以救援动作为准。",
+      "description": "从 K06 的整条熔岩右臂收至两枚指尖。手套其余部分冷却，焦麻在接触点散开。只参考局部温度和纤维，托臂关系以救援动作为准。",
+      "output": "canvas_media/PH_art07_K07_技能动效.png",
+      "collection": "art_explorations/07/index.html",
+      "art_revision": 9,
+      "group": "岩浆",
+      "asset_category": "动作",
+      "asset_kind": "技能动效",
+      "phase": "极近景 · 收力断绳",
+      "board_order": 7,
+      "collection_title": "技能动效",
+      "sha256": "2c0d3e7cfed23a961c9162728f099abfcd5119c504542315006adcc7a1a83e37",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "code": "K08",
+      "title": "青雉 · 贴浪疾掠",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art06_X01_人物造型.png",
+        "canvas_media/PH_art06_X07_打斗节奏.png",
+        "canvas_media/PH_art06_X06_打斗节奏.png"
+      ],
+      "refs": [
+        "X01",
+        "X07",
+        "X06"
+      ],
+      "input_sha256": [
+        "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+        "45b7dcc98257c9fa918734893439d5bfc500350e78784add30ae7522c3dd3e33",
+        "0b7cad789869cf22236c216c844fa27e69652f2c3659b8c3a608c5a6628a8c39"
+      ],
+      "prompt": "Make a new single full-bleed widescreen 16:9 horizontal Japanese anime theatrical key visual, one instant only. Premium hand-inked sakuga illustration with controlled variable brush contours, boldly simplified masses, vivid flat cel-shadow shapes, watercolor-painted industrial naval harbor background, cold steel blue and pale peach sunrise. The attached project stills are visual references for the same faces, costume and rendering. Compose a wholly new shot in the same project. Deliberate extreme perspective, energetic silhouette, crisp contours in focal area, selective graphic streaks in the peripheral background. White marine coat worn cape-style from the gold epaulets with hands free. No collage, no diagrams, no arrows, no typography, no title or text, no watermark, no inset, no panel divisions, no UI. No generic laser, magic circle, glow aura or 3D rendering. Pure velocity, solo character speed study, a sharply panned long-lens image from water level, framed horizontally. One Piece Admiral Kuzan (reference 1 face and sleep mask, 2 for lean proportions and stance ONLY, 3 for dynamic inky ice) racing FROM RIGHT TO LEFT across a narrow ribbon of ice forming a split second beneath his feet on the open harbor. Show him full length in side profile, hair and coat stretched violently behind to the right. His lean torso is just above parallel with open water. Long foreshortened empty leading hand barely skims the surface at screen left, trailing arm swept backward, one knee deeply tucked, one boot driving off brutally, a shock of white shattered shards and dragged brush strokes flies backward at grazing angle like a breaking sound barrier. Three progressively smaller bursts still suspended in the distance down the path he just traversed, indicating impossibly fast distinct footfalls. A hairline network of jagged cracks and a narrow ice trail under his single planted boot. Dense horizontal drybrush ink streaks carving the BACKGROUND ONLY, dark dock pillars rhythmically whipping past in warm peach light and cobalt shadow, beyond the path the rest of the sea remains fluid. Green sleep mask up, black curls, bare hands, purple shirt, white vest and pants, yellow tie, long white admiral coat with gold shoulders, unmistakable sharp focused calm face. No sword, no weapon, no ghost copies, absolutely no lettering. A sprint you can feel in your gut.",
+      "original": "exec-aae84f8f-4e96-4a18-aaba-e26c4b847275.png",
+      "status": "ready",
+      "completed": "2026-12-23T11:28:18+00:00",
+      "note": "身体低到贴近冰面。人脸和领带边缘清晰，身后桥墩横向拖开，三处落脚水花还没落下。备选速度表现，独立于救援剧情。",
+      "description": "身体低到贴近冰面。人脸和领带边缘清晰，身后桥墩横向拖开，三处落脚水花还没落下。备选速度表现，独立于救援剧情。",
+      "output": "canvas_media/PH_art07_K08_技能动效.png",
+      "collection": "art_explorations/07/index.html",
+      "art_revision": 9,
+      "group": "冲刺",
+      "asset_category": "动作",
+      "asset_kind": "技能动效",
+      "phase": "侧向跟拍 · 速度变体",
+      "board_order": 8,
+      "collection_title": "技能动效",
+      "sha256": "cc7f2ca246171d27870c601e0c986ffff9aca9e60447218a13003b0f2f01e362",
+      "size": [
+        1672,
+        941
+      ]
+    }
+  ]
+}

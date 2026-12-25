@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0",
+  "studio_name": "OnePiece Studio",
+  "edition_policy": "Strict Quality-First Industrial Pipeline (No Unapproved AI Contamination)",
+  "video": {
+    "master_width": 1920,
+    "master_height": 1080,
+    "fps": 24,
+    "fps_rational": "24/1",
+    "color_space": "bt709",
+    "act2_locked_frames": 4551,
+    "act2_picture_frames": 4314,
+    "extended_total_frames": 12600,
+    "extended_duration_s": 525.0,
+    "duration_tolerance_s": 0.05,
+    "optical_flow_60fps_interpolation": false
+  },
+  "manga_panels": {
+    "expected_count": 17,
+    "width": 2400,
+    "height": 1350,
+    "min_file_bytes": 500000,
+    "style_rule": "Eiichiro Oda G-pen B&W ink + halftone screentones + selective cyan ice & crimson magma ONLY"
+  },
+  "bible_assets": {
+    "min_visual_anchors": 6,
+    "min_anchor_width_px": 1280,
+    "min_official_va_files": 10,
+    "official_cast": [
+      "子安武人 (青雉 / Kuzan)",
+      "立木文彦 (赤犬 / Sakazuki)"
+    ]
+  },
+  "overlays_and_subtitles": {
+    "min_rgba_overlays": 30,
+    "overlay_width": 1902,
+    "overlay_height": 1080,
+    "kinsoku_forbidden_head_chars": "。，、！？：；）》」】…",
+    "act2_window_start_s": 48.0,
+    "act2_window_end_s": 119.9,
+    "zero_soft_sub_overlap_in_burned_acts": true
+  },
+  "audio": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "target_lufs_min": -16.0,
+    "target_lufs_max": -13.5,
+    "max_true_peak_dbtp": -1.0,
+    "required_official_dialogue_lines": 18,
+    "min_aac_correlation": 0.999
+  },
+  "core_restore": {
+    "max_tail_black_luma": 0,
+    "min_struct_corr": 0.995,
+    "require_locked_by_default": true
+  },
+  "ai_sandbox_quarantine": {
+    "allow_auto_promote": false,
+    "max_unreviewed_promotions": 0,
+    "require_ab_blind_test": true
+  },
+  "active_preset_id": "dark_3d_cg_24fps",
+  "active_preset_name": "暗黑写实 3D CG 电影风（24fps 原生音画同步）",
+  "zero_reference_video": true,
+  "route_rules": {
+    "human_scale_normalization": true,
+    "audio_mode": "joint_native_audio_video_plus_bgm_bed",
+    "shot_median_s": 2.5,
+    "generation_clip_window_s": [
+      10,
+      15
+    ],
+    "pacing_mix": "70% 高质感特写对白/赶路/环境压迫 + 30% 1~3秒爆发撞击",
+    "iron_rules": [
+      "严格执行「人物等身比例归一化」：将原著 6–8 米巨人身高拉平为写实人类体型差，大幅提升同框搏斗稳定性。",
+      "锁定 24fps 原生电影帧率，禁止强行 60fps 光流插帧（保留胶片厚重感与天然动感模糊）。",
+      "统一低饱和阴郁影调（冷灰蓝天空 + 体积雾 + 电影浅景深虚化 + 真实皮肤/布料/金属纹理），杜绝 2D 扁平线稿混入。",
+      "利用 Seedance 2.0/2.5 原生音画同步，在提示词中直接写明角色日语台词、语气与打击音效，一次直出咬合口型。"
+    ]
+  },
+  "action_combat_gates": {
+    "action_shot_max_s": 2.5,
+    "min_action_mae": 12.0,
+    "min_hit_stops_per_15s": 4,
+    "min_impact_flashes_per_15s": 2,
+    "min_sub_bass_20_90hz_pct": 48.0,
+    "discard_budget_multiplier": 3.0
+  }
+}

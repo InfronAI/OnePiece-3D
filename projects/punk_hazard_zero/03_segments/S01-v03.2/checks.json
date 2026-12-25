@@ -1,0 +1,1295 @@
+{
+  "schema": 1,
+  "base": "V03.1",
+  "version": "V03.2",
+  "units": "800 × 448 原始画面像素，帧号从 0 起算，24 帧/秒",
+  "method": "逐帧测锈桥边缘与白栏横向间距。腕扣位置由露出的右前臂近端估算，画面投影距离不等于物理绳长。",
+  "before": [
+    {
+      "frame": 31,
+      "pier": 353,
+      "rail": 461,
+      "top": 466,
+      "gap": 108,
+      "wristSpan": null
+    },
+    {
+      "frame": 32,
+      "pier": 353,
+      "rail": 438,
+      "top": 444,
+      "gap": 85,
+      "wristSpan": null
+    },
+    {
+      "frame": 33,
+      "pier": 353,
+      "rail": 438,
+      "top": 444,
+      "gap": 85,
+      "wristSpan": null
+    },
+    {
+      "frame": 34,
+      "pier": 353,
+      "rail": 416,
+      "top": 421,
+      "gap": 63,
+      "wristSpan": null
+    },
+    {
+      "frame": 35,
+      "pier": 353,
+      "rail": 416,
+      "top": 422,
+      "gap": 63,
+      "wristSpan": null
+    },
+    {
+      "frame": 36,
+      "pier": 349,
+      "rail": 404,
+      "top": 410,
+      "gap": 55,
+      "wristSpan": null
+    },
+    {
+      "frame": 37,
+      "pier": 351,
+      "rail": 406,
+      "top": 412,
+      "gap": 55,
+      "wristSpan": null
+    },
+    {
+      "frame": 38,
+      "pier": 355,
+      "rail": 409,
+      "top": 414,
+      "gap": 54,
+      "wristSpan": null
+    },
+    {
+      "frame": 39,
+      "pier": 354,
+      "rail": 408,
+      "top": 413,
+      "gap": 54,
+      "wristSpan": null
+    },
+    {
+      "frame": 40,
+      "pier": 352,
+      "rail": 405,
+      "top": 410,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 41,
+      "pier": 353,
+      "rail": 407,
+      "top": 412,
+      "gap": 54,
+      "wristSpan": null
+    },
+    {
+      "frame": 42,
+      "pier": 354,
+      "rail": 406,
+      "top": 414,
+      "gap": 52,
+      "wristSpan": null
+    },
+    {
+      "frame": 43,
+      "pier": 353,
+      "rail": 404,
+      "top": 412,
+      "gap": 51,
+      "wristSpan": null
+    },
+    {
+      "frame": 44,
+      "pier": 353,
+      "rail": 406,
+      "top": 414,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 45,
+      "pier": 353,
+      "rail": 406,
+      "top": 414,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 46,
+      "pier": 353,
+      "rail": 409,
+      "top": 415,
+      "gap": 56,
+      "wristSpan": null
+    },
+    {
+      "frame": 47,
+      "pier": 353,
+      "rail": 409,
+      "top": 415,
+      "gap": 56,
+      "wristSpan": null
+    },
+    {
+      "frame": 48,
+      "pier": 353,
+      "rail": 410,
+      "top": 416,
+      "gap": 57,
+      "wristSpan": null
+    },
+    {
+      "frame": 49,
+      "pier": 353,
+      "rail": 409,
+      "top": 415,
+      "gap": 56,
+      "wristSpan": null
+    },
+    {
+      "frame": 50,
+      "pier": 353,
+      "rail": 409,
+      "top": 415,
+      "gap": 56,
+      "wristSpan": null
+    },
+    {
+      "frame": 51,
+      "pier": 353,
+      "rail": 409,
+      "top": 415,
+      "gap": 56,
+      "wristSpan": null
+    },
+    {
+      "frame": 52,
+      "pier": 353,
+      "rail": 409,
+      "top": 414,
+      "gap": 56,
+      "wristSpan": null
+    },
+    {
+      "frame": 53,
+      "pier": 353,
+      "rail": 408,
+      "top": 414,
+      "gap": 55,
+      "wristSpan": null
+    },
+    {
+      "frame": 54,
+      "pier": 353,
+      "rail": 408,
+      "top": 414,
+      "gap": 55,
+      "wristSpan": null
+    },
+    {
+      "frame": 55,
+      "pier": 353,
+      "rail": 408,
+      "top": 414,
+      "gap": 55,
+      "wristSpan": null
+    },
+    {
+      "frame": 56,
+      "pier": 353,
+      "rail": 408,
+      "top": 414,
+      "gap": 55,
+      "wristSpan": null
+    },
+    {
+      "frame": 57,
+      "pier": 353,
+      "rail": 408,
+      "top": 413,
+      "gap": 55,
+      "wristSpan": null
+    },
+    {
+      "frame": 58,
+      "pier": 353,
+      "rail": 407,
+      "top": 413,
+      "gap": 54,
+      "wristSpan": null
+    },
+    {
+      "frame": 59,
+      "pier": 353,
+      "rail": 407,
+      "top": 413,
+      "gap": 54,
+      "wristSpan": null
+    },
+    {
+      "frame": 60,
+      "pier": 353,
+      "rail": 407,
+      "top": 413,
+      "gap": 54,
+      "wristSpan": null
+    },
+    {
+      "frame": 61,
+      "pier": 353,
+      "rail": 407,
+      "top": 413,
+      "gap": 54,
+      "wristSpan": null
+    },
+    {
+      "frame": 62,
+      "pier": 353,
+      "rail": 407,
+      "top": 413,
+      "gap": 54,
+      "wristSpan": null
+    },
+    {
+      "frame": 63,
+      "pier": 353,
+      "rail": 406,
+      "top": 412,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 64,
+      "pier": 353,
+      "rail": 406,
+      "top": 412,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 65,
+      "pier": 353,
+      "rail": 406,
+      "top": 412,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 66,
+      "pier": 353,
+      "rail": 406,
+      "top": 412,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 67,
+      "pier": 353,
+      "rail": 406,
+      "top": 412,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 68,
+      "pier": 353,
+      "rail": 406,
+      "top": 412,
+      "gap": 53,
+      "wristSpan": null
+    },
+    {
+      "frame": 69,
+      "pier": 353,
+      "rail": 405,
+      "top": 411,
+      "gap": 52,
+      "wristSpan": null
+    },
+    {
+      "frame": 70,
+      "pier": 353,
+      "rail": 405,
+      "top": 411,
+      "gap": 52,
+      "wristSpan": null
+    },
+    {
+      "frame": 71,
+      "pier": 353,
+      "rail": 405,
+      "top": 411,
+      "gap": 52,
+      "wristSpan": null
+    },
+    {
+      "frame": 72,
+      "pier": 353,
+      "rail": 405,
+      "top": 411,
+      "gap": 52,
+      "wristSpan": null
+    },
+    {
+      "frame": 73,
+      "pier": 353,
+      "rail": 405,
+      "top": 411,
+      "gap": 52,
+      "wristSpan": null
+    },
+    {
+      "frame": 74,
+      "pier": 353,
+      "rail": 404,
+      "top": 410,
+      "gap": 51,
+      "wristSpan": null
+    },
+    {
+      "frame": 75,
+      "pier": 353,
+      "rail": 404,
+      "top": 410,
+      "gap": 51,
+      "wristSpan": null
+    },
+    {
+      "frame": 76,
+      "pier": 353,
+      "rail": 404,
+      "top": 410,
+      "gap": 51,
+      "wristSpan": null
+    },
+    {
+      "frame": 77,
+      "pier": 353,
+      "rail": 404,
+      "top": 410,
+      "gap": 51,
+      "wristSpan": null
+    },
+    {
+      "frame": 78,
+      "pier": 353,
+      "rail": 404,
+      "top": 410,
+      "gap": 51,
+      "wristSpan": null
+    },
+    {
+      "frame": 79,
+      "pier": 353,
+      "rail": 403,
+      "top": 409,
+      "gap": 50,
+      "wristSpan": null
+    },
+    {
+      "frame": 80,
+      "pier": 353,
+      "rail": 403,
+      "top": 409,
+      "gap": 50,
+      "wristSpan": null
+    },
+    {
+      "frame": 81,
+      "pier": 353,
+      "rail": 403,
+      "top": 409,
+      "gap": 50,
+      "wristSpan": null
+    },
+    {
+      "frame": 82,
+      "pier": 353,
+      "rail": 403,
+      "top": 409,
+      "gap": 50,
+      "wristSpan": null
+    },
+    {
+      "frame": 83,
+      "pier": 353,
+      "rail": 403,
+      "top": 409,
+      "gap": 50,
+      "wristSpan": null
+    },
+    {
+      "frame": 84,
+      "pier": 353,
+      "rail": 402,
+      "top": 408,
+      "gap": 49,
+      "wristSpan": null
+    },
+    {
+      "frame": 85,
+      "pier": 353,
+      "rail": 402,
+      "top": 408,
+      "gap": 49,
+      "wristSpan": null
+    },
+    {
+      "frame": 86,
+      "pier": 353,
+      "rail": 402,
+      "top": 408,
+      "gap": 49,
+      "wristSpan": null
+    },
+    {
+      "frame": 87,
+      "pier": 353,
+      "rail": 402,
+      "top": 408,
+      "gap": 49,
+      "wristSpan": null
+    },
+    {
+      "frame": 88,
+      "pier": 353,
+      "rail": 402,
+      "top": 408,
+      "gap": 49,
+      "wristSpan": null
+    },
+    {
+      "frame": 89,
+      "pier": 353,
+      "rail": 401,
+      "top": 407,
+      "gap": 48,
+      "wristSpan": null
+    },
+    {
+      "frame": 90,
+      "pier": 353,
+      "rail": 401,
+      "top": 407,
+      "gap": 48,
+      "wristSpan": null
+    },
+    {
+      "frame": 91,
+      "pier": 353,
+      "rail": 401,
+      "top": 407,
+      "gap": 48,
+      "wristSpan": null
+    },
+    {
+      "frame": 92,
+      "pier": 353,
+      "rail": 401,
+      "top": 407,
+      "gap": 48,
+      "wristSpan": null
+    },
+    {
+      "frame": 93,
+      "pier": 353,
+      "rail": 400,
+      "top": 406,
+      "gap": 47,
+      "wristSpan": null
+    },
+    {
+      "frame": 94,
+      "pier": 353,
+      "rail": 400,
+      "top": 406,
+      "gap": 47,
+      "wristSpan": null
+    },
+    {
+      "frame": 95,
+      "pier": 353,
+      "rail": 400,
+      "top": 406,
+      "gap": 47,
+      "wristSpan": null
+    },
+    {
+      "frame": 96,
+      "pier": 353,
+      "rail": 400,
+      "top": 406,
+      "gap": 47,
+      "wristSpan": null
+    },
+    {
+      "frame": 97,
+      "pier": 353,
+      "rail": 400,
+      "top": 406,
+      "gap": 47,
+      "wristSpan": null
+    },
+    {
+      "frame": 98,
+      "pier": 353,
+      "rail": 399,
+      "top": 405,
+      "gap": 46,
+      "wristSpan": null
+    },
+    {
+      "frame": 99,
+      "pier": 353,
+      "rail": 399,
+      "top": 405,
+      "gap": 46,
+      "wristSpan": null
+    },
+    {
+      "frame": 100,
+      "pier": 353,
+      "rail": 399,
+      "top": 405,
+      "gap": 46,
+      "wristSpan": null
+    },
+    {
+      "frame": 101,
+      "pier": 353,
+      "rail": 398,
+      "top": 405,
+      "gap": 45,
+      "wristSpan": null
+    },
+    {
+      "frame": 102,
+      "pier": 353,
+      "rail": 398,
+      "top": 404,
+      "gap": 45,
+      "wristSpan": null
+    },
+    {
+      "frame": 103,
+      "pier": 353,
+      "rail": 398,
+      "top": 404,
+      "gap": 45,
+      "wristSpan": null
+    },
+    {
+      "frame": 104,
+      "pier": 353,
+      "rail": 398,
+      "top": 404,
+      "gap": 45,
+      "wristSpan": null
+    },
+    {
+      "frame": 105,
+      "pier": 353,
+      "rail": 398,
+      "top": 404,
+      "gap": 45,
+      "wristSpan": null
+    },
+    {
+      "frame": 106,
+      "pier": 353,
+      "rail": 398,
+      "top": 403,
+      "gap": 45,
+      "wristSpan": null
+    },
+    {
+      "frame": 107,
+      "pier": 353,
+      "rail": 397,
+      "top": 403,
+      "gap": 44,
+      "wristSpan": null
+    },
+    {
+      "frame": 108,
+      "pier": 353,
+      "rail": 397,
+      "top": 403,
+      "gap": 44,
+      "wristSpan": null
+    }
+  ],
+  "after": [
+    {
+      "frame": 31,
+      "pier": 353,
+      "rail": 426,
+      "top": 431,
+      "gap": 73,
+      "wristSpan": 274.19
+    },
+    {
+      "frame": 32,
+      "pier": 353,
+      "rail": 430,
+      "top": 435,
+      "gap": 77,
+      "wristSpan": 277.03
+    },
+    {
+      "frame": 33,
+      "pier": 353,
+      "rail": 434,
+      "top": 439,
+      "gap": 81,
+      "wristSpan": 279.87
+    },
+    {
+      "frame": 34,
+      "pier": 353,
+      "rail": 438,
+      "top": 443,
+      "gap": 85,
+      "wristSpan": 282.71
+    },
+    {
+      "frame": 35,
+      "pier": 353,
+      "rail": 442,
+      "top": 447,
+      "gap": 89,
+      "wristSpan": 285.55
+    },
+    {
+      "frame": 36,
+      "pier": 353,
+      "rail": 446,
+      "top": 451,
+      "gap": 93,
+      "wristSpan": 287.45
+    },
+    {
+      "frame": 37,
+      "pier": 353,
+      "rail": 450,
+      "top": 455,
+      "gap": 97,
+      "wristSpan": 290.3
+    },
+    {
+      "frame": 38,
+      "pier": 353,
+      "rail": 455,
+      "top": 460,
+      "gap": 102,
+      "wristSpan": 294.11
+    },
+    {
+      "frame": 39,
+      "pier": 353,
+      "rail": 459,
+      "top": 464,
+      "gap": 106,
+      "wristSpan": 296.45
+    },
+    {
+      "frame": 40,
+      "pier": 353,
+      "rail": 460,
+      "top": 465,
+      "gap": 107,
+      "wristSpan": 294.45
+    },
+    {
+      "frame": 41,
+      "pier": 353,
+      "rail": 462,
+      "top": 467,
+      "gap": 109,
+      "wristSpan": 294.92
+    },
+    {
+      "frame": 42,
+      "pier": 353,
+      "rail": 464,
+      "top": 469,
+      "gap": 111,
+      "wristSpan": 294.68
+    },
+    {
+      "frame": 43,
+      "pier": 353,
+      "rail": 464,
+      "top": 474,
+      "gap": 111,
+      "wristSpan": 296.55
+    },
+    {
+      "frame": 44,
+      "pier": 353,
+      "rail": 466,
+      "top": 475,
+      "gap": 113,
+      "wristSpan": 296.55
+    },
+    {
+      "frame": 45,
+      "pier": 353,
+      "rail": 468,
+      "top": 476,
+      "gap": 115,
+      "wristSpan": 295.58
+    },
+    {
+      "frame": 46,
+      "pier": 353,
+      "rail": 466,
+      "top": 474,
+      "gap": 113,
+      "wristSpan": 295.58
+    },
+    {
+      "frame": 47,
+      "pier": 353,
+      "rail": 469,
+      "top": 475,
+      "gap": 116,
+      "wristSpan": 295.58
+    },
+    {
+      "frame": 48,
+      "pier": 353,
+      "rail": 469,
+      "top": 475,
+      "gap": 116,
+      "wristSpan": 296.0
+    },
+    {
+      "frame": 49,
+      "pier": 353,
+      "rail": 469,
+      "top": 475,
+      "gap": 116,
+      "wristSpan": 296.76
+    },
+    {
+      "frame": 50,
+      "pier": 353,
+      "rail": 469,
+      "top": 475,
+      "gap": 116,
+      "wristSpan": 295.79
+    },
+    {
+      "frame": 51,
+      "pier": 353,
+      "rail": 470,
+      "top": 476,
+      "gap": 117,
+      "wristSpan": 295.69
+    },
+    {
+      "frame": 52,
+      "pier": 353,
+      "rail": 471,
+      "top": 476,
+      "gap": 118,
+      "wristSpan": 296.66
+    },
+    {
+      "frame": 53,
+      "pier": 353,
+      "rail": 470,
+      "top": 476,
+      "gap": 117,
+      "wristSpan": 296.66
+    },
+    {
+      "frame": 54,
+      "pier": 353,
+      "rail": 470,
+      "top": 476,
+      "gap": 117,
+      "wristSpan": 297.36
+    },
+    {
+      "frame": 55,
+      "pier": 353,
+      "rail": 471,
+      "top": 477,
+      "gap": 118,
+      "wristSpan": 296.38
+    },
+    {
+      "frame": 56,
+      "pier": 353,
+      "rail": 471,
+      "top": 477,
+      "gap": 118,
+      "wristSpan": 296.38
+    },
+    {
+      "frame": 57,
+      "pier": 353,
+      "rail": 472,
+      "top": 477,
+      "gap": 119,
+      "wristSpan": 296.22
+    },
+    {
+      "frame": 58,
+      "pier": 353,
+      "rail": 472,
+      "top": 478,
+      "gap": 119,
+      "wristSpan": 297.2
+    },
+    {
+      "frame": 59,
+      "pier": 353,
+      "rail": 472,
+      "top": 478,
+      "gap": 119,
+      "wristSpan": 297.2
+    },
+    {
+      "frame": 60,
+      "pier": 353,
+      "rail": 472,
+      "top": 478,
+      "gap": 119,
+      "wristSpan": 296.38
+    },
+    {
+      "frame": 61,
+      "pier": 353,
+      "rail": 472,
+      "top": 478,
+      "gap": 119,
+      "wristSpan": 296.15
+    },
+    {
+      "frame": 62,
+      "pier": 353,
+      "rail": 473,
+      "top": 479,
+      "gap": 120,
+      "wristSpan": 296.15
+    },
+    {
+      "frame": 63,
+      "pier": 353,
+      "rail": 474,
+      "top": 480,
+      "gap": 121,
+      "wristSpan": 295.41
+    },
+    {
+      "frame": 64,
+      "pier": 353,
+      "rail": 474,
+      "top": 479,
+      "gap": 121,
+      "wristSpan": 295.41
+    },
+    {
+      "frame": 65,
+      "pier": 353,
+      "rail": 474,
+      "top": 480,
+      "gap": 121,
+      "wristSpan": 295.41
+    },
+    {
+      "frame": 66,
+      "pier": 353,
+      "rail": 474,
+      "top": 480,
+      "gap": 121,
+      "wristSpan": 295.58
+    },
+    {
+      "frame": 67,
+      "pier": 353,
+      "rail": 474,
+      "top": 480,
+      "gap": 121,
+      "wristSpan": 295.58
+    },
+    {
+      "frame": 68,
+      "pier": 353,
+      "rail": 474,
+      "top": 480,
+      "gap": 121,
+      "wristSpan": 295.58
+    },
+    {
+      "frame": 69,
+      "pier": 353,
+      "rail": 475,
+      "top": 481,
+      "gap": 122,
+      "wristSpan": 296.0
+    },
+    {
+      "frame": 70,
+      "pier": 353,
+      "rail": 475,
+      "top": 481,
+      "gap": 122,
+      "wristSpan": 296.0
+    },
+    {
+      "frame": 71,
+      "pier": 353,
+      "rail": 475,
+      "top": 481,
+      "gap": 122,
+      "wristSpan": 296.0
+    },
+    {
+      "frame": 72,
+      "pier": 353,
+      "rail": 476,
+      "top": 482,
+      "gap": 123,
+      "wristSpan": 295.69
+    },
+    {
+      "frame": 73,
+      "pier": 353,
+      "rail": 477,
+      "top": 483,
+      "gap": 124,
+      "wristSpan": 295.69
+    },
+    {
+      "frame": 74,
+      "pier": 353,
+      "rail": 476,
+      "top": 482,
+      "gap": 123,
+      "wristSpan": 295.69
+    },
+    {
+      "frame": 75,
+      "pier": 353,
+      "rail": 476,
+      "top": 482,
+      "gap": 123,
+      "wristSpan": 295.47
+    },
+    {
+      "frame": 76,
+      "pier": 353,
+      "rail": 477,
+      "top": 483,
+      "gap": 124,
+      "wristSpan": 296.44
+    },
+    {
+      "frame": 77,
+      "pier": 353,
+      "rail": 477,
+      "top": 483,
+      "gap": 124,
+      "wristSpan": 295.24
+    },
+    {
+      "frame": 78,
+      "pier": 353,
+      "rail": 478,
+      "top": 484,
+      "gap": 125,
+      "wristSpan": 296.44
+    },
+    {
+      "frame": 79,
+      "pier": 353,
+      "rail": 477,
+      "top": 483,
+      "gap": 124,
+      "wristSpan": 297.2
+    },
+    {
+      "frame": 80,
+      "pier": 353,
+      "rail": 478,
+      "top": 484,
+      "gap": 125,
+      "wristSpan": 297.42
+    },
+    {
+      "frame": 81,
+      "pier": 353,
+      "rail": 478,
+      "top": 484,
+      "gap": 125,
+      "wristSpan": 295.69
+    },
+    {
+      "frame": 82,
+      "pier": 353,
+      "rail": 478,
+      "top": 484,
+      "gap": 125,
+      "wristSpan": 295.69
+    },
+    {
+      "frame": 83,
+      "pier": 353,
+      "rail": 480,
+      "top": 486,
+      "gap": 127,
+      "wristSpan": 296.66
+    },
+    {
+      "frame": 84,
+      "pier": 353,
+      "rail": 479,
+      "top": 485,
+      "gap": 126,
+      "wristSpan": 296.15
+    },
+    {
+      "frame": 85,
+      "pier": 353,
+      "rail": 479,
+      "top": 485,
+      "gap": 126,
+      "wristSpan": 296.15
+    },
+    {
+      "frame": 86,
+      "pier": 353,
+      "rail": 479,
+      "top": 485,
+      "gap": 126,
+      "wristSpan": 296.15
+    },
+    {
+      "frame": 87,
+      "pier": 353,
+      "rail": 480,
+      "top": 486,
+      "gap": 127,
+      "wristSpan": 296.15
+    },
+    {
+      "frame": 88,
+      "pier": 353,
+      "rail": 480,
+      "top": 486,
+      "gap": 127,
+      "wristSpan": 296.15
+    },
+    {
+      "frame": 89,
+      "pier": 353,
+      "rail": 480,
+      "top": 486,
+      "gap": 127,
+      "wristSpan": 296.15
+    },
+    {
+      "frame": 90,
+      "pier": 353,
+      "rail": 481,
+      "top": 487,
+      "gap": 128,
+      "wristSpan": 295.92
+    },
+    {
+      "frame": 91,
+      "pier": 353,
+      "rail": 481,
+      "top": 487,
+      "gap": 128,
+      "wristSpan": 295.92
+    },
+    {
+      "frame": 92,
+      "pier": 353,
+      "rail": 481,
+      "top": 487,
+      "gap": 128,
+      "wristSpan": 295.92
+    },
+    {
+      "frame": 93,
+      "pier": 353,
+      "rail": 482,
+      "top": 487,
+      "gap": 129,
+      "wristSpan": 296.66
+    },
+    {
+      "frame": 94,
+      "pier": 353,
+      "rail": 482,
+      "top": 488,
+      "gap": 129,
+      "wristSpan": 296.66
+    },
+    {
+      "frame": 95,
+      "pier": 353,
+      "rail": 482,
+      "top": 488,
+      "gap": 129,
+      "wristSpan": 296.89
+    },
+    {
+      "frame": 96,
+      "pier": 353,
+      "rail": 482,
+      "top": 488,
+      "gap": 129,
+      "wristSpan": 296.89
+    },
+    {
+      "frame": 97,
+      "pier": 353,
+      "rail": 483,
+      "top": 489,
+      "gap": 130,
+      "wristSpan": 295.92
+    },
+    {
+      "frame": 98,
+      "pier": 353,
+      "rail": 483,
+      "top": 489,
+      "gap": 130,
+      "wristSpan": 296.89
+    },
+    {
+      "frame": 99,
+      "pier": 353,
+      "rail": 483,
+      "top": 489,
+      "gap": 130,
+      "wristSpan": 296.22
+    },
+    {
+      "frame": 100,
+      "pier": 353,
+      "rail": 483,
+      "top": 489,
+      "gap": 130,
+      "wristSpan": 296.22
+    },
+    {
+      "frame": 101,
+      "pier": 353,
+      "rail": 484,
+      "top": 491,
+      "gap": 131,
+      "wristSpan": 297.2
+    },
+    {
+      "frame": 102,
+      "pier": 353,
+      "rail": 484,
+      "top": 490,
+      "gap": 131,
+      "wristSpan": 296.98
+    },
+    {
+      "frame": 103,
+      "pier": 353,
+      "rail": 484,
+      "top": 490,
+      "gap": 131,
+      "wristSpan": 296.98
+    },
+    {
+      "frame": 104,
+      "pier": 353,
+      "rail": 484,
+      "top": 490,
+      "gap": 131,
+      "wristSpan": 296.98
+    },
+    {
+      "frame": 105,
+      "pier": 353,
+      "rail": 485,
+      "top": 491,
+      "gap": 132,
+      "wristSpan": 296.76
+    },
+    {
+      "frame": 106,
+      "pier": 353,
+      "rail": 486,
+      "top": 491,
+      "gap": 133,
+      "wristSpan": 296.76
+    },
+    {
+      "frame": 107,
+      "pier": 353,
+      "rail": 485,
+      "top": 491,
+      "gap": 132,
+      "wristSpan": 296.76
+    },
+    {
+      "frame": 108,
+      "pier": 353,
+      "rail": 486,
+      "top": 492,
+      "gap": 133,
+      "wristSpan": 296.76
+    }
+  ],
+  "branch": "single local motion pass",
+  "frames": 1081,
+  "audio_copy": true,
+  "audio_digest": "SHA256=adc5406280c9505bd73e8fa75e94eccdcdbf1e7960de019fd6f52fe82465738a",
+  "output_sha256": "2f72873b9bd550e492c9f0d90ac729244a20be0728805b994adc336141cedf5b",
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 800,
+        "height": 448,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "45.041667",
+        "nb_frames": "1081"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "45.022993",
+        "nb_frames": "1941"
+      }
+    ],
+    "format": {
+      "duration": "45.041667"
+    }
+  }
+}

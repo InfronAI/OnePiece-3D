@@ -1,0 +1,56 @@
+{
+  "code": "S3",
+  "title": "风里的一粒灰",
+  "refs": [
+    "OP03",
+    "OP07"
+  ],
+  "medium": "暗红岩彩",
+  "note": "看方下颌和肩线在大块红黑色里的辨识度。",
+  "engine": "seedream",
+  "prompt": "A single 16:9 landscape still for a film art department exploring Punk Hazard, using the supplied visual references to create a new composition. A high-end painterly visual development masterwork with carefully edited forms and visibly handcrafted pigment. An imposing portrait of Admiral Sakazuki, Akainu, a middle-aged man. Image 1 gives the cap and crimson admiral suit, the pink rose, red hibiscus open collar and broad cape. Image 2 is for the jawline and severely hooded gaze alone. Profile seen through the side of a soot-stained glass window, his chin tucked and the cap visor low. One bright floating ember touches the rose. Cinnabar and dark brown mineral pigment on a warm charcoal ground, the entire painted head and shoulder like an eroded mountain in late sun. A flat smoke-colored broad swath of untouched background. Sober and quiet. No other person, no scars or spectacle. Full-bleed finished illustration. No split screen, panels, text outside garment insignia, titles, callouts, watermarks, frames, logos or signature.",
+  "group": "赤犬的造型",
+  "kind": "人物造型",
+  "inputs": [
+    "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+    "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg"
+  ],
+  "input_sha256": [
+    "15626b9a3e3c9dc941df414d6ac03bc1c830b62061504f917cf2608a570c9767",
+    "ec8a9d746b3af13a7e892764d10828c36dd2e99159dc307624d5131792e6d3ec"
+  ],
+  "input_node_ids": [
+    "8992b37184a24752bb748ac6d4b9fb49",
+    "1ea849f2d9cb4cb48e13db31c22d0093"
+  ],
+  "input_urls": [
+    "https://one-piece.com/anime/463/index.html",
+    "https://one-piece.com/anime/o5029/"
+  ],
+  "parent": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+  "label": "Seedream 4.5",
+  "provider": "Infron",
+  "model": "bytedance/seedream-4.5/image-to-image",
+  "api": "https://media.onerouter.pro/v1/images/generations",
+  "params": {
+    "size": "2K",
+    "provider": {
+      "service_tier": "standard"
+    },
+    "n": 1
+  },
+  "status": "excluded",
+  "created": "2026-12-22T01:06:03+00:00",
+  "request_id": "20261222010605789959648iLK21sz4",
+  "output": "art_explorations/04/outtakes/PH_art04_S3_风里的一粒灰_人物造型.jpg",
+  "size": [
+    2848,
+    1600
+  ],
+  "completed": "2026-12-22T01:06:43+00:00",
+  "sha256": "fa5b9967c1b15fe6d96617e512c96659ecd1473f0617273ad7d116596906283c",
+  "upstream": "byteplus",
+  "returned_model": "bytedance/seedream-4.5/image-to-image",
+  "cost_usd": "0.04",
+  "reason": "领花重复，嘴边多出一朵玫瑰。"
+}

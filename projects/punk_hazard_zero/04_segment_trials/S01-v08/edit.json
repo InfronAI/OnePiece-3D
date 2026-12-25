@@ -1,0 +1,168 @@
+{
+  "version": "V08.1",
+  "source": "V08",
+  "fps": 24,
+  "frames": 1081,
+  "sha256": "6970a78df7fed642391f1c5519d08a91ffb5ff95d3a86e2f842c7a193b150b4f",
+  "audio": "沿用 V08 原声，音频流直接复制。",
+  "cost_usd": 0,
+  "inputs": [
+    {
+      "name": "V08",
+      "rel": "04_segment_trials/S01-v08/V08-Kling45-S01-rope-480p.mp4",
+      "sha256": "b8fbc123be3a2b2f87206076aa1c8c2a6bacc834f1660c7979a258941cab3c33"
+    },
+    {
+      "name": "V07",
+      "rel": "04_segment_trials/S01-v07/V07-Kling45-S01-departure-480p.mp4",
+      "sha256": "f486de6287c9ce8160f0528cab14fe55a2c1f8023b035688a1d0645da6e2769c"
+    },
+    {
+      "name": "eye",
+      "rel": "04_segment_trials/S01-v08/local/eye.mkv",
+      "sha256": "c40c23e25850e759654c164212505bcafef84efaf26ec36c6e20e78597c02286"
+    },
+    {
+      "name": "V06",
+      "rel": "04_segment_trials/S01-v06/V06-Kling45-S01-ice-magma-480p.mp4",
+      "sha256": "91103591e9b9dd7bfc9d4caa19684a6baac8d3b8f1cd249d17607de6bc1ff164"
+    }
+  ],
+  "note": "帧号从零开始，区间不含结束帧。仅在本地修剪。",
+  "edits": [
+    {
+      "output": [
+        0,
+        60
+      ],
+      "input": [
+        0,
+        65
+      ],
+      "source": "V07",
+      "filter": "scale=2400:1344:flags=lanczos,zoompan=z='1+0.169*(1-cos(PI*min(1,max(0,(on-9)/19))))':x=0:y=0:s=800x448:fps=24:d=1",
+      "change": "从同一锈桩拉开，保留岸桩、跳板与登船口，推进器在构图以外。"
+    },
+    {
+      "output": [
+        60,
+        117
+      ],
+      "input": [
+        73,
+        131
+      ],
+      "source": "V07",
+      "filter": "",
+      "change": "用有固定铰接点的跳板。卫兵离开后翻板，去掉原片悬空翻转。"
+    },
+    {
+      "output": [
+        140,
+        156
+      ],
+      "input": [
+        0,
+        16
+      ],
+      "source": "eye",
+      "filter": "",
+      "change": "原片第 140 至 155 帧补绘绳眼与岸侧绳股之间的缺口，保留袖口、手指和收臂动作。"
+    },
+    {
+      "output": [
+        156,
+        172
+      ],
+      "input": [
+        196,
+        223
+      ],
+      "source": "V07",
+      "filter": "crop=596:334:128:0",
+      "change": "接船向右离桩的侧面，交代拉力来源，避开额外绳圈。"
+    },
+    {
+      "output": [
+        225,
+        254
+      ],
+      "input": [
+        262,
+        290
+      ],
+      "source": "V06",
+      "filter": "",
+      "change": "完整起跑，青雉下到梯边，赤犬冲到桥头。让主角头肩避开前景缆绳。"
+    },
+    {
+      "output": [
+        274,
+        305
+      ],
+      "input": [
+        278,
+        305
+      ],
+      "source": "V08",
+      "filter": "",
+      "change": "从浪尖盖住船尾开始，保留冰脊成形的过程。"
+    },
+    {
+      "output": [
+        557,
+        627
+      ],
+      "input": [
+        557,
+        627
+      ],
+      "source": "V08",
+      "filter": "crop=570:318:'30+100*(1-cos(PI*min(1,max(0,(n-37)/28))))':0",
+      "change": "重新取景，跟住起跳落脚和回礼，船尾下部在画外。"
+    }
+  ],
+  "graph": "[1:v]trim=start_frame=0:end_frame=65,setpts=(PTS-STARTPTS)*60/65,tpad=stop_mode=clone:stop_duration=0.25,fps=24:round=near,trim=end_frame=60,scale=2400:1344:flags=lanczos,zoompan=z='1+0.169*(1-cos(PI*min(1,max(0,(on-9)/19))))':x=0:y=0:s=800x448:fps=24:d=1,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c0];[1:v]trim=start_frame=73:end_frame=131,setpts=(PTS-STARTPTS)*57/58,tpad=stop_mode=clone:stop_duration=0.25,fps=24:round=near,trim=end_frame=57,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c1];[0:v]trim=start_frame=117:end_frame=140,setpts=PTS-STARTPTS,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c2];[2:v]trim=start_frame=0:end_frame=16,setpts=PTS-STARTPTS,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c3];[1:v]trim=start_frame=196:end_frame=223,setpts=(PTS-STARTPTS)*16/27,tpad=stop_mode=clone:stop_duration=0.25,fps=24:round=near,trim=end_frame=16,crop=596:334:128:0,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c4];[0:v]trim=start_frame=172:end_frame=225,setpts=PTS-STARTPTS,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c5];[3:v]trim=start_frame=262:end_frame=290,setpts=(PTS-STARTPTS)*29/28,tpad=stop_mode=clone:stop_duration=0.25,fps=24:round=near,trim=end_frame=29,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c6];[0:v]trim=start_frame=254:end_frame=274,setpts=PTS-STARTPTS,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c7];[0:v]trim=start_frame=278:end_frame=305,setpts=(PTS-STARTPTS)*31/27,tpad=stop_mode=clone:stop_duration=0.25,fps=24:round=near,trim=end_frame=31,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c8];[0:v]trim=start_frame=305:end_frame=557,setpts=PTS-STARTPTS,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c9];[0:v]trim=start_frame=557:end_frame=627,setpts=PTS-STARTPTS,crop=570:318:'30+100*(1-cos(PI*min(1,max(0,(n-37)/28))))':0,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c10];[0:v]trim=start_frame=627:end_frame=1081,setpts=PTS-STARTPTS,scale=800:448:flags=lanczos,setsar=1,format=yuv420p,setpts=N/(24*TB)[c11];[c0][c1][c2][c3][c4][c5][c6][c7][c8][c9][c10][c11]concat=n=12:v=1:a=0[v]",
+  "streams": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 800,
+        "height": 448,
+        "r_frame_rate": "24/1",
+        "duration": "45.041667",
+        "nb_frames": "1081"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "45.022993",
+        "nb_frames": "1941"
+      }
+    ],
+    "format": {
+      "duration": "45.041667"
+    }
+  },
+  "rope_source": {
+    "path": "04_segment_trials/S01-v08/V08-Kling45-S01-rope-480p.mp4",
+    "interval": [
+      140,
+      156
+    ],
+    "mechanism": "运行 local/strand.sh 并传入 V08 原片的绝对路径。脚本逐帧接上绳股，生成 eye.mkv。",
+    "coordinates": "local/strand.cpp"
+  },
+  "input_order": [
+    "V08",
+    "V07",
+    "eye",
+    "V06"
+  ]
+}

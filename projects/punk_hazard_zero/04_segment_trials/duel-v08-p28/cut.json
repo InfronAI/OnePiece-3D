@@ -1,0 +1,37 @@
+{
+  "file": "S01-S02-90s.mp4",
+  "sha256": "9c16f5263c49678aa34e1de1dfdfc7aa3d333fb7cd2bea713d9eff9c69db0963",
+  "input": [
+    {
+      "file": "04_segment_trials/duel-v07-p27/S01-V09.2-local-45s.mp4",
+      "sha256": "1745b7143c721d8bae60602c4a40342d3e3e93028a2718d22d82bf750d02e4e4"
+    },
+    {
+      "file": "04_segment_trials/duel-v08-p28/S02-Kling45-p28-wide-480p.mp4",
+      "sha256": "d919e033aa534da7b274ba4ad1e439746fb77a69b49cb7b3b9559731d71702fd"
+    }
+  ],
+  "media": {
+    "video": {
+      "duration": "90.000000",
+      "codec_name": "h264",
+      "width": 800,
+      "height": 448,
+      "nb_frames": "2160",
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "pix_fmt": "yuv420p"
+    },
+    "audio": {
+      "duration": "90.000000",
+      "codec_name": "aac",
+      "nb_frames": "4220",
+      "channels": 2,
+      "sample_rate": "48000",
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000"
+    }
+  },
+  "cut_at_s": 45,
+  "notes": "各取 1080 帧，直接切换。同一边界画面只留一帧。两侧音轨在段端做毫秒级淡化，未替换声音。"
+}

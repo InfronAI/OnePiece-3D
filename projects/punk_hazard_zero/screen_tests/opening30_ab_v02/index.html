@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开场 30 秒 · 可灵 4.5 整段试拍｜十日决斗</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1016;--text:#eff4f6;--muted:#a2b2c2;--mint:#8ce2d6;--warm:#f1c38e;--line:#293642;--box:#141d27;--active:#153337}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1900px;padding:0 clamp(16px,3.2vw,64px) 42px;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+header,.line,.row,nav,footer,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header,.line,footer,.controls{justify-content:space-between}header,footer{font-size:14px;color:var(--muted)}header{border-bottom:1px solid var(--line);min-height:57px;padding:11px 0}nav{gap:20px}header b{font-weight:600;color:var(--text);letter-spacing:.07em}
+a{color:#c2d2e0;text-decoration:none}a:hover,summary:hover{color:var(--mint)}button,select{font:inherit;font-size:14px;cursor:pointer;color:var(--text);border-radius:6px;padding:6px 12px;background:transparent;border:1px solid #364553}button:hover{background:#223442}select{background:var(--bg)}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+button[aria-pressed=true]{border-color:#387373;background:var(--active);color:var(--mint)}.row{gap:8px}h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,1.9vw,34px);line-height:1.4;font-weight:620;letter-spacing:.025em}h2{font-size:16px}h3{font-size:18px;font-weight:600}.headline{margin:15px 0 13px}.headline span{font-size:15px;color:var(--muted);font-weight:430;margin-left:15px}.headline button{padding:7px 15px}.a{color:var(--mint)}.b{color:var(--warm)}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(290px,23vw,375px);gap:22px}main.ab{grid-template-columns:minmax(0,1fr) 274px}
+.stage{min-width:0}video{width:100%;display:block;aspect-ratio:16/9;max-height:61vh;object-fit:contain;background:#040609;border-radius:9px;overflow:hidden}main.ab video{aspect-ratio:1920/620;max-height:none}
+.track{display:flex;gap:3px;margin:12px 0 10px}.track button{min-width:0;height:20px;position:relative;overflow:hidden;background:#28444f;border-radius:3px;border:0;padding:0}.track button:nth-child(n+6){background:#564533}.track button i{position:absolute;inset:0;background:var(--mint);transform-origin:left;transform:scaleX(0)}.track button:nth-child(n+6) i{background:var(--warm)}.track button:hover{filter:brightness(1.4)}.track button[aria-current=true]{outline:1px solid #fff;outline-offset:1px}
+time,.mono{color:var(--muted);font:500 13px ui-monospace,SFMono-Regular,Menlo,monospace}.controls{gap:9px}.controls button,.controls select{padding:4px 10px;font-size:14px}.controls .play{color:#062622;background:var(--mint);border-color:var(--mint);font-weight:610;padding:5px 14px}.controls .play:hover{filter:brightness(1.1)}
+.caption{margin-top:14px;border-top:1px solid var(--line);padding:13px 0 6px}.caption p{margin-top:5px;color:#bdd0db;line-height:1.7;min-height:1.7em}.caption small{font-size:13px;color:var(--muted)}
+aside{display:flex;flex-direction:column;min-height:0;background:var(--box);border:1px solid var(--line);border-radius:10px;overflow:hidden}aside>.line{padding:14px 16px 0}aside>p{padding:4px 16px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}#anchors{flex:1 1 0;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:6px;scrollbar-width:thin}
+#anchors button{width:100%;text-align:left;display:flex;align-items:center;padding:7px;border-color:transparent;gap:12px}#anchors button[aria-current=true]{border-color:#366f71;background:var(--active);color:var(--mint)}#anchors b{display:block;font-weight:550;line-height:1.5;letter-spacing:.01em}#anchors img{width:37%;aspect-ratio:16/9;object-fit:cover;background:#090d12;border-radius:4px}#anchors time{font-size:12px;display:block;margin-top:5px}
+details{border-top:1px solid var(--line);margin-top:15px}summary{cursor:pointer;font-size:15px;padding:15px 0;color:#d7e5ef}details+details{margin:0}p{color:#bacbd7}details p{margin:0 0 12px}.references{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:12px 0 18px}.references img{display:block;width:100%;border-radius:6px;margin-bottom:5px}.references a{display:block;max-width:535px}.refs{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}.note{font-size:14px;color:var(--muted)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.8;background:var(--box);padding:18px;border-radius:8px}.info{border-block:1px solid var(--line);padding:13px 0;margin-top:11px}footer{margin-top:12px;padding:12px 0}footer a,.refs a{color:var(--mint)}#err{color:var(--warm)}#findings:empty{display:none}#findings h3{margin:8px 0;font-size:16px}#findings p{max-width:1050px}#findings button{padding:3px 9px;font-size:13px;margin-right:8px}
+@media(min-width:1000px){aside{contain:size;align-self:stretch}}
+@media(max-width:999px){main,main.ab{grid-template-columns:1fr;gap:10px}.headline{gap:10px}#anchors{display:flex;flex:none;overflow-x:auto;height:auto}#anchors button{display:block;min-width:167px}#anchors img{width:100%;margin-bottom:5px}aside>.line{padding-top:7px}aside>p{padding-bottom:6px}.refs{grid-template-columns:1fr;gap:0}header,nav{gap:10px}.caption p{min-height:0}}
+@media(max-width:590px){body{padding-inline:12px}header,footer{font-size:13px}.headline span{display:none}.headline button,.controls button,.controls select{font-size:13px;padding:6px 9px}p{font-size:14px}.track button{height:15px}.controls .row{gap:6px}header .row{gap:5px}.references{gap:9px}nav{gap:12px}}
+#findings p{margin:9px 0}#findings small{margin-left:6px;font-size:13px;color:var(--muted);font-weight:400}#findings button{width:88px;color:var(--mint);background:var(--box)}#findings button:hover{background:var(--active)}
+</style>
+</head>
+<body>
+<header>
+<div class="row"><b>十日决斗</b><span> / </span>庞克哈萨德 · 外港救援</div>
+<nav><a href="../short21_v02/index.html">回到精修 V02</a><a href="../opening30_ab_v03/index.html">水兵造型与 Seedance 记录</a><a href="../d01_ab_v01/index.html">前 5 秒试验</a><a href="/?project=punk_hazard_zero&amp;step=short_shots&amp;clip=D01-01">短镜拆解 ↗</a></nav>
+</header>
+<div class="line headline">
+<h1>开场 30 秒<span>整段生成与短镜拼接</span></h1>
+<div class="row" aria-label="版本选择"><button id="direct" aria-pressed="true">4.5 整段直出</button><button id="pair" aria-pressed="false">左右对照</button><button id="short" aria-pressed="false">4.0 短镜拼接</button></div>
+</div>
+<main>
+<div class="stage">
+<video id="film" controls preload="auto" poster="poster.jpg" playsinline src="direct.mp4" aria-label="可灵 4.5 单次生成的原片"></video>
+<div id="track" class="track" role="group" aria-label="按剧本时间跳转"></div>
+<div class="controls"><div class="row"><button id="play" class="play">从头播放</button><button id="prev" aria-label="前一帧">−1 帧</button><button id="next" aria-label="后一帧">+1 帧</button><time id="now">00:00.00</time></div>
+<div class="row"><button id="loop" aria-pressed="false">循环本段</button><select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1× 原速</option></select><button id="full">全屏</button></div></div>
+<section class="caption"><div class="line"><h3 id="mode" class="a">可灵 4.5 Preview · 单次生成</h3><small id="size">原始文件</small></div>
+<p id="focus"></p></section>
+</div>
+<aside><div class="line"><h2>按剧本时间回看</h2><span class="mono" id="num"></span></div><p>缩略图取自 4.5 原片，标题为预期动作。</p><div id="anchors"></div></aside>
+</main>
+<p id="err" role="alert"></p>
+<div class="line info"><div class="note" id="cost"></div><div class="row"><a class="a" href="direct.mp4" download="外港-可灵4.5-30秒直出.mp4">下载原片 ↓</a>　<a class="b" href="side-by-side.mp4" download="外港-4.5直出与4.0分段对照.mp4">下载左右对照 ↓</a></div></div>
+<section id="findings">
+<h3>原片回看 <small>点时间看对应画面</small></h3>
+<p><button data-time="5.5">05.50 秒</button>触海时，紫袖、手臂和指尖连得上，脸被画面上沿裁掉了一部分。</p>
+<p><button data-time="9.88">09.88 秒</button>绳头向左下方回抽，随后赤犬转肩。这次没有看到绳子穿肩。</p>
+<p><button data-time="15.33">15.33 秒</button>水兵比出了四指，拇指还扣着。剧本要求他试着把五指全部伸开。</p>
+<p><button data-time="25.65">25.65 秒</button>青雉说“四天”时伸出了拇指，另外只看清三根长指，手势需要修正。</p>
+</section>
+<details id="recipe"><summary>查看实际输入、参数和完整提示词</summary><div class="refs"><div class="references" id="images"></div><div><h3>一次请求，两张输入图</h3><p id="inputs"></p><p class="note">研究所外港的首尾构图来自项目分镜。中间的动作、镜头调度和五句对白由提示词指定，原片保留模型实际输出。1080p 为请求规格，实际返回 1924 × 1076，原片 721 帧，对照版取前 720 帧。</p><div class="row"><a href="director.txt" download>下载提示词</a>　<a href="trials.json" download>请求参数</a>　<a href="result.json" download>媒体校验记录</a></div></div></div><pre id="prompt"></pre></details>
+<details><summary>如何比较这两版</summary>
+<p>左侧为 4.5 的整段输出，右侧为 4.0 的 V02 剪辑。两边从零秒开始，按实际经过的时间播放，没有为对齐动作调整速度。左右对照只播放左侧音轨，切至短镜拼接可听右侧日语试配和拟音。</p>
+<p>两版的模型、参考图数量、后期工序和输出规格都有差异。可以比较两种制作方式的实际效果，无法单凭这一次试验给模型能力排名。</p>
+</details>
+<footer><span>镜头试拍 · D01《松手》与 D02《最后一艘船》前 14 秒</span><a href="https://api.infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference" target="_blank" rel="noopener">Infron 接口说明 ↗</a></footer>
+<script src="review.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,5366 @@
+{
+  "OTIO_SCHEMA": "Timeline.1",
+  "metadata": {
+    "strait": {
+      "width": 1902,
+      "height": 1080,
+      "frame_rate": 60,
+      "frames": 4551
+    }
+  },
+  "name": "裂海 · 动画成片",
+  "global_start_time": {
+    "OTIO_SCHEMA": "RationalTime.1",
+    "value": 0.0,
+    "rate": 60.0
+  },
+  "tracks": {
+    "OTIO_SCHEMA": "Stack.1",
+    "metadata": {},
+    "name": "tracks",
+    "source_range": null,
+    "effects": [],
+    "markers": [],
+    "enabled": true,
+    "color": null,
+    "children": [
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "metadata": {},
+        "name": "V1  动画成片",
+        "source_range": null,
+        "effects": [],
+        "markers": [],
+        "enabled": true,
+        "color": null,
+        "kind": "Video",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "opening",
+                "chapter": "破潮",
+                "first": 0,
+                "end": 25
+              }
+            },
+            "name": "01  海面交锋",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 25.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "叠入手部特写",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 23.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "seal",
+                "chapter": "破潮",
+                "first": 25,
+                "end": 101
+              }
+            },
+            "name": "02  掌心封冻",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 25.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 76.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "五指扣紧",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 31.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "袖面结冰",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 38.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "strike",
+                "chapter": "破潮",
+                "first": 101,
+                "end": 150
+              }
+            },
+            "name": "03  逆向爆破",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 101.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 49.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "扣臂转到全景",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 101.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰壳开始破裂",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 120.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰卫松手后撤",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 127.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "bastion",
+                "chapter": "破潮",
+                "first": 150,
+                "end": 201
+              }
+            },
+            "name": "04  晶壁",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 150.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 51.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "转到冰壁侧面",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 150.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰卫双脚着地",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 154.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "右掌撑冰",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 160.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔拳抵住冰壁",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 162.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰壁崩开",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 177.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "rise",
+                "chapter": "破潮",
+                "first": 201,
+                "end": 292
+              }
+            },
+            "name": "05  拔空",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 201.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 91.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "转入低机位",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 201.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "手掌离冰",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 217.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰卫离地",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 222.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰雾转俯拍",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 289.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "dive",
+                "chapter": "空袭",
+                "first": 292,
+                "end": 357
+              }
+            },
+            "name": "06  落刃",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 292.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 65.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第一支冰枪飞出",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 338.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "rain",
+                "chapter": "空袭",
+                "first": 357,
+                "end": 429
+              }
+            },
+            "name": "07  俯冲齐射",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 357.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 72.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "越过冰卫肩头",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 361.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "dodge",
+                "chapter": "空袭",
+                "first": 429,
+                "end": 520
+              }
+            },
+            "name": "08  错身",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 429.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 91.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第一支枪擦身落地",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 438.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔拳拦枪",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 445.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "碎冰从地面弹起",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 461.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰片嵌入侧壁",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 467.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔卫跨向岩台",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 478.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "枪尖钉入岩面",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 488.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "岩台落脚",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 492.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "蹬离岩台",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 504.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "block",
+                "chapter": "空袭",
+                "first": 520,
+                "end": 562
+              }
+            },
+            "name": "09  接招",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 520.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 42.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔拳触及腕甲",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 549.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "格挡反色",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 558.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "kick",
+                "chapter": "空袭",
+                "first": 562,
+                "end": 627
+              }
+            },
+            "name": "10  回旋",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 562.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 65.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "格挡反色",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 562.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 6.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "踢击",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 622.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "launch",
+                "chapter": "空袭",
+                "first": 627,
+                "end": 712
+              }
+            },
+            "name": "11  熔流踏步",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 627.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 85.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔卫后脚落地",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 657.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "前脚踏裂岩面",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 662.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "meteor",
+                "chapter": "空袭",
+                "first": 712,
+                "end": 849
+              }
+            },
+            "name": "12  燃星升空",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 712.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 137.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第一枚火核离手",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 727.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "fall",
+                "chapter": "坠海",
+                "first": 849,
+                "end": 940
+              }
+            },
+            "name": "13  火雨",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 849.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 91.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "splash",
+                "chapter": "坠海",
+                "first": 940,
+                "end": 1018
+              }
+            },
+            "name": "14  灼浪",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 940.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 78.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰卫第一步踏水",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 942.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰卫第二步踏水",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 949.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第一枚火核触水",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 955.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第二枚火核触水",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 978.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第三枚火核触水",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 985.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第四枚火核触水",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 993.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "sink",
+                "chapter": "坠海",
+                "first": 1018,
+                "end": 1068
+              }
+            },
+            "name": "15  潜流",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1018.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 50.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "掌下生冰",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1043.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 10.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "surge",
+                "chapter": "坠海",
+                "first": 1068,
+                "end": 1131
+              }
+            },
+            "name": "16  逆潮",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1068.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 63.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "中央冰尖穿过浪顶",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1112.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "under",
+                "chapter": "坠海",
+                "first": 1131,
+                "end": 1240
+              }
+            },
+            "name": "17  薄冰之下",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1131.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 109.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "远处火核落在冰面",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1160.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "近处火核触冰",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1200.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰层被击穿",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1215.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "shelf",
+                "chapter": "坠海",
+                "first": 1240,
+                "end": 1330
+              }
+            },
+            "name": "18  浮冰倾覆",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1240.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 90.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰架掀起",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1248.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "lances",
+                "chapter": "坠海",
+                "first": 1330,
+                "end": 1407
+              }
+            },
+            "name": "19  贯穿",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1330.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 77.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "三支冰枪离手",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1346.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第一支冰枪撞上熔拳",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1389.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "breach",
+                "chapter": "坠海",
+                "first": 1407,
+                "end": 1488
+              }
+            },
+            "name": "20  破围",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1407.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 81.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰墙破裂",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1417.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰卫闪过熔拳",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1437.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "lock",
+                "chapter": "坠海",
+                "first": 1488,
+                "end": 1577
+              }
+            },
+            "name": "21  反制",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1488.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 89.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "掌心接拳",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1497.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "转向俯拍",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1520.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "双手分开",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1527.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "反踢",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1537.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "prison",
+                "chapter": "双生",
+                "first": 1577,
+                "end": 1630
+              }
+            },
+            "name": "22  冰牢",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1577.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 53.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "orb",
+                "chapter": "双生",
+                "first": 1630,
+                "end": 1749
+              }
+            },
+            "name": "23  坠球",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1630.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 119.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰球触礁",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1660.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第一次回落",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1686.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第二次回落",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1695.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "beast",
+                "chapter": "双生",
+                "first": 1749,
+                "end": 1869
+              }
+            },
+            "name": "24  炎兽破壳",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1749.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 120.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "破壳",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1767.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "summon",
+                "chapter": "双生",
+                "first": 1869,
+                "end": 1947
+              }
+            },
+            "name": "25  引翼",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1869.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 78.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "晶隼离掌",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1913.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "bird",
+                "chapter": "双生",
+                "first": 1947,
+                "end": 2019
+              }
+            },
+            "name": "26  晶隼",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 1947.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 72.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "侧拍晶隼飞离冰台",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1967.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "maw",
+                "chapter": "双生",
+                "first": 2019,
+                "end": 2082
+              }
+            },
+            "name": "27  入喉",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2019.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 63.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "转入炎兽口中",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2019.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "喙尖越过獠牙",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2062.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "羽翼触牙",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2070.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰焰相撞",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2080.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "collision",
+                "chapter": "双生",
+                "first": 2082,
+                "end": 2191
+              }
+            },
+            "name": "28  冰焰相撞",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2082.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 109.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰焰相撞",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2082.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 10.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "炎兽咬住晶隼的喙",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2092.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰翼开始碎裂",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2134.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰卫蹬离冰台",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2174.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔卫蹬离岩台",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2177.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "meet",
+                "chapter": "寸击",
+                "first": 2191,
+                "end": 2221
+              }
+            },
+            "name": "29  突入",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2191.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 30.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "横拳掠过镜头",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2208.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "grip",
+                "chapter": "寸击",
+                "first": 2221,
+                "end": 2281
+              }
+            },
+            "name": "30  破冰",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2221.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 60.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "knuckle",
+                "chapter": "寸击",
+                "first": 2281,
+                "end": 2352
+              }
+            },
+            "name": "31  寒拳",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2281.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 71.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "拇指开始结冰",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2281.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰壳包住手指",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2301.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "转到冰卫肩头",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2338.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "visor",
+                "chapter": "寸击",
+                "first": 2352,
+                "end": 2372
+              }
+            },
+            "name": "32  凝视",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2352.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 20.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰拳离腕",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2357.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰流掠过镜头",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2362.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "切向熔卫靴底",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2371.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "retreat",
+                "chapter": "寸击",
+                "first": 2372,
+                "end": 2409
+              }
+            },
+            "name": "33  后撤",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2372.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 37.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔卫后撤落地",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2381.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "charge",
+                "chapter": "寸击",
+                "first": 2409,
+                "end": 2448
+              }
+            },
+            "name": "34  重拳",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2409.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 39.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "对岸冰拳开始结晶",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2428.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "blast",
+                "chapter": "寸击",
+                "first": 2448,
+                "end": 2498
+              }
+            },
+            "name": "35  冲击帧",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2448.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 50.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰拳与熔拳相撞",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2455.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "双拳冲击",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2485.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 13.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冲击光收成十字",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2496.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "wake",
+                "chapter": "裂境",
+                "first": 2498,
+                "end": 2585
+              }
+            },
+            "name": "36  断层",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2498.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 87.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "双拳冲击",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2498.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰架开裂",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2523.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "tunnel",
+                "chapter": "裂境",
+                "first": 2585,
+                "end": 2705
+              }
+            },
+            "name": "37  冰眼",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2585.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 120.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "melt",
+                "chapter": "裂境",
+                "first": 2705,
+                "end": 2756
+              }
+            },
+            "name": "38  熔穿",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2705.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 51.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔拳触冰",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2726.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "run",
+                "chapter": "裂境",
+                "first": 2756,
+                "end": 2825
+              }
+            },
+            "name": "39  追出",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2756.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 69.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔卫踏上冰坡",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2762.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "volley",
+                "chapter": "裂境",
+                "first": 2825,
+                "end": 2904
+              }
+            },
+            "name": "40  追矢",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2825.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 79.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰枪离手",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2841.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "枪尖击中熔拳",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2875.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "evade",
+                "chapter": "裂境",
+                "first": 2904,
+                "end": 2974
+              }
+            },
+            "name": "41  翻身",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2904.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 70.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔拳击中冰甲",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2969.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "ram",
+                "chapter": "裂境",
+                "first": 2974,
+                "end": 3066
+              }
+            },
+            "name": "42  凿壁",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 2974.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 92.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰壁受击",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3003.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "rift",
+                "chapter": "裂境",
+                "first": 3066,
+                "end": 3245
+              }
+            },
+            "name": "43  分海",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3066.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 179.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "wings",
+                "chapter": "再临",
+                "first": 3245,
+                "end": 3342
+              }
+            },
+            "name": "44  霜羽再生",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3245.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 97.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "soar",
+                "chapter": "再临",
+                "first": 3342,
+                "end": 3412
+              }
+            },
+            "name": "45  滑翔",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3342.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 70.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "晶隼翼尖撞碎冰柱",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3382.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "howl",
+                "chapter": "再临",
+                "first": 3412,
+                "end": 3515
+              }
+            },
+            "name": "46  炽吼",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3412.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 103.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰翼掠过熔卫",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3415.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 7.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "炎兽从焰心现身",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3463.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "炎兽张口",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3473.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 2.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "hunt",
+                "chapter": "再临",
+                "first": 3515,
+                "end": 3582
+              }
+            },
+            "name": "47  垂降",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3515.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 67.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "喉火叠化到海峡",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3515.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "晶隼压翼俯冲",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3576.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "spray",
+                "chapter": "再临",
+                "first": 3582,
+                "end": 3635
+              }
+            },
+            "name": "48  掠浪",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3582.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 53.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "晶隼羽片切入水面",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3585.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "晶翼掠出浪花",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3611.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "bite",
+                "chapter": "再临",
+                "first": 3635,
+                "end": 3706
+              }
+            },
+            "name": "49  咬合",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3635.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 71.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第一片晶羽脱离",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3646.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "火羽从獠牙前掠过",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3693.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "beak",
+                "chapter": "再临",
+                "first": 3706,
+                "end": 3754
+              }
+            },
+            "name": "50  破风",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3706.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 48.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "喙尖重回画面",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3710.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "燃烧的羽片离开画面",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3714.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "晶隼反击",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3741.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 13.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "shatter",
+                "chapter": "再临",
+                "first": 3754,
+                "end": 3848
+              }
+            },
+            "name": "51  碎羽",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3754.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 94.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔拳触到喙尖",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3809.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "喙尖碎片脱离",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3810.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "giant",
+                "chapter": "终潮",
+                "first": 3848,
+                "end": 3971
+              }
+            },
+            "name": "52  日轮倾覆",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3848.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 123.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "左侧浪峰越过画面中线",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3933.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "pressure",
+                "chapter": "终潮",
+                "first": 3971,
+                "end": 4032
+              }
+            },
+            "name": "53  火幕",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3971.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 61.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "第一支冰枪破碎",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3987.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "水汽升起",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4003.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "末轮冰枪命中",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4014.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "shadow",
+                "chapter": "终潮",
+                "first": 4032,
+                "end": 4100
+              }
+            },
+            "name": "54  遮天",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 4032.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 68.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "chase",
+                "chapter": "终潮",
+                "first": 4100,
+                "end": 4149
+              }
+            },
+            "name": "55  追击",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 4100.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 49.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "sprint",
+                "chapter": "终潮",
+                "first": 4149,
+                "end": 4198
+              }
+            },
+            "name": "56  踏海",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 4149.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 49.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "靴底触水，浪头向前推进",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4159.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "冰卫出画前的最后一帧",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4168.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "canyon",
+                "chapter": "终潮",
+                "first": 4198,
+                "end": 4314
+              }
+            },
+            "name": "57  峡谷合拢",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 4198.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 116.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "熔拳冲到镜头前",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4306.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 1.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "ORANGE"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {
+              "strait": {
+                "scene": "black",
+                "chapter": "尾声",
+                "first": 4314,
+                "end": 4551
+              }
+            },
+            "name": "58  余响",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 4314.0,
+                "rate": 60.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 237.0,
+                "rate": 60.0
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "黑场",
+                "comment": "",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4314.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 237.0,
+                    "rate": 60.0
+                  }
+                },
+                "color": "CYAN"
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "Strait_anime.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 60.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 4551.0,
+                    "rate": 60.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "Strait_anime.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          }
+        ]
+      },
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "metadata": {},
+        "name": "A1  立体声",
+        "source_range": null,
+        "effects": [],
+        "markers": [],
+        "enabled": true,
+        "color": null,
+        "kind": "Audio",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {},
+            "name": "全片混音",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 48000.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 3640800.0,
+                "rate": 48000.0
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "strait.wav",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 48000.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 3640800.0,
+                    "rate": 48000.0
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "strait.wav"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          }
+        ]
+      }
+    ]
+  }
+}

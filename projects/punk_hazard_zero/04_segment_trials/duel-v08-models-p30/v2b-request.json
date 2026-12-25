@@ -1,0 +1,61 @@
+{
+  "segment": "S02",
+  "title": "隔桥对轰",
+  "model": "vega/vega-1.5-pro/reference-to-video",
+  "docs": "https://infron.ai/models/vega/vega-1.5-pro/reference-to-video/api-reference",
+  "source_revision": 30,
+  "script_revision": 8,
+  "art_revision": 10,
+  "part": "v2b",
+  "start_seconds": 18,
+  "request_seconds": 27,
+  "payload_local": {
+    "model": "vega/vega-1.5-pro/reference-to-video",
+    "prompt": "图1为开场构图，图2仅作收尾构图，图3固定库赞的脸、卷发与身材，图4固定萨卡斯基的脸、体格和红西装。人物参考图只用于固定身份。脱去的帽子、大衣和眼罩永远留在岸上。用同一个清晨的手绘动画光影衔接。镜头中人、船、水和衣物自然运动。全片日语原声、环境拟音，无配乐、旁白、字幕、文字或拼图。\n27秒日式手绘电影，清晨港口。两人在不同桥台，中间空桥五十米，吊机在中线。全程无对白。库赞紫衬衫白马甲、黑卷发，萨卡斯基黑短发、方颌、暗红西装与黑手套。两人都不戴帽子、眼罩与大衣。攻击隔空释放，只有招式能跨过中线，两人保持在桥的两端。两人双脚分别守住左、右桥台，身体始终离得很远，桥面中间空无一人。全程保留冰在左、熔岩在右。库赞是白马甲紫衬衫的高瘦卷发男子，掌指一带，银白冻结前沿沿实物疾走，体积从一滴水长到一堵海。赤犬穿暗红双排扣、橙花领、黑手套，脚蹬地、髋带肩，右臂流出的是沉重的黑色火山岩，缝里翻滚橙红岩浆，脱手飞出的岩拳比起重机还大。每轮只在发动的刹那切一次单人近景，其余用侧全景、海底仰看、航拍追踪岩弹与冰矛。两股力量的落点在桥心上空。冲击先压住两格，随后才有碎块、汽浪、雷鸣。尾图对应最后半秒。\n\n【0 秒】图1清楚展示战场位置，海面风声，两端鞋底同时停稳。\n【2 秒】仰拍右端。萨卡斯基双膝下沉，右臂炭黑的岩壳被内里的亮橙岩浆顶开。他突然向天打出一拳。拳后第二拳、第三拳追上去，红光把一排厂房的影子推过海面。\n【4.5 秒】流星火山从云下调头，三枚比起重机吊舱更大的熔岩弹拖着黑烟，分头砸向左岸和桥脚。库赞只抬两指。镜头猛沉到桥下，两道裹着霜的冰矛从浪腹斜射向天，在第一枚岩弹下方相交。\n【7.5 秒】侧全景，第一枚顶弯冰矛，红心被两根矛尖从中撬开。碎岩扫偏第二枚。左右两道爆柱直上云层，迟到的冲击把两边栏杆一齐压弯。第三枚从底下钻过去，正砸在库赞脚下的海里。\n【10.5 秒】镜头跟着岩弹扎进水下。海水先凹出一个大坑，继而整个反弹。左岸升起十层楼高的水墙。剪影里库赞仍站在原地，一列水珠从他眼前倒升。他嘴角动了一下。\n【13 秒】库赞左手按住结霜的栏杆，白线沿桥墩直落入海。冰河时代从浪脚开始，一道横向的霜锋眨眼追上浪头。半座港池从深蓝凝成透明的蓝白，浪尖还带着数千颗悬住的水珠。所有水声突然消失。\n【16 秒】萨卡斯基从升起的白雾中看清楚了。那堵墙正向他倾覆。他后脚犁进桥台，将右拳收到肋下，整条胳膊膨成黑岩包裹的火山口。厂房窗上亮起四个依次烧红的拳峰。\n【18.5 秒】库赞向右平挥，成排冰脊从左边的浪冠里接连拔出，卷成横过半片天空的巨刃。赤犬朝左上方轰出大喷火。一座山大的熔岩拳脱臂飞过吊机，带着厚重的黑壳和一条滚动的岩浆尾迹向桥心压下。\n【22 秒】仰看。岩拳先撞碎最薄的浪尖，向左压过吊机中线。库赞掌根再向上一抬，后面的整道冰脊咬上拳底，硬生生把它托回吊机正上方。一瞬失声。先看见接触面压平开裂，黑岩和冰棱再同时向两边飞出，汽墙被冲击撕开。\n【25 秒】退到海面外侧，第一次看清这一击有多大。人只有桥栏那么高，库赞在极左，萨卡斯基在极右。巨拳和冻浪仍咬在桥心上空。画面底部一道霜线和一道熔痕同时抵达中缝。铆钉猛地跳了一下。切。\n收在：超远侧全景。桥上空左侧冻浪与右侧熔岩巨拳相抵。下面整座桥仍完整，两位大将分守最左最右桥台。霜线与熔痕刚抵桥心。",
+    "duration": 27,
+    "resolution": "480p",
+    "generate_audio": true,
+    "image_urls": [
+      "04_segment_trials/duel-v08-models-p30/inputs/ec6a5866a90074ea.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/df2ff8a0e7dcc89d.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/f83d3dd3854e9095.jpg",
+      "04_segment_trials/duel-v08-models-p30/inputs/05b4906fa5ef2eb5.jpg"
+    ],
+    "aspect_ratio": "16:9"
+  },
+  "source_prompt_sha256": "5f70479e4331f1d37180b45109da7a252be4bacef9c65f79ed6f8d2d846a711f",
+  "prompt_sha256": "23126a0fc53e052f888eab9aad1c518b358a2a007cfe0e9456686f0af10e0c8d",
+  "input_sha256": [
+    "ec6a5866a90074ea437b752eaed722b74db3cc3d969cacfba0c1a661508f1ef1",
+    "df2ff8a0e7dcc89dbd7adeb8dc9cb341306a211ad5ec439e156749ec07ff5102",
+    "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+    "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857"
+  ],
+  "submitted_jpeg": [
+    "04_segment_trials/duel-v08-models-p30/inputs/ec6a5866a90074ea.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/df2ff8a0e7dcc89d.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/f83d3dd3854e9095.jpg",
+    "04_segment_trials/duel-v08-models-p30/inputs/05b4906fa5ef2eb5.jpg"
+  ],
+  "jpeg_sha256": [
+    "b807ab69836593252d71ae35472b660fa13c208311e8b1bed4edbf1b6ead049b",
+    "7d834b2f6c29b633d1decd7e18fd8055d88e98a2afa107f5bc51447c2720cbaf",
+    "1dcc710a696317c6dd7b5caf653530bbd46c3ea1b2777a95ed79ce434e27188a",
+    "6e869f978952fdfdfea81356eea613bd813c3b3e9c8224a4e502c9529f3f019b"
+  ],
+  "originals": [
+    "04_segment_trials/duel-v08-models-p30/inputs/S02-join.png",
+    "06_panels/duel_v08/bridge-wide.png",
+    "canvas_media/PH_art06_X01_人物造型.png",
+    "canvas_media/PH_art06_X09_人物造型.png"
+  ],
+  "format_note": "图片按顺序转为 JPEG，以 Base64 发送。记录以项目相对路径代替长数据串。没有输入视频或音轨。",
+  "result": {
+    "status": "failed",
+    "cost": null,
+    "model": "vega/vega-1.5-pro/reference-to-video",
+    "usage": {},
+    "served_model": "vega/vega-1.5-pro/reference-to-video",
+    "reason": "tencent vod task failed: [omitted] message=task failed with status: FAIL, message: The request failed because the output video may be related to copyright restrictions"
+  }
+}

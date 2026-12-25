@@ -1,0 +1,141 @@
+{
+  "revision": 3,
+  "nodes": [
+    {
+      "kind": "image",
+      "id": "975bd8a66b464e2d838a24d33155ea6d",
+      "title": "整体氛围 · S05 (v1) · 冰川海啸 VS 大喷火",
+      "text": "让冷蓝和熔橙在画面中央相撞，最亮的白光只落在接触点。",
+      "group": "",
+      "groupName": "",
+      "rel": "06_panels/S05_ice_vs_magma_clash.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "06_panels/S05_ice_vs_magma_clash.png",
+      "x": 105.05824800876184,
+      "y": -180.83806236486785,
+      "tags": [
+        "project_charter",
+        "character_bible",
+        "keyframe_production"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "79b9525310fb4a82bef616a3e25b9a31",
+      "title": "人物造型 · 青雉 · 暗黑 3D CG 角色卡",
+      "text": "保留皮肤纹理、湿发和大衣褶皱，用冷光勾出指尖的冰霜。",
+      "group": "",
+      "groupName": "",
+      "rel": "03_bible/01_kuzan_3dcg_bible.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "03_bible/01_kuzan_3dcg_bible.png",
+      "x": -275.5248982705928,
+      "y": -184.90495762989784,
+      "tags": [
+        "project_charter",
+        "character_bible"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "40671b357ac8479ab082702808fa8f86",
+      "title": "场景空间 · 庞克哈萨德 · 战前双舰登岛环境",
+      "text": "用低云压住海面，远处山脊隐入海雾，军舰衬出岛屿的尺度。",
+      "group": "",
+      "groupName": "",
+      "rel": "03_bible/04_punk_hazard_3dcg_env.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "03_bible/04_punk_hazard_3dcg_env.png",
+      "x": -282.9634350710063,
+      "y": 113.48821285625024,
+      "tags": [
+        "project_charter",
+        "animatic_layout"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "script",
+      "id": "8e380dc075474e03b3edca7fcb1045eb",
+      "title": "硬核8镜第一波激战",
+      "text": "v7 硬核管线实拍 14.1s：0.98s 中位快切 + 18mm 鱼眼冰拳 + 贴脸砸胸格挡 + 甩镜过桥 + 4 次卡肉顿帧 + 5 次黑白冲击帧 + 152 BPM 超低音重击（实测 MAE 17.49 追平参考片）。",
+      "group": "",
+      "groupName": "",
+      "rel": "",
+      "scene": "N05",
+      "take": "",
+      "pacing": "normal",
+      "asset": "",
+      "x": 433,
+      "y": 299,
+      "tags": [
+        "script_beats",
+        "animatic_layout"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "trial",
+      "id": "69d157da6f3141a98c845caade849199",
+      "title": "镜头试拍",
+      "text": "",
+      "group": "",
+      "groupName": "",
+      "rel": "",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "",
+      "x": 890,
+      "y": 38,
+      "tags": [
+        "character_bible",
+        "animatic_layout"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "video",
+      "id": "adcc1387f3b140af9191fd40c33632e3",
+      "title": "原样片 · 硬核8镜第一波激战",
+      "text": "",
+      "group": "",
+      "groupName": "",
+      "rel": "02_script/node_samples/N05_00m50s_act2_hardcore_wave1.mp4",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "02_script/node_samples/N05_00m50s_act2_hardcore_wave1.mp4",
+      "x": 890,
+      "y": 474,
+      "tags": [
+        "script_beats",
+        "motion_and_sandbox"
+      ],
+      "seconds": 5
+    }
+  ],
+  "edges": [
+    {
+      "a": "975bd8a66b464e2d838a24d33155ea6d",
+      "b": "69d157da6f3141a98c845caade849199"
+    },
+    {
+      "a": "8e380dc075474e03b3edca7fcb1045eb",
+      "b": "69d157da6f3141a98c845caade849199"
+    },
+    {
+      "a": "adcc1387f3b140af9191fd40c33632e3",
+      "b": "69d157da6f3141a98c845caade849199"
+    }
+  ],
+  "assets": {}
+}

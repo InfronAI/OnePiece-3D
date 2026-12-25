@@ -1,0 +1,242 @@
+[
+  {
+    "id": "D01-01",
+    "index": 1,
+    "title": "细丝弹直",
+    "in_frame": 0,
+    "out_frame": 34,
+    "sound": "一声干响先于画面",
+    "timecode": "00:00.0–00:01.4",
+    "boards": [
+      1
+    ],
+    "exposures": [
+      6,
+      5,
+      4,
+      3,
+      3,
+      2,
+      3,
+      3,
+      5
+    ],
+    "sheet": "art/D01-01.png"
+  },
+  {
+    "id": "D01-02",
+    "index": 2,
+    "title": "最后一扣",
+    "in_frame": 34,
+    "out_frame": 72,
+    "sound": "引擎逼近，呼救切入",
+    "timecode": "00:01.4–00:03.0",
+    "boards": [
+      2
+    ],
+    "exposures": [
+      6,
+      5,
+      4,
+      4,
+      4,
+      3,
+      3,
+      4,
+      5
+    ],
+    "sheet": "art/D01-02.png"
+  },
+  {
+    "id": "D01-03",
+    "index": 3,
+    "title": "右腕被勒",
+    "in_frame": 72,
+    "out_frame": 96,
+    "sound": "绳股绞紧",
+    "timecode": "00:03.0–00:04.0",
+    "boards": [
+      3
+    ],
+    "exposures": [
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "sheet": "art/D01-03.png"
+  },
+  {
+    "id": "D01-04",
+    "index": 4,
+    "title": "左掌刮漆",
+    "in_frame": 96,
+    "out_frame": 120,
+    "sound": "刮漆盖过引擎",
+    "timecode": "00:04.0–00:05.0",
+    "boards": [
+      3
+    ],
+    "exposures": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4
+    ],
+    "sheet": "art/D01-04.png"
+  },
+  {
+    "id": "D01-05",
+    "index": 5,
+    "title": "指尖入海",
+    "in_frame": 120,
+    "out_frame": 156,
+    "sound": "水声突然抽空",
+    "timecode": "00:05.0–00:06.5",
+    "boards": [
+      4
+    ],
+    "exposures": [
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      5,
+      8
+    ],
+    "sheet": "art/D01-05.png"
+  },
+  {
+    "id": "D01-06",
+    "index": 6,
+    "title": "浪脊刹船",
+    "in_frame": 156,
+    "out_frame": 180,
+    "sound": "船底低鸣",
+    "timecode": "00:06.5–00:07.5",
+    "boards": [
+      5
+    ],
+    "exposures": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "sheet": "art/D01-06.png"
+  },
+  {
+    "id": "D01-07",
+    "index": 7,
+    "title": "隔腕一掌",
+    "in_frame": 180,
+    "out_frame": 204,
+    "sound": "皮革攥紧",
+    "timecode": "00:07.5–00:08.5",
+    "boards": [
+      5
+    ],
+    "exposures": [
+      4,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "sheet": "art/D01-07.png"
+  },
+  {
+    "id": "D01-08",
+    "index": 8,
+    "title": "断绳",
+    "in_frame": 204,
+    "out_frame": 233,
+    "sound": "焦麻一声嗤",
+    "timecode": "00:08.5–00:09.7",
+    "boards": [
+      6
+    ],
+    "exposures": [
+      5,
+      4,
+      3,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "sheet": "art/D01-08.png"
+  },
+  {
+    "id": "D01-09",
+    "index": 9,
+    "title": "挡住回抽",
+    "in_frame": 233,
+    "out_frame": 264,
+    "sound": "水兵喘息",
+    "timecode": "00:09.7–00:11.0",
+    "boards": [
+      6
+    ],
+    "exposures": [
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      4,
+      5,
+      8
+    ],
+    "sheet": "art/D01-09.png"
+  },
+  {
+    "id": "D01-10",
+    "index": 10,
+    "title": "挑开死结",
+    "in_frame": 264,
+    "out_frame": 302,
+    "sound": "麻绳轻磨",
+    "timecode": "00:11.0–00:12.6",
+    "boards": [
+      7
+    ],
+    "exposures": [
+      5,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      5,
+      7
+    ],
+    "sheet": "art/D01-10.png"
+  }
+]

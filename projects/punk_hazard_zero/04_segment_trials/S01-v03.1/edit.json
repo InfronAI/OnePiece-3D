@@ -1,0 +1,80 @@
+{
+  "version": "3.1",
+  "segment": "S01",
+  "name": "S01 · 松手 · 最后一艘船",
+  "mode": "以第三次整段试拍 V03 为来源，局部调整四指动作时机。原声流直接复制。",
+  "source": {
+    "rel": "04_segment_trials/S01-v03/V03 · 可灵 4.5 · 480p · 贴舷与回礼.mp4",
+    "sha256": "214e917f8d1e1ae8520a0c3353b3f137ffb1ed1afb7f8852d38b0bc893b792c2",
+    "request": "04_segment_trials/S01-v03/request.json"
+  },
+  "tool": "FFmpeg",
+  "billed_usd": "0",
+  "edits": [
+    {
+      "range": "[587,611)",
+      "frame_basis": "zero_based_24fps",
+      "time_seconds": [
+        24.458333333333332,
+        25.458333333333332
+      ],
+      "type": "local temporal composite",
+      "source_frames_half_open": [
+        [
+          617,
+          632
+        ],
+        [
+          623,
+          626
+        ],
+        [
+          620,
+          623
+        ],
+        [
+          614,
+          617
+        ]
+      ],
+      "reason": "青雉说出“四天”时先露出了五根手指，让他抬手时已经收好拇指。"
+    }
+  ],
+  "output": {
+    "rel": "04_segment_trials/S01-v03.1/V03.1 · 贴舷与回礼 · 手势精修.mp4",
+    "sha256": "202e54d00e2d1bcf0c4c8e947631643769261f67aa84909972b3db570038d60f",
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 800,
+        "height": 448,
+        "r_frame_rate": "24/1",
+        "duration": "45.041667",
+        "nb_frames": "1081"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "45.022993",
+        "nb_frames": "1941"
+      }
+    ],
+    "format": {
+      "duration": "45.041667"
+    }
+  },
+  "checks": {
+    "frames": 1081,
+    "audio_copy": true,
+    "aac_sha256": "2251e3399a310951ee9d8c2beb982f33d9ac6b057881d2afab595408f87acbc4",
+    "max_other_frames_mean_luma_delta": 1.173,
+    "max_face_mean_luma_delta": 0.8708,
+    "max_hand_mean_luma_delta": 1.1325
+  }
+}

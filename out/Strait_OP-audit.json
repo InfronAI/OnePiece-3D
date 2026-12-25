@@ -1,0 +1,74 @@
+{
+  "master": {
+    "file": "Strait_OP_JP.mp4",
+    "bytes": 290772466,
+    "sha256": "20d79b2e0c59971a8528385eff09786c2a757388039cee485038083382395d87",
+    "codec": "h264",
+    "resolution": "1902x1080",
+    "fps": "60/1",
+    "frames": 4551,
+    "seconds": 75.85,
+    "audio_tracks": [
+      "日语 · 原片官方原声母带（子安武人 / 立木文彦）",
+      "原片配乐与音效 · 无对白",
+      "合成管弦乐与拟音 · 备查轨"
+    ],
+    "subtitles": [
+      "zho",
+      "jpn"
+    ],
+    "audio_official_dub": {
+      "LUFS": -14.8,
+      "LRA": 3.2,
+      "dBTP": -1.3
+    },
+    "aac_correlation": 0.99978,
+    "tail_black_max_luma": 0
+  },
+  "compact": {
+    "file": "Strait_OP_JP_HEVC.mp4",
+    "bytes": 176434776,
+    "sha256": "56c3263e8176027da1037be1bde5ac03d61972867adbb88629e2b022c727449e",
+    "codec": "hevc",
+    "resolution": "1902x1080",
+    "fps": "60/1",
+    "frames": 4551,
+    "seconds": 75.85,
+    "audio_tracks": [
+      "日语 · 原片官方原声母带（子安武人 / 立木文彦）",
+      "原片配乐与音效 · 无对白",
+      "合成管弦乐与拟音 · 备查轨"
+    ],
+    "subtitles": [
+      "zho",
+      "jpn"
+    ],
+    "audio_official_dub": {
+      "LUFS": -14.8,
+      "LRA": 3.2,
+      "dBTP": -1.3
+    },
+    "aac_correlation": 0.99978,
+    "tail_black_max_luma": 0
+  },
+  "audio": {
+    "v4_official_dub": {
+      "LUFS": -14.8,
+      "LRA": 3.2,
+      "dBTP": -1.4
+    },
+    "v4_ref_audio_mix": {
+      "LUFS": -20.9,
+      "LRA": 15.8,
+      "dBTP": -6.3
+    },
+    "v4_cast_only": {
+      "LUFS": -14.9,
+      "LRA": 10.0,
+      "dBTP": -1.4
+    },
+    "cues": 24,
+    "voiced_lines": 16,
+    "efforts": 8
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "name": "海军水兵",
+  "source": "K01 两人救一人",
+  "scenes": [
+    "D01",
+    "D02"
+  ],
+  "entries": [
+    {
+      "code": "M01",
+      "title": "歪帽新兵",
+      "group": "海军水兵",
+      "phase": "刚刚脱险",
+      "note": "歪白帽压住黑发，湿袖卷到肘上。他看着自己张开的手，嘴还停在那声「等一下」。",
+      "description": "歪白帽压住黑发，湿袖卷到肘上。他看着自己张开的手，嘴还停在那声「等一下」。",
+      "inputs": [
+        "06_panels/storyboard_v03_01/K01_D01_两人救一人.png"
+      ],
+      "input_sha256": [
+        "0769daad0b967d83282ca993cb6887cc6082aba0be2b6817f346bd5e557c985d"
+      ],
+      "refs": [
+        "K01"
+      ],
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "kind": "generated",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "params": {
+        "transparent_background": false
+      },
+      "prompt": "Make a NEW standalone still character casting portrait for a One Piece / Punk Hazard feature-film art department. Edit and re-compose the reference storyboard into a single clean, sharply drawn color character key visual of ONLY the ordinary unnamed ADULT enlisted Navy sailor. The input establishes the ink, cast shadow shapes, deck, color, and identity of the small role at bottom left. The sailor is the only subject. Completely remove both admirals, the rescue incident, fire, ice and any other figures. Honor this casting variation even if it changes his face. \nVISUAL LANGUAGE: unmistakable One Piece marine grunt, boldly caricatured oddball maritime face and graphic silhouette, not a conventional good-looking anime lead or a realistic military recruit. Strong variation of black nib weight, tapered broken contour accents, a few angular hatch marks, idiosyncratic ear and nose construction, simple black pupils and expansive whites of eyes. Two decisive hard-edged cel shadow values, bright cream whites against crisp deep blue, detailed hand-painted but subdued background. \nUNIFORM: basic White and blue Grand Line enlisted uniform with dark blue edge piping, blue sailor scarf knotted at the throat with two short tails, dark blue trousers, work belt. No cloak, no epaulettes, medals, sword, powers or admiral markings. On a baseball-style cap only, the authentic little blue/teal seagull insignia and the exact word \"MARINE\"; on a round sailor's cap just a solid blue band. \nPORTRAIT: vertical 3:4 crop from just above the hat to top of thighs. Eye-level three-quarter view, body and gaze turned a little toward viewer's LEFT, hat completely inside the image, RIGHT hand visible at image LEFT with all fingers clear. Hands anatomically readable with two arms in total. A rust-streaked steel ship rail passes behind him. Softly defocused turquoise water, one industrial harbor arch, morning sea breeze with tiny suspended drops in the low golden backlight. No grid, no typography outside costume, no card borders, no layout, no captions, no watermark, no title or speech bubble. One polished finished still.\nTHIS OPTION: Closely preserve the anonymous sailor's established silhouette from the bottom left of the input: an old fashioned round white brimless seaman's cap with a single royal blue band, just knocked askew. East Asian islander, sun-browned, a fan of three short black spikes protrudes from under his cap, expressive huge round eyes with tiny pupils, low ears, small nose and wide rectangular teeth. A slender, awkward twenty-year-old deck recruit, rolled white long sleeves as in the reference. Shock just left his face: the jaw hangs open on an interrupted breath. He holds his newly freed RIGHT wrist palm outward at shoulder height, fingers beginning to uncurl, droplets falling. A faint pink compression mark around the wrist, intact skin. His left hand is just resting low on the gunwale. Emotional hook: he can't quite believe he can still move his fingers.",
+      "original": "exec-38c9eeb8-9911-47c5-8f47-ba4d2052bbb3.png",
+      "completed": "2026-12-22T06:50:56+00:00",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c",
+      "output": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+      "status": "ready",
+      "board_order": 1,
+      "collection": "art_explorations/05/index.html",
+      "collection_title": "海军水兵"
+    },
+    {
+      "code": "M02",
+      "title": "雀斑号手",
+      "group": "海军水兵",
+      "phase": "扶正帽檐",
+      "note": "红发、雀斑、长鼻尖。先把帽檐从眼前抬起，才看清救他的是谁。",
+      "description": "红发、雀斑、长鼻尖。先把帽檐从眼前抬起，才看清救他的是谁。",
+      "inputs": [
+        "06_panels/storyboard_v03_01/K01_D01_两人救一人.png"
+      ],
+      "input_sha256": [
+        "0769daad0b967d83282ca993cb6887cc6082aba0be2b6817f346bd5e557c985d"
+      ],
+      "refs": [
+        "K01"
+      ],
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "kind": "generated",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "params": {
+        "transparent_background": false
+      },
+      "prompt": "Make a NEW standalone still character casting portrait for a One Piece / Punk Hazard feature-film art department. Edit and re-compose the reference storyboard into a single clean, sharply drawn color character key visual of ONLY the ordinary unnamed ADULT enlisted Navy sailor. The input establishes the ink, cast shadow shapes, deck, color, and identity of the small role at bottom left. The sailor is the only subject. Completely remove both admirals, the rescue incident, fire, ice and any other figures. Honor this casting variation even if it changes his face. \nVISUAL LANGUAGE: unmistakable One Piece marine grunt, boldly caricatured oddball maritime face and graphic silhouette, not a conventional good-looking anime lead or a realistic military recruit. Strong variation of black nib weight, tapered broken contour accents, a few angular hatch marks, idiosyncratic ear and nose construction, simple black pupils and expansive whites of eyes. Two decisive hard-edged cel shadow values, bright cream whites against crisp deep blue, detailed hand-painted but subdued background. \nUNIFORM: basic White and blue Grand Line enlisted uniform with dark blue edge piping, blue sailor scarf knotted at the throat with two short tails, dark blue trousers, work belt. No cloak, no epaulettes, medals, sword, powers or admiral markings. On a baseball-style cap only, the authentic little blue/teal seagull insignia and the exact word \"MARINE\"; on a round sailor's cap just a solid blue band. \nPORTRAIT: vertical 3:4 crop from just above the hat to top of thighs. Eye-level three-quarter view, body and gaze turned a little toward viewer's LEFT, hat completely inside the image, RIGHT hand visible at image LEFT with all fingers clear. Hands anatomically readable with two arms in total. A rust-streaked steel ship rail passes behind him. Softly defocused turquoise water, one industrial harbor arch, morning sea breeze with tiny suspended drops in the low golden backlight. No grid, no typography outside costume, no card borders, no layout, no captions, no watermark, no title or speech bubble. One polished finished still.\nTHIS OPTION: A gangly 21-year-old, fair skin toasted brown across the bridge of a striking long, sharply upturned wedge nose, six dark freckles on each cheek, two buck teeth, enormous round ears, spiky russet crew cut. Lean long neck, twiggy elbows, exaggerated elastic cheek muscles, big worried oval eyes well apart, high semicircle eyebrows. His weathered white blue-brimmed Marine baseball cap is tilted forward. Show a sharp head turn to his left just as he hears his name called. He grabs his cap bill with his RIGHT thumb and forefinger as a gust lifts it. Mouth makes a small amazed O. The tail of his knotted blue neckerchief lashes horizontal, a tiny brass boatswain whistle is tucked beside the knot. A memorable, immediately sympathetic gawky rank-and-file silhouette.",
+      "original": "exec-215e3d77-f5bf-4a00-9fb1-5bc6123075d6.png",
+      "completed": "2026-12-22T06:50:09+00:00",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "ef20c65bd2aa8de2aad832a4aafa81584ecae0dd9d0be0134945208a6e20a7f7",
+      "output": "canvas_media/PH_art05_M02_雀斑号手_人物造型.png",
+      "status": "ready",
+      "board_order": 2,
+      "collection": "art_explorations/05/index.html",
+      "collection_title": "海军水兵"
+    },
+    {
+      "code": "M03",
+      "title": "断眉缆手",
+      "group": "海军水兵",
+      "phase": "故作镇定",
+      "note": "粗眉方下巴，左手还握着断绳。抬起右手，看到腕上绳印，硬挤出一个笑。",
+      "description": "粗眉方下巴，左手还握着断绳。抬起右手，看到腕上绳印，硬挤出一个笑。",
+      "inputs": [
+        "06_panels/storyboard_v03_01/K01_D01_两人救一人.png"
+      ],
+      "input_sha256": [
+        "0769daad0b967d83282ca993cb6887cc6082aba0be2b6817f346bd5e557c985d"
+      ],
+      "refs": [
+        "K01"
+      ],
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "kind": "generated",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "params": {
+        "transparent_background": false
+      },
+      "prompt": "Make a NEW standalone still character casting portrait for a One Piece / Punk Hazard feature-film art department. Edit and re-compose the reference storyboard into a single clean, sharply drawn color character key visual of ONLY the ordinary unnamed ADULT enlisted Navy sailor. The input establishes the ink, cast shadow shapes, deck, color, and identity of the small role at bottom left. The sailor is the only subject. Completely remove both admirals, the rescue incident, fire, ice and any other figures. Honor this casting variation even if it changes his face. \nVISUAL LANGUAGE: unmistakable One Piece marine grunt, boldly caricatured oddball maritime face and graphic silhouette, not a conventional good-looking anime lead or a realistic military recruit. Strong variation of black nib weight, tapered broken contour accents, a few angular hatch marks, idiosyncratic ear and nose construction, simple black pupils and expansive whites of eyes. Two decisive hard-edged cel shadow values, bright cream whites against crisp deep blue, detailed hand-painted but subdued background. \nUNIFORM: basic White and blue Grand Line enlisted uniform with dark blue edge piping, blue sailor scarf knotted at the throat with two short tails, dark blue trousers, work belt. No cloak, no epaulettes, medals, sword, powers or admiral markings. On a baseball-style cap only, the authentic little blue/teal seagull insignia and the exact word \"MARINE\"; on a round sailor's cap just a solid blue band. \nPORTRAIT: vertical 3:4 crop from just above the hat to top of thighs. Eye-level three-quarter view, body and gaze turned a little toward viewer's LEFT, hat completely inside the image, RIGHT hand visible at image LEFT with all fingers clear. Hands anatomically readable with two arms in total. A rust-streaked steel ship rail passes behind him. Softly defocused turquoise water, one industrial harbor arch, morning sea breeze with tiny suspended drops in the low golden backlight. No grid, no typography outside costume, no card borders, no layout, no captions, no watermark, no title or speech bubble. One polished finished still.\nTHIS OPTION: A sturdy barrel-chested 25-year-old junior deck hand, no rank, muscular forearms from years hauling lines. Very wide square chin, low broad flat nose, little close-set black eyes under an enormous thick straight black brow with a clean single gap over the left eye. Short midnight-blue bristle cut. His humble round white blue-banded sailor's cap sits high on his broad head. Sleeveless Marine shirt. His huge right hand is held open at chest level as he inspects the slightly pink impression left by a rope on his bare right wrist. Relief creeps into an involuntary crooked grin, even as his brow fights to stay stern. His left hand grips one short thick end of hemp below the waist, away from the palm. Work-worn not glamorous, slightly ridiculous heroic proportions. A quiet giant among background sailors.",
+      "original": "exec-8884cfce-27dd-4010-b4e6-1c2bbb5d2dc3.png",
+      "completed": "2026-12-22T06:51:49+00:00",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "0690e1ffa2772a2781ddadc70d86777d0b5c70bfe5e74a9582ac390dfa3c3cc3",
+      "output": "canvas_media/PH_art05_M03_断眉缆手_人物造型.png",
+      "status": "ready",
+      "board_order": 3,
+      "collection": "art_explorations/05/index.html",
+      "collection_title": "海军水兵"
+    },
+    {
+      "code": "M04",
+      "title": "海风卷毛",
+      "group": "海军水兵",
+      "phase": "笑着敬礼",
+      "note": "卷发从圆帽下钻出来。眼里还带着惊，嘴角先咧开了，敬礼的手却很稳。",
+      "description": "卷发从圆帽下钻出来。眼里还带着惊，嘴角先咧开了，敬礼的手却很稳。",
+      "inputs": [
+        "06_panels/storyboard_v03_01/K01_D01_两人救一人.png"
+      ],
+      "input_sha256": [
+        "0769daad0b967d83282ca993cb6887cc6082aba0be2b6817f346bd5e557c985d"
+      ],
+      "refs": [
+        "K01"
+      ],
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "kind": "generated",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "params": {
+        "transparent_background": false
+      },
+      "prompt": "Make a NEW standalone still character casting portrait for a One Piece / Punk Hazard feature-film art department. Edit and re-compose the reference storyboard into a single clean, sharply drawn color character key visual of ONLY the ordinary unnamed ADULT enlisted Navy sailor. The input establishes the ink, cast shadow shapes, deck, color, and identity of the small role at bottom left. The sailor is the only subject. Completely remove both admirals, the rescue incident, fire, ice and any other figures. Honor this casting variation even if it changes his face. \nVISUAL LANGUAGE: unmistakable One Piece marine grunt, boldly caricatured oddball maritime face and graphic silhouette, not a conventional good-looking anime lead or a realistic military recruit. Strong variation of black nib weight, tapered broken contour accents, a few angular hatch marks, idiosyncratic ear and nose construction, simple black pupils and expansive whites of eyes. Two decisive hard-edged cel shadow values, bright cream whites against crisp deep blue, detailed hand-painted but subdued background. \nUNIFORM: basic White and blue Grand Line enlisted uniform with dark blue edge piping, blue sailor scarf knotted at the throat with two short tails, dark blue trousers, work belt. No cloak, no epaulettes, medals, sword, powers or admiral markings. On a baseball-style cap only, the authentic little blue/teal seagull insignia and the exact word \"MARINE\"; on a round sailor's cap just a solid blue band. \nPORTRAIT: vertical 3:4 crop from just above the hat to top of thighs. Eye-level three-quarter view, body and gaze turned a little toward viewer's LEFT, hat completely inside the image, RIGHT hand visible at image LEFT with all fingers clear. Hands anatomically readable with two arms in total. A rust-streaked steel ship rail passes behind him. Softly defocused turquoise water, one industrial harbor arch, morning sea breeze with tiny suspended drops in the low golden backlight. No grid, no typography outside costume, no card borders, no layout, no captions, no watermark, no title or speech bubble. One polished finished still.\nTHIS OPTION: A 22-year-old Black islander able seaman, dark umber skin with rich bounced turquoise light, a compact crown of tight black curls escaping at his temples, wiry narrow shoulders, very long lithe forearms, broad rounded nose, two tiny round expressive black pupils and a broad uneven infectious toothy smile half held back. Short white soft sailor cap with a navy horizontal band sits crookedly on the curls. Sleeveless white rank-and-file shirt and fluttering cobalt scarf. His right hand meets the edge of his hat in a textbook straight five-finger salute despite a trembling thumb. Body tilted slightly forward against a gust, glistening eyes turning towards someone on the pier. He wants to thank them without crying. Strong rubbery ink silhouette and amber edge light.",
+      "original": "exec-b4335f8d-c208-4a81-9a20-323aacb08e8e.png",
+      "completed": "2026-12-22T06:52:14+00:00",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "9cd66c0ca7e75ef8894acbee1942b50fd311e7da7429b76677e7a9b616131355",
+      "output": "canvas_media/PH_art05_M04_海风卷毛_人物造型.png",
+      "status": "ready",
+      "board_order": 4,
+      "collection": "art_explorations/05/index.html",
+      "collection_title": "海军水兵"
+    },
+    {
+      "code": "M05",
+      "title": "歪镜文书",
+      "group": "海军水兵",
+      "phase": "手指试力",
+      "note": "细长脖子，怀里夹着旧册子。用刚能动的手指把圆眼镜推回去，掩住慌张。",
+      "description": "细长脖子，怀里夹着旧册子。用刚能动的手指把圆眼镜推回去，掩住慌张。",
+      "inputs": [
+        "06_panels/storyboard_v03_01/K01_D01_两人救一人.png"
+      ],
+      "input_sha256": [
+        "0769daad0b967d83282ca993cb6887cc6082aba0be2b6817f346bd5e557c985d"
+      ],
+      "refs": [
+        "K01"
+      ],
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "kind": "generated",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "params": {
+        "transparent_background": false
+      },
+      "prompt": "Make a NEW standalone still character casting portrait for a One Piece / Punk Hazard feature-film art department. Edit and re-compose the reference storyboard into a single clean, sharply drawn color character key visual of ONLY the ordinary unnamed ADULT enlisted Navy sailor. The input establishes the ink, cast shadow shapes, deck, color, and identity of the small role at bottom left. The sailor is the only subject. Completely remove both admirals, the rescue incident, fire, ice and any other figures. Honor this casting variation even if it changes his face. \nVISUAL LANGUAGE: unmistakable One Piece marine grunt, boldly caricatured oddball maritime face and graphic silhouette, not a conventional good-looking anime lead or a realistic military recruit. Strong variation of black nib weight, tapered broken contour accents, a few angular hatch marks, idiosyncratic ear and nose construction, simple black pupils and expansive whites of eyes. Two decisive hard-edged cel shadow values, bright cream whites against crisp deep blue, detailed hand-painted but subdued background. \nUNIFORM: basic White and blue Grand Line enlisted uniform with dark blue edge piping, blue sailor scarf knotted at the throat with two short tails, dark blue trousers, work belt. No cloak, no epaulettes, medals, sword, powers or admiral markings. On a baseball-style cap only, the authentic little blue/teal seagull insignia and the exact word \"MARINE\"; on a round sailor's cap just a solid blue band. \nPORTRAIT: vertical 3:4 crop from just above the hat to top of thighs. Eye-level three-quarter view, body and gaze turned a little toward viewer's LEFT, hat completely inside the image, RIGHT hand visible at image LEFT with all fingers clear. Hands anatomically readable with two arms in total. A rust-streaked steel ship rail passes behind him. Softly defocused turquoise water, one industrial harbor arch, morning sea breeze with tiny suspended drops in the low golden backlight. No grid, no typography outside costume, no card borders, no layout, no captions, no watermark, no title or speech bubble. One polished finished still.\nTHIS OPTION: A 23-year-old lean young purser-assistant with pale olive skin, narrow pear-shaped skull, very high sloping forehead, abruptly tapered tiny chin, round rimmed brass spectacles comically tipped to one side, eyes clearly visible even through lenses. Shaved black steep temple undercut with two thin black tufts behind ears, sky blue billed white Marine cap. A truly odd little accountant of the seas, almost all neck and elbows, very earnest. Brow pinched over one lens, upper teeth catching bottom lip. Uses his newly freed right index finger to slide the little glasses bridge up his nose while his left elbow holds a small battered bottle green ledger against his side. Two rolled white sleeves, simple thin neckerchief, no officer's coat. His rumpled look is trying to become a formal posture.",
+      "original": "exec-33896b08-c56d-498c-bec5-f6cb74a65608.png",
+      "completed": "2026-12-22T06:52:47+00:00",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "c7c07a39d8f25ee20dc01e4acd132a6c57dad252e0362c0f2319f9e1e1a32bf4",
+      "output": "canvas_media/PH_art05_M05_歪镜文书_人物造型.png",
+      "status": "ready",
+      "board_order": 5,
+      "collection": "art_explorations/05/index.html",
+      "collection_title": "海军水兵"
+    },
+    {
+      "code": "M06",
+      "title": "迎风敬礼",
+      "group": "海军水兵",
+      "phase": "忍泪敬礼",
+      "note": "宽肩圆脸，帽檐下露出金发。牙咬得很紧，眼泪已经滚下来，手还举得笔直。",
+      "description": "宽肩圆脸，帽檐下露出金发。牙咬得很紧，眼泪已经滚下来，手还举得笔直。",
+      "inputs": [
+        "06_panels/storyboard_v03_01/K01_D01_两人救一人.png"
+      ],
+      "input_sha256": [
+        "0769daad0b967d83282ca993cb6887cc6082aba0be2b6817f346bd5e557c985d"
+      ],
+      "refs": [
+        "K01"
+      ],
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "kind": "generated",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "params": {
+        "transparent_background": false
+      },
+      "prompt": "Make a NEW standalone still character casting portrait for a One Piece / Punk Hazard feature-film art department. Edit and re-compose the reference storyboard into a single clean, sharply drawn color character key visual of ONLY the ordinary unnamed ADULT enlisted Navy sailor. The input establishes the ink, cast shadow shapes, deck, color, and identity of the small role at bottom left. The sailor is the only subject. Completely remove both admirals, the rescue incident, fire, ice and any other figures. Honor this casting variation even if it changes his face. \nVISUAL LANGUAGE: unmistakable One Piece marine grunt, boldly caricatured oddball maritime face and graphic silhouette, not a conventional good-looking anime lead or a realistic military recruit. Strong variation of black nib weight, tapered broken contour accents, a few angular hatch marks, idiosyncratic ear and nose construction, simple black pupils and expansive whites of eyes. Two decisive hard-edged cel shadow values, bright cream whites against crisp deep blue, detailed hand-painted but subdued background. \nUNIFORM: basic White and blue Grand Line enlisted uniform with dark blue edge piping, blue sailor scarf knotted at the throat with two short tails, dark blue trousers, work belt. No cloak, no epaulettes, medals, sword, powers or admiral markings. On a baseball-style cap only, the authentic little blue/teal seagull insignia and the exact word \"MARINE\"; on a round sailor's cap just a solid blue band. \nPORTRAIT: vertical 3:4 crop from just above the hat to top of thighs. Eye-level three-quarter view, body and gaze turned a little toward viewer's LEFT, hat completely inside the image, RIGHT hand visible at image LEFT with all fingers clear. Hands anatomically readable with two arms in total. A rust-streaked steel ship rail passes behind him. Softly defocused turquoise water, one industrial harbor arch, morning sea breeze with tiny suspended drops in the low golden backlight. No grid, no typography outside costume, no card borders, no layout, no captions, no watermark, no title or speech bubble. One polished finished still.\nTHIS OPTION: A compact, round apple-faced, thick-waisted 22-year-old dock conscript. Sun-warm honey skin. Cropped sandy straw-blond hair, two black dot eyes now intensely focused under high expressive eyebrows, one big round button nose, small ears poking out, huge cheeks, one tiny dimple. A cheap standard issue blue-brimmed white cap sitting unusually low. He has bitten down on a trembling smile and swallowed hard. Shoulders almost up to his ears, chin tucked and torso bolt upright, RIGHT fingertips rigid and flat at the brim in a profoundly serious slightly-too-perfect salute to the two men on the pier. His other arm hangs straight, fingers curled against a trouser seam. One small tear on a round cheek. Inflated cartoony marine silhouette, ordinary, sincere, and instantly memorable in close-up.",
+      "original": "exec-0d37cdae-fd11-4dfc-a818-aa6c9a12c649.png",
+      "completed": "2026-12-22T06:52:39+00:00",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "1fdc695880917decc26abaf4850cf2f1dfbfeb5dad84bcb3b0a6709b5c659188",
+      "output": "canvas_media/PH_art05_M06_迎风敬礼_人物造型.png",
+      "status": "ready",
+      "board_order": 6,
+      "collection": "art_explorations/05/index.html",
+      "collection_title": "海军水兵"
+    }
+  ]
+}

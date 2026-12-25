@@ -1,0 +1,42 @@
+{
+  "name": "ph-v12-p40-s33-oss_ltx25_director",
+  "segment": "S33",
+  "scene": "D17",
+  "family": "方案 B · Lightricks LTX-2.5 22B Uncensored Director AV",
+  "label": "方案B · LTX-2.5 22B 无审查双镜导演+原生音效 (448p)",
+  "model": "lightricks/LTX-2.5-22B-Director-Gemma4-Heretic-AV",
+  "payload_local": {
+    "platform": "RunPod Serverless (RTX PRO 6000 Blackwell 96GB · Scale-to-Zero)",
+    "endpoint_id": "eldkwbnucop6p5",
+    "repo": "huchukato/runpod-ltx-25",
+    "workflow": "LTX25-Director.json",
+    "text_encoder": "Gemma-4-12B-Uncensored-Heretic",
+    "width": 768,
+    "height": 448,
+    "seconds": 10,
+    "segment_seconds": "5,5",
+    "fps": 24,
+    "upscale": false,
+    "rife": false,
+    "images": [
+      "inputs/img1_opening.jpg",
+      "inputs/img5_beat2.jpg"
+    ]
+  },
+  "result": {
+    "status": "completed",
+    "cost": "0.56",
+    "file": "S33-OSS-07-LTX2.5-22B-Director-AV-480p.mp4",
+    "sha256": "6bc21ef2656c503121d3ea1dc91293f84b2962dd9b79182c8feefd1086883d80",
+    "stream": {
+      "codec_name": "h264",
+      "width": 768,
+      "height": 448,
+      "r_frame_rate": "24/1",
+      "duration": "10.041667",
+      "nb_frames": "241",
+      "audio": true,
+      "audio_issue": ""
+    }
+  }
+}

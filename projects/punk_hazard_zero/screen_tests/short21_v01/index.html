@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>外港 · 开场 30 秒｜十日决斗</title>
+<style>
+:root{color-scheme:dark;--base:#0c1016;--text:#f1f4f5;--mute:#9daebc;--sea:#92dfd6;--amber:#efc387;--line:#293540;--tray:#151c26;--active:#1c373c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;padding:0 clamp(16px,3vw,62px) 32px;max-width:1880px;margin-inline:auto}
+h1,h2,h3,p{margin:0}a{color:#c5d2dd;text-decoration:none}a:hover{color:var(--sea)}
+button,a,input,select{outline-offset:3px}button,select{font:inherit;cursor:pointer;background:transparent;border:1px solid #33424f;border-radius:6px;color:#dde5ec;padding:5px 10px;line-height:1.55}button:hover,select:hover{background:#20303e;color:#fff}button:disabled{opacity:.6;cursor:default}
+select{background:var(--base)}
+.row,.line,header,nav,.control{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}header{min-height:61px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}header span{color:#7e91a1}header strong{letter-spacing:1px}nav{gap:22px}
+.head{margin:20px 0 16px}h1{font-size:clamp(23px,2vw,34px);font-weight:650;line-height:1.3;letter-spacing:.035em}h1 span{font-size:.63em;font-weight:400;margin-left:15px;color:var(--mute)}.head small{color:var(--mute);font-size:14px}#start{background:var(--sea);border:1px solid var(--sea);color:#072321;font-weight:600;padding:8px 18px;border-radius:7px}#start:hover{background:#b0f8f1}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(274px,23vw,376px);gap:24px}
+.stage{min-width:0}
+video{display:block;width:100%;height:auto;max-height:62vh;aspect-ratio:16/9;object-fit:contain;background:#04070a;border-radius:9px;overflow:hidden}
+aside{background:var(--tray);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-height:0}
+aside h2{font-size:16px}aside .line{padding:13px 17px 12px}aside nav{gap:0;border-block:1px solid var(--line)}aside nav button{border:0;border-radius:0;flex:1;padding:11px 1px;font-size:14px}aside nav button[aria-pressed=true]{color:var(--sea);background:#16272f;box-shadow:inset 0 -2px var(--sea)}
+#list{flex:1;height:0;scrollbar-width:thin;overflow-y:auto;overscroll-behavior:contain;padding:6px}
+#list button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid transparent;padding:7px;border-radius:7px}
+#list img{aspect-ratio:16/9;width:36%;border-radius:4px;object-fit:cover;background:#070e15}
+#list b{display:block;font-size:14px;font-weight:520;letter-spacing:.015em}
+#list button[aria-current=true]{background:var(--active);border-color:#39686c;color:var(--sea)}
+#list small,.code,time{font:500 13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mute)}
+#list small{display:block;margin-top:4px;font-size:12px}#list span{min-width:0}
+.track{display:flex;gap:2px;user-select:none;padding:13px 0 10px}
+.track button{position:relative;background:#2e4e55;min-width:0;padding:0;overflow:hidden;height:21px;border-radius:3px;border:0}
+.track button:nth-child(n+13){background:#584832}.track button:nth-child(13){margin-left:4px}.track button:hover{filter:brightness(1.5)}.track button i{position:absolute;inset:0;transform-origin:left;background:var(--sea)}.track button:nth-child(n+13) i{background:var(--amber)}.track [aria-current=true]{outline:1px solid #fff;outline-offset:1px}
+.control{justify-content:space-between;gap:8px;font-size:14px}.control .row{gap:7px}.control button[aria-pressed=true]{color:var(--sea);border-color:#488480;background:#163337}
+.focus{margin-top:15px;border-top:1px solid var(--line);padding-top:14px}h3{font-size:18px}.focus .code{color:var(--sea);margin-right:8px}p{color:#c3d1dc;line-height:1.75;margin-top:7px}.focus p{min-height:3.5em}details{margin-top:17px;border-top:1px solid var(--line);color:#b8c5cf}summary{cursor:pointer;padding:14px 0}details .ref{display:flex;gap:12px;flex-wrap:wrap}details img{width:175px;display:block;margin-top:4px;border-radius:6px}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.66;color:#c3d1dc;background:var(--tray);padding:14px 20px;border-radius:8px;font-family:inherit}footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--mute)}#error{color:#ffc980}
+@media(min-width:991px){aside{contain:size;align-self:stretch}#list{min-height:0;flex:1 1 0}}
+@media(max-width:990px){main{grid-template-columns:1fr;gap:16px}.focus p{min-height:0}aside{height:auto}#list{display:flex;flex:none;height:auto;overflow-x:auto;padding:8px}#list button{display:block;min-width:147px}#list img{width:100%;margin-bottom:4px}aside nav button{padding:7px}aside .line{padding:9px 14px}header,nav{gap:10px}header{font-size:13px}.head{margin:14px 0}.head small{display:none}h1 span{margin-left:9px}.control{font-size:13px}}
+@media(max-width:580px){body{padding-inline:12px}h1 span{display:none}h1{font-size:22px}.track button{height:14px}.track{padding:10px 0}#start{font-size:14px;padding:7px 12px}.control button{padding:4px 8px}main{gap:9px}p{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="row"><strong>十日决斗</strong><span> / </span>庞克哈萨德 · 第一日清晨</div><nav><a href="../short21_v02/index.html" style="color:#92dfd6">看精修 V02 ↗</a><a href="../d01_ab_v01/index.html">前 5 秒 A/B 对照</a><a href="/?project=punk_hazard_zero&amp;step=short_shots&amp;clip=D01-01">返回短镜拆解 ↗</a></nav></header>
+<div class="head line"><h1>外港救援<span>开场 30 秒</span></h1><div class="row"><small>日语试配　·　中文字幕　·　24 fps</small><button id="start">▶　播放全片</button></div></div>
+<main>
+<div class="stage">
+<video id="film" controls playsinline preload="auto" poster="poster.jpg" src="preview.mp4" aria-label="外港救援 30 秒连剪"></video>
+<div class="track" id="track" role="group" aria-label="短镜时间线"></div>
+<div class="control">
+<div class="row"><button id="prev" title="方向键左" aria-label="前一帧">−1 帧</button><button id="next" title="方向键右" aria-label="后一帧">+1 帧</button><time id="clock">00:00:00 / 00:30:00</time></div>
+<div class="row"><button id="loop" aria-pressed="false">循环本镜</button><select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option></select><button id="subs" aria-pressed="true">中文字幕</button></div>
+</div>
+<section class="focus"><div class="line"><h3><span id="clip" class="code"></span><span id="name"></span></h3><span class="code" id="duration"></span></div><p id="action"></p></section>
+</div>
+<aside><div class="line"><h2>短镜拆解</h2><span id="number" class="code">01 / 21</span></div>
+<nav><button id="one">松手　00:00</button><button id="two">离港　00:16</button></nav>
+<div id="list"></div>
+</aside>
+</main>
+<p id="error" role="alert"></p>
+<details id="record"><summary>查看当前短镜的剧本、输入图和生成提示词</summary><div id="sources"></div></details>
+<footer class="line"><div id="bill"></div><nav><a download="外港救援-30s-中文字幕.mp4" href="preview.mp4">下载字幕版</a><a download="外港救援-30s-无字幕.mp4" href="clean.mp4">下载无字幕版</a><a download href="zh.srt">中文字幕文件</a><a href="../short10_v01/index.html">早期 10 镜预演</a></nav></footer>
+<script src="review.js"></script>
+</body></html>

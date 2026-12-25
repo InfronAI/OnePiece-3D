@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水兵造型核对 · Seedance 2.5｜十日决斗</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1016;--fg:#f4f6f9;--sub:#a6b6c5;--mint:#8ce2d6;--warm:#f1c38e;--line:#2a3742;--panel:#151e28;--accent:#153337}
+*{box-sizing:border-box}body{margin:auto;max-width:1740px;padding:0 clamp(14px,3.4vw,62px) 42px;background:var(--bg);font:15px/1.62 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--fg);font-variant-numeric:tabular-nums}
+header,nav,.line,.row,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.line,footer{justify-content:space-between}header{min-height:56px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--sub)}nav{gap:22px}header b{color:var(--fg);letter-spacing:.06em}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2vw,32px);font-weight:630;line-height:1.35}h2{font-weight:550;font-size:18px}h3{font-weight:520;font-size:15px}p{color:var(--sub)}a{text-decoration:none;color:#c8d6e5}a:hover,summary:hover,.accent{color:var(--mint)}
+button,select{font:inherit;font-size:14px;cursor:pointer;border:1px solid #384857;background:var(--bg);border-radius:6px;color:var(--fg);padding:5px 12px}button:hover,select:hover{background:#233846}button[aria-pressed=true],.play{background:var(--accent);border-color:#397370;color:var(--mint)}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.headline{padding:18px 0 14px}.headline p{font-size:14px;margin-top:4px}.warn{color:var(--warm)}.small,small{font-size:13px;font-weight:400;color:var(--sub)}
+main{display:grid;grid-template-columns:minmax(215px,22%) minmax(0,1fr);gap:20px}
+aside{padding:14px 15px;border-radius:11px;background:var(--panel);border:1px solid var(--line);align-self:start}
+aside p{font-size:14px;margin-top:9px}aside img{display:block;width:100%;object-fit:contain;aspect-ratio:3/4;max-height:43vh;border-radius:5px;margin-top:10px}
+.stage{min-width:0}video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:56vh;background:#05080b;border-radius:9px;object-fit:contain}
+#ctrl{margin:11px 0 0}#clock{color:var(--sub);font:500 13px ui-monospace,Menlo,monospace}
+#marks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:12px 0 7px}
+#marks button{background:var(--panel);text-align:left;padding:0 0 5px 0;border-color:var(--line);overflow:hidden}
+#marks button:hover,#marks button[aria-current=true]{border-color:#82d8c9;color:var(--mint);background:var(--accent)}
+#marks img{display:block;width:100%;height:clamp(60px,6vw,99px);object-fit:contain;background:#080b10;margin-bottom:5px}
+#marks span{padding:0 8px;display:flex;gap:4px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#marks time{font-size:12px;color:var(--sub)}
+#notes{margin:13px 0;padding:13px 17px;border-left:3px solid #518d87;background:#111b23;border-radius:0 8px 8px 0}#notes:empty{display:none}
+#notes p{color:#d5e0e9}#notes p+p{margin-top:4px}.report{border-top:1px solid var(--line);padding:17px 0 9px;margin-top:18px}
+details{border-bottom:1px solid var(--line)}summary{display:grid;grid-template-columns:minmax(220px,1.15fr) minmax(160px,1fr) minmax(190px,1.3fr) auto;gap:12px;padding:15px 4px;cursor:pointer;align-items:center}
+summary::-webkit-details-marker{display:none}summary::after{content:'查看输入  ＋';font-size:13px;color:var(--mint)}details[open] summary::after{content:'收起  －'}
+.box{display:flex;gap:22px;align-items:center;flex-wrap:wrap;padding-bottom:12px}
+.images{display:flex;flex-wrap:wrap;gap:14px}.images a{font-size:13px}.images img{height:100px;width:auto;display:block;border-radius:5px;margin-bottom:4px}
+.params{flex:1;min-width:min(350px,100%);overflow-wrap:anywhere}.params p{font-size:14px}.params .row{gap:16px;margin-top:8px;font-size:14px}
+pre{margin:5px 0 13px;font:inherit;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--panel);border-radius:7px;padding:17px;color:#d0dce6}
+footer{padding:16px 0;font-size:13px;color:var(--sub)}#err{color:var(--warm)}
+[hidden]{display:none!important}
+@media(max-width:980px){main{grid-template-columns:1fr;gap:12px}aside{display:grid;grid-template-columns:72px 1fr;grid-template-rows:auto 1fr;gap:4px 12px;padding:10px 12px}aside>a{grid-column:1;grid-row:1/3}aside img{margin:0}aside p{margin:0}summary{grid-template-columns:1fr 1fr}.images img{height:78px}.row,nav{gap:8px}.headline{gap:10px}}
+@media(max-width:570px){body{font-size:14px}header{font-size:13px}.headline{padding-block:13px}button,select{font-size:13px;padding:5px 8px}#marks{overflow-x:auto;display:flex}#marks button{min-width:118px}#marks span{font-size:12px;padding-inline:5px}#marks img{height:65px}summary{grid-template-columns:1fr;gap:3px}summary::after{text-align:right}.images{gap:7px}.images img{height:59px}aside p{font-size:13px}}
+#portrait .images img{height:78px}#portrait .box{gap:18px}#portrait .params{min-width:min(395px,100%)}#portrait summary{font-size:14px}@media(max-width:660px){#portrait .images img{height:55px}}
+</style>
+</head>
+<body>
+<header><div class="row"><b>十日决斗</b><span>/</span>庞克哈萨德 · 外港救援</div><nav><a href="../opening30_ab_v02/index.html">可灵 4.5 整段直出</a><a href="/?project=punk_hazard_zero&amp;step=short_shots&amp;clip=D01-01">短镜拆解 ↗</a></nav></header>
+<div class="line headline"><div><h1 id="title">水兵造型核对</h1><p id="lead">Seedance 2.5 · 读取项目试拍记录</p></div><div class="row" id="modes"></div></div>
+<p id="err" role="alert"></p>
+<main>
+<aside><div class="line"><h2>M01 · 歪帽新兵</h2><small class="accent">原图 ↗</small></div>
+<a id="ref" target="_blank" rel="noopener"><img id="refImg" alt="第九版美术参考中已确认的歪帽新兵"></a>
+<div><p>黑色短碎发，窄下巴，左眼下方没有疤。歪戴的白色水兵帽只有一圈蓝带，白袖卷到肘上。</p><p class="small" id="sourceNote"></p></div></aside>
+<section class="stage">
+<video id="film" controls preload="auto" playsinline></video>
+<div class="line" id="ctrl"><div class="row"><button class="play" id="play">从头播放</button><button id="prev" aria-label="前一帧">−1 帧</button><button id="next" aria-label="后一帧">+1 帧</button><time id="clock"></time></div><div class="row"><select id="rate" aria-label="速度"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1× 原速</option></select><button id="full">全屏</button><a id="save" class="accent" download>下载原片 ↓</a></div></div>
+<div id="marks"></div><p class="small" id="format"></p>
+</section>
+</main>
+<section id="notes"></section>
+<div class="line report" id="log"><h2>Seedance 2.5 试拍记录</h2><p class="small" id="bills"></p></div>
+<div id="records"></div>
+<footer><span>美术参考 V09 · 剧本 V06 · D01《松手》与 D02《最后一艘船》</span><a download href="result.json">下载本轮校验记录 ↓</a></footer>
+<script src="review.js?v=4"></script>
+</body>
+</html>

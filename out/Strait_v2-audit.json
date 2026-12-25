@@ -1,0 +1,70 @@
+[
+  {
+    "file": "Strait_JP_v2.mp4",
+    "sha256": "73d13dc6250f5b2e5c235d4e71b97543cbec8156bb8b1e4ef78b38b454aa71cb",
+    "bytes": 311830336,
+    "source": "Strait_anime.mp4",
+    "video_packets": "SHA256=b665c0ea8799877403b37e4cb4dac647d128bd7dda28e1b704759949e83b1562",
+    "frames": 4551,
+    "fps": 60,
+    "seconds": 75.85,
+    "languages": [
+      "ja",
+      "ja",
+      "zxx"
+    ],
+    "audio_samples": 3640800,
+    "rate": 48000,
+    "correlations": [
+      0.999654,
+      0.999622,
+      0.999366
+    ],
+    "minimum_cue_corr": 0.998762,
+    "master": {
+      "LUFS": -14.0,
+      "LRA": 3.5,
+      "dBTP": -1.5
+    },
+    "cues": 17,
+    "efforts": 7,
+    "subtitles": [
+      "zh",
+      "ja"
+    ]
+  },
+  {
+    "file": "Strait_JP_v2_HEVC.mp4",
+    "sha256": "6f7e488698ebf2c1aa8dd070e25030bea2960729f338e8fff15158277ed0e678",
+    "bytes": 53325056,
+    "source": "Strait_HEVC.mp4",
+    "video_packets": "SHA256=bfdc3a3b676857c13b30fc3b3ca648267f79c9e78f0aebc6f69a84e1487d2bde",
+    "frames": 4551,
+    "fps": 60,
+    "seconds": 75.85,
+    "languages": [
+      "ja",
+      "ja",
+      "zxx"
+    ],
+    "audio_samples": 3640800,
+    "rate": 48000,
+    "correlations": [
+      0.999654,
+      0.999622,
+      0.999366
+    ],
+    "minimum_cue_corr": 0.998762,
+    "master": {
+      "LUFS": -14.0,
+      "LRA": 3.5,
+      "dBTP": -1.5
+    },
+    "cues": 17,
+    "efforts": 7,
+    "subtitles": [
+      "zh",
+      "ja"
+    ]
+  }
+]

@@ -1,0 +1,1905 @@
+{
+  "nodes": [
+    {
+      "kind": "image",
+      "id": "5410d1e4a5e94c70a8a756e12e1b458c",
+      "title": "R2 刀锋掠过",
+      "text": "刀锋横过侧脸，薄冰的亮边和眼神形成两条斜线。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+      "x": 7600,
+      "y": -626.2310240255534,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "9ee8ae20bd38422bafb6d32f6ed12ad9",
+      "title": "S2 岩拳将落",
+      "text": "看熔岩拳绕过肩头的弧线，和支地的另一只手怎样呼应。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+      "x": 7980,
+      "y": -626.2310240255534,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "262b7445e3534d348d507791745fca7e",
+      "title": "T2 跨海研究所",
+      "text": "用低机位对照码头的尺度、遮挡和可供交手的位置。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+      "x": 8360,
+      "y": -626.2310240255534,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "37d46594acec4510a383f85fff0ef784",
+      "title": "U2 背向而过",
+      "text": "错身时两张脸朝向相反，冰刀与熔岩划出交错的轨迹。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+      "x": 8740,
+      "y": -626.2310240255534,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "685630821321474aa17bcbd1d97caf4c",
+      "title": "V2 冰焰咬合",
+      "text": "把动作压成一道窄缝，看冰刃和暗红拳面怎样相撞。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+      "x": 7600,
+      "y": -306.23102402555344,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "80602fdc59994ee89bb6edee47827fce",
+      "title": "W2 十日后的白昼",
+      "text": "用浪花和两件空披风收尾，试试强日光下的寂静。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+      "x": 7980,
+      "y": -306.23102402555344,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "46c4b0e9eccf4d88940c556f2c7d52dd",
+      "title": "M01 歪帽新兵",
+      "text": "歪白帽压住黑发，湿袖卷到肘上。他看着自己张开的手，嘴还停在那声「等一下」。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+      "x": 8366.112065381212,
+      "y": -306.3515489504214,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "a3789f275c424213974f14bca42c13d8",
+      "title": "M06 迎风敬礼",
+      "text": "宽肩圆脸，帽檐下露出金发。牙咬得很紧，眼泪已经滚下来，手还举得笔直。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art05_M06_迎风敬礼_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art05_M06_迎风敬礼_人物造型.png",
+      "x": 8751.418127089195,
+      "y": -312.0269246125109,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "f8377e6f36cf49d891e9d551f552a029",
+      "title": "X01 正面压低眉眼",
+      "text": "仰视正面 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X01_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X01_人物造型.png",
+      "x": 7598.010778218481,
+      "y": 37.389501635258284,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "8144a1c4041d41c1af8533d532492025",
+      "title": "X02 左侧吐息",
+      "text": "侧逆光 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X02_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X02_人物造型.png",
+      "x": 7978.010778218481,
+      "y": 37.389501635258284,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "1721cf1cba6a407691939a66d45c5100",
+      "title": "X03 抬起眼罩",
+      "text": "俯视近景 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X03_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X03_人物造型.png",
+      "x": 8358.01077821848,
+      "y": 37.389501635258284,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "72c1866693e44734941ac2f2495737c3",
+      "title": "X04 肩后回望",
+      "text": "背面中景 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X04_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X04_人物造型.png",
+      "x": 8738.01077821848,
+      "y": 37.389501635258284,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "f738ee5e4efd430388d2974113c7a98f",
+      "title": "X06 掌中凝刃",
+      "text": "广角近景 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X06_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X06_打斗节奏.png",
+      "x": 7598.010778218481,
+      "y": 357.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "2b70f61d0edb49bbb95fb823364a2945",
+      "title": "X07 横移低闪",
+      "text": "侧面全景 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X07_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X07_打斗节奏.png",
+      "x": 7978.010778218481,
+      "y": 357.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "0cfb2d5f1a6a497dae7cb5d72192cb7d",
+      "title": "X08 单手转体",
+      "text": "鸟瞰全身 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X08_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X08_打斗节奏.png",
+      "x": 8358.01077821848,
+      "y": 357.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "217fa111d7254f87ad3150b7fa7cdc02",
+      "title": "X09 帽檐下的眼睛",
+      "text": "正面近景 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X09_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X09_人物造型.png",
+      "x": 8738.01077821848,
+      "y": 357.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "8eab57f115b8473299bc98f7f020cf0f",
+      "title": "X10 侧面与花领",
+      "text": "右侧低角度 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X10_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X10_人物造型.png",
+      "x": 7598.010778218481,
+      "y": 677.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "ffff8a9be1274cada9b623387ccfc09b",
+      "title": "X11 白披风转身",
+      "text": "背面中景 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X11_人物造型.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X11_人物造型.png",
+      "x": 7978.010778218481,
+      "y": 677.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "451223675c7f4454938e2492d8771f75",
+      "title": "X13 伏低蓄势",
+      "text": "俯拍全身 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X13_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X13_打斗节奏.png",
+      "x": 8358.01077821848,
+      "y": 677.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "4a38d0fb731c4383925b1cf8e26c38d3",
+      "title": "X14 肩沉肘收",
+      "text": "正侧中景 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X14_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X14_打斗节奏.png",
+      "x": 8738.01077821848,
+      "y": 677.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "b563538fb2484e2d8b805cfed3b3248b",
+      "title": "X15 向上兜拳",
+      "text": "超广角 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X15_打斗节奏.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X15_打斗节奏.png",
+      "x": 7598.010778218481,
+      "y": 997.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "a1119446c064489487287c36750289b6",
+      "title": "X17 外港俯瞰",
+      "text": "空中远景 · 研究所与外港。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X17_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X17_场景氛围.png",
+      "x": 7978.010778218481,
+      "y": 997.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "1f1bfb771adb476b9a5d99b2456a97fd",
+      "title": "X18 研究所入口",
+      "text": "平视广角 · 研究所与外港。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X18_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X18_场景氛围.png",
+      "x": 8358.01077821848,
+      "y": 997.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "1415d4edc4b04b8a950e421fc5cf19f2",
+      "title": "X19 桥下铁梁",
+      "text": "低角度 · 研究所与外港。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X19_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X19_场景氛围.png",
+      "x": 8738.01077821848,
+      "y": 997.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "e2a8166694304debb9bec7f51724cc0c",
+      "title": "X20 防波堤尽头",
+      "text": "长焦远景 · 研究所与外港。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X20_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X20_场景氛围.png",
+      "x": 7598.010778218481,
+      "y": 1317.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "8ae43f02918b41b3a0f3c80ea82e6b81",
+      "title": "X21 冰崖潮洞",
+      "text": "贴海广角 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X21_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X21_场景氛围.png",
+      "x": 7978.010778218481,
+      "y": 1317.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "dd7776c114664f0faab824b19971714f",
+      "title": "X22 火山黑沙滩",
+      "text": "远景 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X22_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X22_场景氛围.png",
+      "x": 8358.01077821848,
+      "y": 1317.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "732557bc23584d0fab333d8596b4629d",
+      "title": "X23 冰火潮界",
+      "text": "航拍 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X23_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X23_场景氛围.png",
+      "x": 8738.01077821848,
+      "y": 1317.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "71fafb29c77d441fa0d386f3cfe8f376",
+      "title": "X24 潮线上的残骸",
+      "text": "近景 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X24_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X24_场景氛围.png",
+      "x": 7598.010778218481,
+      "y": 1637.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "d71b3fc97d19416ebb78bd840f0eced1",
+      "title": "X30 触点爆白",
+      "text": "微距 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X30_能力特效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X30_能力特效.png",
+      "x": 7978.010778218481,
+      "y": 1637.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "e8a2f184eafe45e3bb6dc4025c9f1cb7",
+      "title": "X31 蒸汽割开视线",
+      "text": "近景 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X31_能力特效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X31_能力特效.png",
+      "x": 8358.01077821848,
+      "y": 1637.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "008cb7645b9c4fcbb3ed95f316c0b1ae",
+      "title": "X32 冰面冲击环",
+      "text": "高位全景 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X32_能力特效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X32_能力特效.png",
+      "x": 8738.01077821848,
+      "y": 1637.3895016352583,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "484cf400c40c42088748c1ef3a3373f7",
+      "title": "X33 断桥两端",
+      "text": "远景 · 海上远景。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X33_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X33_场景氛围.png",
+      "x": 7598.010778218481,
+      "y": 1957.3895016352585,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "556ac3a5f1914ae690a853d9d8010568",
+      "title": "X34 浪墙追击",
+      "text": "水线仰拍 · 海上远景。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X34_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X34_场景氛围.png",
+      "x": 7978.010778218481,
+      "y": 1957.3895016352585,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "40c734aadcdf4b7abec4090422474f10",
+      "title": "X35 月下撞雾",
+      "text": "超远景 · 海上远景。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X35_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X35_场景氛围.png",
+      "x": 8358.01077821848,
+      "y": 1957.3895016352585,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "6f8ee062fe6340d5a11b3ebe1f93b2de",
+      "title": "X36 余光里的对峙",
+      "text": "中远景 · 海上远景。仅供造型、光色和空间参考。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art06_X36_场景氛围.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art06_X36_场景氛围.png",
+      "x": 8738.01077821848,
+      "y": 1957.3895016352585,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "7febaed9d6e849a79592e734da1d6db3",
+      "title": "K01 双人 · 一滴未落",
+      "text": "青雉越栏向下，赤犬贴桥向前。两处起步水花还悬在远处，人已越过前景水滴。用水滴和桥栏作速度参照。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art07_K01_技能动效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art07_K01_技能动效.png",
+      "x": 7608.191609536942,
+      "y": 2294.8698980460345,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "c135482c30ec4e24ab8e00ed23c33f38",
+      "title": "K02 青雉 · 指尖入海",
+      "text": "左手扣梯，右手破水。水花上半截仍在飞，贴着手指的下半截已结晶。先看手和水接触，再看冰纹从哪里长出。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art07_K02_技能动效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art07_K02_技能动效.png",
+      "x": 7994.191609536942,
+      "y": 2294.8698980460345,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "894499f61a534ff88dcef2b486f9b9f2",
+      "title": "K03 青雉 · 一掌截浪",
+      "text": "冰面从一点扇形展开，把整道浪头凝在船侧。用军舰量浪高。此图看冰层覆盖范围，触水手位沿用 K02，船岸距离看 K04。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art07_K03_技能动效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art07_K03_技能动效.png",
+      "x": 8380.191609536942,
+      "y": 2294.8698980460345,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "02fd19b83be148948a36534b79c59114",
+      "title": "K04 赤犬 · 踏冰换步",
+      "text": "船在右，桥在左。青雉冻出的冰面承住赤犬前脚，裂纹从鞋底发散，冰屑往后飞。这个支点能补上 V05 从桥头到船边的距离。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art07_K04_技能动效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art07_K04_技能动效.png",
+      "x": 8766.191609536942,
+      "y": 2294.8698980460345,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "3fee77aaf3704f4caf538489c525b5f4",
+      "title": "K05 赤犬 · 熔岩材质",
+      "text": "看黑岩外壳、亮橙色裂隙和拖在拳后的熔滴。这张画成了左拳，只取材质。救援时右拳破冰的动作以 K06 为准。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art07_K05_技能动效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art07_K05_技能动效.png",
+      "x": 7608.191609536942,
+      "y": 2628.8698980460345,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "3ec97d8b3c894213a64b9182a2f2f27c",
+      "title": "K06 赤犬 · 右拳破冰",
+      "text": "右肩带动弯肘，拳背顶住冰脊，接触处先爆出一线白汽。碎冰向上掀，熔滴向下坠。开场出拳方向看这张。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art07_K06_技能动效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art07_K06_技能动效.png",
+      "x": 7994.191609536942,
+      "y": 2628.8698980460345,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "5dc17e5ff0964e82a5b5164557536a39",
+      "title": "K07 赤犬 · 余热一线",
+      "text": "从 K06 的整条熔岩右臂收至两枚指尖。手套其余部分冷却，焦麻在接触点散开。只参考局部温度和纤维，托臂关系以救援动作为准。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art07_K07_技能动效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art07_K07_技能动效.png",
+      "x": 8380.191609536942,
+      "y": 2628.8698980460345,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "96a6afa4dc574c9cbfe439300ba62646",
+      "title": "K08 青雉 · 贴浪疾掠",
+      "text": "身体低到贴近冰面。人脸和领带边缘清晰，身后桥墩横向拖开，三处落脚水花还没落下。备选速度表现，独立于救援剧情。",
+      "group": "f3a0e538e0044de3b8892c9f8746cf05",
+      "groupName": "新分组",
+      "rel": "canvas_media/PH_art07_K08_技能动效.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_art07_K08_技能动效.png",
+      "x": 8766.191609536942,
+      "y": 2628.8698980460345,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "ced7d1c9c6a842b1b046491b3b4a459c",
+      "title": "青雉库赞 · 官方骨相与298cm大将比例卡",
+      "text": "青雉库赞 · 官方骨相与298cm大将比例卡｜一代直参 OP01/OP02/OP11：松田优作半耷睡眼与厚唇骨相、贴骨黑爆炸卷发、无菱格纹纯深绿平纹眼罩、9.5头身三米修长比例、纯白金扣袖口正义大衣披肩。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/PH_v12_canon_01_kuzan_model.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_v12_canon_01_kuzan_model.png",
+      "x": 5800,
+      "y": -1400,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "f14b932155d741329ec63c1ea612b836",
+      "title": "赤犬萨卡斯基 · 官方骨相与MARINE帽徽卡",
+      "text": "赤犬萨卡斯基 · 官方骨相与MARINE帽徽卡｜一代直参 OP01/OP03/OP07/OP09：菅原文太方颚深额纹与下撇嘴、战前无胡须无面疤、清晰蓝色MARINE海鸥军帽、暗红双排扣西装+橙花领+粉胸花+黑手套、306cm魁梧比例。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_v12_canon_02_sakazuki_model.png",
+      "x": 6220,
+      "y": -1400,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "fc9d79b5c2fa4bedb739f89b5a604c37",
+      "title": "第十日正史战损 · 樱吹雪刺青与武装色黑雷卡",
+      "text": "第十日正史战损 · 樱吹雪刺青与武装色黑雷卡｜严格对齐正史战损：青雉右肩胸臂大面积岩浆灼伤；赤犬右肩颈冻伤裂痕+右耳缺角+左胸撕裂露传统粉樱花刺青；双拳漆黑武装色硬化与黑红霸气闪电对撞。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_v12_canon_03_battle_damage_haki.png",
+      "x": 6640,
+      "y": -1400,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "50b69500cfc84c0a9816c92909b5ccc5",
+      "title": "海贼王专属道具 · 生物电话虫与无护手冰军刀卡",
+      "text": "海贼王专属道具 · 生物电话虫与无护手冰军刀卡｜锁定三项原著道具：带螺旋壳与眼柄且蜗牛嘴随说话张合的生物电话虫、草叶吐息凝成的无护手不规则冰晶军刀、纯白金扣袖口的海军大将正义大衣。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/PH_v12_canon_04_props_denden_saber.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_v12_canon_04_props_denden_saber.png",
+      "x": 7060,
+      "y": -1400,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "8963f433371d44b4bf5ae4c7b5b79496",
+      "title": "封锁禁区 · PH-006废弃穹顶研究所外港卡",
+      "text": "封锁禁区 · PH-006废弃穹顶研究所外港卡｜一代直参 OP20/OP24/OP28：凯撒事故两年后的世界政府封锁无人岛，生锈羊角骷髅与政府十字警戒海门、PH-006巨型半球穹顶遗迹与跨海输液管，无现代集装箱龙门吊。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/PH_v12_canon_05_punk_hazard_facility.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_v12_canon_05_punk_hazard_facility.png",
+      "x": 5800,
+      "y": -1080,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "be8824c12f174456943948e0ad45c4a0",
+      "title": "终局正史地图 · 左冰右火与中央正圆裂谷湖卡",
+      "text": "终局正史地图 · 左冰右火与中央正圆裂谷湖卡｜1:1 对齐官方设定图 OP19：左半凛冽冰川雪峰、右半喷发活火山群、岛屿中心被终极对撞轰出的正圆形中央裂谷湖与南北连通蒸汽海峡。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/PH_v12_canon_06_split_island_lake.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/PH_v12_canon_06_split_island_lake.png",
+      "x": 6220,
+      "y": -1080,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "7573ed92482a4b73bbd62d02c7ee738c",
+      "title": "官方剧照 OP01 · 顶上三大将同框",
+      "text": "官方剧照 OP01 · 顶上三大将同框：核对3米级9.5头身比例、肩披正义大衣双臂不入袖。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP01_543adf775b754a44943a.jpg",
+      "x": 6640,
+      "y": -1080,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "b825757197cd4d619c2f209adb985e32",
+      "title": "官方剧照 OP02 · 大将青雉冰军刀",
+      "text": "官方剧照 OP02 · 大将青雉冰军刀：核对纯绿无格纹眼罩、深藏青衬衫、白马甲与无护手冰晶刃。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg",
+      "x": 7060,
+      "y": -1080,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "001bcfa4ce284f51b88478dec9c62bb1",
+      "title": "官方剧照 OP03 · 大将赤犬熔岩化",
+      "text": "官方剧照 OP03 · 大将赤犬熔岩化：核对MARINE白帽、暗红西装、粉胸花与黑岩橙红熔浆质感。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg",
+      "x": 5800,
+      "y": -760,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "edb83ffa07e14775a3fa439d4f10360b",
+      "title": "官方剧照 OP07 · 赤犬菅原文太骨相与战后右耳缺角/右颈疤痕位置唯一",
+      "text": "官方剧照 OP07 · 赤犬菅原文太骨相与战后右耳缺角/右颈疤痕位置唯一正史依据。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg",
+      "x": 6220,
+      "y": -760,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "29b00837939d43159073809306b4d795",
+      "title": "官方设定 OP09 · 萨卡斯基全身头身比与纯白金扣正义大衣标准廓形。",
+      "text": "官方设定 OP09 · 萨卡斯基全身头身比与纯白金扣正义大衣标准廓形。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP09_79158ea9cf7ce70bf743.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP09_79158ea9cf7ce70bf743.png",
+      "x": 6640,
+      "y": -760,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "f9ac62f5eb384288b6db89f107032d22",
+      "title": "官方剧照 OP10 · 蜂巢岛库赞近战",
+      "text": "官方剧照 OP10 · 蜂巢岛库赞近战：核对现代东映剧场级粗细墨线、逆光硬阴影与霸气张力。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP10_d6fa6e66164a91b39062.png",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP10_d6fa6e66164a91b39062.png",
+      "x": 7060,
+      "y": -760,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "ad6717b2e6d447b39083dc7eff3818fb",
+      "title": "官方剧照 OP11 · 青雉松田优作式侧脸鼻梁、厚唇与贴骨黑卷发轮廓。",
+      "text": "官方剧照 OP11 · 青雉松田优作式侧脸鼻梁、厚唇与贴骨黑卷发轮廓。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP11_73a50d0c5fe8c365feb5.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP11_73a50d0c5fe8c365feb5.jpg",
+      "x": 5800,
+      "y": -440,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "14e00b4dc5604084b5bcfd2fe0c54d33",
+      "title": "东映美术组公开设定稿",
+      "text": "东映美术组公开设定稿：左浅蓝冰原、右赤红火山群、中央正圆湖连接南北水道。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP19_07243aa957b18e958a5e.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP19_07243aa957b18e958a5e.jpg",
+      "x": 6220,
+      "y": -440,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "2e93d3d92c304cf39234db503647963f",
+      "title": "东映美术组色彩基准",
+      "text": "东映美术组色彩基准：火区熔岩照亮暗紫烟云与废弃研究所拱门。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP20_763cd44b20dcd9c95a78.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP20_763cd44b20dcd9c95a78.jpg",
+      "x": 6640,
+      "y": -440,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "0677fbea22a048bf9cd8f29fa5f35921",
+      "title": "原著彩色漫画第660话",
+      "text": "原著彩色漫画第660话：巨型化学储罐、密集跨接管线与冷雾地面的人物尺度比。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP24_9efc29e00fcc4f845b62.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP24_9efc29e00fcc4f845b62.jpg",
+      "x": 7060,
+      "y": -440,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "image",
+      "id": "3a56d13bf84b4d78bcad37ad4e9f8b59",
+      "title": "TV动画第600话",
+      "text": "TV动画第600话：倾斜粗金属管道、后景冰锥与前景白雾的三层空间深度。",
+      "group": "v12canon000000000000000000000001",
+      "groupName": "V12 官方考据与一代设定卡",
+      "rel": "canvas_media/official_OP28_d45e5f228233ba443cb7.jpg",
+      "scene": "",
+      "take": "",
+      "pacing": "normal",
+      "asset": "canvas_media/official_OP28_d45e5f228233ba443cb7.jpg",
+      "x": 5800,
+      "y": -120,
+      "tags": [
+        "project_charter"
+      ],
+      "seconds": 5
+    }
+  ],
+  "edges": [],
+  "assets": {
+    "canvas_media/official_OP02_cbeba09a40d1bdef0df8.jpg": {
+      "category": "人物",
+      "favorite": false,
+      "title": "OP02 青雉举起冰刀",
+      "note": "青雉 · 大将时期。看眼罩位置、握刀手势和冰刃透光的边缘。",
+      "colors": []
+    },
+    "canvas_media/official_OP04_72c32f86ad1689890115.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "OP04 镜片里的暖光",
+      "note": "离队后 · 酒馆回忆。眼镜的反光盖住眼睛，嘴角和眉心仍然能读出情绪。",
+      "colors": []
+    },
+    "canvas_media/official_OP05_ac8bc271530862689e92.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "OP05 冷光下的侧影",
+      "note": "离队后 · 酒馆回忆。注意帽檐、卷发和毛领如何在低照度下分开。官网剧情提到他在与赤犬一战后离队。",
+      "colors": []
+    },
+    "canvas_media/official_OP06_4f961fb47b5bdd49719d.jpg": {
+      "category": "人物",
+      "favorite": false,
+      "title": "OP06 离队后的全身造型",
+      "note": "官方角色资料 · 库赞。长外套、毛领、圆镜与深色长裤。与大将时期的眼罩和白色制服分开参考。",
+      "colors": []
+    },
+    "canvas_media/official_OP03_15626b9a3e3c9dc941df.jpg": {
+      "category": "人物",
+      "favorite": false,
+      "title": "OP03 赤犬挥出熔岩",
+      "note": "赤犬 · 大将时期。红西装、胸前花饰与大衣同框。看岩浆如何遮住前臂。",
+      "colors": []
+    },
+    "canvas_media/official_OP07_ec8a9d746b3af13a7e89.jpg": {
+      "category": "人物",
+      "favorite": false,
+      "title": "OP07 帽檐下的正脸",
+      "note": "元帅时期 · 新海军本部。用眼神、方形下颌和咬住雪茄的力度表现怒气。",
+      "colors": []
+    },
+    "canvas_media/official_OP09_79158ea9cf7ce70bf743.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "OP09 元帅时期的全身造型",
+      "note": "官方角色资料 · 萨卡斯基。看双排扣、金肩章和白大衣的轮廓。元帅制服和面部伤疤属于后期形象。",
+      "colors": []
+    },
+    "canvas_media/official_OP01_543adf775b754a44943a.jpg": {
+      "category": "人物",
+      "favorite": false,
+      "title": "OP01 三大将同框",
+      "note": "马林梵多 · 顶上战争。左起黄猿、赤犬、青雉。对照两人的身高、肩线和大衣长度。",
+      "colors": []
+    },
+    "canvas_media/official_OP10_d6fa6e66164a91b39062.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "OP10 贴脸对峙",
+      "note": "青雉与卡普 · 蜂巢岛。两张侧脸相向，逆光留在中间。看出手前的视线和距离。",
+      "colors": []
+    },
+    "canvas_media/official_OP11_73a50d0c5fe8c365feb5.jpg": {
+      "category": "动作",
+      "favorite": false,
+      "title": "OP11 近身交错",
+      "note": "青雉与路飞 · 无人岛。前后两个侧脸背向，眼罩和拳头挤在窄小的画面里。",
+      "colors": []
+    },
+    "canvas_media/official_OP12_346a59de6c31a4d46103.jpg": {
+      "category": "动作",
+      "favorite": false,
+      "title": "OP12 从背后迫近",
+      "note": "赤犬与白胡子 · 马林梵多。白胡子的暗影从背后压向赤犬，用前后景的体量差表现威胁。",
+      "colors": []
+    },
+    "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "R2 刀锋掠过",
+      "note": "刀锋横过侧脸，薄冰的亮边和眼神形成两条斜线。",
+      "colors": []
+    },
+    "canvas_media/PH_art04_S2_岩拳将落_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "S2 岩拳将落",
+      "note": "看熔岩拳绕过肩头的弧线，和支地的另一只手怎样呼应。",
+      "colors": []
+    },
+    "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "T2 跨海研究所",
+      "note": "用低机位对照码头的尺度、遮挡和可供交手的位置。",
+      "colors": []
+    },
+    "canvas_media/PH_art04_U2_背向而过_打斗节奏.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "U2 背向而过",
+      "note": "错身时两张脸朝向相反，冰刀与熔岩划出交错的轨迹。",
+      "colors": []
+    },
+    "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "V2 冰焰咬合",
+      "note": "把动作压成一道窄缝，看冰刃和暗红拳面怎样相撞。",
+      "colors": []
+    },
+    "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png": {
+      "category": "色彩",
+      "favorite": false,
+      "title": "W2 十日后的白昼",
+      "note": "用浪花和两件空披风收尾，试试强日光下的寂静。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K01_D01_两人救一人.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K01 两人救一人",
+      "note": "00:09 · D01 · 高位中近景\n水兵的手腕绞进缆绳，库赞封住船尾，萨卡斯基熔断绳索。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K02_D03_那只手停住了.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K02 那只手停住了",
+      "note": "00:53 · D03 · 双人近景\n库赞追问避难船，萨卡斯基替他扶住大衣的手停在领口。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K02B_D04_各退一步.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K02B 各退一步",
+      "note": "01:04 · D04 · 侧面全景\n“输的人退出。”两人各自退开，赤犬握紧右拳，青雉脚尖刚刚扫过积水。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K03_D05_抢进半步.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K03 抢进半步",
+      "note": "01:18 · D05 · 贴地侧向全景\n库赞踩住左掌，压肩沉腰，熔岩拳刚擦过他的卷发。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K04_D06_只差一滴水.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K04 只差一滴水",
+      "note": "01:35 · D06 · 水线仰拍\n栈桥翻面，倒坠的库赞用一根指尖碰到浪花，冰从水珠开始生长。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K05_D08_同一片阴凉.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K05 同一片阴凉",
+      "note": "02:28 · D08 · 平视对称远景\n断桥两侧，两人各自坐倒。库赞用破眼罩遮住一只眼，谁也不想再挪。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K06_D10_拳在桥墩里相撞.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K06 拳在桥墩里相撞",
+      "note": "03:02 · D10 · 正侧面大远景\n两个人从两侧同时打穿桥墩，中心的铆钉被震到半空，远处山体错开。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K06B_D11_同一道弧.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K06B 同一道弧",
+      "note": "03:18 · D11 · 越肩俯拍\n潮水退去，三个左脚印后跟的弧线一模一样。萨卡斯基终于看懂了他的落脚习惯。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K07_D12_五指合拢.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K07 五指合拢",
+      "note": "03:46 · D12 · 冰下特写\n库赞照旧外拧脚跟，水下的熔岩五指从冰隙扣住了他的脚踝。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K08_D13_一掌宽的反击.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K08 一掌宽的反击",
+      "note": "04:02 · D13 · 仰角近景\n库赞借花领把自己拉起，右拳从下方只走一掌宽，正中萨卡斯基的下颌。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K09_D14_等他说完.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K09 等他说完",
+      "note": "04:16 · D14 · 浅滩极近景\n库赞认输，倒映在他眼中的红光暗下去，萨卡斯基没有打出最后一拳。",
+      "colors": []
+    },
+    "06_panels/storyboard_v03_01/K10_D15_两副担架.png": {
+      "category": "画面",
+      "favorite": false,
+      "title": "K10 两副担架",
+      "note": "04:45 · D15 · 水面双人中景\n电话虫卡在两人之间，库赞把听筒掰向自己，坚持让救援艇带两副担架。",
+      "colors": []
+    },
+    "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "M01 歪帽新兵",
+      "note": "歪白帽压住黑发，湿袖卷到肘上。他看着自己张开的手，嘴还停在那声「等一下」。",
+      "colors": []
+    },
+    "canvas_media/PH_art05_M06_迎风敬礼_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "M06 迎风敬礼",
+      "note": "宽肩圆脸，帽檐下露出金发。牙咬得很紧，眼泪已经滚下来，手还举得笔直。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X01_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "X01 正面压低眉眼",
+      "note": "仰视正面 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X02_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "X02 左侧吐息",
+      "note": "侧逆光 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X03_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "X03 抬起眼罩",
+      "note": "俯视近景 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X04_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "X04 肩后回望",
+      "note": "背面中景 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X06_打斗节奏.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X06 掌中凝刃",
+      "note": "广角近景 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X07_打斗节奏.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X07 横移低闪",
+      "note": "侧面全景 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X08_打斗节奏.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X08 单手转体",
+      "note": "鸟瞰全身 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X09_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "X09 帽檐下的眼睛",
+      "note": "正面近景 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X10_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "X10 侧面与花领",
+      "note": "右侧低角度 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X11_人物造型.png": {
+      "category": "人物",
+      "favorite": false,
+      "title": "X11 白披风转身",
+      "note": "背面中景 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X13_打斗节奏.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X13 伏低蓄势",
+      "note": "俯拍全身 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X14_打斗节奏.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X14 肩沉肘收",
+      "note": "正侧中景 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X15_打斗节奏.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X15 向上兜拳",
+      "note": "超广角 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X17_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X17 外港俯瞰",
+      "note": "空中远景 · 研究所与外港。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X18_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X18 研究所入口",
+      "note": "平视广角 · 研究所与外港。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X19_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X19 桥下铁梁",
+      "note": "低角度 · 研究所与外港。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X20_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X20 防波堤尽头",
+      "note": "长焦远景 · 研究所与外港。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X21_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X21 冰崖潮洞",
+      "note": "贴海广角 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X22_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X22 火山黑沙滩",
+      "note": "远景 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X23_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X23 冰火潮界",
+      "note": "航拍 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X24_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X24 潮线上的残骸",
+      "note": "近景 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X30_能力特效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X30 触点爆白",
+      "note": "微距 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X31_能力特效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X31 蒸汽割开视线",
+      "note": "近景 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X32_能力特效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "X32 冰面冲击环",
+      "note": "高位全景 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X33_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X33 断桥两端",
+      "note": "远景 · 海上远景。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X34_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X34 浪墙追击",
+      "note": "水线仰拍 · 海上远景。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X35_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X35 月下撞雾",
+      "note": "超远景 · 海上远景。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art06_X36_场景氛围.png": {
+      "category": "场景",
+      "favorite": false,
+      "title": "X36 余光里的对峙",
+      "note": "中远景 · 海上远景。仅供造型、光色和空间参考。",
+      "colors": []
+    },
+    "canvas_media/PH_art07_K01_技能动效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "K01 双人 · 一滴未落",
+      "note": "青雉越栏向下，赤犬贴桥向前。两处起步水花还悬在远处，人已越过前景水滴。用水滴和桥栏作速度参照。",
+      "colors": []
+    },
+    "canvas_media/PH_art07_K02_技能动效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "K02 青雉 · 指尖入海",
+      "note": "左手扣梯，右手破水。水花上半截仍在飞，贴着手指的下半截已结晶。先看手和水接触，再看冰纹从哪里长出。",
+      "colors": []
+    },
+    "canvas_media/PH_art07_K03_技能动效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "K03 青雉 · 一掌截浪",
+      "note": "冰面从一点扇形展开，把整道浪头凝在船侧。用军舰量浪高。此图看冰层覆盖范围，触水手位沿用 K02，船岸距离看 K04。",
+      "colors": []
+    },
+    "canvas_media/PH_art07_K04_技能动效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "K04 赤犬 · 踏冰换步",
+      "note": "船在右，桥在左。青雉冻出的冰面承住赤犬前脚，裂纹从鞋底发散，冰屑往后飞。这个支点能补上 V05 从桥头到船边的距离。",
+      "colors": []
+    },
+    "canvas_media/PH_art07_K05_技能动效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "K05 赤犬 · 熔岩材质",
+      "note": "看黑岩外壳、亮橙色裂隙和拖在拳后的熔滴。这张画成了左拳，只取材质。救援时右拳破冰的动作以 K06 为准。",
+      "colors": []
+    },
+    "canvas_media/PH_art07_K06_技能动效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "K06 赤犬 · 右拳破冰",
+      "note": "右肩带动弯肘，拳背顶住冰脊，接触处先爆出一线白汽。碎冰向上掀，熔滴向下坠。开场出拳方向看这张。",
+      "colors": []
+    },
+    "canvas_media/PH_art07_K07_技能动效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "K07 赤犬 · 余热一线",
+      "note": "从 K06 的整条熔岩右臂收至两枚指尖。手套其余部分冷却，焦麻在接触点散开。只参考局部温度和纤维，托臂关系以救援动作为准。",
+      "colors": []
+    },
+    "canvas_media/PH_art07_K08_技能动效.png": {
+      "category": "动作",
+      "favorite": false,
+      "title": "K08 青雉 · 贴浪疾掠",
+      "note": "身体低到贴近冰面。人脸和领带边缘清晰，身后桥墩横向拖开，三处落脚水花还没落下。备选速度表现，独立于救援剧情。",
+      "colors": []
+    }
+  },
+  "recycle": {
+    "nodes": [
+      {
+        "kind": "image",
+        "id": "cf346c0ab2f74402afde7c91b977e1b8",
+        "title": "K01 两人救一人",
+        "text": "00:09 · D01 · 高位中近景\n水兵的手腕绞进缆绳，库赞封住船尾，萨卡斯基熔断绳索。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K01_D01_两人救一人.png",
+        "scene": "D01",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K01_D01_两人救一人.png",
+        "x": 7600,
+        "y": 129.76897597444656,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "5554d72c061e4959a7326de718a7d910",
+        "title": "K02 那只手停住了",
+        "text": "00:53 · D03 · 双人近景\n库赞追问避难船，萨卡斯基替他扶住大衣的手停在领口。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K02_D03_那只手停住了.png",
+        "scene": "D03",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K02_D03_那只手停住了.png",
+        "x": 7980,
+        "y": 129.76897597444656,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "6900ec3c0e774b50aad576ccbd8e0c49",
+        "title": "K02B 各退一步",
+        "text": "01:04 · D04 · 侧面全景\n“输的人退出。”两人各自退开，赤犬握紧右拳，青雉脚尖刚刚扫过积水。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K02B_D04_各退一步.png",
+        "scene": "D04",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K02B_D04_各退一步.png",
+        "x": 8360,
+        "y": 129.76897597444656,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "313ce52ec289435e91efc6f2512fa978",
+        "title": "K03 抢进半步",
+        "text": "01:18 · D05 · 贴地侧向全景\n库赞踩住左掌，压肩沉腰，熔岩拳刚擦过他的卷发。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K03_D05_抢进半步.png",
+        "scene": "D05",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K03_D05_抢进半步.png",
+        "x": 8740,
+        "y": 129.76897597444656,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "69c36b7e90ba4635b527a2578fec55b3",
+        "title": "K04 只差一滴水",
+        "text": "01:35 · D06 · 水线仰拍\n栈桥翻面，倒坠的库赞用一根指尖碰到浪花，冰从水珠开始生长。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K04_D06_只差一滴水.png",
+        "scene": "D06",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K04_D06_只差一滴水.png",
+        "x": 7600,
+        "y": 449.76897597444656,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "735b4eea08a641d095c48860acd610de",
+        "title": "K05 同一片阴凉",
+        "text": "02:28 · D08 · 平视对称远景\n断桥两侧，两人各自坐倒。库赞用破眼罩遮住一只眼，谁也不想再挪。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K05_D08_同一片阴凉.png",
+        "scene": "D08",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K05_D08_同一片阴凉.png",
+        "x": 7980,
+        "y": 449.76897597444656,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "80cf495d8ffa466eaecf590c3e10c8da",
+        "title": "K06 拳在桥墩里相撞",
+        "text": "03:02 · D10 · 正侧面大远景\n两个人从两侧同时打穿桥墩，中心的铆钉被震到半空，远处山体错开。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K06_D10_拳在桥墩里相撞.png",
+        "scene": "D10",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K06_D10_拳在桥墩里相撞.png",
+        "x": 8360,
+        "y": 449.76897597444656,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "12373caa3f5747d6acc57e528ba61cb6",
+        "title": "K06B 同一道弧",
+        "text": "03:18 · D11 · 越肩俯拍\n潮水退去，三个左脚印后跟的弧线一模一样。萨卡斯基终于看懂了他的落脚习惯。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K06B_D11_同一道弧.png",
+        "scene": "D11",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K06B_D11_同一道弧.png",
+        "x": 8740,
+        "y": 449.76897597444656,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "06a663c09d6147faad896a44717e0b76",
+        "title": "K07 五指合拢",
+        "text": "03:46 · D12 · 冰下特写\n库赞照旧外拧脚跟，水下的熔岩五指从冰隙扣住了他的脚踝。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K07_D12_五指合拢.png",
+        "scene": "D12",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K07_D12_五指合拢.png",
+        "x": 7600,
+        "y": 769.7689759744466,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "b367a526373840d9b54228c6b85c46ab",
+        "title": "K08 一掌宽的反击",
+        "text": "04:02 · D13 · 仰角近景\n库赞借花领把自己拉起，右拳从下方只走一掌宽，正中萨卡斯基的下颌。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K08_D13_一掌宽的反击.png",
+        "scene": "D13",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K08_D13_一掌宽的反击.png",
+        "x": 7980,
+        "y": 769.7689759744466,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "26a52549b70a4e8fbb1878b8076c1fd0",
+        "title": "K09 等他说完",
+        "text": "04:16 · D14 · 浅滩极近景\n库赞认输，倒映在他眼中的红光暗下去，萨卡斯基没有打出最后一拳。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K09_D14_等他说完.png",
+        "scene": "D14",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K09_D14_等他说完.png",
+        "x": 8360,
+        "y": 769.7689759744466,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      },
+      {
+        "kind": "image",
+        "id": "04c07eacce26469cb3643e322973cb24",
+        "title": "K10 两副担架",
+        "text": "04:45 · D15 · 水面双人中景\n电话虫卡在两人之间，库赞把听筒掰向自己，坚持让救援艇带两副担架。",
+        "group": "kf-v03-01",
+        "groupName": "十日决斗 · 剧情分镜 01 · 待选",
+        "rel": "06_panels/storyboard_v03_01/K10_D15_两副担架.png",
+        "scene": "D15",
+        "take": "",
+        "pacing": "normal",
+        "asset": "06_panels/storyboard_v03_01/K10_D15_两副担架.png",
+        "x": 8740,
+        "y": 769.7689759744466,
+        "tags": [
+          "key_storyboard",
+          "animatic_layout",
+          "keyframe_production"
+        ],
+        "seconds": 5,
+        "removedAt": "2026-12-22T15:37:49+08:00"
+      }
+    ],
+    "edges": []
+  },
+  "revision": 51
+}

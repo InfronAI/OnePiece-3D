@@ -1,0 +1,426 @@
+{
+  "script": 10,
+  "plan": 33,
+  "currency": "USD",
+  "provider": "Infron",
+  "scenes": {
+    "S05": {
+      "id": "S05",
+      "segment": "断翼",
+      "title": "断翼",
+      "scene": "D10",
+      "scene_title": "咬掉一边翅膀",
+      "time": "03:23 – 03:35",
+      "start": 203,
+      "duration": 12,
+      "beats": [
+        [
+          0,
+          2.8,
+          "库赞挥臂，冰羽化雉"
+        ],
+        [
+          2.8,
+          4.2,
+          "萨卡斯基出拳，岩犬扑出"
+        ],
+        [
+          4.2,
+          7,
+          "近翼被咬断"
+        ],
+        [
+          7,
+          10,
+          "另一翼反掀犬颚"
+        ],
+        [
+          10,
+          12,
+          "双兽坠向峡谷，桥墩下沉"
+        ]
+      ],
+      "calls": [
+        {
+          "at": 0.4,
+          "stop": 2.6,
+          "actor": "库赞",
+          "zh": "冰块——暴雉嘴！",
+          "ja": "アイスブロック……フェザントベック！"
+        },
+        {
+          "at": 2.8,
+          "stop": 4.2,
+          "actor": "萨卡斯基",
+          "zh": "犬啮——红莲！",
+          "ja": "いぬがみ……ぐれん！"
+        }
+      ],
+      "script": "../../03_segments/duel-v10/index.html#S05",
+      "opening": "inputs/S05-start.jpg",
+      "original": "../../04_segment_trials/duel-v10-core-p33/inputs/S05-original.png",
+      "opening_sha256": "9b9a9959d82f038473c87dd9f4dfd31fe3221c9950bd33b611d4111ed610e52b",
+      "montage": "S05-compare.mp4",
+      "takes": [
+        {
+          "tag": "w",
+          "label": "A",
+          "name": "Wan 3.0",
+          "model": "wan/wan3.0/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "wan/wan3.0/image-to-video",
+            "duration": 12,
+            "resolution": "480P",
+            "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S05-start.jpg",
+            "generate_audio": false,
+            "seed": 4505,
+            "aspect_ratio": "16:9",
+            "watermark": false
+          },
+          "docs": "https://infron.ai/models/wan/wan3.0/image-to-video/api-reference",
+          "request": "requests/S05-Wan3.json",
+          "status": "completed",
+          "usd": "0.6",
+          "file": "S05-Wan3.mp4",
+          "sha256": "9b53ac29be8156ecd4f37be2668e6c2764212ac158c4889644cf1358bba59d8c",
+          "width": 854,
+          "height": 480,
+          "fps": 30.0,
+          "length": 12.0,
+          "frames": 360,
+          "point": 6.2,
+          "review": "岩犬咬住头颈，把冰雉一路压下去。最后桥面向内塌陷的重量感很好，反击却没发生。"
+        },
+        {
+          "tag": "g",
+          "label": "B",
+          "name": "Grok Imagine Video 1.5",
+          "model": "x-ai/grok-imagine-video-1.5/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "x-ai/grok-imagine-video-1.5/image-to-video",
+            "duration": 12,
+            "resolution": "480p",
+            "image_urls": [
+              "04_segment_trials/duel-v10-core-p33/inputs/S05-start.jpg"
+            ],
+            "aspect_ratio": "16:9"
+          },
+          "docs": "https://infron.ai/models/x-ai/grok-imagine-video-1.5/image-to-video/api-reference",
+          "request": "requests/S05-Grok1.5.json",
+          "status": "completed",
+          "usd": "0.776",
+          "file": "S05-Grok1.5.mp4",
+          "sha256": "0cbb217f6c4913ea260623a8ce876b38bc401f516840f21e5f9b5329d2b04460",
+          "width": 736,
+          "height": 400,
+          "fps": 24.0,
+          "length": 12.0417,
+          "frames": 289,
+          "point": 7.25,
+          "review": "两兽在吊机下迎面撞上，碎冰飞散。牙落在鸟喙附近，冰雉仍有两翼，难看出谁扳回局面。"
+        },
+        {
+          "tag": "h",
+          "label": "C",
+          "name": "MiniMax H3",
+          "model": "minimax/minimax-h3/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "minimax/minimax-h3/image-to-video",
+            "duration": 12,
+            "resolution": "768P",
+            "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S05-start.jpg",
+            "watermark": false
+          },
+          "docs": "https://infron.ai/models/minimax/minimax-h3/image-to-video/api-reference",
+          "request": "requests/S05-H3.json",
+          "status": "completed",
+          "usd": "1",
+          "file": "S05-H3.mp4",
+          "sha256": "73eadd4e2c4cfe1ce91969bb2287384949098a9add071d37c13ba2bd47fbeefa",
+          "width": 1344,
+          "height": 768,
+          "fps": 24.0,
+          "length": 12.25,
+          "frames": 294,
+          "point": 6.0,
+          "review": "冰鸟与岩犬轮廓分明。犬口含住整个鸟头，僵持约两秒后一起俯冲，缺少折翼动作。"
+        },
+        {
+          "tag": "k",
+          "label": "D",
+          "name": "Kling 4.5 Preview",
+          "model": "kling/kling-4.5-preview/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "kling/kling-4.5-preview/image-to-video",
+            "duration": 12,
+            "resolution": "480p",
+            "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S05-start.jpg",
+            "watermark": false
+          },
+          "docs": "https://infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference",
+          "request": "requests/S05-Kling4.5.json",
+          "status": "completed",
+          "usd": "0.792",
+          "file": "S05-Kling4.5.mp4",
+          "sha256": "39ae707d68f81a49a08dc51a341b882db5e74a705ba663f2b9585312fd2b1c78",
+          "width": 848,
+          "height": 480,
+          "fps": 24.0,
+          "length": 12.0417,
+          "frames": 289,
+          "point": 7.15,
+          "review": "近翼被咬住，断羽留在犬口。库赞翻腕时再见双翼，随后羽片兜起犬颚。四版中反转最明确。"
+        },
+        {
+          "tag": "s",
+          "label": "E",
+          "name": "Seedance 2.5",
+          "model": "bytedance/seedance-2.5/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "bytedance/seedance-2.5/image-to-video",
+            "duration": "12",
+            "resolution": "480p",
+            "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S05-start.jpg",
+            "generate_audio": false,
+            "seed": 4505,
+            "n": 1
+          },
+          "docs": "https://infron.ai/models/bytedance/seedance-2.5/image-to-video/api-reference",
+          "request": "requests/S05-Seedance2.5.json",
+          "status": "failed",
+          "usd": null,
+          "reason": "平台提示输出视频可能涉及版权限制，未返回视频或费用。"
+        }
+      ],
+      "finding": "岩犬咬住了翼面，随后被掀起下颚。但在反击前，冰雉又短暂长回了双翼。",
+      "mark": 5.8,
+      "fix": "建议保留咬合特写。反击前补一张单翼侧影，断翼留在犬齿里，让翻身接上犬头后仰。",
+      "lips": "可灵约 1.4 秒就切到了手臂，库赞的长招名后半句看不到嘴。",
+      "prompt": "延续首帧，日式二维手绘赛璐璐动画电影，十二秒完整的一轮远程攻防。破晓前暴雨，山腰输送桥。海军大将青雉库赞始终在左，黑卷发、紫袖、破白背心、白裤，赤犬萨卡斯基在右，短黑发、红西装与花领。两人脚牢牢蹬在各自桥端，始终隔空操作，桥中央只允许两种巨大能力交锋。人类一直在两侧，发出的能量形成清晰的动物轮廓。\n0至2.6秒 快推到库赞侧脸。他喊招，后伸的臂猛地横扫向右。寒气沿小臂结出一排巨型晶蓝冰羽。羽片依次展开，把雨扫空，一只比人大几倍的冰晶巨雉脱臂，长喙朝右，两只完整翅膀扫着桥面疾飞。\n2.8至4.2秒 切右侧赤犬发狠喊招，沉髋挥出熔岩拳。黑色玄武岩壳冒着赤橙岩浆，伸长成为一头巨型熔岩猎犬，犬吻朝左，上下颚张开露出四颗亮牙，贴桥疾掠。切回大侧全景。\n4.2至7秒 跟住两个技能，吊机正下方，岩犬猛地仰头咬死冰鸟靠镜头的一侧翅膀，牙齿确实压住冰羽。极短停格。近翼从根部崩断，犬嘴仍咬着断翼，鸟身失衡向下栽。此刻先保留清晰轮廓，不要用爆炸或白光遮挡接触点。\n7至10秒 逆转。库赞手腕顺势一翻。失衡的冰雉顺着下坠翻转半圈，完好的另一翼从下方兜住岩犬的下颚。犬首被掀翻。两股力量缠住向下猛砸，撞向桥下山体旧裂缝。镜头随之俯冲。\n10至12秒 切大远景，地裂里先透冷蓝与橙红两线，两侧桥墩猛沉，雨水倒掀。两个人仍分守画面左右。最大冲击只在最后一拍释放，清晰硬边墨线，冷暖反光落在湿钢板上。\n角色口型时间表，仅作表演。0.4–2.6秒库赞「アイスブロック……フェザントベック！」，2.8–4.2秒萨卡斯基「いぬがみ……ぐれん！」。动作结束闭口。静默画面，无声轨，无音乐，无旁白，无字幕或屏幕文字。Silent picture only. No audio, no music, no captions."
+    },
+    "S08": {
+      "id": "S08",
+      "segment": "一拳打穿一座桥",
+      "title": "隔柱一拳",
+      "scene": "D15",
+      "scene_title": "隔柱一拳",
+      "time": "05:15 – 05:30",
+      "start": 315,
+      "duration": 15,
+      "beats": [
+        [
+          0,
+          2.2,
+          "冰拳与大喷火同时凿柱"
+        ],
+        [
+          2.2,
+          4.5,
+          "柱身崩裂，薄壁承压"
+        ],
+        [
+          4.5,
+          7,
+          "拳峰相撞，冲击扩散"
+        ],
+        [
+          7,
+          9,
+          "撤拳，露出空隙"
+        ],
+        [
+          9,
+          12,
+          "左掌扣肩，寒霜封身"
+        ],
+        [
+          12,
+          15,
+          "冥狗破冰，侧头让过"
+        ]
+      ],
+      "calls": [
+        {
+          "at": 0,
+          "stop": 1.1,
+          "actor": "库赞",
+          "zh": "冰拳！",
+          "ja": "アイスグローブ！"
+        },
+        {
+          "at": 1.2,
+          "stop": 2.2,
+          "actor": "萨卡斯基",
+          "zh": "大喷火！",
+          "ja": "だいふんか！"
+        },
+        {
+          "at": 9,
+          "stop": 10.4,
+          "actor": "库赞",
+          "zh": "冰冻时刻！",
+          "ja": "アイスタイム！"
+        },
+        {
+          "at": 12.7,
+          "stop": 13.5,
+          "actor": "萨卡斯基",
+          "zh": "冥狗！",
+          "ja": "めいごう！"
+        }
+      ],
+      "script": "../../03_segments/duel-v10/index.html#S08",
+      "opening": "inputs/S08-start.jpg",
+      "original": "../../06_panels/duel_v07/pillar.png",
+      "opening_sha256": "0f68181e5cfa874852bb83517493e7f194ba7e99327cc2865fc35b5e50ddf351",
+      "montage": "S08-compare.mp4",
+      "takes": [
+        {
+          "tag": "w",
+          "label": "A",
+          "name": "Wan 3.0",
+          "model": "wan/wan3.0/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "wan/wan3.0/image-to-video",
+            "duration": 15,
+            "resolution": "480P",
+            "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S08-start.jpg",
+            "generate_audio": false,
+            "seed": 4508,
+            "aspect_ratio": "16:9",
+            "watermark": false
+          },
+          "docs": "https://infron.ai/models/wan/wan3.0/image-to-video/api-reference",
+          "request": "requests/S08-Wan3.json",
+          "status": "completed",
+          "usd": "0.75",
+          "file": "S08-Wan3.mp4",
+          "sha256": "795f17dd9964b3715300a6ffc52adfd89a1fcd442f6ce920d7182a0e8db0d536",
+          "width": 854,
+          "height": 480,
+          "fps": 30.0,
+          "length": 15.0,
+          "frames": 450,
+          "point": 13.95,
+          "review": "对拳后拉到厂房窗外，冲击范围一眼可见。末段火线从胸前发出，冻结的身体没有跟着出拳。"
+        },
+        {
+          "tag": "g",
+          "label": "B",
+          "name": "Grok Imagine Video 1.5",
+          "model": "x-ai/grok-imagine-video-1.5/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "x-ai/grok-imagine-video-1.5/image-to-video",
+            "duration": 15,
+            "resolution": "480p",
+            "image_urls": [
+              "04_segment_trials/duel-v10-core-p33/inputs/S08-start.jpg"
+            ],
+            "aspect_ratio": "16:9"
+          },
+          "docs": "https://infron.ai/models/x-ai/grok-imagine-video-1.5/image-to-video/api-reference",
+          "request": "requests/S08-Grok1.5.json",
+          "status": "completed",
+          "usd": "0.968",
+          "file": "S08-Grok1.5.mp4",
+          "sha256": "021dbca0807957b5c19374364ec5929d747571c0c1d588ef51bdb863a9dd65e5",
+          "width": 736,
+          "height": 400,
+          "fps": 24.0,
+          "length": 15.0417,
+          "frames": 361,
+          "point": 14.15,
+          "review": "肩部挂冰的起点清楚。反击时赤犬从右侧消失，橙色火线却连在库赞嘴上，容易误读为他在喷火。"
+        },
+        {
+          "tag": "h",
+          "label": "C",
+          "name": "MiniMax H3",
+          "model": "minimax/minimax-h3/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "minimax/minimax-h3/image-to-video",
+            "duration": 15,
+            "resolution": "768P",
+            "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S08-start.jpg",
+            "watermark": false
+          },
+          "docs": "https://infron.ai/models/minimax/minimax-h3/image-to-video/api-reference",
+          "request": "requests/S08-H3.json",
+          "status": "completed",
+          "usd": "1.24",
+          "file": "S08-H3.mp4",
+          "sha256": "8917642a04e177d9d6845d9abecadb3e565c5440498f958a3dd8f847d972b007",
+          "width": 1344,
+          "height": 768,
+          "fps": 24.0,
+          "length": 15.0833,
+          "frames": 362,
+          "point": 6.15,
+          "review": "黑白撞击帧把拳峰压在一起，碎石的层次很清楚。冻结从脸部开始，最后一秒才出火，来不及看清闪避。"
+        },
+        {
+          "tag": "k",
+          "label": "D",
+          "name": "Kling 4.5 Preview",
+          "model": "kling/kling-4.5-preview/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "kling/kling-4.5-preview/image-to-video",
+            "duration": 15,
+            "resolution": "480p",
+            "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S08-start.jpg",
+            "watermark": false
+          },
+          "docs": "https://infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference",
+          "request": "requests/S08-Kling4.5.json",
+          "status": "completed",
+          "usd": "0.99",
+          "file": "S08-Kling4.5.mp4",
+          "sha256": "6488aee7a4e0eb1ae1f7146be240156d34e4d8495f9bc915682a54fdf2233682",
+          "width": 848,
+          "height": 480,
+          "fps": 24.0,
+          "length": 15.0417,
+          "frames": 361,
+          "point": 13.4,
+          "review": "压柱、反白、短黑帧后再拉远，力度最清楚。掌下结冰和破壳能接上，但冥狗像一条细直光线，出拳不够实。"
+        },
+        {
+          "tag": "s",
+          "label": "E",
+          "name": "Seedance 2.5",
+          "model": "bytedance/seedance-2.5/image-to-video",
+          "api": "POST https://media.onerouter.pro/v1/videos/generations",
+          "params": {
+            "model": "bytedance/seedance-2.5/image-to-video",
+            "duration": "15",
+            "resolution": "480p",
+            "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S08-start.jpg",
+            "generate_audio": false,
+            "seed": 4508,
+            "n": 1
+          },
+          "docs": "https://infron.ai/models/bytedance/seedance-2.5/image-to-video/api-reference",
+          "request": "requests/S08-Seedance2.5.json",
+          "status": "failed",
+          "usd": null,
+          "reason": "平台提示输出视频可能涉及版权限制，未返回视频或费用。"
+        }
+      ],
+      "finding": "可灵的撞拳、冻结与破冰衔接最好。H3 的撞击特写值得单看，但后面的反击被挤到了最后一秒。",
+      "mark": 4.65,
+      "fix": "建议保留撞柱到冰壳开裂。反击时让手臂、拳峰和岩浆连成一线，库赞先收下巴再侧头，让火锋从脸外擦过。",
+      "lips": "可灵第二声喊招时赤犬已经出拳，脸转出画面。末段破冰时的张口更清楚。",
+      "prompt": "从首图直接起势。庞克哈萨德第九日月夜，15秒连贯的二维手绘赛璐璐热血动作戏。铁箍混凝土桥柱立在中心。画左海军大将青雉库赞，黑卷发、磨破的紫衬衣、白裤，面朝右，右拳覆冰。画右赤犬萨卡斯基，方颌短发、暗红破西装和花领，面朝左，左拳裹厚黑岩与熔浆。固定左右关系。肩带动臂，五指有握力，暗蓝月色，硬切，墨线有粗细。\n0–2秒 低机位，砂石在两双脚下迸开。库赞先喊，冰层咬住指骨。萨卡斯基紧接着吼出，拧身把熔浆从肩部送到拳峰。两拳从两边同时凿入同一根柱子。\n2–4.5秒 正侧固定中景，两拳持续往前顶，柱腰受挤先喷出一圈粉，石皮向两侧剥落，只剩两拳之间最后一片薄水泥。\n4.5–7秒 插入拳峰大特写。薄片崩碎，左冰拳和右熔岩拳正面撞实，停两格黑剪影，冰从手背碎到肘，黑岩壳沿裂缝翻出橙红。衣料被冲击向外掀。镜头迅速退远，厂房玻璃从近到远脱框。\n7–9秒 切回柱下，断掉的柱腰露出竖钢筋。赤犬左腕先折下一寸，库赞看见了空隙。\n9–12秒 库赞左掌穿过石粉扣实赤犬右肩，低声做出短促喊招口型。霜只从接触点疾走，封过胸口、整张脸，再到双腿，赤犬全身一瞬成蓝白冰像，火点熄灭。静止一拍。\n12–15秒 胸前的右手先透出一点红。赤犬嘴边冰片先崩开，短喝。冥狗是极细的斜上熔岩贯刺，直奔库赞下巴。库赞侧头松掌，火锋擦头发而过，击断头顶钢筋。钢筋向外弹，落石刚开始。\n角色口型时间表，仅作表演。0–1.1秒库赞「アイスグローブ！」，1.2–2.2秒萨卡斯基「だいふんか！」，9–10.4秒库赞「アイスタイム！」，12.7–13.5秒萨卡斯基「めいごう！」。动作结束闭口。静默画面，无声轨，无音乐，无旁白，无字幕或屏幕文字。Silent picture only. No audio, no music, no captions."
+    }
+  },
+  "reported": "7.116"
+}

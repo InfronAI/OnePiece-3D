@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "project": "冰与火之海：庞克哈萨德十日死斗",
+  "stages": {
+    "bible_assets": {
+      "review_status": "approved",
+      "locked": false,
+      "revision": 1,
+      "notes": "",
+      "last_audit": {
+        "stage_id": "bible_assets",
+        "audited_at": "2026-12-25T08:50:30+08:00",
+        "passed": true,
+        "score": "5/5",
+        "checks": [
+          {
+            "name": "工业目录分层清单",
+            "ok": true,
+            "detail": "pipeline/01_bible/ · 8/8 项在线",
+            "standard": "100% 链接完整",
+            "severity": "error"
+          },
+          {
+            "name": "参考设定图数量与在线校验",
+            "ok": true,
+            "detail": "在库 6/6 张基准图",
+            "standard": ">= 6 张全部在线",
+            "severity": "error"
+          },
+          {
+            "name": "基准图最小宽度门禁",
+            "ok": true,
+            "detail": "全部高分辨率达标",
+            "standard": "宽 >= 1280px",
+            "severity": "error"
+          },
+          {
+            "name": "官方声优原声资产池",
+            "ok": true,
+            "detail": "已索引 16 份子安武人/立木文彦原声切片",
+            "standard": ">= 10 份原声 WAV",
+            "severity": "error"
+          },
+          {
+            "name": "基准资产人工签核状态",
+            "ok": true,
+            "detail": "全部基准锚点已人工签核",
+            "standard": "0 未签核锚点",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-25T08:50:30+08:00"
+    },
+    "core_restore": {
+      "review_status": "approved",
+      "locked": true,
+      "revision": 1,
+      "notes": "已定版锁定：75.85s 4× 超采样无水印正片与广播级原声母带。",
+      "last_audit": {
+        "stage_id": "core_restore",
+        "audited_at": "2026-12-25T08:50:30+08:00",
+        "passed": true,
+        "score": "5/5",
+        "checks": [
+          {
+            "name": "工业目录分层清单",
+            "ok": true,
+            "detail": "pipeline/02_core_master/ · 6/6 项在线",
+            "standard": "100% 链接完整",
+            "severity": "error"
+          },
+          {
+            "name": "正片分辨率、帧率与色彩空间",
+            "ok": true,
+            "detail": "1902×1080 @ 60/1 · bt709",
+            "standard": "1902×1080 @ 60/1 bt709",
+            "severity": "error"
+          },
+          {
+            "name": "正片总帧数精确匹配",
+            "ok": true,
+            "detail": "实测 4551 帧",
+            "standard": "== 4551 帧",
+            "severity": "error"
+          },
+          {
+            "name": "尾帧纯黑无水印残留",
+            "ok": true,
+            "detail": "tail_black_max_luma = 0",
+            "standard": "<= 0",
+            "severity": "error"
+          },
+          {
+            "name": "音频母带相关系数校验",
+            "ok": true,
+            "detail": "aac_correlation = 0.99978",
+            "standard": ">= 0.999",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-25T08:50:30+08:00"
+    },
+    "manga_panels": {
+      "review_status": "pending_review",
+      "locked": false,
+      "revision": 1,
+      "notes": "",
+      "last_audit": {
+        "stage_id": "manga_panels",
+        "audited_at": "2026-12-25T08:50:32+08:00",
+        "passed": true,
+        "score": "4/4",
+        "checks": [
+          {
+            "name": "工业目录分层清单",
+            "ok": true,
+            "detail": "pipeline/03_storyboard_panels/ · 18/18 项在线",
+            "standard": "100% 链接完整",
+            "severity": "error"
+          },
+          {
+            "name": "17 张 Jump 原画齐全",
+            "ok": true,
+            "detail": "17/17 在线",
+            "standard": "17/17",
+            "severity": "error"
+          },
+          {
+            "name": "原画分辨率与精细度门禁",
+            "ok": true,
+            "detail": "全部 2400×1350 且无损坏空图",
+            "standard": "2400×1350, >= 500KB",
+            "severity": "error"
+          },
+          {
+            "name": "单张审核清零返工/丢弃",
+            "ok": true,
+            "detail": "无待返工或已丢弃镜头",
+            "standard": "0 待处理镜头",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-25T08:50:32+08:00"
+    },
+    "overlay_script": {
+      "review_status": "pending_review",
+      "locked": false,
+      "revision": 1,
+      "notes": "",
+      "last_audit": {
+        "stage_id": "overlay_script",
+        "audited_at": "2026-12-25T12:25:08+08:00",
+        "passed": true,
+        "score": "4/4",
+        "checks": [
+          {
+            "name": "工业目录分层清单",
+            "ok": true,
+            "detail": "pipeline/04_overlays_subtitles/ · 35/35 项在线",
+            "standard": "100% 链接完整",
+            "severity": "error"
+          },
+          {
+            "name": "RGBA 烧录图层数量与在线",
+            "ok": true,
+            "detail": "在线 30/30 张 RGBA 图层",
+            "standard": ">= 30 张 1902×1080",
+            "severity": "error"
+          },
+          {
+            "name": "头尾零软字幕重影门禁",
+            "ok": true,
+            "detail": "Act-2 专用软字幕 16 条，头尾越界冲突 0 条",
+            "standard": "全部落于 [48.0s, 119.9s]",
+            "severity": "error"
+          },
+          {
+            "name": "中文避头尾防孤立标点实测",
+            "ok": true,
+            "detail": "避头尾规则生效且所有显式断行无行首孤立标点",
+            "standard": "行首禁用 。，、！？：；）》」】…",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-25T12:25:08+08:00"
+    },
+    "audio_master": {
+      "review_status": "pending_review",
+      "locked": false,
+      "revision": 1,
+      "notes": "",
+      "last_audit": {
+        "stage_id": "audio_master",
+        "audited_at": "2026-12-25T12:25:08+08:00",
+        "passed": true,
+        "score": "5/5",
+        "checks": [
+          {
+            "name": "工业目录分层清单",
+            "ok": true,
+            "detail": "pipeline/05_audio_master/ · 3/3 项在线",
+            "standard": "100% 链接完整",
+            "severity": "error"
+          },
+          {
+            "name": "180s 48kHz 立体声母带时钟",
+            "ok": true,
+            "detail": "时长 180.000s · 48000 Hz · 2ch",
+            "standard": "180.0s ± 0.05s · 48000Hz 2ch",
+            "severity": "error"
+          },
+          {
+            "name": "无对白 M&E 伴奏轨就绪",
+            "ok": true,
+            "detail": "51.8 MB",
+            "standard": "> 1 MB 完整伴奏轨",
+            "severity": "error"
+          },
+          {
+            "name": "广播级响度与真峰值门禁",
+            "ok": true,
+            "detail": "实测 -14.8 LUFS / -1.2 dBTP",
+            "standard": "[-16.0, -13.5] LUFS, <= -1.0 dBTP",
+            "severity": "error"
+          },
+          {
+            "name": "真实官方声优对白数",
+            "ok": true,
+            "detail": "已精准对齐 18 句（子安武人 / 立木文彦）",
+            "standard": "== 18 句",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-25T12:25:08+08:00"
+    },
+    "motion_lab": {
+      "review_status": "rejected",
+      "locked": false,
+      "revision": 1,
+      "notes": "Kling 试拍未达原片锐度与打击感标准，已隔离叫停。",
+      "last_audit": {
+        "stage_id": "motion_lab",
+        "audited_at": "2026-12-25T08:50:32+08:00",
+        "passed": true,
+        "score": "4/4",
+        "checks": [
+          {
+            "name": "工业目录分层清单",
+            "ok": true,
+            "detail": "pipeline/06_sandbox_lab/ · 9/9 项在线",
+            "standard": "100% 链接完整",
+            "severity": "error"
+          },
+          {
+            "name": "沙箱样本与费用审计",
+            "ok": true,
+            "detail": "在库 6/6 组试拍切片 · 累计试拍花费 $4.70",
+            "standard": "成本全量记账",
+            "severity": "error"
+          },
+          {
+            "name": "严禁低质 AI 污染主线门禁",
+            "ok": true,
+            "detail": "0 组低质镜头晋级主线（隔离完好）",
+            "standard": "默认 0 自动晋级",
+            "severity": "info"
+          },
+          {
+            "name": "20.5s A/B 盲测对照视频",
+            "ok": true,
+            "detail": "67.6 MB 可直接播放复查",
+            "standard": "A/B 盲测片就绪",
+            "severity": "info"
+          }
+        ]
+      },
+      "updated_at": "2026-12-25T08:50:32+08:00"
+    },
+    "final_master": {
+      "review_status": "pending_review",
+      "locked": false,
+      "revision": 1,
+      "notes": "",
+      "last_audit": {
+        "stage_id": "final_master",
+        "audited_at": "2026-12-25T12:25:08+08:00",
+        "passed": true,
+        "score": "6/6",
+        "checks": [
+          {
+            "name": "工业目录分层清单",
+            "ok": true,
+            "detail": "pipeline/07_deliverables/ · 6/6 项在线",
+            "standard": "100% 链接完整",
+            "severity": "error"
+          },
+          {
+            "name": "H.264 母带 1902×1080 @ 60fps 10,800 帧",
+            "ok": true,
+            "detail": "1902×1080 · 10800 帧 · 180.000s · bt709 · 639.0 MB",
+            "standard": "1902×1080 · 10800f · bt709",
+            "severity": "error"
+          },
+          {
+            "name": "H.264 母带 软字幕零重影实测",
+            "ok": true,
+            "detail": "内封 16 条招式词条，头尾冲突 0 条",
+            "standard": "Act 1/3/4 软字幕 == 0 条",
+            "severity": "error"
+          },
+          {
+            "name": "HEVC 紧凑版 1902×1080 @ 60fps 10,800 帧",
+            "ok": true,
+            "detail": "1902×1080 · 10800 帧 · 180.000s · bt709 · 329.6 MB",
+            "standard": "1902×1080 · 10800f · bt709",
+            "severity": "error"
+          },
+          {
+            "name": "HEVC 紧凑版 软字幕零重影实测",
+            "ok": true,
+            "detail": "内封 16 条招式词条，头尾冲突 0 条",
+            "standard": "Act 1/3/4 软字幕 == 0 条",
+            "severity": "error"
+          },
+          {
+            "name": "20 格全片分镜总览图",
+            "ok": true,
+            "detail": "817 KB",
+            "standard": "> 100 KB",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-25T12:25:08+08:00"
+    }
+  },
+  "items": {
+    "bible:ref_both_538": {
+      "stage_id": "bible_assets",
+      "item_id": "ref_both_538",
+      "file": "build/ext/refs/ref_both_538.jpg",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T16:17:29+08:00"
+    },
+    "bible:ref_kuzan_2348": {
+      "stage_id": "bible_assets",
+      "item_id": "ref_kuzan_2348",
+      "file": "build/ext/refs/ref_kuzan_2348.jpg",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T16:17:32+08:00"
+    },
+    "bible:ref_akainu_2388": {
+      "stage_id": "bible_assets",
+      "item_id": "ref_akainu_2388",
+      "file": "build/ext/refs/ref_akainu_2388.jpg",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "bible:ref_island_3150": {
+      "stage_id": "bible_assets",
+      "item_id": "ref_island_3150",
+      "file": "build/ext/refs/ref_island_3150.jpg",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "bible:kf_kuzan_saber": {
+      "stage_id": "bible_assets",
+      "item_id": "kf_kuzan_saber",
+      "file": "build/kling_demo/refs/kf_kuzan_saber.jpg",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "bible:kf_akainu_meigo": {
+      "stage_id": "bible_assets",
+      "item_id": "kf_akainu_meigo",
+      "file": "build/kling_demo/refs/kf_akainu_meigo.jpg",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m01_sengoku_resign": {
+      "stage_id": "manga_panels",
+      "item_id": "m01_sengoku_resign",
+      "file": "build/manga_ext/panels/m01_sengoku_resign.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m02_gov_clash": {
+      "stage_id": "manga_panels",
+      "item_id": "m02_gov_clash",
+      "file": "build/manga_ext/panels/m02_gov_clash.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m03_warships_sail": {
+      "stage_id": "manga_panels",
+      "item_id": "m03_warships_sail",
+      "file": "build/manga_ext/panels/m03_warships_sail.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m04_island_standoff": {
+      "stage_id": "manga_panels",
+      "item_id": "m04_island_standoff",
+      "file": "build/manga_ext/panels/m04_island_standoff.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m05_akainu_fury": {
+      "stage_id": "manga_panels",
+      "item_id": "m05_akainu_fury",
+      "file": "build/manga_ext/panels/m05_akainu_fury.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m06_kuzan_gaze": {
+      "stage_id": "manga_panels",
+      "item_id": "m06_kuzan_gaze",
+      "file": "build/manga_ext/panels/m06_kuzan_gaze.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m07_kuzan_freeze": {
+      "stage_id": "manga_panels",
+      "item_id": "m07_kuzan_freeze",
+      "file": "build/manga_ext/panels/m07_kuzan_freeze.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m08_akainu_erupt": {
+      "stage_id": "manga_panels",
+      "item_id": "m08_akainu_erupt",
+      "file": "build/manga_ext/panels/m08_akainu_erupt.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m09_manga_shatter": {
+      "stage_id": "manga_panels",
+      "item_id": "m09_manga_shatter",
+      "file": "build/manga_ext/panels/m09_manga_shatter.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m10_split_island": {
+      "stage_id": "manga_panels",
+      "item_id": "m10_split_island",
+      "file": "build/manga_ext/panels/m10_split_island.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m11_worn_faces": {
+      "stage_id": "manga_panels",
+      "item_id": "m11_worn_faces",
+      "file": "build/manga_ext/panels/m11_worn_faces.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m12_final_meigo": {
+      "stage_id": "manga_panels",
+      "item_id": "m12_final_meigo",
+      "file": "build/manga_ext/panels/m12_final_meigo.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m13_kuzan_falls_leg": {
+      "stage_id": "manga_panels",
+      "item_id": "m13_kuzan_falls_leg",
+      "file": "build/manga_ext/panels/m13_kuzan_falls_leg.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m14_akainu_spares": {
+      "stage_id": "manga_panels",
+      "item_id": "m14_akainu_spares",
+      "file": "build/manga_ext/panels/m14_akainu_spares.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m15_ice_prosthesis": {
+      "stage_id": "manga_panels",
+      "item_id": "m15_ice_prosthesis",
+      "file": "build/manga_ext/panels/m15_ice_prosthesis.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m16a_fleet_admiral": {
+      "stage_id": "manga_panels",
+      "item_id": "m16a_fleet_admiral",
+      "file": "build/manga_ext/panels/m16a_fleet_admiral.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "panel:m16b_kuzan_walks": {
+      "stage_id": "manga_panels",
+      "item_id": "m16b_kuzan_walks",
+      "file": "build/manga_ext/panels/m16b_kuzan_walks.png",
+      "status": "approved",
+      "revision": 1,
+      "note": "",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "lab:S1_o1_kuzan_glacier_t1": {
+      "stage_id": "motion_lab",
+      "item_id": "S1_o1_kuzan_glacier_t1",
+      "file": "build/kling_demo/raw/S1_o1_kuzan_glacier_t1.mp4",
+      "status": "rejected",
+      "revision": 1,
+      "note": "画面结构较稳但奔跑与爆发打击感偏软，未达原片剧场版水准。",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "lab:S2_o1_akainu_eruption_t1": {
+      "stage_id": "motion_lab",
+      "item_id": "S2_o1_akainu_eruption_t1",
+      "file": "build/kling_demo/raw/S2_o1_akainu_eruption_t1.mp4",
+      "status": "rejected",
+      "revision": 1,
+      "note": "火环构图尚可，高速奔跑清晰度与打击压迫力仍弱于原片。",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "lab:S3_mc_kuzan_saber_t1": {
+      "stage_id": "motion_lab",
+      "item_id": "S3_mc_kuzan_saber_t1",
+      "file": "build/kling_demo/raw/S3_mc_kuzan_saber_t1.mp4",
+      "status": "rejected",
+      "revision": 1,
+      "note": "720p 高速旋转线条发糊残影明显，已淘汰。",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "lab:S4_mc_akainu_charge_t1": {
+      "stage_id": "motion_lab",
+      "item_id": "S4_mc_akainu_charge_t1",
+      "file": "build/kling_demo/raw/S4_mc_akainu_charge_t1.mp4",
+      "status": "rejected",
+      "revision": 1,
+      "note": "720p 线条锐度断崖下跌，已淘汰。",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "lab:S5_o1_midair_clash_t1": {
+      "stage_id": "motion_lab",
+      "item_id": "S5_o1_midair_clash_t1",
+      "file": "build/kling_demo/raw/S5_o1_midair_clash_t1.mp4",
+      "status": "rejected",
+      "revision": 1,
+      "note": "中远景对撞缺乏近景卡肉打击感，暂不晋级主线。",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    },
+    "lab:S6_o1_sky_split_t1": {
+      "stage_id": "motion_lab",
+      "item_id": "S6_o1_sky_split_t1",
+      "file": "build/kling_demo/raw/S6_o1_sky_split_t1.mp4",
+      "status": "rejected",
+      "revision": 1,
+      "note": "纯环境大远景，仅留作沙箱对照样本。",
+      "updated_at": "2026-12-21T15:12:11+08:00"
+    }
+  },
+  "trash": [],
+  "created_at": "2026-12-21T15:12:11+08:00",
+  "updated_at": "2026-12-25T12:25:08+08:00"
+}

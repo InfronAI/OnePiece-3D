@@ -1,0 +1,67 @@
+{
+  "provider": "Infron",
+  "method": "POST",
+  "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+  "docs": "https://infron.ai/models/kling/kling-4.5-preview/image-to-video/api-reference",
+  "source": {
+    "script": 10,
+    "plan": 33,
+    "segment": "S08",
+    "scene": "D15",
+    "start": 315,
+    "original_frame": "06_panels/duel_v07/pillar.png",
+    "opening_sha256": "0f68181e5cfa874852bb83517493e7f194ba7e99327cc2865fc35b5e50ddf351",
+    "prompt_sha256": "31429462fb03d85babddc1b6b42d067cf558fb09433c5bd5d378f7b1bb373fcf",
+    "script_prompt_sha256": "3ec833f1cc0515959b021001c6ec2f2415c08f25fca9d4dfc64a1ed8c5554adb",
+    "calls": [
+      {
+        "at": 0,
+        "stop": 1.1,
+        "actor": "库赞",
+        "zh": "冰拳！",
+        "ja": "アイスグローブ！"
+      },
+      {
+        "at": 1.2,
+        "stop": 2.2,
+        "actor": "萨卡斯基",
+        "zh": "大喷火！",
+        "ja": "だいふんか！"
+      },
+      {
+        "at": 9,
+        "stop": 10.4,
+        "actor": "库赞",
+        "zh": "冰冻时刻！",
+        "ja": "アイスタイム！"
+      },
+      {
+        "at": 12.7,
+        "stop": 13.5,
+        "actor": "萨卡斯基",
+        "zh": "冥狗！",
+        "ja": "めいごう！"
+      }
+    ]
+  },
+  "image_transport": "为便于核对，提交的 JPEG 数据已替换为项目内相对路径。未发送参考视频。",
+  "payload": {
+    "model": "kling/kling-4.5-preview/image-to-video",
+    "duration": 15,
+    "resolution": "480p",
+    "prompt": "从首图直接起势。庞克哈萨德第九日月夜，15秒连贯的二维手绘赛璐璐热血动作戏。铁箍混凝土桥柱立在中心。画左海军大将青雉库赞，黑卷发、磨破的紫衬衣、白裤，面朝右，右拳覆冰。画右赤犬萨卡斯基，方颌短发、暗红破西装和花领，面朝左，左拳裹厚黑岩与熔浆。固定左右关系。肩带动臂，五指有握力，暗蓝月色，硬切，墨线有粗细。\n0–2秒 低机位，砂石在两双脚下迸开。库赞先喊，冰层咬住指骨。萨卡斯基紧接着吼出，拧身把熔浆从肩部送到拳峰。两拳从两边同时凿入同一根柱子。\n2–4.5秒 正侧固定中景，两拳持续往前顶，柱腰受挤先喷出一圈粉，石皮向两侧剥落，只剩两拳之间最后一片薄水泥。\n4.5–7秒 插入拳峰大特写。薄片崩碎，左冰拳和右熔岩拳正面撞实，停两格黑剪影，冰从手背碎到肘，黑岩壳沿裂缝翻出橙红。衣料被冲击向外掀。镜头迅速退远，厂房玻璃从近到远脱框。\n7–9秒 切回柱下，断掉的柱腰露出竖钢筋。赤犬左腕先折下一寸，库赞看见了空隙。\n9–12秒 库赞左掌穿过石粉扣实赤犬右肩，低声做出短促喊招口型。霜只从接触点疾走，封过胸口、整张脸，再到双腿，赤犬全身一瞬成蓝白冰像，火点熄灭。静止一拍。\n12–15秒 胸前的右手先透出一点红。赤犬嘴边冰片先崩开，短喝。冥狗是极细的斜上熔岩贯刺，直奔库赞下巴。库赞侧头松掌，火锋擦头发而过，击断头顶钢筋。钢筋向外弹，落石刚开始。\n角色口型时间表，仅作表演。0–1.1秒库赞「アイスグローブ！」，1.2–2.2秒萨卡斯基「だいふんか！」，9–10.4秒库赞「アイスタイム！」，12.7–13.5秒萨卡斯基「めいごう！」。动作结束闭口。静默画面，无声轨，无音乐，无旁白，无字幕或屏幕文字。Silent picture only. No audio, no music, no captions.",
+    "start_image_url": "04_segment_trials/duel-v10-core-p33/inputs/S08-start.jpg",
+    "watermark": false
+  },
+  "output": {
+    "status": "completed",
+    "usd": "0.99",
+    "file": "S08-Kling4.5.mp4",
+    "sha256": "6488aee7a4e0eb1ae1f7146be240156d34e4d8495f9bc915682a54fdf2233682",
+    "width": 848,
+    "height": 480,
+    "fps": 24.0,
+    "length": 15.0417,
+    "frames": 361
+  }
+}

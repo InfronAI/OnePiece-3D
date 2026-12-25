@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最后一艘船 · V05 救援版｜十日决斗</title>
+<style>
+:root{color-scheme:dark;--text:#e9eef4;--muted:#a3b1c3;--line:#2b3744;--sea:#92e3d4}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(16px,3vw,38px);max-width:1850px;background:#0b1016;color:var(--text);font:15px/1.58 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif}
+header,nav,footer,.tools,figcaption{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{margin-bottom:16px}h1{font-size:clamp(22px,2vw,32px);letter-spacing:.5px;line-height:1.5;margin:2px 0;font-weight:600}
+small,figcaption,output,time{color:var(--muted);font-size:13px}b,strong{color:var(--sea)}.micro{font-size:12px;color:var(--sea);letter-spacing:2px}
+a{color:var(--sea);text-underline-offset:4px}
+button,select{font:inherit;background:#151f2a;border:1px solid var(--line);border-radius:7px;color:var(--text);cursor:pointer;padding:7px 14px}
+button:hover,select:hover{background:#223443}button[aria-pressed=true],#play{background:#153433;border-color:#468a83;color:#acf5e7}
+#stage{display:flex;gap:12px;justify-content:center;align-items:center}figure{flex:1;min-width:0;margin:0}
+#stage.single figure:first-child{display:none}#stage.single figure:last-child{max-width:min(100%,calc(100vh * 1.10),1080px)}
+video{display:block;width:100%;aspect-ratio:800/448;object-fit:contain;background:#05070a;border-radius:8px;cursor:pointer}
+figcaption{justify-content:space-between;margin:0 0 7px}figcaption b{color:var(--text);font-weight:500}
+#newtag b{color:var(--sea)}.tools{margin:12px 0 20px}.tools button,.tools select{padding:6px 12px}#seek{accent-color:var(--sea);margin:10px 0 0;width:100%;height:17px;cursor:pointer}
+output,time,.delta{font-variant-numeric:tabular-nums}#play{min-width:90px}#sound{margin-left:auto}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}nav button{display:flex;padding:10px 14px;gap:8px;align-items:center;justify-content:flex-start;text-align:left}
+article{margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:26px;border-top:1px solid var(--line);padding:18px 0 0}
+article p{margin:4px 0;color:#d5dee7}h2{font-size:15px;margin:0}footer{margin-top:22px;padding-top:17px;border-top:1px solid var(--line)}details{margin:12px 0}summary{cursor:pointer;color:var(--muted)}
+pre{font:15px/1.8 -apple-system,"PingFang SC",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7}
+@media(max-width:970px){nav{grid-template-columns:repeat(3,1fr)}.delta{font-size:12px}figcaption{gap:5px}}
+@media(max-width:720px){#stage{flex-direction:column}#stage.single figure:last-child{max-width:100%}figure{width:100%}nav{grid-template-columns:repeat(2,1fr)}article{grid-template-columns:1fr;gap:8px}
+.tools{gap:6px}.tools button,.tools select{padding:6px 10px}#sound{margin-left:0}output{width:100%}}
+#pair,#one{margin:2px 0}small span{color:var(--sea)}
+#stage figure{position:relative}#stage #na{position:absolute;left:0;right:0;top:50%;text-align:center;background:#0a1016e8;color:#d0dae0;padding:20px}
+button time{white-space:nowrap;letter-spacing:0;font:12px ui-monospace,monospace}
+#note{margin:10px 0 0;line-height:1.7}
+footer a{font-size:14px}
+:focus-visible{outline:2px solid #92e3d4;outline-offset:3px}
+details{margin-top:22px}summary{color:var(--sea);padding:8px 0}
+details p{color:#c2ceda}pre{background:#111a24;padding:16px;border-radius:8px}
+@media (max-width:500px){nav button{font-size:13px;padding:8px;gap:6px}nav button time{font-size:11px}.tools button,.tools select{font-size:14px}header{margin-bottom:12px}}
+</style></head>
+<body>
+<header><div><div class="micro">十日决斗　/　S01　/　V05 救援版</div><h1>松手 · 最后一艘船</h1>
+<small>可灵 4.5 Preview　·　单次生成 45 秒　·　480p　·　24 帧/秒</small></div>
+<div><button id="one" aria-pressed="true">只看 V05</button> <button id="pair" aria-pressed="false">按动作对照 V04</button></div></header>
+<div id="stage" class="single">
+<figure><figcaption><b>V04　离岸救援</b><span class="delta" id="oldClock">旧版</span></figcaption><video id="a" muted playsinline preload="metadata" src="../../04_segment_trials/S01-v04/V04-Kling45-S01-480p.mp4" aria-label="V04 对照"></video><div hidden id="na">V04 未拍这段动作</div></figure>
+<figure><figcaption id="newtag"><b>V05　救援版</b><span class="delta">模型原声 · 未剪辑</span></figcaption><video id="b" playsinline preload="auto" src="../../04_segment_trials/S01-v05/V05-Kling45-S01-rescue-480p.mp4" aria-label="V05 救援版"></video></figure>
+</div>
+<input id="seek" type="range" min="0" max="1080" step="1" value="0" aria-label="播放位置">
+<div class="tools"><button id="play">▶ 播放</button><button id="prev" aria-label="上一帧">−1 帧</button><button id="next" aria-label="下一帧">+1 帧</button>
+<output id="clock"></output>
+<button id="sound" aria-pressed="false">静音</button>
+<select id="rate" aria-label="播放速度"><option value="1">原速</option><option value=".5">0.5 倍</option><option value=".25">0.25 倍</option></select>
+<button id="loop" aria-pressed="false">循环本段</button><button id="whole">从头播放</button>
+</div>
+<nav aria-label="按动作复核"></nav>
+<article aria-live="polite"><div><h2 id="label"></h2><p id="problem"></p></div><div><h2><strong>V05 实际画面</strong></h2><p id="fix"></p></div></article>
+<small id="note">点上方时间跳到对应动作。左右方向键逐帧查看，空格暂停。对照模式按动作起点定位 V04，段内按相同速度播放，声音只来自 V05。</small>
+<footer><a href="/?project=punk_hazard_zero&amp;step=segment_trials&amp;seq=1">项目试拍页 ↗</a>
+<a href="../../03_segments/S01-v05/index.html">V05 开场原稿 ↗</a>
+<a href="../../04_segment_trials/S01-v05/V05-Kling45-S01-rescue-480p.mp4" target="_blank" rel="noopener">打开 V05 原片 ↗</a>
+<a href="../../04_segment_trials/S01-v05/V05-Kling45-S01-rescue-480p.mp4" download>下载 MP4</a>
+<a href="request.json" target="_blank" rel="noopener">生成记录 ↗</a></footer>
+<details id="parameters"><summary>本条实际提交的完整 Prompt 与参数 · 2.97 美元</summary>
+<p>V05 首次请求未通过风控，未返回视频或结算金额。此条保留同一组首尾帧、时间区间及九句日语对白，改为成年水兵双脚站稳，麻绳挂在卷袖，赤犬在靠岸一侧断绳。</p>
+<a href="prompt.txt" download>下载本条提示词</a>
+<pre>《十日决斗》第一段，庞克哈萨德外港，清晨。45 秒，手绘赛璐璐动画电影，晨光从外海打来，白色反光沿船舷滑动。决斗前的海上救援。两位大将即将争夺海军元帅之位，在同伴需要帮助时却配合得像演练过千百次。
+
+空间连续。固定的锈桩、钢制栈桥在画左，船尾白栏、舷侧黑轮胎在画右，军舰离港时始终向画右行驶。锈桩上的粗缆留在岸边。下面有一根黄褐色三股软麻引绳，从岸桩通往军舰白栏内的小木桩。用清楚的麻纤维和绳腹弧线交代同一条绳的去向。
+
+船尾收缆的是成年海军水兵，歪白帽、黑短发、白色水手服蓝翻领、深蓝领巾，袖口卷起。库赞高瘦，黑卷发，额头绿眼罩，紫衬衫、黄领带、白马甲，赤手。萨卡斯基宽肩，方下颌、白帽绿帽檐、暗红双排扣、橙花领、粉色玫瑰、黑手套。两位大将披白色金肩章大衣。三人都平安无伤。看清动作发力时的脚、身体和手。冰与岩浆都施展在空旷的船舷外。
+
+日语现场对白，水手长只在画外。每句台词只由对应说话人说一次，口型同步。风声、绳索摩擦、短笛、螺旋桨声、冰鸣作节奏。画面保持干净，无字幕。
+
+【0–2.7 秒】从首帧锈桩开始，细麻引绳抖动半寸。一滴水停在麻毛上。沿绳后拉，船尾水兵正在收最后一圈余绳。护送两位大将登岛的最后一名卫兵敬礼，退回跳板。先行的两艘护航舰已驶出港口。水兵望向桥上相对而立的库赞和萨卡斯基，轻声问。
+水兵「あの二人……勝った方が元帥に？」
+【2.7–5.5 秒】库赞把手抽出裤袋，萨卡斯基拉紧手套。栈桥上只剩下他俩。跳板升起，水兵听到催促连忙回头。
+水手长（画外）「決闘見物か！ 最後の船だ。綱を取れ！」
+【5.5–7.6 秒】跳板入槽，离港短笛响。细麻绳一端卡在岸桩下，水兵手里最后一弯余绳从白栏滑下。他追着余绳伸出空着的右手。一个侧面中近景连续拍清脸、手臂和右手。手从松圈中间穿过，柔软的两股麻绳挂在卷起的白袖口上。
+【7.6–9.3 秒】固定侧全景。艉下泛起白沫，军舰向右离开栈桥，轮胎和桥角之间水缝变宽，弧形绳腹逐渐拉直。水兵的衣袖被带向画左。他屈膝站稳，两靴踏实甲板，左手扶白栏，朝岸上喊。
+水兵「待ってください！」
+【9.3–10.6 秒】萨卡斯基注意到水兵的手，库赞抬眼看水缝。两人同一瞬蹬地，靴响合为一声。升格，锈桩上那滴水落下。库赞从低栏翻下桥，萨卡斯基沿桥面疾驰。紫袖和黑手套从水滴下方和上方交错掠过。水滴在半空凝成冰珠。
+【10.6–13 秒】恢复常速，引擎减速。库赞左手攀岸梯，脚踩横档，右手没入浪尖。跟入水下，五道白线从指尖扇形展开。冰层连接桥墩与船侧。切港口远景，整扇尾浪晶莹地定在空中，冰脊一节节分担船的惯性，船平稳停在离桥头一臂以内。
+【13–16 秒】萨卡斯基单膝滑停在桥头，左手隔着白袖稳稳托起水兵的前臂。舷外冰脊因惯性高高扬起。他侧过肩，右臂化为炽红岩浆巨拳，仰拍拳锋遮过桅杆，向外海上方一挥。舷外的冰峰腾起一片白汽，阳光照出满天晶莹的水珠。托人的左手始终不动。
+【16–18.3 秒】巨拳收回平常的黑手套，巨响骤然静下。萨卡斯基把前臂向桥头轻轻送回两指宽，绳腹自然垂下，衣袖恢复宽松。镜头顺麻绳移到远离水兵的岸桩边。
+【18.3–20.3 秒】岸桩旁，萨卡斯基右手两指微亮，嗤的一声熔断松弛的麻绳。岸侧那截垂在桩脚，另一截末端有散开的焦麻纤维。跟拍这截软绳，顺着交叉处抽出，松圈从白袖口自然滑落，软绳搭回船内小桩。水兵露出完好的手腕。
+【20.3–23.2 秒】萨卡斯基摊开右手示范，水兵照做。小指迟了半拍才跟着伸开。萨卡斯基眉头松开，这才撤去托着他前臂的左手。
+萨卡斯基「指だ。動かしてみろ。」
+【23.2–26.1 秒】水兵收手。库赞右手离水，左手撑梯翻回桥面，萨卡斯基起身。薄冰松开，螺旋桨恢复转动，白栏和轮胎随船往右退。水兵转向左前方，视线找到桥上的两人，挺胸用右手敬礼，小指紧贴无名指。
+【26.1–28.3 秒】从水兵右肩后看，两位大将并肩站在通回岸上的栈桥。萨卡斯基还礼，库赞举起滴水的手。见到回应，水兵才放下手。
+【28.3–31.6 秒】萨卡斯基低头看看手套上的麻毛，偏头一笑。
+萨卡斯基「センゴクさんが元帥に推したら、みっかも逃げたのう。」
+【31.6–33 秒】库赞拇指扣在掌心，四指齐齐亮在黄领带旁，懒懒地纠正。
+库赞「よっかだよ。」
+【33–38 秒】长笛响。透过指缝，军舰拐过桥头，白帽在逆光里闪了一下。库赞收手，笑意渐渐褪去。
+库赞「一つ聞く。答え次第で、おれが降りる。」
+【38–42.1 秒】远处的白船与晨光连成一片，移焦到库赞侧脸。说起奥哈拉的避难船，喉头动了一下，望向萨卡斯基。
+库赞「オハラで避難船を沈めたな。学者がいるかもってだけで。」
+【42.1–44.5 秒】萨卡斯基望着海上下一座岛，低声反问。
+萨卡斯基「一人逃がせば、次の島はどうなるんじゃ。」
+【44.5–45 秒】刚才替同伴松绳的黑手套握成拳，落在指定尾帧。风声。</pre><pre>{
+  &quot;model&quot;: &quot;kling/kling-4.5-preview/image-to-video&quot;,
+  &quot;duration&quot;: 45,
+  &quot;resolution&quot;: &quot;480p&quot;,
+  &quot;watermark&quot;: false,
+  &quot;start_image_url&quot;: &quot;06_panels/storyboard_v05_03/F01a1_D01.png&quot;,
+  &quot;end_image_url&quot;: &quot;06_panels/storyboard_v05_03/F03a3_D03.png&quot;
+}</pre></details>
+<script>
+const $=id=>document.getElementById(id),a=$('a'),b=$('b'),seek=$('seek'),fps=24.0;
+const steps=[[0, 5.46, "最后一班船", "水兵忙着收撤离船的引绳，回头看见留岛决斗的两位大将。", "从锈桩拉开，能看见水兵在盘绳，跳板后站着两人。约 4 秒跳板升起，船员催他收绳。开头有了出港的理由。", null], [5.46, 7.55, "袖口挂绳", "空手去捞滑下去的余绳。手穿过松圈，绳子挂上卷袖。", "右手确实先伸出去。约 7 秒绳股突然翻到袖口上，缺少手掌穿过完整松圈的过程。这里适合用四分之一速看。", null], [7.55, 9.25, "军舰离岸", "固定岸桩和桥角，军舰右移，绳腹从下向上收直。", "看左侧桥角与最靠近的黑轮胎。两者的间距持续增加，麻绳拉直，水兵呼救。离岸方向正确。", 1.3], [9.25, 10.55, "同一滴水", "用水滴下落计时。青雉走桥下，赤犬沿桥冲刺。", "两人一起压低肩膀起跑，青雉越栏，赤犬从右边疾冲。水滴冻在半空。没有单独交代他们先看见了什么。", null], [10.55, 13, "冰封制动", "海水从指尖向外冻结，冰层在桥墩和船腹之间稳住军舰。", "右手入水，白线从指尖射出，冰脊沿海面铺开。全景里桥头与船尾间隔仍宽，冰脊遮住了船停下的位置。", 4.58], [13, 16, "熔岩巨拳", "左手托住水兵，右手朝船外扬起巨拳挡开断冰。", "13.4 秒左右赤犬已经够到水兵。上个全景到这个近景之间，缺少他跨过水缝的动作。14 秒起右臂化为熔岩，左手保持托举。V04 此处只对照托臂。", 6.79], [16, 20.3, "两指断绳", "先卸力，沿垂下的绳子移到岸桩。两指断绳，松圈从白袖滑下。", "麻绳有清楚的弧垂。18.8 秒指尖发亮，19 秒岸桩旁的麻股分开，袖口绳圈随后滑落到船上小桩。未见金属手铐。", 7.45], [20.3, 23.17, "试动手指", "赤犬先伸手示范，确认水兵五指都能伸开再松手。", "赤犬摊开黑手套，日语指令清楚。水兵的手指略有伸展，没看清小指单独伸直的那一拍。", 11.45], [23.17, 28.3, "回望敬礼", "收手、松冰、回到桥面，水兵面朝两人敬礼。", "青雉从岸梯翻回桥面，军舰拉开距离。水兵向画左敬礼，再从肩后看到两人回礼。青雉也做了正式的敬礼。", 13.75], [28.3, 33, "四天", "从手套上的麻毛引出轻松对话，青雉同时说出并比出四天。", "赤犬端详掌中的麻丝。31.6 秒切到青雉，拇指收拢、四指展开，手势和对白对上了。", 20.58], [33, 38, "远船", "军舰从指缝间驶出，青雉收手，玩笑停在这里。", "远船出现在四指背后，镜头停在青雉身后，随着手落下，声音从玩笑转向追问。", 30.88], [38, 45.05, "奥哈拉", "青雉问起避难船，赤犬望向下一座岛，最后握拳。", "青雉转头。赤犬的回答先入声，约 43 秒画面切过去，44.5 秒前后黑手套握紧，停在指定尾帧。", 38.0]];
+let active=-1,repeat=false,paired=false,ready=false;
+const press=(el,val)=>el.setAttribute('aria-pressed',String(val));
+const time=t=>'00:'+t.toFixed(2).padStart(5,'0');
+const buttons=steps.map(([start,end,title],i)=>{const el=document.createElement('button');const mark=document.createElement('time');mark.textContent=time(start);el.append(mark,title);el.onclick=()=>{jump(start,true)};document.querySelector('nav').append(el);return el});
+const at=t=>Math.max(0,steps.findLastIndex(s=>s[0]<=t+.00001));
+function choose(i){active=i;buttons.forEach((el,k)=>press(el,i===k));$('label').textContent=steps[i][2]+'　·　动作要求';$('problem').textContent=steps[i][3];$('fix').textContent=steps[i][4]}
+function place(t){const n=Math.min(1080,Math.floor(t*fps+.001));seek.value=n;$('clock').textContent=time(t)+' / 00:45　·　F'+String(n).padStart(4,'0')}
+function oldpos(t,force=false){
+ if(!paired)return;
+ let k=steps[active],anchor=k[5];
+ $('na').hidden=anchor!=null;
+ if(anchor==null){a.pause();a.style.visibility='hidden';$('oldClock').textContent='无对应画面';return}
+ a.style.visibility='visible';
+ const pos=Math.min(Math.max(0,anchor+t-k[0]),(a.duration||45)-1/24);
+ if(force||(!a.seeking&&!b.seeking&&Math.abs(a.currentTime-pos)>.10))a.currentTime=pos;
+ if(a.paused&&!b.paused&&!a.ended)a.play().catch(()=>{});
+ $('oldClock').textContent=time(a.currentTime)
+}
+function pause(){b.pause();a.pause();$('play').textContent='▶ 播放'}
+function jump(t,play){pause();t=Math.max(0,Math.min(1080/fps+.001,t));choose(at(t));b.currentTime=t;place(t);oldpos(t,true);if(play)start()}
+function start(){if(!ready||!b.paused)return;if(b.ended||b.currentTime>=45)jump(repeat?steps[active][0]:0,false);
+ b.play().then(()=>{oldpos(b.currentTime,true)}).catch(e=>{if(e.name!=='AbortError')pause()})}
+function tick(){
+ if(!b.paused){
+ let t=b.currentTime;
+ if(repeat&&t>=steps[active][1]){t=steps[active][0];b.currentTime=t;oldpos(t,true)}
+ const i=at(t);if(i!==active&&!repeat){choose(i);oldpos(t,true)}else oldpos(t);
+ place(t)
+ }
+ requestAnimationFrame(tick)
+}
+function toggle(){if(b.paused)start();else{pause();place(b.currentTime);oldpos(b.currentTime,true)}}
+function pair(yes){paired=yes;$('stage').classList.toggle('single',!yes);press($('one'),!yes);press($('pair'),yes);if(yes)oldpos(b.currentTime,true);else a.pause()}
+function seekFrame(n){jump(Math.min(1080,Math.max(0,n))/fps+.001,false)}
+$('pair').onclick=()=>pair(true);$('one').onclick=()=>pair(false);a.onclick=b.onclick=$('play').onclick=toggle;
+$('prev').onclick=()=>seekFrame(Number(seek.value)-1);$('next').onclick=()=>seekFrame(Number(seek.value)+1);seek.oninput=()=>seekFrame(Number(seek.value));
+$('sound').onclick=()=>{b.muted=!b.muted;press($('sound'),b.muted);$('sound').textContent=b.muted?'打开声音':'静音'};
+$('loop').onclick=()=>{repeat=!repeat;press($('loop'),repeat);if(repeat)jump(steps[active][0],true)};
+$('rate').onchange=()=>{a.playbackRate=b.playbackRate=+$('rate').value};$('whole').onclick=()=>{repeat=false;press($('loop'),false);jump(0,true)};
+b.onplay=()=>{$('play').textContent='Ⅱ 暂停'};
+b.onpause=()=>{a.pause();$('play').textContent='▶ 播放'};
+b.onended=()=>{if(repeat)jump(steps[active][0],true);else{pause();place(b.duration)}};
+document.addEventListener('keydown',e=>{if(e.target.closest('input,select,a,summary'))return;if(e.key===' '){e.preventDefault();toggle()}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seekFrame(+seek.value+(e.key==='ArrowRight'?1:-1))}});
+function init(){if(!ready&&b.readyState){ready=true;const moment=Number(new URL(location).searchParams.get('t'));jump(Number.isFinite(moment)?moment:0,false);tick();if(location.hash==='#parameters'){$('parameters').open=true;$('parameters').scrollIntoView()}}}
+b.onloadedmetadata=init;init()
+</script></body></html>

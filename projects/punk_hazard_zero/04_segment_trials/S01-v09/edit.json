@@ -1,0 +1,563 @@
+{
+  "name": "V09.1-S01-rescue-480p.mp4",
+  "sha256": "a223e7d809ad5734ee5b4a239de962e672801e6b2a8fefc1754cf72413243098",
+  "type": "local_project_video_edit",
+  "source": "V08.1",
+  "script": 6,
+  "art": 10,
+  "plan_revision": 25,
+  "request": "request.json",
+  "note": "本地合成。帧从 0 计数，右端不包含。未列出的画面沿用 V08.1，整段沿用其声音，赤犬说三天那句替换为 V07 同期声。",
+  "inputs": [
+    {
+      "name": "V08.1",
+      "rel": "04_segment_trials/S01-v08/V08.1-S01-rescue-480p.mp4",
+      "sha256": "6970a78df7fed642391f1c5519d08a91ffb5ff95d3a86e2f842c7a193b150b4f"
+    },
+    {
+      "name": "V07",
+      "rel": "04_segment_trials/S01-v07/V07-Kling45-S01-departure-480p.mp4",
+      "sha256": "f486de6287c9ce8160f0528cab14fe55a2c1f8023b035688a1d0645da6e2769c"
+    },
+    {
+      "name": "V06",
+      "rel": "04_segment_trials/S01-v06/V06-Kling45-S01-ice-magma-480p.mp4",
+      "sha256": "91103591e9b9dd7bfc9d4caa19684a6baac8d3b8f1cd249d17607de6bc1ff164"
+    },
+    {
+      "name": "V04",
+      "rel": "04_segment_trials/S01-v04/V04-Kling45-S01-480p.mp4",
+      "sha256": "e08cfe297c860a6690280a129e3873c84beed9a3c6d8600f6a05420cbe8adbe1"
+    },
+    {
+      "name": "lock",
+      "rel": "04_segment_trials/S01-v09/local/lock.mkv",
+      "sha256": "f68cca96641aeec56cb053030f0121beb945f06ae37a89ebb2167cf92043e444"
+    },
+    {
+      "name": "slip",
+      "rel": "04_segment_trials/S01-v09/local/slip.mkv",
+      "sha256": "08ec8c14652c613c050627536b6649c0e93b7419f738df6d04fb3b6a8cee73bc"
+    },
+    {
+      "name": "wave",
+      "rel": "04_segment_trials/S01-v09/local/wave.mkv",
+      "sha256": "d98a565716f87b0d4caab59097c691b7fb22a39e8706d09c8bc905c2d4d8e4f9"
+    },
+    {
+      "name": "impact",
+      "rel": "04_segment_trials/S01-v09/local/impact.mkv",
+      "sha256": "4634e6f130ff48e03d3af2ec145d7ee3ae8a1df42ad0ba340dbef745e4f30f79"
+    }
+  ],
+  "composites": {
+    "wave": "V08.1 F200–224，在海面加入向船侧推进的浪头。",
+    "impact": "V06 F469–483，仅取落冰及水花，移除与卸力状态冲突的横绳。",
+    "lock": "V08.1 F117–155。首段由滑结跟踪和绳股补绘组成，末八帧以 F155 的袖口为基础合成，海水取自同版 F193–200。",
+    "slip": "V08.1 F488–493 托手动作，叠加独立绘制的动态绳眼。"
+  },
+  "edits": [
+    {
+      "output": [
+        117,
+        156
+      ],
+      "source": "lock",
+      "input": [
+        0,
+        39
+      ],
+      "change": "按原有动作跟踪圈根，补绘滑结和岸侧绳股。",
+      "filter": ""
+    },
+    {
+      "output": [
+        156,
+        164
+      ],
+      "source": "V07",
+      "input": [
+        202,
+        223
+      ],
+      "change": "用船尾黑轮胎与岸侧栈桥确认船在右移，保留出水前的绳腹。",
+      "filter": "crop=604:338:128:0"
+    },
+    {
+      "output": [
+        164,
+        172
+      ],
+      "source": "lock",
+      "input": [
+        39,
+        47
+      ],
+      "change": "补足八帧收圈过程，回到原来卷袖位置，手在前，拉向岸的绳在后。",
+      "filter": "crop=688:384:38:44"
+    },
+    {
+      "output": [
+        185,
+        192
+      ],
+      "source": "V08.1",
+      "input": [
+        191,
+        196
+      ],
+      "change": "在快速拉开时切去手指和绳子互穿的几格。",
+      "filter": ""
+    },
+    {
+      "output": [
+        192,
+        200
+      ],
+      "source": "V08.1",
+      "input": [
+        196,
+        200
+      ],
+      "change": "肩膀撞栏后的停顿，接回原先的吸气。",
+      "filter": ""
+    },
+    {
+      "output": [
+        200,
+        225
+      ],
+      "source": "wave",
+      "input": [
+        0,
+        25
+      ],
+      "change": "远海浪头从左上方入画，先给出涌浪，再救人。",
+      "filter": ""
+    },
+    {
+      "output": [
+        225,
+        239
+      ],
+      "source": "V07",
+      "input": [
+        223,
+        236
+      ],
+      "change": "两人从桩边起跑，紧跟白裤和红衣的先后脚，飞沫落在身后。",
+      "filter": ""
+    },
+    {
+      "output": [
+        239,
+        250
+      ],
+      "source": "V07",
+      "input": [
+        249,
+        254
+      ],
+      "change": "省去绳横过脸的瞬间，从冲刺的尾迹切至岸梯与支点。",
+      "filter": ""
+    },
+    {
+      "output": [
+        250,
+        261
+      ],
+      "source": "V08.1",
+      "input": [
+        254,
+        261
+      ],
+      "change": "从岸梯落到库赞的掌心，手指接近水面时放慢。",
+      "filter": ""
+    },
+    {
+      "output": [
+        261,
+        265
+      ],
+      "source": "V08.1",
+      "input": [
+        261,
+        263
+      ],
+      "change": "接触水面时多停两格，给动静变化留空间。",
+      "filter": ""
+    },
+    {
+      "output": [
+        265,
+        275
+      ],
+      "source": "V08.1",
+      "input": [
+        263,
+        274
+      ],
+      "change": "冰刺由手边向外打开。",
+      "filter": ""
+    },
+    {
+      "output": [
+        275,
+        286
+      ],
+      "source": "V06",
+      "input": [
+        319,
+        336
+      ],
+      "change": "梯上仍有库赞，冰纹从岸梯向水线延伸。",
+      "filter": "crop=548:306:0:142"
+    },
+    {
+      "output": [
+        286,
+        304
+      ],
+      "source": "V08.1",
+      "input": [
+        280,
+        305
+      ],
+      "change": "沿结冰的浪脊横移，船尾轮胎是终点，把空梯移出构图。",
+      "filter": "crop=628:352:'94+78*min(n/15,1)':'73-62*min(n/24,1)'"
+    },
+    {
+      "output": [
+        304,
+        313
+      ],
+      "source": "V06",
+      "input": [
+        368,
+        375
+      ],
+      "change": "切低机位先交代靴底触冰和膝盖压低，再切回左臂。",
+      "filter": "crop=392:218:'18+12*n':222"
+    },
+    {
+      "output": [
+        330,
+        348
+      ],
+      "source": "V08.1",
+      "input": [
+        330,
+        348
+      ],
+      "change": "低机位收紧到后撤的右肘和蓄力的熔岩，挡住多出的一股绳。",
+      "filter": "crop=572:320:'12+40*min(n/17,1)':6"
+    },
+    {
+      "output": [
+        348,
+        351
+      ],
+      "source": "V08.1",
+      "input": [
+        348,
+        353
+      ],
+      "change": "腰肩起势后加速送拳。",
+      "filter": ""
+    },
+    {
+      "output": [
+        351,
+        353
+      ],
+      "source": "V06",
+      "input": [
+        413,
+        415
+      ],
+      "change": "紧接拳头朝冰唇压上。",
+      "filter": ""
+    },
+    {
+      "output": [
+        353,
+        355
+      ],
+      "source": "V06",
+      "input": [
+        415,
+        416
+      ],
+      "change": "拳峰与浪唇相抵，接触姿态保留两帧。",
+      "filter": ""
+    },
+    {
+      "output": [
+        355,
+        357
+      ],
+      "source": "V06",
+      "input": [
+        416,
+        419
+      ],
+      "change": "撞击之后才出现白汽，略去全白的一格。",
+      "filter": ""
+    },
+    {
+      "output": [
+        357,
+        364
+      ],
+      "source": "V06",
+      "input": [
+        419,
+        427
+      ],
+      "change": "裂纹从拳峰扩散，火星射出。",
+      "filter": ""
+    },
+    {
+      "output": [
+        364,
+        386
+      ],
+      "source": "V06",
+      "input": [
+        430,
+        466
+      ],
+      "change": "拉开看碎冰从拳头上方向两侧分离，留出下方收拳的空间。",
+      "filter": ""
+    },
+    {
+      "output": [
+        386,
+        398
+      ],
+      "source": "impact",
+      "input": [
+        0,
+        15
+      ],
+      "change": "沿冰块下落的弧线切到外侧水花，避开船和岸梯。",
+      "filter": "crop=360:202:218:'18+min(180,n*17)'"
+    },
+    {
+      "output": [
+        398,
+        410
+      ],
+      "source": "V08.1",
+      "input": [
+        392,
+        410
+      ],
+      "change": "回到腰间的手套，熔岩熄灭，左臂还托住同一只白袖。",
+      "filter": ""
+    },
+    {
+      "output": [
+        410,
+        420
+      ],
+      "source": "V08.1",
+      "input": [
+        410,
+        416
+      ],
+      "change": "握住弛下的麻绳，缩短抓握距离。",
+      "filter": ""
+    },
+    {
+      "output": [
+        420,
+        432
+      ],
+      "source": "V08.1",
+      "input": [
+        416,
+        420
+      ],
+      "change": "在拳头和袖口之间仍有垂弧时切到捏断特写。",
+      "filter": ""
+    },
+    {
+      "output": [
+        446,
+        456
+      ],
+      "source": "V08.1",
+      "input": [
+        452,
+        456
+      ],
+      "change": "取其中一截断头落冰的余势，接回袖侧的短尾。",
+      "filter": "crop=458:256:250:184"
+    },
+    {
+      "output": [
+        456,
+        466
+      ],
+      "source": "V08.1",
+      "input": [
+        456,
+        466
+      ],
+      "change": "保留右手伸向绳结，拇指勾开圈口。",
+      "filter": ""
+    },
+    {
+      "output": [
+        466,
+        494
+      ],
+      "source": "slip",
+      "input": [
+        10,
+        38
+      ],
+      "change": "托手不离位，给绳圈建立前后遮挡，顺袖口、腕骨、掌背、指尖转向下落。",
+      "filter": "crop=582:326:'86+42*cos(PI*min(n/16,1))':'40+56*min(1,max(0,(n-8)/16))'"
+    },
+    {
+      "output": [
+        759,
+        792
+      ],
+      "source": "V08.1",
+      "input": [
+        759,
+        792
+      ],
+      "change": "保持四根手指完整，移去镜框边缘。",
+      "filter": "crop=752:420:34:22"
+    },
+    {
+      "output": [
+        792,
+        846
+      ],
+      "source": "V08.1",
+      "input": [
+        792,
+        846
+      ],
+      "change": "青雉从画右看向远船，回答的赤犬在画左。",
+      "filter": "hflip"
+    },
+    {
+      "output": [
+        846,
+        899
+      ],
+      "source": "V04",
+      "input": [
+        810,
+        863
+      ],
+      "change": "转回两人身前，交代库赞看向左侧赤犬，眼罩推上额头。",
+      "filter": "hflip"
+    },
+    {
+      "output": [
+        899,
+        909
+      ],
+      "source": "V04",
+      "input": [
+        863,
+        875
+      ],
+      "change": "等一口气，再提出避难船。",
+      "filter": "hflip"
+    },
+    {
+      "output": [
+        909,
+        952
+      ],
+      "source": "V04",
+      "input": [
+        875,
+        921
+      ],
+      "change": "前半句跟随日语开口，眼睛露出。",
+      "filter": "hflip"
+    },
+    {
+      "output": [
+        952,
+        961
+      ],
+      "source": "V04",
+      "input": [
+        921,
+        935
+      ],
+      "change": "眨眼和停顿。",
+      "filter": "hflip"
+    },
+    {
+      "output": [
+        961,
+        1000
+      ],
+      "source": "V04",
+      "input": [
+        935,
+        975
+      ],
+      "change": "后半句的嘴型对齐停顿前的声音。",
+      "filter": "hflip"
+    },
+    {
+      "output": [
+        1000,
+        1012
+      ],
+      "source": "V04",
+      "input": [
+        975,
+        977
+      ],
+      "change": "收住嘴角等答复，接面向右方的反问。",
+      "filter": "hflip"
+    }
+  ],
+  "audio_filter": [
+    "[0:a]atrim=end=28.4,asetpts=PTS-STARTPTS[ax]",
+    "[1:a]atrim=start=28.23:end=31.62,asetpts=PTS-STARTPTS[ay]",
+    "[0:a]atrim=start=31.38,asetpts=PTS-STARTPTS[az]",
+    "[ax][ay]acrossfade=d=0.22:c1=qsin:c2=qsin[axy]",
+    "[axy][az]acrossfade=d=0.19:c1=qsin:c2=qsin[sound]"
+  ],
+  "details": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 800,
+        "height": 448,
+        "r_frame_rate": "24/1",
+        "duration": "45.041667",
+        "nb_frames": "1081"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "45.022993",
+        "nb_frames": "1940"
+      }
+    ],
+    "format": {
+      "duration": "45.041667"
+    }
+  }
+}

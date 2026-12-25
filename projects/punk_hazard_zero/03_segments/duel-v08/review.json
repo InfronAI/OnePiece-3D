@@ -1,0 +1,635 @@
+{
+  "script_revision": 8,
+  "sequence_revision": 28,
+  "total_seconds": 525,
+  "scenes": 24,
+  "segments": [
+    {
+      "id": "S01",
+      "title": "松手 · 最后一艘船",
+      "start": 0,
+      "end": 45,
+      "scenes": [
+        {
+          "scene": "D01",
+          "title": "松手",
+          "start": 0,
+          "end": 23,
+          "continuity": "看见绳眼从松到紧、船先停再卸力、松圈完整越过指尖。"
+        },
+        {
+          "scene": "D02",
+          "title": "最后一艘船",
+          "start": 23,
+          "end": 45,
+          "continuity": "敬礼朝岸。四根手指落下时切到军舰，笑话自然转入奥哈拉。"
+        }
+      ],
+      "clashes": [],
+      "opening": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "closing": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "goal": "最后一艘军舰撤出决斗场。两位将要争夺元帅之位的大将，第一次同时出手，是为了救回同一个水兵。望着刚救下的船，库赞问起奥哈拉。"
+    },
+    {
+      "id": "S02",
+      "title": "隔桥对轰",
+      "start": 45,
+      "end": 90,
+      "scenes": [
+        {
+          "scene": "D03",
+          "title": "还会开炮吗",
+          "start": 45,
+          "end": 65,
+          "continuity": "同一双手从救人转到决定开火。两人把帽子和眼罩收好，在长桥上向相反方向拉开五十米。"
+        },
+        {
+          "scene": "D04",
+          "title": "隔海开火",
+          "start": 65,
+          "end": 90,
+          "continuity": "人留在两端。第一轮从天落入海，第二轮从海抬上天。最后一击在桥心上空，桥面还没有断。"
+        }
+      ],
+      "clashes": [
+        1,
+        2
+      ],
+      "opening": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "closing": "06_panels/duel_v08/bridge-wide.png",
+      "goal": "库赞和萨卡斯基因避难船的命运决裂。两名海军大将远隔五十米对轰。击中的是敌方释放的巨大招式。先打天落海，再打海升天。"
+    },
+    {
+      "id": "S03",
+      "title": "第五颗铆钉",
+      "start": 90,
+      "end": 135,
+      "scenes": [
+        {
+          "scene": "D05",
+          "title": "第五颗铆钉",
+          "start": 90,
+          "end": 109,
+          "continuity": "上空先分解，余力沿两端传到同一排接缝。两人留在各自混凝土桥台。"
+        },
+        {
+          "scene": "D06",
+          "title": "桥底",
+          "start": 109,
+          "end": 135,
+          "continuity": "两端隔海。断梁撑住斜冰，余流反抛入空，第一枚夜袭岩弹从右上入画。"
+        }
+      ],
+      "clashes": [
+        3,
+        4
+      ],
+      "opening": "06_panels/duel_v08/bridge-wide.png",
+      "closing": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "goal": "承接两记远程大招相抵。整座桥在脚下被两人的后续力量拆开。落点从天空转向桥底，再翻回右岸高地。"
+    },
+    {
+      "id": "S04",
+      "title": "没有落脚点",
+      "start": 135,
+      "end": 180,
+      "scenes": [
+        {
+          "scene": "D07",
+          "title": "落脚的地方",
+          "start": 135,
+          "end": 157,
+          "continuity": "落下的岩弹只借力一瞬。冰矛下端要钉进冰床，脚离开之后矛才断。"
+        },
+        {
+          "scene": "D08",
+          "title": "冰里的人",
+          "start": 157,
+          "end": 180,
+          "continuity": "熔拳砸的是留下的冰壳，库赞从侧面合围。冰里的人仍能看清发力方向。"
+        }
+      ],
+      "clashes": [
+        5,
+        6
+      ],
+      "opening": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "closing": "06_panels/duel_v07/ice-shell.png",
+      "goal": "萨卡斯基熔掉海面，库赞把落下来的火雨变成向上的路。最后一次挥空，换来冰球封锁。"
+    },
+    {
+      "id": "S05",
+      "title": "断翼",
+      "start": 180,
+      "end": 225,
+      "scenes": [
+        {
+          "scene": "D09",
+          "title": "往下打",
+          "start": 180,
+          "end": 200,
+          "continuity": "底部先破，重心随脚下陷。握拳的手重新进入画面时带着肩膀一起走。"
+        },
+        {
+          "scene": "D10",
+          "title": "咬掉一边翅膀",
+          "start": 200,
+          "end": 225,
+          "continuity": "招式缺一翼后顺势转轴，裂口从旧断层延伸到海边。先听海，后见峡。"
+        }
+      ],
+      "clashes": [
+        7,
+        8
+      ],
+      "opening": "06_panels/duel_v07/ice-shell.png",
+      "closing": "06_panels/duel_v07/inlet.png",
+      "goal": "熔拳向下脱困。第二次大交锋里，让失去一翼的冰鸟把岩犬带偏，毁掉两人的战场。"
+    },
+    {
+      "id": "S06",
+      "title": "三枚掌印",
+      "start": 225,
+      "end": 270,
+      "scenes": [
+        {
+          "scene": "D11",
+          "title": "桥往哪头长",
+          "start": 225,
+          "end": 247,
+          "continuity": "两端都有支点，冰梁被切后绕左岸根部摆动。机位始终从港口望向岛内。"
+        },
+        {
+          "scene": "D12",
+          "title": "三枚掌印",
+          "start": 247,
+          "end": 270,
+          "continuity": "每次托肘后交代左掌、库赞左鞋跟、身后水面。萨卡斯基最后一次在看脚。"
+        }
+      ],
+      "clashes": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "opening": "06_panels/duel_v07/inlet.png",
+      "closing": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "goal": "争回同一片陆地。五天里，两个人在重复的动作中轮流拆出一招，只有赤犬看懂了最后半步。"
+    },
+    {
+      "id": "S07",
+      "title": "同一片阴凉",
+      "start": 270,
+      "end": 315,
+      "scenes": [
+        {
+          "scene": "D13",
+          "title": "同一片阴凉",
+          "start": 270,
+          "end": 291,
+          "continuity": "让石墩真实隔开两人，嘴不对视，靠呼吸判断对方何时起身。"
+        },
+        {
+          "scene": "D14",
+          "title": "那天的手",
+          "start": 291,
+          "end": 315,
+          "continuity": "从遮挡到另一根完整柱子有一段步行。库赞右拳，萨卡斯基左拳。"
+        }
+      ],
+      "clashes": [],
+      "opening": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "closing": "06_panels/duel_v07/pillar.png",
+      "goal": "把战斗留在呼吸里。萨卡斯基问到萨乌罗，库赞第一次说清自己要掌握哪道命令。"
+    },
+    {
+      "id": "S08",
+      "title": "隔柱一拳",
+      "start": 315,
+      "end": 360,
+      "scenes": [
+        {
+          "scene": "D15",
+          "title": "隔柱一拳",
+          "start": 315,
+          "end": 336,
+          "continuity": "同一侧机位保留拳头和腰胯。碎石先离开破口，拳才接触，后方桥跨随后坍下。"
+        },
+        {
+          "scene": "D16",
+          "title": "海从中间来",
+          "start": 336,
+          "end": 360,
+          "continuity": "主桥跨落进深槽，近岸副跨还在。两人随浪回到退潮浅滩，重新立定。"
+        }
+      ],
+      "clashes": [
+        13,
+        14
+      ],
+      "opening": "06_panels/duel_v07/pillar.png",
+      "closing": "06_panels/storyboard_v05_03/F11a2_D11.png",
+      "goal": "站住的人先倒，倒下的人反扫。断柱掀浪，两人互相借浪反击，最终被推回开场的港口。"
+    },
+    {
+      "id": "S09",
+      "title": "空掉的半拍",
+      "start": 360,
+      "end": 405,
+      "scenes": [
+        {
+          "scene": "D17",
+          "title": "最后三步",
+          "start": 360,
+          "end": 381,
+          "continuity": "起步前相隔三步。冰镜的破口交代本人位置，厚冰盖在浅水上。"
+        },
+        {
+          "scene": "D18",
+          "title": "空掉的半拍",
+          "start": 381,
+          "end": 405,
+          "continuity": "鞋底仍隔着一层开裂的薄冰。熔岩五指张着，留到下一段才关。"
+        }
+      ],
+      "clashes": [
+        15,
+        16,
+        17
+      ],
+      "opening": "06_panels/storyboard_v05_03/F11a2_D11.png",
+      "closing": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "goal": "赤犬用受伤的肩留下冰刀，收住库赞等了九天的那一拳。脚下的第五道红光才是杀招。"
+    },
+    {
+      "id": "S10",
+      "title": "还有一拳",
+      "start": 405,
+      "end": 450,
+      "scenes": [
+        {
+          "scene": "D19",
+          "title": "抓住了",
+          "start": 405,
+          "end": 427,
+          "continuity": "左手扣踝，右拳落在脚侧。失去左腿后从此只靠右脚与双臂承重。"
+        },
+        {
+          "scene": "D20",
+          "title": "还有一拳",
+          "start": 427,
+          "end": 450,
+          "continuity": "先有衣领拉力与右脚支点，再出最后一拳。绕过倒影交代左右互换。"
+        }
+      ],
+      "clashes": [
+        18,
+        19
+      ],
+      "opening": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "closing": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "goal": "左腿失去支撑以后，让观众相信库赞还能打出一记足以反转的拳。"
+    },
+    {
+      "id": "S11",
+      "title": "收拳",
+      "start": 450,
+      "end": 490,
+      "scenes": [
+        {
+          "scene": "D21",
+          "title": "站起来",
+          "start": 450,
+          "end": 466,
+          "continuity": "用绕行回到库赞左、萨卡斯基右。左臂撑地、右拳悬停。"
+        },
+        {
+          "scene": "D22",
+          "title": "收拳",
+          "start": 466,
+          "end": 490,
+          "continuity": "收势的小指与第一天相同。让库赞自己坐稳，再让萨卡斯基去找电话虫。"
+        }
+      ],
+      "clashes": [],
+      "opening": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "closing": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "goal": "把观众等着的最后一下，变成一个快撑不住的人把拳头硬生生抬回去的一寸。"
+    },
+    {
+      "id": "S12",
+      "title": "两副担架",
+      "start": 490,
+      "end": 525,
+      "scenes": [
+        {
+          "scene": "D23",
+          "title": "两副担架",
+          "start": 490,
+          "end": 510,
+          "continuity": "电话虫在露出水面的石块上。用右手小指和帽檐认出开场同一个水兵。"
+        },
+        {
+          "scene": "D24",
+          "title": "交班",
+          "start": 510,
+          "end": 525,
+          "continuity": "远处救生艇朝岸驶来。水托两件空大衣，快贴上时又分开。最后半秒留在水纹。"
+        }
+      ],
+      "clashes": [],
+      "opening": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "closing": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "goal": "第一天被两个人救过的水兵回来接他们。库赞最后一次下令，萨卡斯基第一次听他的。"
+    }
+  ],
+  "anchors": [
+    {
+      "time": 0,
+      "title": "引绳上的水珠",
+      "why": "外港向右离岸，细麻绳压在粗缆下。",
+      "file": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "sha256": "afdd104cc3bc2aab6a44ec10900f980a05dd8c7baf7db94ca081572045c8379a",
+      "origin": "project"
+    },
+    {
+      "time": 45,
+      "title": "望向下一座岛",
+      "why": "军舰退出决斗区，萨卡斯基朝右握拳。",
+      "file": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "sha256": "cdfe654429f1dcef12c52d0e7a8c5576b53be4a20a6537909f0a3f1c91d225b1",
+      "origin": "project"
+    },
+    {
+      "time": 90,
+      "title": "隔桥对轰",
+      "why": "青雉在左，赤犬在右，冻浪与巨拳在桥心上空相撞。",
+      "file": "06_panels/duel_v08/bridge-wide.png",
+      "sha256": "df2ff8a0e7dcc89dbd7adeb8dc9cb341306a211ad5ec439e156749ec07ff5102",
+      "origin": "new"
+    },
+    {
+      "time": 135,
+      "title": "月下火雨",
+      "why": "第一枚岩弹撞上断桥。库赞在画外，下一拍才露出他脚下的空洞。",
+      "file": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "sha256": "faa5bf9c351b62d1f14f0625c515ff4996b1e4ab713adf6f0fd198920bfb6b02",
+      "origin": "project"
+    },
+    {
+      "time": 180,
+      "title": "封在冰里的右拳",
+      "why": "赤犬被冻在货台上，拳下第一道红线向底部延伸。",
+      "file": "06_panels/duel_v07/ice-shell.png",
+      "sha256": "c37d6a50a4479fe97970bb19063184fb0bc47aa4e65000a85851ef391fb01c95",
+      "origin": "new"
+    },
+    {
+      "time": 225,
+      "title": "岛屿分开",
+      "why": "第四日拂晓，冰崖在左，火岸在右，海水穿过中间。",
+      "file": "06_panels/duel_v07/inlet.png",
+      "sha256": "c4ece4ef22e6db5ef39336995d2e9b26a0687a036c6371a2bc02b1fa94e5fc3f",
+      "origin": "new"
+    },
+    {
+      "time": 270,
+      "title": "一人一边",
+      "why": "两人拖着脚走向同一座斜断墩。双方都没有力气追击。",
+      "file": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "sha256": "3e0f1a8313643481184605d70e24dc04d803f3ff7baedf53c08dc21c4a53f10b",
+      "origin": "project"
+    },
+    {
+      "time": 315,
+      "title": "一柱之隔",
+      "why": "库赞右拳与萨卡斯基左拳都已收至身后。柱身还未断。",
+      "file": "06_panels/duel_v07/pillar.png",
+      "sha256": "86024dcceca7022cce3f876ea239cd2b485fb0d126c433ac7c39ece972d71be7",
+      "origin": "new"
+    },
+    {
+      "time": 360,
+      "title": "相距三步",
+      "why": "第十日清晨，副跨下水浅至鞋底。两人弯着腰喘气。",
+      "file": "06_panels/storyboard_v05_03/F11a2_D11.png",
+      "sha256": "93f723016dc0e086c2ae6c62bedbb97ad685adf0c6d22316af2ff6acd4ac0439",
+      "origin": "project"
+    },
+    {
+      "time": 405,
+      "title": "掌还没合上",
+      "why": "左脚跟落回缺口。五指仍在裂冰下张着。",
+      "file": "06_panels/storyboard_v05_03/F12b2_D12.png",
+      "sha256": "4ddf0fc7265914e1592ba4759bbfd0a66c62f8c49ea21f48e35bf57539768c8f",
+      "origin": "project"
+    },
+    {
+      "time": 450,
+      "title": "一起倒下",
+      "why": "花领脱手后左右换位，赤犬在左呛水，库赞在右仰倒。",
+      "file": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "sha256": "e0b0bf044bb617c1b3135b9795322acabfddcd251a15fa084a0523d9dfd929bc",
+      "origin": "project"
+    },
+    {
+      "time": 490,
+      "title": "摸向胸袋",
+      "why": "红光已退。库赞坐在左侧，萨卡斯基回到右边，双膝跪地。",
+      "file": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "sha256": "72458a01e5aeab107953a83dc6f041f5eaddc6fadd295a6d2277a63509d1af14",
+      "origin": "project"
+    },
+    {
+      "time": 525,
+      "title": "空袖",
+      "why": "挂在断栏上的两件大衣浮动，一圈水纹留在两只袖口中间。",
+      "file": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "sha256": "3052c192227496b87cdc738af5eb32033ffb398dc43b4e0ca48b498e552451fd",
+      "origin": "project"
+    }
+  ],
+  "exchanges": [
+    {
+      "n": 1,
+      "id": "D04",
+      "seg": 2,
+      "t": 67.5,
+      "title": "双棘矛 × 流星火山",
+      "effect": "冰矛托偏前两枚岩弹，第三枚从下方漏过，炸起了下一轮的巨浪。"
+    },
+    {
+      "n": 2,
+      "id": "D04",
+      "seg": 2,
+      "t": 81.5,
+      "title": "冰河时代·翻浪 × 大喷火",
+      "effect": "赤犬借下坠压裂浪冠，库赞从下面推起第二层冰脊。余力沿桥板两头涌向同一条铆钉缝。"
+    },
+    {
+      "n": 3,
+      "id": "D05",
+      "seg": 3,
+      "t": 92.5,
+      "title": "冻梁 × 岩浆暗流",
+      "effect": "赤犬熔掉桥板的支点，库赞留住远侧横轴，让坠落的桥板翻向外海。"
+    },
+    {
+      "n": 4,
+      "id": "D06",
+      "seg": 3,
+      "t": 112.0,
+      "title": "斜冰巨盾 × 双股熔流",
+      "effect": "断梁成了盾的支点，库赞把余流甩回赤犬脚下，逼他改从高处打。"
+    },
+    {
+      "n": 5,
+      "id": "D07",
+      "seg": 4,
+      "t": 137.0,
+      "title": "双棘矛 × 流星火山",
+      "effect": "冰床被熔穿。青雉踩着被钉住的岩弹越过火雨。"
+    },
+    {
+      "n": 6,
+      "id": "D08",
+      "seg": 4,
+      "t": 162.0,
+      "title": "冰球 × 岩浆横扫",
+      "effect": "先让赤犬挥空，再用渠水补齐半球，封住他最有力的挥拳半径。"
+    },
+    {
+      "n": 7,
+      "id": "D09",
+      "seg": 5,
+      "t": 181.5,
+      "title": "合拢冰齿 × 下贯熔拳",
+      "effect": "赤犬打掉脚下的铁篦，借坠落拔出被锁的右臂。"
+    },
+    {
+      "n": 8,
+      "id": "D10",
+      "seg": 5,
+      "t": 207.0,
+      "title": "暴雉嘴 × 犬啮红莲",
+      "effect": "岩犬咬掉近翼，剩下的长翼把犬首带离直线，双双撞到桥墩。"
+    },
+    {
+      "n": 9,
+      "id": "D11",
+      "seg": 6,
+      "t": 227.0,
+      "title": "冰桥 × 潜行熔岩",
+      "effect": "桥面只剩一步。库赞打断前端，改从桥下荡到对岸。"
+    },
+    {
+      "n": 10,
+      "id": "D11",
+      "seg": 6,
+      "t": 238.0,
+      "title": "双棘矛封路 × 大喷火反冲",
+      "effect": "赤犬牺牲侧肋换高度，夺回岩台，把对手逼进输送廊。"
+    },
+    {
+      "n": 11,
+      "id": "D12",
+      "seg": 6,
+      "t": 247.0,
+      "title": "贴腕冰刀 × 熔岩截拳",
+      "effect": "赤犬截下刀，肋伤挨了一拳。青雉每次翻出托掌都靠左脚蹬地。"
+    },
+    {
+      "n": 12,
+      "id": "D12",
+      "seg": 6,
+      "t": 257.0,
+      "title": "逆臂冻结 × 熔掌回推",
+      "effect": "第三次交手，萨卡斯基试出在左脚落地前能把热量送到鞋底。"
+    },
+    {
+      "n": 13,
+      "id": "D15",
+      "seg": 8,
+      "t": 317.0,
+      "title": "冰拳 × 熔岩拳",
+      "effect": "先撞穿桥柱再正面接拳。受过冻的左腕先弯，胜势倒向库赞。"
+    },
+    {
+      "n": 14,
+      "id": "D16",
+      "seg": 8,
+      "t": 338.5,
+      "title": "冻浪拱壁 × 贯浪熔拳",
+      "effect": "斜肋让热拳偏上。海水穿过缺口，连人和断梁一起冲回旧泊位。"
+    },
+    {
+      "n": 15,
+      "id": "D17",
+      "seg": 9,
+      "t": 363.0,
+      "title": "斜冰镜 × 贴水岩犬",
+      "effect": "库赞用一道反光骗过第一口。熔流在镜后开孔，赤犬透过小孔找回真脚。"
+    },
+    {
+      "n": 16,
+      "id": "D17",
+      "seg": 9,
+      "t": 369.0,
+      "title": "碎冰刃 × 扇形熔岩",
+      "effect": "赤犬短暂挡住自己的视线。库赞握最后一刃抢进内圈。"
+    },
+    {
+      "n": 17,
+      "id": "D18",
+      "seg": 9,
+      "t": 395.5,
+      "title": "鞋跟冰楔 × 掌下潜流",
+      "effect": "左脚原本已经离开陷阱。迟到的第五道热流熔断冰楔，把它送了回去。"
+    },
+    {
+      "n": 18,
+      "id": "D19",
+      "seg": 10,
+      "t": 409.0,
+      "title": "三重冰壁 × 下砸熔岩拳",
+      "effect": "冰壁把拳带离胸口，未能救出被扣住的左腿。左掌在冲击刹那散成岩浆。"
+    },
+    {
+      "n": 19,
+      "id": "D20",
+      "seg": 10,
+      "t": 435.0,
+      "title": "近身冰拳 × 熔岩护臂",
+      "effect": "外层冰替拳头挡热，库赞在一掌宽的距离内破开防守，正中下颌。"
+    }
+  ],
+  "reference_video": "reference/BV1MBmdzrEgv.mp4",
+  "sources": [
+    {
+      "episode": "462",
+      "note": "青雉出手后，远处海浪的形状和整片水面的变化一起交代招式范围。第 2 段让冰从桥墩下的海水一路推到浪冠。",
+      "url": "https://one-piece.com/anime/462/index.html"
+    },
+    {
+      "episode": "463",
+      "note": "参考赤犬熔岩拳的体积、岩壳和喷发方向。第 2 段用桥梁和吊机作尺度，攻击在高空相遇。",
+      "url": "https://one-piece.com/anime/463/index.html"
+    },
+    {
+      "episode": "474",
+      "note": "赤犬用流星火山熔掉青雉冻住的海面，摧毁冰上立足点。第 4 段把被攻击的落点变成库赞的临时阶梯。",
+      "url": "https://one-piece.com/anime/474/index.html"
+    },
+    {
+      "episode": "1121",
+      "note": "库赞与卡普长期以军舰练拳。第 8 段借鉴拳力的表现，写两人隔柱同时发力，先见材料形变，后听冲击声。",
+      "url": "https://one-piece.com/anime/69144/index.html"
+    },
+    {
+      "episode": "570",
+      "note": "保留元帅之争的结果。港口救援、十九次对拼的顺序和对白均为本片创作。",
+      "url": "https://one-piece.com/anime/570/index.html"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "stage_code": "STG-05",
+  "stage_id": "audio_master",
+  "title": "广播级 180 秒四幕母带混音",
+  "generated_at": "2026-12-25T08:50:30+08:00",
+  "item_count": 3,
+  "online_count": 3,
+  "entries": [
+    {
+      "name": "MangaExt_JP_180s.wav",
+      "source_rel": "build/manga_ext/MangaExt_JP.wav",
+      "pipeline_rel": "pipeline/05_audio_master/MangaExt_JP_180s.wav",
+      "exists": true,
+      "size_bytes": 51840102
+    },
+    {
+      "name": "MangaExt_ME_180s.wav",
+      "source_rel": "build/manga_ext/MangaExt_ME.wav",
+      "pipeline_rel": "pipeline/05_audio_master/MangaExt_ME_180s.wav",
+      "exists": true,
+      "size_bytes": 51840102
+    },
+    {
+      "name": "audio_stats.json",
+      "source_rel": "build/manga_ext/audio_stats.json",
+      "pipeline_rel": "pipeline/05_audio_master/audio_stats.json",
+      "exists": true,
+      "size_bytes": 3603
+    }
+  ]
+}

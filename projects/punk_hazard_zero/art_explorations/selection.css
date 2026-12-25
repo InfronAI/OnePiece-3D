@@ -1,0 +1,17 @@
+
+.heading a,.cardfoot a{font-size:12px;color:var(--gold)}
+.cardfoot{gap:8px;flex-wrap:wrap}
+.cardfoot a{margin-left:auto}
+.cardname h3{font-size:16px}
+.desc .cost{font:12px/1.6 var(--mono);color:#999fa9}
+nav .tabs{gap:19px}
+
+nav select{background:#202429;color:#e1e1e1;border:1px solid #393f44;border-radius:7px;padding:7px 10px;font:13px inherit;max-width:210px;margin-left:auto}
+nav #shortlist{margin-left:3px}nav .tabs{flex:1}
+.cardname{flex-wrap:wrap;row-gap:0}
+.cardname span{text-align:right}
+.tools a.next{color:var(--gold);border-color:#66513b}
+footer{flex-wrap:wrap;gap:14px}
+@media(min-width:1280px){[data-round="03"] .group .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
+@media(min-width:701px) and (max-width:1279px){[data-round="03"] .group .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){nav .wrap:has(select){flex-wrap:wrap;gap:0 12px;padding-bottom:6px}nav .wrap:has(select) .tabs{flex-basis:100%}nav select{margin-left:0;max-width:62vw}nav .wrap:has(select) #shortlist{margin-left:auto;padding-block:6px}}

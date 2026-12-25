@@ -1,0 +1,105 @@
+{
+  "file": "S02-V08.1-local-45s.mp4",
+  "sha256": "5474d28042638db9dcda27cefff018fb83178b552d12dd5ca3d74748a4194ee1",
+  "media": {
+    "video": {
+      "duration": "45.000000",
+      "codec_name": "h264",
+      "width": 800,
+      "height": 448,
+      "nb_frames": "1080",
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "pix_fmt": "yuv420p"
+    },
+    "audio": {
+      "duration": "45.000000",
+      "codec_name": "aac",
+      "nb_frames": "1939",
+      "channels": 2,
+      "sample_rate": "44100",
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000"
+    }
+  },
+  "segment": "S02",
+  "script_revision": 8,
+  "source_revision": 28,
+  "inputs": [
+    {
+      "file": "04_segment_trials/duel-v08-p28/S02-Kling45-p28-wide-480p.mp4",
+      "sha256": "d919e033aa534da7b274ba4ad1e439746fb77a69b49cb7b3b9559731d71702fd"
+    },
+    {
+      "file": "04_segment_trials/duel-v07-p27/S02-Kling45-p27-480p.mp4",
+      "sha256": "da6a343b03239aae2e60668a45127893449f83cdf282aa90791086168022380b"
+    }
+  ],
+  "edits_source_firstExclusiveEnd_outLength_crop": [
+    [
+      1,
+      0,
+      275,
+      275,
+      ""
+    ],
+    [
+      0,
+      275,
+      512,
+      237,
+      ""
+    ],
+    [
+      1,
+      415,
+      423,
+      8,
+      "crop=474:266:8:120"
+    ],
+    [
+      0,
+      520,
+      826,
+      306,
+      ""
+    ],
+    [
+      1,
+      527,
+      534,
+      14,
+      "crop=420:236:0:74"
+    ],
+    [
+      0,
+      840,
+      846,
+      6,
+      "crop=516:290:284:0"
+    ],
+    [
+      0,
+      846,
+      909,
+      63,
+      ""
+    ],
+    [
+      0,
+      909,
+      958,
+      49,
+      "crop=504:282:296:66"
+    ],
+    [
+      0,
+      958,
+      1080,
+      122,
+      ""
+    ]
+  ],
+  "audio": "沿用近身版前 11.41 秒与远景版 11.14 秒以后的声音，交叠 0.27 秒。",
+  "note": "本地剪辑。保留桥两端对攻，开头替换为卷发造型和提问反打。用踩冰、起势和冰脊避开突变的脸和手。"
+}

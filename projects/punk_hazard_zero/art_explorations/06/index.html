@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>人物与海岸 · 庞克哈萨德</title>
+<link rel="stylesheet" href="../gallery.css">
+<link rel="stylesheet" href="../selection.css">
+<style>
+:root{--gold:#f6ce90;--muted:#aab6bc;--paper:#101418;--bg:#181e23}
+header{padding-top:26px}header small{display:block;letter-spacing:.13em;margin-bottom:4px}
+.tools{flex-wrap:wrap}.tools a,.tools button{border-color:#39434a;background:transparent}
+nav .wrap{min-height:60px;flex-wrap:wrap;gap:6px 16px}nav button{font-size:13px}
+#place,#save{padding:7px 14px;border-radius:6px;border:1px solid #485459;color:#e7edef}
+#save{background:var(--gold);color:#2f2617;border-color:transparent;font-weight:600}
+#status{font-size:12px;color:#a5cfc3}.bad{color:#ffa585!important}
+.lede{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:22px 0}
+.lede p{font-size:14px;color:#b6c2c6;line-height:1.85}.lede b{font-weight:600;color:#f7f3eb}
+.lede button{white-space:nowrap;color:var(--gold);font-size:13px}
+.grid{gap:14px;margin:0 auto;max-width:1200px}.photo{aspect-ratio:3/4}
+.grid.compact{max-width:none;grid-template-columns:repeat(6,minmax(0,1fr))}
+.photo img{object-fit:contain}.photo .code{left:8px;top:8px;font-size:12px}
+.desc{padding:14px}.desc p{line-height:1.65}.cardfoot a{white-space:nowrap}
+.cardname{gap:4px}.cardname span{color:#9ab9c6}
+article.mark{border-color:var(--gold)}
+.picks button,.note-toggle{padding:6px 9px}
+.compact .desc{padding:11px}.compact .cardfoot{gap:5px}.compact .cardfoot a{margin-left:0}
+#viewer{width:min(1240px,96vw)}.pair{display:grid;align-items:center;background:#0b0e11}
+.pair.split{grid-template-columns:1.42fr 1fr}.pair figure{margin:0}.pair img{max-height:65dvh}
+figcaption{padding:8px 14px;color:#a9b6c2;font-size:13px}
+dialog section{flex-wrap:wrap;padding:14px}.modaltext{max-width:650px}#compare{color:var(--gold);font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:24px!important;padding-top:18px;color:var(--muted)}
+@media(max-width:1279px){.grid.compact,.grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1060px}#size{display:none}}
+@media(max-width:800px){.grid,.grid.compact{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+nav .wrap{padding:6px 0;gap:3px 12px}.lede{flex-wrap:wrap;gap:4px;padding:14px 0}.lede p{font-size:13px}
+.pair.split{grid-template-columns:1fr}.split img{max-height:30dvh}.cardfoot a{margin-left:0}.cardfoot{gap:5px}#save,#place{padding:6px 9px}}
+@media(max-width:420px){.grid,.grid.compact{grid-template-columns:1fr}header small{letter-spacing:.05em}}
+
+:root{--gold:#98dfd2}
+#families{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 22px}
+#families button{color:#b8cbd4;padding:6px 12px;border:1px solid #3d484d;border-radius:16px;font-size:13px}
+#families button[aria-pressed=true]{background:#194039;border-color:#72c6b8;color:#caf6eb}
+.compare-inputs{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.compare-inputs button{padding:5px 9px;border-radius:6px;color:#b8cbd4;background:#202b32;font-size:12px}
+.compare-inputs button[aria-pressed=true]{background:#194039;color:#acf1df;box-shadow:inset 0 0 0 1px #72c6b8}
+#viewer .pair figure{min-width:0}
+#wall{max-width:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#wall.compact{grid-template-columns:repeat(4,minmax(0,1fr))}
+.photo{aspect-ratio:16/9}.photo img{object-fit:cover}
+.photo .code{background:#0b161ede;border:0;left:9px;top:9px;color:#cbfbee}
+.cardname span{color:#98c9c0}.cardname small{color:#889699}
+#save{background:#a6e8dc;color:#0b302b}#export{background:#dbf0ec;color:#193e38}
+#viewer{width:min(96vw,1580px)}.pair.split{grid-template-columns:1fr 1.25fr}
+@media(max-width:1100px){#wall.compact{grid-template-columns:repeat(3,minmax(0,1fr))}#size{display:block}}
+@media(max-width:790px){#wall.compact{grid-template-columns:1fr 1fr}#wall,.pair.split{grid-template-columns:1fr}}
+@media(max-width:520px){#wall.compact{grid-template-columns:1fr}#size{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div><small>PUNK HAZARD　 /　 美术参考 06　 /　 36 张候选</small><h1>人物与海岸<span>庞克哈萨德 · 十日决斗</span></h1></div>
+  <div class="tools"><a href="../../06_panels/storyboard_v05_03/index.html" target="_blank" rel="noopener">全片分镜 ↗</a><a id="trial" target="_blank" rel="noopener">回看试拍 ↗</a><a id="board" target="_blank" rel="noopener">查看画布 ↗</a><button id="export">导出初选</button></div>
+</header>
+<nav><div class="wrap">
+  <button id="all" aria-pressed="true">全部 36 张</button><button id="shortlist" aria-pressed="false">已选 <strong>0</strong></button>
+  <div style="flex:1"></div><span role="status" id="status">读取初选…</span>
+  <button id="save" disabled>保存初选</button><button id="place" disabled>选中上画布</button>
+</div></nav>
+<main>
+  <div class="lede"><p><b>青雉与赤犬</b>　从角色角度、动作、环境和冰火碰撞中选择参考。初选独立保存，已确认的 8 张保持不变。</p><button id="size">放大卡片</button></div>
+<div id="families" aria-label="美术分组"></div>
+<div class="grid compact" id="wall"></div>
+</main>
+<footer class="wrap"><span>36 张美术候选　·　内置 ImageGen　·　9 组四格设定稿</span>
+<a href="../05/index.html">水兵选角 ↗</a><a href="./prompts.json" target="_blank" rel="noopener">全部提示词与切图记录 ↗</a></footer>
+<dialog id="viewer" aria-label="查看美术大图与参考来源"></dialog>
+<script src="cards.js"></script><script src="review.js"></script>
+</body></html>

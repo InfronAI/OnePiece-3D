@@ -1,0 +1,3 @@
+shot_id,act,start_s,end_s,framing,camera_motion,dialogue_key,panel_file,status
+S01,Act 1,0.0,6.0,大远景,慢推 1.00->1.08,NARR_01,06_panels/s01.png,pending
+S02,Act 1,6.0,12.0,近景特写,稳态微推,LINE_01,06_panels/s02.png,pending

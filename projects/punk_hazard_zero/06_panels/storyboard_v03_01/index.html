@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>十日决斗 · 首轮剧情分镜</title>
+<style>
+:root{color-scheme:dark;--bg:#101315;--muted:#a7b0b5;--hot:#ffbf73;--line:#303537;--cool:#9edbe8}
+*{box-sizing:border-box}body{background:var(--bg);color:#f7f4ed;margin:0 auto;padding:0 3.6vw 48px;max-width:2200px;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}a:hover{color:var(--cool)}button{border:1px solid #43494c;border-radius:6px;padding:6px 12px;background:none}button:hover{background:#292f34}button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+nav,header,.controls,.row,.detail,.info,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav,header,.row,.detail,footer{justify-content:space-between}
+nav{padding:18px 0;border-bottom:1px solid var(--line);color:#c2cbcf;font-size:14px}
+nav b{letter-spacing:.1em;color:var(--cool);font-weight:550}nav b::before{content:"";display:inline-block;background:var(--cool);width:5px;height:11px;margin-right:10px;box-shadow:6px 0 var(--hot);transform:skewX(-14deg)}
+header{padding:24px 0 25px}h1,h2,p,figure{margin:0}h1{font:600 clamp(31px,3.1vw,55px)/1.24 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.06em}
+header p{color:var(--muted);font-size:14px;margin-top:7px}header .controls{gap:8px}.controls button{font-size:14px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(20px,2.1vw,46px);row-gap:33px}
+main.dense{grid-template-columns:repeat(3,minmax(0,1fr))}
+.photo{position:relative;display:block;width:100%;padding:0;border:0;overflow:hidden;border-radius:4px;background:#191e21}
+.photo img{display:block;width:100%;aspect-ratio:16 / 9;object-fit:contain}
+.photo:hover{box-shadow:0 0 0 1px var(--cool)}.photo:after{content:"放大 ↗";position:absolute;bottom:10px;right:10px;font-size:13px;background:#0d1119dd;padding:4px 11px;border-radius:4px;opacity:0}.photo:hover:after,.photo:focus-visible:after{opacity:1}
+.row{padding:13px 0 4px;gap:5px}
+h2{font-size:clamp(16px,1.23vw,23px);font-weight:560;letter-spacing:.025em}i,time,#pos{font:500 14px/1.4 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:var(--cool)}i{color:var(--hot);margin-right:10px;font-size:.89em}
+.info{color:var(--muted);font-size:13px;gap:12px}
+.info button{padding:2px 9px}.pick[aria-pressed=true]{background:#39291a;color:var(--hot);border-color:var(--hot)}
+figcaption p,.detail p{color:#bcc5c9;font-size:14px;line-height:1.7;max-width:60em}
+figure.picked .photo{box-shadow:0 0 0 2px var(--hot)}
+footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;color:var(--muted);font-size:14px}
+dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;padding:0;border:0;background:#090c0e;color:inherit}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}dialog::backdrop{background:black}body:has(dialog[open]){overflow:hidden}
+dialog nav,.detail{padding:14px 3vw}dialog button{padding:4px 12px}dialog img{display:block;width:100%;height:100%;object-fit:contain}
+.detail{background:var(--bg);border-top:1px solid var(--line)}#msg{max-width:86vw;position:fixed;bottom:3vh;left:50%;transform:translateX(-50%);font-size:14px;background:#fff3dd;color:#161b1c;padding:9px 18px;box-shadow:0 3px 24px #0006;border-radius:6px}
+@media(max-width:1100px){main.dense{grid-template-columns:repeat(2,minmax(0,1fr))}main{grid-template-columns:1fr}.row{padding-top:9px}}
+@media(max-width:690px){main,main.dense{grid-template-columns:1fr}header{padding:18px 0}#density{display:none}nav{padding:12px 0}nav,.info,.controls,.detail{gap:9px}nav b{width:100%}dialog nav,.detail{padding:10px 3vw}.info{gap:7px}.info .angle{display:none}.detail .controls{width:100%;justify-content:space-between}}
+@media print{body{color:#111;background:white;padding:0}nav,header,.controls,.info button,footer{display:none}main,main.dense{grid-template-columns:1fr;row-gap:16px}figure{break-inside:avoid}figure:nth-child(2n){break-after:page}figcaption p,i,time,.info{color:#272829}.photo{background:white}.photo img{height:34vh}.row{padding:2px 0 0}}
+</style>
+<nav><b>庞克哈萨德　/　青雉与赤犬</b><span class="controls"><a href="http://127.0.0.1:8787/script.html?project=punk_hazard_zero" target="_blank" rel="noopener">剧本 V03 ↗</a><a href="http://127.0.0.1:8787/?project=punk_hazard_zero&amp;group=kf-v03-01" target="_blank" rel="noopener">画布分组 ↗</a></span></nav>
+<header><div><h1>十日决斗</h1><p>剧情分镜　/　第一轮　·　12 张候选　·　点击画面放大，左右键切换</p></div>
+<div class="controls"><button id="density">紧凑排列</button><button id="show" aria-pressed="false">只看暂选（0）</button><button id="copy" disabled>复制编号</button></div></header>
+<main id="grid"></main>
+<footer><span>暂选只保存在本机浏览器。时码为剧本内的建议落点。</span><a href="prompts.json" target="_blank" rel="noopener">生成提示词与来源 ↗</a></footer>
+<dialog id="view" aria-labelledby="heading">
+<nav><span id="pos"></span><div class="controls"><a id="scene" target="_blank" rel="noopener">读本场 ↗</a><a id="original" target="_blank" rel="noopener">原图 ↗</a><button id="close">关闭 ×</button></div></nav>
+<img id="big" alt="">
+<div class="detail"><div><h2 id="heading"></h2><p id="context"></p></div>
+<div class="controls"><button id="prev">← 上一张</button><button id="choose" class="pick">暂选</button><button id="next">下一张 →</button></div></div></dialog>
+<div id="msg" role="status" hidden></div>
+<script>
+const shots=[{"id": "K01", "scene": "D01", "time": "00:09", "shot": "高位中近景", "title": "两人救一人", "description": "水兵的手腕绞进缆绳，库赞封住船尾，萨卡斯基熔断绳索。", "src": "K01_D01_两人救一人.png"}, {"id": "K02", "scene": "D03", "time": "00:53", "shot": "双人近景", "title": "那只手停住了", "description": "库赞追问避难船，萨卡斯基替他扶住大衣的手停在领口。", "src": "K02_D03_那只手停住了.png"}, {"id": "K02B", "scene": "D04", "time": "01:04", "shot": "侧面全景", "title": "各退一步", "description": "“输的人退出。”两人各自退开，赤犬握紧右拳，青雉脚尖刚刚扫过积水。", "src": "K02B_D04_各退一步.png"}, {"id": "K03", "scene": "D05", "time": "01:18", "shot": "贴地侧向全景", "title": "抢进半步", "description": "库赞踩住左掌，压肩沉腰，熔岩拳刚擦过他的卷发。", "src": "K03_D05_抢进半步.png"}, {"id": "K04", "scene": "D06", "time": "01:35", "shot": "水线仰拍", "title": "只差一滴水", "description": "栈桥翻面，倒坠的库赞用一根指尖碰到浪花，冰从水珠开始生长。", "src": "K04_D06_只差一滴水.png"}, {"id": "K05", "scene": "D08", "time": "02:28", "shot": "平视对称远景", "title": "同一片阴凉", "description": "断桥两侧，两人各自坐倒。库赞用破眼罩遮住一只眼，谁也不想再挪。", "src": "K05_D08_同一片阴凉.png"}, {"id": "K06", "scene": "D10", "time": "03:02", "shot": "正侧面大远景", "title": "拳在桥墩里相撞", "description": "两个人从两侧同时打穿桥墩，中心的铆钉被震到半空，远处山体错开。", "src": "K06_D10_拳在桥墩里相撞.png"}, {"id": "K06B", "scene": "D11", "time": "03:18", "shot": "越肩俯拍", "title": "同一道弧", "description": "潮水退去，三个左脚印后跟的弧线一模一样。萨卡斯基终于看懂了他的落脚习惯。", "src": "K06B_D11_同一道弧.png"}, {"id": "K07", "scene": "D12", "time": "03:46", "shot": "冰下特写", "title": "五指合拢", "description": "库赞照旧外拧脚跟，水下的熔岩五指从冰隙扣住了他的脚踝。", "src": "K07_D12_五指合拢.png"}, {"id": "K08", "scene": "D13", "time": "04:02", "shot": "仰角近景", "title": "一掌宽的反击", "description": "库赞借花领把自己拉起，右拳从下方只走一掌宽，正中萨卡斯基的下颌。", "src": "K08_D13_一掌宽的反击.png"}, {"id": "K09", "scene": "D14", "time": "04:16", "shot": "浅滩极近景", "title": "等他说完", "description": "库赞认输，倒映在他眼中的红光暗下去，萨卡斯基没有打出最后一拳。", "src": "K09_D14_等他说完.png"}, {"id": "K10", "scene": "D15", "time": "04:45", "shot": "水面双人中景", "title": "两副担架", "description": "电话虫卡在两人之间，库赞把听筒掰向自己，坚持让救援艇带两副担架。", "src": "K10_D15_两副担架.png"}];
+const $=id=>document.getElementById(id),key='punk_hazard_zero.kf.v03.01.picks',view=$('view');
+let selected=new Set(),short=false,at=0,timeout;
+try{selected=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(k=>shots.some(o=>o.id===k)))}catch{}
+const shown=()=>shots.map((o,i)=>!short||selected.has(o.id)?i:null).filter(i=>i!==null);
+function say(s){clearTimeout(timeout);$('msg').hidden=false;$('msg').textContent=s;timeout=setTimeout(()=>$('msg').hidden=true,3000)}
+function badge(b,v){b.textContent=v?'✓ 已暂选':'＋ 暂选';b.setAttribute('aria-pressed',v)}
+function refresh(){
+ if(!selected.size)short=false;
+ $('show').textContent=(short?'返回全部':'只看暂选')+'（'+selected.size+'）';$('show').setAttribute('aria-pressed',short);
+ $('copy').disabled=$('show').disabled=!selected.size;
+ Array.from($('grid').children).forEach((f,i)=>{let v=selected.has(shots[i].id);f.hidden=short&&!v;f.classList.toggle('picked',v);badge(f.querySelector('.pick'),v)});
+}
+function display(i){
+ at=i;let o=shots[i],list=shown();
+ $('pos').textContent=o.id+'  /  '+o.scene+'　·　'+o.time+'　'+o.shot;
+ $('big').src=o.src;$('big').alt=o.title;$('heading').textContent=o.title;$('context').textContent=o.description;
+ $('original').href=o.src;$('scene').href='http://127.0.0.1:8787/script.html?project=punk_hazard_zero#'+o.scene;
+ $('next').disabled=$('prev').disabled=list.length<2;
+ badge($('choose'),selected.has(o.id));if(!view.open)view.showModal()
+}
+function pick(i){
+ let id=shots[i].id,old=shown();if(selected.has(id))selected.delete(id);else selected.add(id);
+ try{localStorage.setItem(key,JSON.stringify([...selected]))}catch{say('当前浏览器无法保存，暂选仅在本页有效。')}
+ refresh();if(view.open){const list=shown();if(!list.includes(i))display(list[old.indexOf(i)%list.length]);else badge($('choose'),selected.has(id))}
+}
+function move(k){const list=shown();display(list[(list.indexOf(at)+k+list.length)%list.length])}
+shots.forEach((o,i)=>{
+ let f=document.createElement('figure');
+ f.innerHTML='<button class="photo"><img alt=""></button><figcaption><div class="row"><h2><i></i><span></span></h2><div class="info"><time></time><span class="angle"></span><button class="pick"></button></div></div><p></p></figcaption>';
+ f.querySelector('img').src=o.src;f.querySelector('img').alt=o.id+' '+o.title;f.querySelector('i').textContent=o.id;
+ f.querySelector('h2 span').textContent=o.title;f.querySelector('p').textContent=o.description;
+ f.querySelector('time').textContent=o.time;f.querySelector('.angle').textContent=o.shot;
+ f.querySelector('.photo').onclick=()=>display(i);f.querySelector('.pick').onclick=()=>pick(i);$('grid').append(f)
+});
+$('next').onclick=()=>move(1);$('prev').onclick=()=>move(-1);$('choose').onclick=()=>pick(at);$('close').onclick=()=>view.close();
+$('show').onclick=()=>{short=!short;refresh()};$('density').onclick=()=>{$('density').textContent=$('grid').classList.toggle('dense')?'宽松排列':'紧凑排列'};
+$('copy').onclick=async()=>{const s=shots.filter(o=>selected.has(o.id)).map(o=>o.id).join('、');try{await navigator.clipboard.writeText(s);say('已复制 '+s)}catch{say(s)}};
+document.addEventListener('keydown',e=>{if(!view.open)return;if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)});
+function jumpToCard(){
+ const i=shots.findIndex(s=>s.id===location.hash.slice(1).toUpperCase());
+ if(i!==-1){short=false;refresh();display(i)}
+}
+window.addEventListener('hashchange',jumpToCard);
+refresh();jumpToCard();
+</script>
+</html>

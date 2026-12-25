@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.0",
+  "studio_name": "OnePiece Studio",
+  "edition_policy": "Strict Quality-First Industrial Pipeline (No Unapproved AI Contamination)",
+  "video": {
+    "master_width": 1902,
+    "master_height": 1080,
+    "fps": 60,
+    "fps_rational": "60/1",
+    "color_space": "bt709",
+    "act2_locked_frames": 4551,
+    "act2_picture_frames": 4314,
+    "extended_total_frames": 10800,
+    "extended_duration_s": 180.0,
+    "duration_tolerance_s": 0.05
+  },
+  "manga_panels": {
+    "expected_count": 17,
+    "width": 2400,
+    "height": 1350,
+    "min_file_bytes": 500000,
+    "style_rule": "Eiichiro Oda G-pen B&W ink + halftone screentones + selective cyan ice & crimson magma ONLY"
+  },
+  "bible_assets": {
+    "min_visual_anchors": 6,
+    "min_anchor_width_px": 1280,
+    "min_official_va_files": 10,
+    "official_cast": ["子安武人 (青雉 / Kuzan)", "立木文彦 (赤犬 / Sakazuki)"]
+  },
+  "overlays_and_subtitles": {
+    "min_rgba_overlays": 30,
+    "overlay_width": 1902,
+    "overlay_height": 1080,
+    "kinsoku_forbidden_head_chars": "。，、！？：；）》」】…",
+    "act2_window_start_s": 48.0,
+    "act2_window_end_s": 119.9,
+    "zero_soft_sub_overlap_in_burned_acts": true
+  },
+  "audio": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "target_lufs_min": -16.0,
+    "target_lufs_max": -13.5,
+    "max_true_peak_dbtp": -1.0,
+    "required_official_dialogue_lines": 18,
+    "min_aac_correlation": 0.999
+  },
+  "core_restore": {
+    "max_tail_black_luma": 0,
+    "min_struct_corr": 0.995,
+    "require_locked_by_default": true
+  },
+  "ai_sandbox_quarantine": {
+    "allow_auto_promote": false,
+    "max_unreviewed_promotions": 0,
+    "require_ab_blind_test": true
+  }
+}

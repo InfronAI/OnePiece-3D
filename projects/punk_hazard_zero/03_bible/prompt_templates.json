@@ -1,0 +1,17 @@
+{
+  "preset_id": "dark_3d_cg_24fps",
+  "preset_name": "暗黑写实 3D CG 电影风（24fps 原生音画同步）",
+  "engines": [
+    "B 站 updream（节点画布 + 3D 预演台 + 角色多视角资产锁）",
+    "字节 Seedance 2.0 / 2.5（原生音画联合生成 · 10~15s 多镜直出）",
+    "剪映 / CapCut（双语硬字幕 + 燃曲 BGM 托底 + 过审微调）"
+  ],
+  "iron_rules": [
+    "严格执行「人物等身比例归一化」：将原著 6–8 米巨人身高拉平为写实人类体型差，大幅提升同框搏斗稳定性。",
+    "锁定 24fps 原生电影帧率，禁止强行 60fps 光流插帧（保留胶片厚重感与天然动感模糊）。",
+    "统一低饱和阴郁影调（冷灰蓝天空 + 体积雾 + 电影浅景深虚化 + 真实皮肤/布料/金属纹理），杜绝 2D 扁平线稿混入。",
+    "利用 Seedance 2.0/2.5 原生音画同步，在提示词中直接写明角色日语台词、语气与打击音效，一次直出咬合口型。"
+  ],
+  "character_bible_card": "Cinematic dark-fantasy semi-realistic 3D CG film still (Unreal Engine 5 / Blizzard cinematic trailer quality), realistic human body proportions (normalized scale), intricate skin pore and weathered fabric textures, moody overcast storm lighting, cold desaturated slate-blue and charcoal color grading, shallow film depth of field, volumetric sea mist and ash particles. Character design reference turnaround of [角色名: 服装/疤痕/武器细节], fierce dramatic expression, crisp rim light, ZERO 2D flat anime cel lineart, ZERO cartoon proportions, ZERO text or watermarks.",
+  "multishot_scene_updream": "[10-15s 多镜连续叙事 · Seedance 2.0/2.5 原生音画同步]\n画风锁：暗黑写实 3D CG 电影质感，24fps 胶片感，阴郁暴风海天，体积烟雾与浅景深，人物采用写实等身比例。\n参考资产：@角色A_3D设定卡 @角色B_3D设定卡 @战场环境卡\n镜头1 (0-4s)：中近景推镜，@角色A 站在浓雾废墟前冷峻开口，日语激情台词：「[填入日语台词]」，嘴型与微表情精准咬合，背景海风与低沉管弦乐铺垫。\n镜头2 (4-8s)：反打特写，@角色B 怒目回应，日语怒吼：「[填入日语台词]」，衣袍随气浪剧烈翻飞。\n镜头3 (8-13s)：低机位 3D 环绕运镜，二人瞬步贴身对撞，霸气/元素能量炸裂，伴随重拳碎石爆发音效与震动烟尘，24fps 电影动感模糊。"
+}

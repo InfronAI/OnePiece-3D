@@ -1,0 +1,315 @@
+{
+  "status": "pending_review",
+  "revision": 35,
+  "script": 11,
+  "art": 10,
+  "style": "庞克哈萨德，手绘二维动画电影，粗细分明的墨线与硬边赛璐璐色块。库赞高瘦黑卷发，紫衬衫、白裤，出手省力，霜沿物体爬行，水在冻结边界以外仍动。萨卡斯基方颌、红西装、橙花领，脚下沉，肩推着肘，黑色岩壳压着稠重的橙红熔浆。严格按本段起止状态处理服饰伤痕。美术图只参考脸、体态与材质。用固定环境物交代距离和冲击方向，先给蓄力与接触，短停后再见冲击扩散。日语对白和现场声按剧本标记，开口的人才动嘴。 左侧冰川与右侧火山逐日累积。每次切回全景都留住上一击的地貌，环境永不复位。守住外堤背风的水道。",
+  "rows": [
+    {
+      "end": 45,
+      "title": "松手 · 最后一艘船",
+      "goal": "一条引绳留住了最后一艘撤离军舰。两位即将争夺元帅之位的大将在救人时分毫不差。等船开远，库赞才问起那艘没能回来的避难船。",
+      "direction": "画左是锈桩和银梯，画右是白船尾，水兵一直在黑轮胎正上方的白栏内。成年水兵短黑发，白帽微歪，深蓝领巾，双袖各卷两折。一股黄麻绳只有一个活动绳眼。收绳时不切反打，白栏缺漆处和袖下滑结始终入画。两位大将都披白色金肩章大衣。库赞绿眼罩在额头，紫衬衫、黄领带、白马甲。萨卡斯基白帽、黑手套、左胸粉玫瑰。开场细引绳压在粗缆下。先听见求停，才见两人启动。",
+      "landing": "萨卡斯基朝画右望过黑手套，看向军舰后方的小岛。拇指最后扣住拳头。汽笛渐远。",
+      "refs": [
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_art06_X01_人物造型.png",
+        "canvas_media/PH_art06_X09_人物造型.png",
+        "canvas_media/PH_art06_X20_场景氛围.png",
+        "canvas_media/PH_art07_K01_技能动效.png",
+        "canvas_media/PH_art07_K02_技能动效.png",
+        "canvas_media/PH_art07_K03_技能动效.png",
+        "canvas_media/PH_art07_K04_技能动效.png",
+        "canvas_media/PH_art07_K06_技能动效.png",
+        "canvas_media/PH_art07_K07_技能动效.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F01a1_D01.png",
+      "closing": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本"
+    },
+    {
+      "end": 90,
+      "title": "海在头顶",
+      "goal": "一艘军舰刚驶过堤口，两个人便分赴两岸。前两拳夺走库赞的视线，真正的一拳把海从脚底掀起来。",
+      "direction": "开战后相距两公里，只让能力跨过海湾。先给远处舰上水兵看第二道海平线，接裸露港底仰拍，沉船与吊机同框定高。扣住浪尖、压下冰天、山拳上冲依次看清。岸梯外侧是避风港，不在抬起的内湾里。 两人从第二段挂衣后不再戴帽或披大衣。库赞紫衬衫白马甲黄领带，赤犬花领红西装黑手套。 本段喊招按段内秒数安排，赤犬20–21.9，青雉22.5–24.8，青雉31–32.7，赤犬35.2–36.4。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。",
+      "landing": "从港底仰看，锈船冻在左上，巨拳托住右半片天。两人缩成桥上的两个点。裂纹抵达指关节。",
+      "refs": [
+        "canvas_media/PH_art06_X03_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X17_场景氛围.png",
+        "canvas_media/PH_art06_X20_场景氛围.png",
+        "canvas_media/PH_art07_K03_技能动效.png",
+        "canvas_media/PH_art06_X15_打斗节奏.png",
+        "canvas_media/PH_art06_X35_场景氛围.png",
+        "canvas_media/PH_art06_X21_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F03a3_D03.png",
+      "closing": "06_panels/duel_v11/sea.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本",
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/sea.png",
+          "title": "海在头顶",
+          "caption": "站在裸露的港底，才能看见那只拳头托住了多少海水。",
+          "at": 81.5
+        }
+      ]
+    },
+    {
+      "end": 135,
+      "title": "在海底仰泳",
+      "goal": "萨卡斯基沿岩臂登天。犬口合拢时，猎物已经从雨里反咬回来。赤犬把库赞的盾变成一排朝他开的炮口。",
+      "direction": "先让攀住冰顶的拳开成爪，再长成犬颚。青雉的冰身碎裂，霜沿水迹逆袭。熔岩由右下往上打进斜冰夹层，冰板依次喷发，回到断桥缺口看下方的热光。 两人从第二段挂衣后不再戴帽或披大衣。库赞紫衬衫白马甲黄领带，赤犬花领红西装黑手套。 本段喊招按段内秒数安排，赤犬1.1–2.5，青雉2.8–4.7，赤犬19–20.2，赤犬37–38.7。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。",
+      "landing": "夜，第一枚坠弹砸断跨桥。断处下方正对一座向上喷火的圆口。",
+      "refs": [
+        "canvas_media/PH_art06_X06_打斗节奏.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art07_K08_技能动效.png",
+        "canvas_media/PH_art06_X21_场景氛围.png",
+        "canvas_media/PH_art06_X34_场景氛围.png",
+        "canvas_media/PH_art07_K05_技能动效.png",
+        "canvas_media/PH_art06_X35_场景氛围.png"
+      ],
+      "opening": "06_panels/duel_v11/sea.png",
+      "closing": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本",
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/pursuit.png",
+          "title": "扑空",
+          "caption": "犬牙之间留着一只冰做的眼睛。真正的库赞，已经从雨里游了回来。",
+          "at": 95.0
+        }
+      ]
+    },
+    {
+      "end": 180,
+      "title": "一座火山，一颗冰球",
+      "goal": "赤犬上下夹攻，把一座山从海底顶起来。库赞借蒸起的云，连人带山封在冰球里。",
+      "direction": "从桥面同一缺口看天上坠拳和脚底火口。青雉借喷流反射，沿外侧云壁收球。赤犬的冥狗先占满画面，退到港外才看清它仅在球面冒出一寸。 两人无帽无大衣。库赞的白马甲向后撕出长片，萨卡斯基玫瑰仍在左胸。 本段喊招按段内秒数安排，青雉2.4–3.5，青雉26–27.3，赤犬27.9–28.8。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。",
+      "landing": "左下方库赞立在冰脊。球内火山仍在喷，细红裂纹一直延到球底。下缘刚与山根分离。",
+      "refs": [
+        "canvas_media/PH_art06_X08_打斗节奏.png",
+        "canvas_media/PH_art06_X15_打斗节奏.png",
+        "canvas_media/PH_art06_X35_场景氛围.png",
+        "canvas_media/PH_art06_X22_场景氛围.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X33_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F07a1_D07.png",
+      "closing": "06_panels/duel_v11/caldera.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本"
+    },
+    {
+      "end": 225,
+      "title": "断翼开海",
+      "goal": "赤犬掏空山根推山而来。库赞循裂缝剖山，再把断翼送入犬口。两半山砸出的谷被拉开成海峡。",
+      "direction": "由冰球底部的裂纹导向冰军刀。昼夜转换留在山尘和雨中。第三夜，冰雉从左往右俯冲，左翼先断，剩下的右翼由下往上挑颌。让翼尖飞过两座山后才落地。 两人无帽无大衣。库赞的白马甲向后撕出长片，萨卡斯基玫瑰仍在左胸。 本段喊招按段内秒数安排，青雉8.7–9.8，赤犬10–10.8，青雉23.4–25.6，赤犬25.8–27.2。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。",
+      "landing": "第四天，水从南北两个缺口灌入。白浪落下，左冰崖、右火岸，中间新海峡。",
+      "refs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X33_场景氛围.png",
+        "canvas_media/PH_art06_X23_场景氛围.png"
+      ],
+      "opening": "06_panels/duel_v11/caldera.png",
+      "closing": "06_panels/duel_v07/inlet.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本",
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/caldera.png",
+          "title": "山在球里",
+          "caption": "火山在球里上浮了一寸。萨卡斯基已经掏空了山根。",
+          "at": 180.0
+        },
+        {
+          "file": "06_panels/duel_v11/wing.png",
+          "title": "断翼开海",
+          "caption": "库赞把另一边翅膀也送了进去。这回，他要借犬齿撬开整条山谷。",
+          "at": 207.0
+        }
+      ]
+    },
+    {
+      "end": 270,
+      "title": "第三声",
+      "goal": "隔着海打了几天，赤犬听懂三个声音。他用一次次被掀翻的代价，换来预判库赞退步的时机。",
+      "direction": "沿海峡侧跟冰桥和海床。第五、六、七日用同一段黄漆标桩对切。刀响、左鞋跟擦地、整片冰床翻起，每次间隔相同。第八日先听见擦地声才扣动拇指。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 本段喊招按段内秒数安排，青雉7.4–8.5，赤犬10.3–11.4，青雉22.5–23.6，青雉30–31.8。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。",
+      "landing": "第九日暮。白色暴雪、红色热浪同时逼近。两个人走向仅剩的小块柱荫。",
+      "refs": [
+        "canvas_media/PH_art06_X07_打斗节奏.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art07_K08_技能动效.png",
+        "canvas_media/PH_art06_X23_场景氛围.png",
+        "canvas_media/PH_art06_X34_场景氛围.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png",
+        "canvas_media/PH_art06_X30_能力特效.png"
+      ],
+      "opening": "06_panels/duel_v07/inlet.png",
+      "closing": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本"
+    },
+    {
+      "end": 315,
+      "title": "同一片阴凉",
+      "goal": "两个人把岛打成两个季节，还得为同一寸阴凉挪脚。萨卡斯基把奥哈拉的问题问了回去。",
+      "direction": "给足两声落座，先看两双撞上的鞋，再缓缓后退到全岛。两人都避开对方的视线。斜墩供人坐，前方另一根细高直柱才是下一轮碰撞的位置。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。",
+      "landing": "两人分站柱子两面，库赞右拳、赤犬左拳收紧。只听见一口短喘。",
+      "refs": [
+        "canvas_media/PH_art06_X02_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X36_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png",
+        "canvas_media/PH_art06_X33_场景氛围.png",
+        "canvas_media/PH_art06_X31_能力特效.png"
+      ],
+      "opening": "06_panels/storyboard_v03_02/Q08a1_D08.png",
+      "closing": "06_panels/duel_v07/pillar.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本"
+    },
+    {
+      "end": 360,
+      "title": "打出一座风眼",
+      "goal": "两拳只隔一线，反震让环岛海水站立。第一场被咬断的左翼再次展开，把整个风暴掏出一个眼。",
+      "direction": "拳头接触停三格，先拍远方的海凹下去，再让声浪追上船窗。赤犬左肘元素化脱开冰封。冰雉主动收翼让火雨穿过，再张翼抛高。通过救生圈回到水面，风墙仍在转。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 本段喊招按段内秒数安排，青雉0–1.1，赤犬1.2–2.2，青雉9–10.4，赤犬12.7–13.5，赤犬21–22.4，青雉23.4–24.5，青雉25.2–26.4，赤犬26.9–27.9。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。",
+      "landing": "第十日朝阳，风眼中央无风，两人相距三步俯身喘息。黄白救生圈刚落下。",
+      "refs": [
+        "canvas_media/PH_art06_X06_打斗节奏.png",
+        "canvas_media/PH_art06_X14_打斗节奏.png",
+        "canvas_media/PH_art06_X31_能力特效.png",
+        "canvas_media/PH_art06_X30_能力特效.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X35_场景氛围.png",
+        "canvas_media/PH_art06_X36_场景氛围.png"
+      ],
+      "opening": "06_panels/duel_v07/pillar.png",
+      "closing": "06_panels/duel_v11/eye.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本",
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/punch.png",
+          "title": "纸薄的一拳",
+          "caption": "两张脸之间，一根桥柱被压成一线白。海面在远处陷下去。",
+          "at": 317.0
+        }
+      ]
+    },
+    {
+      "end": 405,
+      "title": "整座岛，握拳",
+      "goal": "赤犬肯挨一刀，只为听准那声擦地。库赞一直在封住熔流的表面，替他把底下的路留到了今天。",
+      "direction": "盯住眼睛、左脚、赤犬拇指。地底红线穿过三道旧岬，四股从北边回卷，第五股从南边合拢。到最后才出全岛俯视。河流构成手势，不画出肉掌。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 本段喊招按段内秒数安排，赤犬1–2.4，青雉9.5–10.8，赤犬11–11.8，青雉21–22.8。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。",
+      "landing": "保持岛屿俯瞰，西白东黑，四条熔河在上，第五条在下。五路还差一点合拢，下一拍对位切到鞋底。",
+      "refs": [
+        "canvas_media/PH_art06_X07_打斗节奏.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art06_X23_场景氛围.png",
+        "canvas_media/PH_art06_X32_能力特效.png",
+        "canvas_media/PH_art06_X34_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png"
+      ],
+      "opening": "06_panels/duel_v11/eye.png",
+      "closing": "06_panels/duel_v11/palm.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本",
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/eye.png",
+          "title": "风眼",
+          "caption": "环岛的海水立了起来。风眼里，连头发都没动。",
+          "at": 360.0
+        }
+      ]
+    },
+    {
+      "end": 450,
+      "title": "右脚",
+      "goal": "第一夜封山的冰球被赤犬从内部破解。左脚失去支撑，库赞用右脚扣住冰架，追回了第三声。",
+      "direction": "从高空俯视等形切到左鞋。武装色接触锁定，赤犬右拳入球后才张开。伤势只拍空裤管和鞋。先听右鞋跟擦地，再看西岸冰架一座座撞过来。反击后在同一俯拍内换位。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 萨卡斯基左肩留刀痕。库赞断腿后只拍空左裤管，右鞋一直在。 本段喊招按段内秒数安排，青雉2.5–3.6，赤犬3.8–4.9，青雉28.5–29.9。只说动作行下「」内的日语一次，动作说明不念。青雉先轻后利，赤犬沉声爆发。照发声时间开合口型，画外声由原人物接续，听者闭口。人声起时环境声退，收声后放出撞击。",
+      "landing": "花领脱手。萨卡斯基落在左边，库赞仰倒在右边。晨光沿两人之间的浅水照进来。",
+      "refs": [
+        "canvas_media/PH_art06_X06_打斗节奏.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art06_X31_能力特效.png",
+        "canvas_media/PH_art06_X30_能力特效.png",
+        "canvas_media/PH_art06_X23_场景氛围.png",
+        "canvas_media/PH_art06_X36_场景氛围.png"
+      ],
+      "opening": "06_panels/duel_v11/palm.png",
+      "closing": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本",
+      "concept_frames": [
+        {
+          "file": "06_panels/duel_v11/palm.png",
+          "title": "整座岛，握拳",
+          "caption": "四道从北边，拇指从南边。五条熔河的终点在左脚跟后面。",
+          "at": 405.0
+        }
+      ]
+    },
+    {
+      "end": 490,
+      "title": "一寸",
+      "goal": "赤犬听见库赞想说话，在分出胜负前先收住拳头。那股冲劲来不及停，只能送往身后的无人山口。",
+      "direction": "镜头跟人绕回冰左火右。把举着的手、开口的嘴和赤犬视线放进一幅画，保持眉前一寸。远山继续坍塌，近处只听喘息。认输在停拳之后。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 萨卡斯基左肩留刀痕。库赞断腿后只拍空左裤管，右鞋一直在。",
+      "landing": "库赞在左撑住，赤犬在右跪坐，右手撑砂，左手摸到胸袋。",
+      "refs": [
+        "canvas_media/PH_art06_X02_人物造型.png",
+        "canvas_media/PH_art06_X13_打斗节奏.png",
+        "canvas_media/PH_art06_X31_能力特效.png",
+        "canvas_media/PH_art06_X36_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png",
+        "canvas_media/PH_art06_X22_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F14a1_D14.png",
+      "closing": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本"
+    },
+    {
+      "end": 525,
+      "title": "两副担架",
+      "goal": "赢的人发出第一道命令，输的人却改了它。两个人最后一次合力给船留了条水路。",
+      "direction": "开头救出的水兵接线，白帽歪斜，小指慢半拍。两岸持续冒烟结雪。两人分别松开水道两端，先看进港小艇，再看无人的两件大衣。 无帽无大衣。库赞白马甲破成布条，紫衬衫外露，白裤。赤犬红西装破损，黑手套左拇指露出。 萨卡斯基左肩留刀痕。库赞断腿后只拍空左裤管，右鞋一直在。",
+      "landing": "旧外堤背风处，断栏一头卡在消波块中。两个空袖口轻碰，水纹从中间散开。",
+      "refs": [
+        "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "canvas_media/PH_art06_X02_人物造型.png",
+        "canvas_media/PH_art06_X10_人物造型.png",
+        "canvas_media/PH_art06_X20_场景氛围.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+        "canvas_media/PH_art06_X23_场景氛围.png",
+        "canvas_media/PH_art06_X24_场景氛围.png"
+      ],
+      "opening": "06_panels/storyboard_v05_03/F14b4_D14.png",
+      "closing": "06_panels/storyboard_v05_03/F16b4_D16.png",
+      "resolution": "480p",
+      "revision_page": "03_segments/duel-v11/index.html",
+      "revision_label": "V11 全岛对决 · 图文剧本"
+    }
+  ]
+}

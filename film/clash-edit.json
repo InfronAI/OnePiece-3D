@@ -1,0 +1,7 @@
+{
+  "establish": ["clash-c", 0, 48],
+  "ice": ["clash-c", 48, 80],
+  "ring": ["clash-c", 80, 114],
+  "approach": ["geometry",113,144],
+  "impact": {"parts": [[6,"geometry",144,150],[48,"clash-c",151,193]]}
+}

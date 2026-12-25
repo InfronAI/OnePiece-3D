@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>庞克哈萨德 · 官方原图初选</title>
+<link rel="stylesheet" href="../gallery.css">
+<style>
+:root{--gold:#f2c98e;--cool:#90cee7}
+header small{color:var(--cool)}h1 span{white-space:nowrap}
+#save,#place{padding:7px 13px;border:1px solid #4a4e52;border-radius:7px;white-space:nowrap;font-size:13px}
+#place{background:var(--gold);color:#171819;font-weight:600;border:0}
+#save{color:#ddd}
+#status{font-size:13px;color:var(--cool);max-width:320px}
+#status[data-error=true]{color:#ffa491}
+nav .wrap{gap:12px}nav #status{margin-left:auto}nav #shortlist{margin-left:0}
+@media(max-width:1280px){nav .wrap{flex-wrap:wrap;gap:0 14px;padding-bottom:3px}nav .tabs{flex-basis:100%}nav #status{margin-left:0;margin-right:auto;max-width:39vw}#save,#place{font-size:12px;padding:7px 10px}}
+@media(max-width:600px){nav .wrap{gap:2px 8px}nav #status{flex-basis:100%;max-width:none}nav #shortlist{margin-right:auto}}
+.context{background:#151d25;border-block:1px solid #263546}
+.context .wrap{padding:14px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.context p{font-size:14px;color:#d3dfe8}
+.context b{color:var(--cool);margin-right:.8em}
+.context details{color:#a8bacb;font-size:13px}
+summary{cursor:pointer;color:var(--cool)}
+.context details[open]{flex-basis:100%}
+.context summary+div{display:flex;gap:10px 25px;flex-wrap:wrap;margin-top:12px}
+.context a,.source,footer a{color:var(--gold)}
+.context a:hover,.source:hover,footer a:hover{text-decoration:underline}
+.letter{border:0;padding:0;color:var(--cool);font:17px var(--mono)}
+.heading h2{letter-spacing:.02em;font-size:19px}
+.heading p{color:#aeb7c0;font-size:13px}
+.photo img{object-fit:contain}
+.photo .code{color:white;display:flex;align-items:center;gap:.5em}
+.photo .code span{font:12px var(--sans)}
+.photo.portrait{background:#e6e7e8}
+article.mark{border-color:var(--gold)}
+.name{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.name span{font-size:12px;color:#afc7d5}
+.cardfoot{align-items:center}.picks button{padding:7px 14px}
+.source{font-size:13px}
+dialog .caption{display:flex;flex-direction:column;gap:4px;font-size:14px;color:#cad6df}
+dialog .caption small{color:var(--muted)}
+.dialogLinks{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+dialog .picks{flex-shrink:0}
+dialog .modalnav strong{font-size:15px}
+dialog{margin:auto}
+.foot{flex-wrap:wrap;gap:10px 22px}
+.foot span{margin-right:auto}
+.shortcuts{display:flex;gap:10px;font-size:13px;align-items:center}
+.shortcuts a{color:#bbcad5}
+@media(max-width:840px){.context .wrap{gap:6px;padding:10px 0}.context p{font-size:13px}.heading p{font-size:12px}.heading{margin-top:16px}h1 span{font-size:15px}.tools{gap:6px}#status{font-size:12px}.heading h2{font-size:17px}dialog section{flex-wrap:wrap}.cardfoot .source{font-size:12px}.photo .code{top:8px;left:8px}#shortlist{flex-shrink:0}}
+</style>
+</head>
+<body>
+<header class="wrap"><div><small>ONE PIECE　 /　PUNK HAZARD　 /　REFERENCE</small>
+<h1>青雉与赤犬<span>官方原图初选</span></h1></div>
+<div class="tools"><a id="project">查看画布参考区 ↗</a><button id="download">导出清单</button></div></header>
+<div class="context"><div class="wrap">
+<p><b>十日决斗</b>官方确认两人在庞克哈萨德交手。这批公开原图中，未找到两人在岛上直接对打的镜头。同框、其他战斗和岛上场景已分开标注。</p>
+<details><summary>查阅剧情出处</summary><div>
+<a href="https://one-piece.com/anime/570/index.html" target="_blank" rel="noopener">动画 570 · 甚平讲述决斗 ↗</a>
+<a href="https://one-piece.com/comics/o67/index.html" target="_blank" rel="noopener">单行本 67 · 决斗地点 ↗</a>
+<a href="https://one-piece.com/anime/68048/" target="_blank" rel="noopener">动画 1114 · 青雉离队后的回忆 ↗</a>
+<a href="https://one-piece.com/anime/68212/" target="_blank" rel="noopener">动画 1115 · 青雉谈及败北 ↗</a>
+<a href="https://www.viz.com/shonenjump/chapters/one-piece#650" target="_blank" rel="noopener">VIZ 漫画目录 · 第 650 话起（部分需订阅）↗</a>
+</div></details></div></div>
+<nav><div class="wrap"><div class="tabs" id="tabs"></div><span id="status" role="status">读取选择…</span><button id="shortlist" aria-pressed="false">已选 <strong>0</strong></button><button id="save" disabled>仅保存选择</button><button id="place" disabled>保存并加入画布</button></div></nav>
+<main><p class="hint">点图放大，左右键翻图。可跨组多选。「保存并加入画布」只追加选中的新图，保留已有节点和位置。取消勾选只影响清单。</p>
+<div id="wall"></div></main>
+<footer class="wrap foot"><span>图片来自 ONE PIECE.com　© 尾田栄一郎／集英社・フジテレビ・東映アニメーション</span>
+<a href="sources.json" target="_blank" rel="noopener">原图网址与文件校验 ↗</a><div class="shortcuts">已有候选 <a href="../01/index.html">01</a><a href="../02/index.html">02</a><a href="../03/index.html">03</a></div></footer>
+<dialog id="viewer" aria-label="原图查看器"></dialog>
+<script src="catalog.js"></script>
+<script src="review.js"></script>
+</body>
+</html>

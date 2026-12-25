@@ -1,0 +1,35 @@
+{
+  "name": "ph-v12-p40-s33-oss_wan22_30step",
+  "segment": "S33",
+  "scene": "D17",
+  "family": "RunPod 开源基线 · Alibaba Wan 2.2 (30步无风控托管)",
+  "label": "开源基线 Wan 2.2 14B 30-Step (Safety Off)",
+  "model": "runpod-public/wan-2-2-i2v-720",
+  "payload_local": {
+    "platform": "RunPod Public Model API",
+    "endpoint_id": "wan-2-2-i2v-720",
+    "size": "1280*720",
+    "duration": 8,
+    "num_inference_steps": 30,
+    "guidance": 5,
+    "flow_shift": 5,
+    "enable_safety_checker": false,
+    "image": "inputs/img1_opening.jpg"
+  },
+  "result": {
+    "status": "completed",
+    "cost": "0.48",
+    "file": "S33-OSS-02-Wan2.2-30Step-RunPod.mp4",
+    "sha256": "20b41a055304fae5273f7617fc79cdaf634781adfba8f8871c378326e807dec7",
+    "stream": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "duration": "8.033333",
+      "nb_frames": "241",
+      "audio": false,
+      "audio_issue": "开源基座无原生音轨"
+    }
+  }
+}

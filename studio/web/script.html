@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>剧本创作 · OnePiece Studio</title>
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/script.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <a id="back" href="/" aria-label="返回画布">← 画布</a>
+    <span></span>
+    <strong>02 剧本创作</strong>
+    <small id="version"></small>
+    <nav class="step-pills" id="step-pills" aria-label="六步流程快速跳转"></nav>
+  </div>
+  <div class="tools">
+    <small id="state" role="status"></small>
+    <button id="history">版本</button><button id="export">导出</button>
+    <button id="save" disabled>保存草稿</button><button class="primary" id="accept" disabled>确认剧本</button><button class="primary" id="segments" hidden>剧情分段 →</button>
+  </div>
+</header>
+<div id="workspace" hidden>
+  <aside id="outline">
+    <div class="side-title"><b>场次目录</b><button id="new" title="在当前场后新增一场">＋ 新增</button></div>
+    <div id="toc"></div>
+    <a id="production" hidden>前往解锁编辑 ↗</a>
+  </aside>
+  <main id="paper" tabindex="-1">
+    <div id="page">
+      <div id="cover"></div>
+      <div id="scenes"></div>
+      <footer id="end"></footer>
+    </div>
+  </main>
+  <aside id="inspector"></aside>
+</div>
+<div id="notice" role="status">正在打开剧本…</div>
+<dialog id="modal"><div id="pop"></div></dialog>
+<script src="/script.js"></script>
+</body>
+</html>

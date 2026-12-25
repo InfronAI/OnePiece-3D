@@ -1,0 +1,29 @@
+{
+  "version": 8,
+  "assets": [
+    {
+      "file": "bridge-wide.png",
+      "sha256": "df2ff8a0e7dcc89dbd7adeb8dc9cb341306a211ad5ec439e156749ec07ff5102",
+      "type": "static story frame",
+      "title": "隔桥对轰",
+      "tool": "image_gen.imagegen",
+      "model_version": null,
+      "transparent_background": false,
+      "prompt": "Completely re-stage this scene as a SINGLE NEW cinematic Japanese hand-drawn anime cel still, very wide 16:9. Use image 1 ONLY for the costumes of Kuzan and Sakazuki from One Piece and line style, DISCARD its composition, do NOT show a close-up. Image 2 suggests weighty molten volcanic rock. Image 3 suggests industrial islands and broad vistas. New shot is an EXTREME WIDE SIDE ELEVATION, camera far out to sea, very slightly above the deck, telephoto side-on. Huge sense of scale. We see the WHOLE steel truss bridge stretching HORIZONTALLY from left edge to right edge, completely uninterrupted load-bearing truss silhouette above the ocean, its straight deck lies across the lower third, no bridge overhead. Two TINY adult full-body figures facing one another, each is ONLY 8% OF IMAGE HEIGHT. They remain FIFTY METERS APART, one on each outer end, with at least two thirds of the screen between them. Tiny but sharp simple clear silhouettes. Far LEFT at x=10%, Kuzan, curly black hair, purple shirt, yellow tie, white vest, white pants, no cape no mask, one arm outstretched. Far RIGHT at x=90%, Sakazuki, close cropped black hair, dark crimson suit, huge smoking forearm, no cap or cape, braced standing upright punching toward center from far away. NO PHYSICAL CONTACT between people. There is a vast gap between them filled with their spectacular elemental powers.\nThe image is all about the titanic collision of two weather systems. A huge curling jagged blade of frozen turquoise sea spray with crystalline facets reaching UP from behind the left half of the bridge smashes from LEFT towards the CORE of a gigantic oblique black basalt MAGMA FIST from RIGHT coming down at an angle, fist larger than a factory tower, vivid orange molten seams, black crust, heavy volcanic boulders. Cross the forces in the AIR directly over the mid-span. At the collision ice splinters explode upward and glowing volcanic rocks kick up, rolling arcs of ivory steam over the horizon, brief white impact star, a rain of black rocks with orange cores suspended overhead. Below this towering exchange, a bright thin white frost pattern races from the left along steel deck and a glowing ember fissure races from the right, both reach central riveted seam, deck still INTACT. Ocean breaking below. Behind smoke, warm low dawn golden sun, blue and pink morning sky, distant cranes and industrial silhouettes. Powerful highly legible perspective, deep navy ink, crisp high contrast cel shading, hand-painted setting. Single continuous composition; no split panels, letters, logos, manga effects text, speed-line borders, or black bars. No luminous energy beams. NO giant people or faces anywhere.",
+      "references": [
+        {
+          "file": "06_panels/duel_v07/deck.png",
+          "sha256": "9f8ed08836d758c02c9385c316fbb4553fc499151eb9e6ba36a8fe69413217d5"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F07a1_D07.png",
+          "sha256": "faa5bf9c351b62d1f14f0625c515ff4996b1e4ab713adf6f0fd198920bfb6b02"
+        },
+        {
+          "file": "06_panels/storyboard_v05_03/F10b1_D10.png",
+          "sha256": "c2b196f2685ee4603698ffefc3ccb7d416525de5991b66b1296ee8ab45d58e30"
+        }
+      ]
+    }
+  ]
+}

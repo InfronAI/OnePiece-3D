@@ -1,0 +1,287 @@
+[
+  {
+    "id": "D01-03",
+    "stage": "分镜",
+    "asset": "art/D01-03.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. Illustrate ONE new cinematic close medium shot of the young adult deckhand from the first two reference images aboard a blue steel military vessel. Use image 1 for his exact likeness and fingers, thin angular build, hair, eyebrows and tilted cap; use 2 for setting and 3 solely for the constriction of the rope and anatomy of the trapped hand. In a three-quarter FRONTAL view looking up from outside the ship railing, fill the frame with the straining black-haired sailor on the right side. He has the specific tilted white hat with a single dark blue band, white rolled sleeves, deep blue neckline and knotted scarf. He is looking down, eyes wide in real fear and teeth gritted as a single taut thick hemp tow rope pulls the wrist of his own bare RIGHT hand (on image left) out over the chipped metal railing toward the lower left corner. Only his right wrist is wrapped with two visible coils of rope right at the wrist joint. His right hand springs open, five anatomically correct fingers with visible palm, thumb on the correct side. Follow the arm from shoulder to fingertip without interruption. His free bare left hand on the image RIGHT has not quite reached the railing, fingers spread just above it. Keep both hands inside frame clearly separated and connected to his shoulders, no black gloves, no cuffs on wrists, no other people. Foamy turquoise water, rust stains, huge curved industrial pipes softly out of focus, sunrise gold tracing the collar and rope fibres. Strong diagonal of danger, theatrical anime cel painting.",
+    "inputs": [
+      {
+        "code": "M01",
+        "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "sha256": "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c"
+      },
+      {
+        "code": "F01a2",
+        "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+        "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d"
+      },
+      {
+        "code": "F01a3",
+        "rel": "06_panels/storyboard_v05_03/F01a3_D01.png",
+        "sha256": "f92c9910ec581f822fc60fd84b4730dc89780779932f24fc9f9d68992c9778f0"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "214cb75174395147502675d8fd85bc517dfc7d4f866a6e38af5bbe16de76e55b"
+  },
+  {
+    "id": "D01-05",
+    "stage": "分镜",
+    "asset": "art/D01-05.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. One single dramatic finished panoramic 16:9 illustration of Kuzan (Aokiji), One Piece. Use image 1 for his exact facial proportions, image 2 for his long, angular bare right hand, complexion, hair, diamond quilted green sleep mask on forehead and purple shirt, image 3 for the low pier rescue situation at the water's surface and image 4 for the secondary character's appearance only. Redesign the composition as a closer, more intimate one, cinematic near water view, from the front slightly off to the right, no cropping of his hair or elbow. Kuzan's sharp eyes and furrowed features are large, crisp and fully visible slightly left of center, short distance above the water as he folds over his bent knee, intent and cool, staring past screen right at the endangered sailor outside the panel. Show the entire continuous connection between his near shoulder, bent elbow, rolled deep purple cuff, lean tan forearm, sharp wrist and the long fingers of his RIGHT hand extending down and forward from his own body. Only his right index and middle fingers reach just beneath the turquoise sea at lower center. Draw precisely TWO long, nearly parallel extended fingers, other digits tucked. Waterline in bottom quarter with suspended round bubbles and a hairline of white frost emanating from his fingertips. His green sleep mask, loose curl silhouette, gold necktie, white vest and white coat hanging over shoulders with gold epaulettes are distinct; wind moves the tie to the right. Back right, in shallow focus, a much smaller stern Admiral Sakazuki in red jacket and white coat, white cap, waiting on the same rusty dock. Dawn rim light from left. Preserve the golden and ocean blue palette. No extra hands. His face AND hand are the whole point of this illustration, the shot must not cut away to a hand insert.",
+    "inputs": [
+      {
+        "code": "X01",
+        "rel": "canvas_media/PH_art06_X01_人物造型.png",
+        "sha256": "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60"
+      },
+      {
+        "code": "X03",
+        "rel": "canvas_media/PH_art06_X03_人物造型.png",
+        "sha256": "ab290a2e2326ec5f5c68e0e63ed90e02c0aa82b749fe2801daf65313229705cb"
+      },
+      {
+        "code": "F01a4",
+        "rel": "06_panels/storyboard_v05_03/F01a4_D01.png",
+        "sha256": "c35c37cf6b8f426dd70ad2dfc04d0e436a4b19a652f01295bc340d0e904f7366"
+      },
+      {
+        "code": "X09",
+        "rel": "canvas_media/PH_art06_X09_人物造型.png",
+        "sha256": "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "342a41c67474b22dc48da8e7409d522bd86346a51f0d86e633ea438533cc8a5f"
+  },
+  {
+    "id": "D01-05a",
+    "stage": "起幅",
+    "asset": "art/D01-05a.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. A companion static illustration titled “Decision”, the moment BEFORE he touches the water. Match image 1 exactly in its setting, lens, sharp line art, wide horizontal format, clothing, the two people’s faces, camera angle, rusty dock and coastline. Portrait of the SAME admiral in the foreground from the same low angle. Give him room above his curls. Key difference from image 1: his torso is more upright above one bent knee and his gaze is raised toward the upper right, brow furrowed with urgent concern. His right elbow is still bent, his bare RIGHT hand hanging at the outer edge of the same quay in midair in front of its rusty lip; extended index and middle fingers are close together and point DOWN TOWARD water but BOTH FINGERS ARE STILL CLEAR OF WATER. Leave a clearly visible gap of blue air a palm's width between the two fingertips and the waves at the bottom of this picture. The back of his hand faces viewer, three other digits tucked. His entire shoulder, purple rolled sleeve, forearm, wrist and hand visibly connected. Reference 2 for face, cuff, skin tone and finger anatomy only. His yellow necktie hangs against his white waistcoat. Far right background is the same smaller red suited man waiting in soft focus, unchanged. Ordinary choppy dark teal water below the hovering hand. Absolutely no ice, no bubbles, no ripples touching fingers, no beams. Make the sense of anticipation come from his eyes and hand.",
+    "inputs": [
+      {
+        "code": "D01p05",
+        "rel": "02_short_shots/continuity_v02/art/D01-05.png",
+        "sha256": "342a41c67474b22dc48da8e7409d522bd86346a51f0d86e633ea438533cc8a5f"
+      },
+      {
+        "code": "X03",
+        "rel": "canvas_media/PH_art06_X03_人物造型.png",
+        "sha256": "ab290a2e2326ec5f5c68e0e63ed90e02c0aa82b749fe2801daf65313229705cb"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "302db4feb36e41ce26a5d413dcdf93c745e56ca44f23fc498c86b0ff22ebc609"
+  },
+  {
+    "id": "D01-06",
+    "stage": "初稿",
+    "asset": "sources/D01-06-first.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. One spectacular wide cinematic illustration from the side of the narrow water channel at daybreak. Use reference 1 for Kuzan's crouching pose, 2 for face and costume, 3 for dock on the LEFT and massive ship on RIGHT, 4 for the harbor and vessel, 5 for the deckhand's slim silhouette. The main subject on screen left is Admiral Kuzan from One Piece, visible from head to boots, tall lanky man crouched at the very edge of the low rusty pier in profile facing RIGHT, long black curls with quilted mint eyemask pushed up on forehead, yellow necktie, purple shirt, white vest and trousers, white admiral coat hanging behind his shoulders with gold epaulettes. Still include his readable profile and his one connected purple-sleeved right arm reaching to the water, TWO EXTENDED bare fingertips of the right hand touching the water at the bottom left. A shock wave of clear sparkling white and cyan ice rushes outwards from his exact point of contact across the sea in a sweeping arc from lower left to the far right, gripping a navy blue riveted ship's hull hard at the waterline. The foamy white wake is arrested mid-splash like glass. The hull is big on frame right, looming high, portholes, bending mast and morning rim light. High up, the single tiny black-haired deckhand in white cap braces at the rail, tan mooring line connecting to the dock. Only these two figures. No other admiral in the shot. No combat or projectiles. The eye reads Kuzan, through his right arm and the crest of the freezing wave, to the hull. Rusty industrial piers recede into luminous amber and azure mist. Dynamic forced perspective with believable foreshortening.",
+    "inputs": [
+      {
+        "code": "F01a4",
+        "rel": "06_panels/storyboard_v05_03/F01a4_D01.png",
+        "sha256": "c35c37cf6b8f426dd70ad2dfc04d0e436a4b19a652f01295bc340d0e904f7366"
+      },
+      {
+        "code": "X01",
+        "rel": "canvas_media/PH_art06_X01_人物造型.png",
+        "sha256": "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60"
+      },
+      {
+        "code": "F01b1",
+        "rel": "06_panels/storyboard_v05_03/F01b1_D01.png",
+        "sha256": "68e41ee30460b77685108044fc30f3ca90e19a56e7e1d8e4c5917bd7a9ead29e"
+      },
+      {
+        "code": "F01a2",
+        "rel": "06_panels/storyboard_v05_03/F01a2_D01.png",
+        "sha256": "39d2873094bb56c926b653d70d39b651a905e60cff12fb76c4b8257f92ea272d"
+      },
+      {
+        "code": "M01",
+        "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "sha256": "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "6a8a613fcd48f0bdf10ccdee93cf196a5bbc1b0df372bdffd936c56a37cfb5a7"
+  },
+  {
+    "id": "D01-06",
+    "stage": "修订",
+    "asset": "art/D01-06.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. Clean up a tiny continuity detail on the illustration in image 1. Keep the image 1 composition EXACTLY the same. The ONLY edit is to the young sailor high at the UPPER RIGHT over the ship's railing. The thick wet rope at his right hand should be WRAPPED TWICE around his bare right WRIST, taut as it pulls his arm down diagonally to the dock. His small right hand is open with fingers spread just below the tight rope loops. His other hand still holds the railing. Reference 2 guides the small sailor's wrist only, do NOT include any additional people, and keep the positions, two fingertips, posture, anatomy and all colors and features of the entire large man in the left foreground exactly as image 1. Keep the curved frozen wave and wide scenery unchanged. Do not recompose.",
+    "inputs": [
+      {
+        "code": "D01first06",
+        "rel": "02_short_shots/continuity_v02/sources/D01-06-first.png",
+        "sha256": "6a8a613fcd48f0bdf10ccdee93cf196a5bbc1b0df372bdffd936c56a37cfb5a7"
+      },
+      {
+        "code": "F01b1",
+        "rel": "06_panels/storyboard_v05_03/F01b1_D01.png",
+        "sha256": "68e41ee30460b77685108044fc30f3ca90e19a56e7e1d8e4c5917bd7a9ead29e"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "e32f4dcd27931a47ed11fb4f3b6ad7e1e68dbb315aa604e039b8d7d2bad81894"
+  },
+  {
+    "id": "D01-08",
+    "stage": "初稿",
+    "asset": "sources/D01-08-first.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. One tight, dynamic diagonal perspective illustration of Sakazuki (Akainu) from One Piece saving a sailor. Use references 1 and 2 for his exact lined square-jawed stern face, white cap with teal band, red double-breasted suit, orange hibiscus collar and pink rose, admiral coat with gold shoulder fringe. Image 3 gives the geography and his LEFT arm extending toward screen right, image 4 gives the smooth black leather glove, cuff, embers and thick wet rope, image 5 gives only the thin bare arm and rolled white sleeve of the young sailor. A dramatic foreshortened three-quarter bust of Sakazuki in left half, his eyes looking down, his shoulder visibly connected through one taut burgundy sleeve to his own heavy black leather LEFT glove gripping a SINGLE thick hemp rope in the foreground largely at center. The fibers on the dock side of his glove (screen left) have just broken with tiny localized orange sparks. On the safe side of the glove, a palm width farther right, the same short piece of rope still wraps a slim sailor's bare right wrist at far right, the sailor's bare hand is NEVER burning. Show a readable silhouette to the gloved fist and no other hands. Wrist, sleeve, glove all distinct. Gold morning rim on black knuckles and bits of charred hemp, cool blue industrial port with freezing sea softly painted beyond. Never obscure his eyes, face or sleeve. Focus simultaneously on the admiral's intent expression and his black-gloved grip. No yellow workwear, no thick industrial mitten, no giant flames.",
+    "inputs": [
+      {
+        "code": "X09",
+        "rel": "canvas_media/PH_art06_X09_人物造型.png",
+        "sha256": "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857"
+      },
+      {
+        "code": "X10",
+        "rel": "canvas_media/PH_art06_X10_人物造型.png",
+        "sha256": "5d27f2db518d94f7b9ede959d80e26445b5b388d254ef9c5c31c46273653b3a9"
+      },
+      {
+        "code": "F01b1",
+        "rel": "06_panels/storyboard_v05_03/F01b1_D01.png",
+        "sha256": "68e41ee30460b77685108044fc30f3ca90e19a56e7e1d8e4c5917bd7a9ead29e"
+      },
+      {
+        "code": "F01b2",
+        "rel": "06_panels/storyboard_v05_03/F01b2_D01.png",
+        "sha256": "0b9ed7260e5fbabb5ff0a09bdd48ad0ba4b89c33c91422abc5b7855cc3ea23f3"
+      },
+      {
+        "code": "M01",
+        "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "sha256": "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "8b8af3e3319c700104330699a752592d3e7377f0f50bac31fcae64239e608a03"
+  },
+  {
+    "id": "D01-08",
+    "stage": "修订",
+    "asset": "art/D01-08.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. Edit only the bare hand of the sailor in the LOWER RIGHT CORNER of the supplied still. This is an anatomy cleanup, preserve everything else exactly. The blue water, admiral, left black glove, sleeve, rope, wrist, and framing must stay as painted. The smaller bare human right hand attached to the rope-bound wrist at the lower right is missing its ring finger. Carefully redraw that hand, same position, correct full anatomy. Show the BACK of the right hand, knuckles toward camera, in a wide fan pointing down. Make FIVE visibly distinct digits with clearly separated silhouettes: from viewer LEFT to RIGHT a short little finger, ring finger, middle finger (longest), index finger, and the thumb on far right angled outward. A total of FOUR long fingers pointing DOWN with separate fingertips plus one short THUMB extending sideways to the right. Separate all digits over the blue sea and keep all five tips visible inside the canvas with small breathing room at bottom edge. Do not touch the gloved hand or anything outside the small bare hand.",
+    "inputs": [
+      {
+        "code": "D01first08",
+        "rel": "02_short_shots/continuity_v02/sources/D01-08-first.png",
+        "sha256": "8b8af3e3319c700104330699a752592d3e7377f0f50bac31fcae64239e608a03"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "0c491d320a32d94b03b895ee1550b938e4d5e1c3f28be96c5b4967a71b17ff8f"
+  },
+  {
+    "id": "D01-09",
+    "stage": "分镜",
+    "asset": "art/D01-09.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. A single intimate, spectacular defensive action illustration from a sailor's eye level: Admiral Sakazuki (Akainu) from One Piece, references 1 and 2 for his face and costume, turns his powerful LEFT shoulder into the slashing end of a snapped, wet and frayed mooring rope to shield the young sailor. Use image 3 to faithfully match the sailor's face, floppy white sailor cap with blue band and white rolled sleeves. Use image 4 for the direction of ship and port at dawn. Image 5 only for frayed singed rope fibers. One rigid triangular grouping. Screen left and center is Sakazuki's full profiled face under the white cap and green band, eyes narrowed towards screen left where the line tore, massive white admiral coat billowing from his shoulders, brass-gold fringed epaulette on the near shoulder turned toward the impact, crimson double-breasted jacket with orange hibiscus collar and visible pink rose. The snapping, ragged END of the single cut rope lashes against the outside of this white and gold epaulette at screen left and splinters into fine dark tan fibers. Upper right, safely BEHIND his shoulder and the rusted gunwale, a terrified slim young adult sailor ducks and curls in, cap still on, beads of sweat, his right wrist still wound twice by a short unconnected length of tan line and drawn to his chest. Bare sailor hand, white rolled sleeve. Other hands out of view. The figures' faces distinctly readable. No fire or injuries. Sunrise rim-light, frozen ship wake glitters between steel hull and harbor. Capture the emotional surprise that this rough man would put himself in harm's way.",
+    "inputs": [
+      {
+        "code": "X10",
+        "rel": "canvas_media/PH_art06_X10_人物造型.png",
+        "sha256": "5d27f2db518d94f7b9ede959d80e26445b5b388d254ef9c5c31c46273653b3a9"
+      },
+      {
+        "code": "X09",
+        "rel": "canvas_media/PH_art06_X09_人物造型.png",
+        "sha256": "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857"
+      },
+      {
+        "code": "M01",
+        "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "sha256": "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c"
+      },
+      {
+        "code": "F01b1",
+        "rel": "06_panels/storyboard_v05_03/F01b1_D01.png",
+        "sha256": "68e41ee30460b77685108044fc30f3ca90e19a56e7e1d8e4c5917bd7a9ead29e"
+      },
+      {
+        "code": "F01b2",
+        "rel": "06_panels/storyboard_v05_03/F01b2_D01.png",
+        "sha256": "0b9ed7260e5fbabb5ff0a09bdd48ad0ba4b89c33c91422abc5b7855cc3ea23f3"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "3ad7d6cb0b4a93a0d00f6caf1fc0fd9842408e0c9c01dd1e5e1ab4b1d3469931"
+  },
+  {
+    "id": "D01-10",
+    "stage": "初稿",
+    "asset": "sources/D01-10-first.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. Single 16:9 cinematic illustration of Admiral Sakazuki (Akainu) from One Piece quietly untying the frayed rope loop from a young deckhand's RIGHT wrist. Reference 1 gives the beat and costume, image 2 fixes his exact facial lines, cap, flowers and proportions, image 3 is the deckhand model, image 4 shows the black glove and rope material. NEW camera position from beside the bare right arm of the sailor in foreground on the RIGHT, looking diagonally at Sakazuki in three-quarter view on the LEFT. The slim, visibly nervous black-haired sailor, white cap with blue stripe askew, white shirt with blue neckerchief, is still hunched on his side of a chipped gunwale. His right arm comes in from the right, from rolled white sleeve through narrow bare wrist into gently clenched bare hand pointing to the left, palm slightly upward. A loose double coil of brown hemp is being teased off the wrist, faint pink pressure line visible underneath. Sakazuki's large black-leather-gloved LEFT hand supports the wrist from below, his black-leather-gloved RIGHT thumb and index finger delicately pry a small frayed end out of the slack knot from above. Both glove cuffs touch the ends of his own matching red suit sleeves. Give a natural clear view of all three hands and the knot as a single focus at center, no floating hands, no additional arms. The gloved man has a large angular tanned face, white teal-banded cap, furrowed brow, eyes sharply focused on the knot and jaw tense, white gold-epauletted coat over burgundy double-breasted suit, orange hibiscus collar, pink lapel rose. Expression uncharacteristically gentle in spite of his frown. Painterly glistening blue water and cranes softly blurred in background. No sparks, no heat, no bare hand on Sakazuki.",
+    "inputs": [
+      {
+        "code": "F01b3",
+        "rel": "06_panels/storyboard_v05_03/F01b3_D01.png",
+        "sha256": "3c5e564034e12ce29ead93feb1b5d7c1a3bb175e6086d09f52ac8e62b6167cb4"
+      },
+      {
+        "code": "X09",
+        "rel": "canvas_media/PH_art06_X09_人物造型.png",
+        "sha256": "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857"
+      },
+      {
+        "code": "M01",
+        "rel": "canvas_media/PH_art05_M01_歪帽新兵_人物造型.png",
+        "sha256": "bc03946305b71d93217c673dd3d3d679ed13a1b667ffa201dd03d301b78bab5c"
+      },
+      {
+        "code": "F01b2",
+        "rel": "06_panels/storyboard_v05_03/F01b2_D01.png",
+        "sha256": "0b9ed7260e5fbabb5ff0a09bdd48ad0ba4b89c33c91422abc5b7855cc3ea23f3"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "3b859c0fe60e16e75aab75f77473bf09c02bba035ced61bd384ee8085d834ce4"
+  },
+  {
+    "id": "D01-10",
+    "stage": "修订",
+    "asset": "art/D01-10.png",
+    "provider": "内置 imagegen",
+    "model": null,
+    "prompt": "Create a single full bleed static key illustration, WIDE 16:9, high-end Japanese theatrical 2D cel art in the exact supplied project visual style. Strong expressive ink lines of variable weight with sparse hatching on faces, clean hard two-tone cel shading and painterly backgrounds. Maintain perceived anatomy from the supplied model art. No words or writing anywhere, no logo, no subtitle, no panel layout, no inset, no collage, no border. Fix a costume consistency detail in reference 1. Keep this precise picture including composition, perspective, gestures, and all three hands. Move the SINGLE small pink fabric rose lapel pin from the viewer's LEFT side of the admiral's red jacket to his anatomically LEFT lapel on the VIEWER'S RIGHT of his orange hibiscus collar as shown on his model sheet reference 2. Make it a small detail partly concealed behind his raised black leather glove. The opposite red lapel by his red arm should be plain and unadorned. The two narrow blue stripes on his cap run from the crown down into a plain teal band matching image 2. Keep the sailor's rope wrapped twice around his thin wrist, his hand with lightly curled bare fingers, the admiral's two black gloves, the rolled sleeve, and the knot in the same places as reference 1. Only the small pink rose pin and cap stripes should change. No text.",
+    "inputs": [
+      {
+        "code": "D01first10",
+        "rel": "02_short_shots/continuity_v02/sources/D01-10-first.png",
+        "sha256": "3b859c0fe60e16e75aab75f77473bf09c02bba035ced61bd384ee8085d834ce4"
+      },
+      {
+        "code": "X09",
+        "rel": "canvas_media/PH_art06_X09_人物造型.png",
+        "sha256": "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857"
+      }
+    ],
+    "transparent_background": false,
+    "sha256": "33ed50f6842aa15a7b7cde9be6d269efc06f5f3924bf7875799611fc1870dba9"
+  }
+]

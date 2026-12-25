@@ -1,0 +1,55 @@
+{
+  "provider": "Infron",
+  "method": "POST",
+  "endpoint": "https://media.onerouter.pro/v1/videos/generations",
+  "docs": "https://infron.ai/models/x-ai/grok-imagine-video-1.5/image-to-video/api-reference",
+  "source": {
+    "script": 10,
+    "plan": 33,
+    "segment": "S05",
+    "scene": "D10",
+    "start": 203,
+    "original_frame": "04_segment_trials/duel-v10-core-p33/inputs/S05-original.png",
+    "opening_sha256": "9b9a9959d82f038473c87dd9f4dfd31fe3221c9950bd33b611d4111ed610e52b",
+    "prompt_sha256": "5777f15436189446875cd8832d62bb18aefbdc14519f80171b2a36b55f4a3e1d",
+    "script_prompt_sha256": "169c86b8b98251daa96b43bdd6a30096345b9a5f1543250aded1edd6e20073a4",
+    "calls": [
+      {
+        "at": 0.4,
+        "stop": 2.6,
+        "actor": "库赞",
+        "zh": "冰块——暴雉嘴！",
+        "ja": "アイスブロック……フェザントベック！"
+      },
+      {
+        "at": 2.8,
+        "stop": 4.2,
+        "actor": "萨卡斯基",
+        "zh": "犬啮——红莲！",
+        "ja": "いぬがみ……ぐれん！"
+      }
+    ]
+  },
+  "image_transport": "为便于核对，提交的 JPEG 数据已替换为项目内相对路径。未发送参考视频。",
+  "payload": {
+    "model": "x-ai/grok-imagine-video-1.5/image-to-video",
+    "duration": 12,
+    "resolution": "480p",
+    "prompt": "延续首帧，日式二维手绘赛璐璐动画电影，十二秒完整的一轮远程攻防。破晓前暴雨，山腰输送桥。海军大将青雉库赞始终在左，黑卷发、紫袖、破白背心、白裤，赤犬萨卡斯基在右，短黑发、红西装与花领。两人脚牢牢蹬在各自桥端，始终隔空操作，桥中央只允许两种巨大能力交锋。人类一直在两侧，发出的能量形成清晰的动物轮廓。\n0至2.6秒 快推到库赞侧脸。他喊招，后伸的臂猛地横扫向右。寒气沿小臂结出一排巨型晶蓝冰羽。羽片依次展开，把雨扫空，一只比人大几倍的冰晶巨雉脱臂，长喙朝右，两只完整翅膀扫着桥面疾飞。\n2.8至4.2秒 切右侧赤犬发狠喊招，沉髋挥出熔岩拳。黑色玄武岩壳冒着赤橙岩浆，伸长成为一头巨型熔岩猎犬，犬吻朝左，上下颚张开露出四颗亮牙，贴桥疾掠。切回大侧全景。\n4.2至7秒 跟住两个技能，吊机正下方，岩犬猛地仰头咬死冰鸟靠镜头的一侧翅膀，牙齿确实压住冰羽。极短停格。近翼从根部崩断，犬嘴仍咬着断翼，鸟身失衡向下栽。此刻先保留清晰轮廓，不要用爆炸或白光遮挡接触点。\n7至10秒 逆转。库赞手腕顺势一翻。失衡的冰雉顺着下坠翻转半圈，完好的另一翼从下方兜住岩犬的下颚。犬首被掀翻。两股力量缠住向下猛砸，撞向桥下山体旧裂缝。镜头随之俯冲。\n10至12秒 切大远景，地裂里先透冷蓝与橙红两线，两侧桥墩猛沉，雨水倒掀。两个人仍分守画面左右。最大冲击只在最后一拍释放，清晰硬边墨线，冷暖反光落在湿钢板上。\n角色口型时间表，仅作表演。0.4–2.6秒库赞「アイスブロック……フェザントベック！」，2.8–4.2秒萨卡斯基「いぬがみ……ぐれん！」。动作结束闭口。静默画面，无声轨，无音乐，无旁白，无字幕或屏幕文字。Silent picture only. No audio, no music, no captions.",
+    "image_urls": [
+      "04_segment_trials/duel-v10-core-p33/inputs/S05-start.jpg"
+    ],
+    "aspect_ratio": "16:9"
+  },
+  "output": {
+    "status": "completed",
+    "usd": "0.776",
+    "file": "S05-Grok1.5.mp4",
+    "sha256": "0cbb217f6c4913ea260623a8ce876b38bc401f516840f21e5f9b5329d2b04460",
+    "width": 736,
+    "height": 400,
+    "fps": 24.0,
+    "length": 12.0417,
+    "frames": 289
+  }
+}

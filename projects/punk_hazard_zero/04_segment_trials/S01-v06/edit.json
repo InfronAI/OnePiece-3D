@@ -1,0 +1,80 @@
+{
+  "label": "V06.1 · 冻浪与截冰 · 连贯性校剪",
+  "source": "V06",
+  "prior": "V05",
+  "fps": 24,
+  "frames": 1080,
+  "sha256": "d1b38008004cf73c4e24aa92b3952185a15955c3c5c5c0fa5f63f488bf68cdf1",
+  "audio": "V06 前 45 秒原声，未重新配音",
+  "cost_usd": 0,
+  "inputs": [
+    {
+      "rel": "04_segment_trials/S01-v06/V06-Kling45-S01-ice-magma-480p.mp4",
+      "sha256": "91103591e9b9dd7bfc9d4caa19684a6baac8d3b8f1cd249d17607de6bc1ff164"
+    },
+    {
+      "rel": "04_segment_trials/S01-v05/V05-Kling45-S01-rescue-480p.mp4",
+      "sha256": "899683d027d61cb266a906f3fc8fdb2de2427ac28d70003274918a68774e9147"
+    }
+  ],
+  "note": "帧号从零开始，区间不含结束帧。V06.1 是本地校剪，原片单独保留。",
+  "edits": [
+    {
+      "output": [
+        468,
+        514
+      ],
+      "input": [
+        468,
+        491
+      ],
+      "source": "V06",
+      "change": "跟着冰块落水，裁掉桥边重复起步，半速播放。"
+    },
+    {
+      "output": [
+        668,
+        723
+      ],
+      "input": [
+        699,
+        754
+      ],
+      "source": "V06",
+      "change": "缩短空海面，保留完整敬礼与还礼。"
+    },
+    {
+      "output": [
+        723,
+        858
+      ],
+      "input": [
+        758,
+        893
+      ],
+      "source": "V05",
+      "change": "替换 OK 手势。青雉压拇指、亮四指，军舰从指间远去。"
+    }
+  ],
+  "filtergraph": "[0:v]trim=start_frame=0:end_frame=468,setpts=PTS-STARTPTS,setsar=1,format=yuv420p[c0];[0:v]trim=start_frame=468:end_frame=491,setpts=PTS-STARTPTS,crop=368:206:216:'12+112*(1-cos(PI*min(18,n)/18))',scale=800:448:flags=lanczos,loop=loop=1:size=1:start=22,setpts=2*PTS,fps=24:round=near,trim=end_frame=46,setpts=N/(24*TB),setsar=1,format=yuv420p[c1];[0:v]trim=start_frame=514:end_frame=668,setpts=PTS-STARTPTS,setsar=1,format=yuv420p[c2];[0:v]trim=start_frame=699:end_frame=754,setpts=PTS-STARTPTS,setsar=1,format=yuv420p[c3];[1:v]trim=start_frame=758:end_frame=893,setpts=PTS-STARTPTS,setsar=1,format=yuv420p[c4];[0:v]trim=start_frame=858:end_frame=1080,setpts=PTS-STARTPTS,setsar=1,format=yuv420p[c5];[c0][c1][c2][c3][c4][c5]concat=n=6:v=1:a=0[v]",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 800,
+      "height": 448,
+      "r_frame_rate": "24/1",
+      "duration": "45.000000",
+      "nb_frames": "1080"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "44100",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "45.000272",
+      "nb_frames": "1940"
+    }
+  ]
+}

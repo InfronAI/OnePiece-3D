@@ -1,0 +1,234 @@
+{
+  "schema_version": 3,
+  "slug": "pankhazade",
+  "current_step": "project_charter",
+  "steps": {
+    "project_charter": {
+      "status": "needs_redo",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 2,
+      "last_audit": {
+        "step_id": "project_charter",
+        "audited_at": "2026-12-21T19:11:47+08:00",
+        "passed": true,
+        "score": "3/3",
+        "checks": [
+          {
+            "name": "阶段目录与清单就绪",
+            "ok": true,
+            "detail": "projects/pankhazade/01_charter/",
+            "standard": "STAGE_MANIFEST.json 在线",
+            "severity": "error"
+          },
+          {
+            "name": "立项规格书完整",
+            "ok": true,
+            "detail": "庞克哈扎德 - 10日之战 · toei_cel_2d_sakuga · 60fps",
+            "standard": "标题/预设/帧率齐全",
+            "severity": "error"
+          },
+          {
+            "name": "项目量化标准库就绪",
+            "ok": true,
+            "detail": "fps=60 · 禁参考片=True",
+            "standard": "standards.json 有效",
+            "severity": "error"
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T19:11:47+08:00"
+    },
+    "script_beats": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "character_bible": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "voice_premix": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "animatic_layout": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "keyframe_production": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "motion_and_sandbox": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "audio_mastering": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "typography_subtitles": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "final_delivery_qa": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-21T18:06:14+08:00"
+    },
+    "key_storyboard": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-22T13:31:02+08:00"
+    },
+    "short_shots": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-22T19:41:01+08:00"
+    },
+    "segments": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-23T15:18:45+08:00"
+    },
+    "segment_trials": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-23T15:18:45+08:00"
+    },
+    "edit": {
+      "status": "pending",
+      "locked": false,
+      "checked": [
+        false,
+        false,
+        false
+      ],
+      "note": "",
+      "revision": 1,
+      "last_audit": null,
+      "updated_at": "2026-12-23T15:18:45+08:00"
+    }
+  },
+  "items": {},
+  "trash": [],
+  "updated_at": "2026-12-21T19:11:47+08:00"
+}

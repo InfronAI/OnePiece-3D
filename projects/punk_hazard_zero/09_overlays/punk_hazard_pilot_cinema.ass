@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ZH,PingFang SC,40,&H00F4F7FC,&H000000FF,&H4806080E,&H7804060A,0,0,0,0,100,100,1.2,0,1,2.2,1.2,2,90,90,62,1
+Style: JA,Hiragino Sans,25,&H00B8C8DC,&H000000FF,&H5006080E,&H7804060A,0,0,0,0,100,100,0.8,0,1,1.8,1.0,2,90,90,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.10,0:00:10.10,ZH,,0,0,0,,{\fad(140,140)}我决定辞去元帅之职……下一任元帅，我推荐库赞。
+Dialogue: 0,0:00:03.10,0:00:10.10,JA,,0,0,0,,{\fad(140,140)}わしは元帥を退く…。次の元帥には、クザンを推す。
+Dialogue: 0,0:00:16.25,0:00:20.35,ZH,,0,0,0,,{\fad(140,140)}靠你那种天真的正义，可守不住这个大海贼时代，库赞！
+Dialogue: 0,0:00:16.25,0:00:20.35,JA,,0,0,0,,{\fad(140,140)}甘っちょろい正義で、この大海賊時代は守れんぞ、クザン！
+Dialogue: 0,0:00:20.45,0:00:23.95,ZH,,0,0,0,,{\fad(140,140)}那就只能在这里分个高下了！
+Dialogue: 0,0:00:20.45,0:00:23.95,JA,,0,0,0,,{\fad(140,140)}ならば、ここで決着をつけるまでじゃ！
+Dialogue: 0,0:00:24.65,0:00:29.00,ZH,,0,0,0,,{\fad(140,140)}我可没打算屈居你麾下啊，萨卡斯基。
+Dialogue: 0,0:00:24.65,0:00:29.00,JA,,0,0,0,,{\fad(140,140)}あんたの下につく気はねェんだよ、サカズキ。
+Dialogue: 0,0:00:29.10,0:00:33.75,ZH,,0,0,0,,{\fad(140,140)}哎呀呀……那我可要动真格了。冰河时代！
+Dialogue: 0,0:00:29.10,0:00:33.75,JA,,0,0,0,,{\fad(140,140)}あらら…本気で行くぜ。アイスエイジ！
+Dialogue: 0,0:00:34.35,0:00:36.65,ZH,,0,0,0,,{\fad(140,140)}大喷火！！把你烧成灰烬！
+Dialogue: 0,0:00:34.35,0:00:36.65,JA,,0,0,0,,{\fad(140,140)}大噴火！！焼き尽くしてやる！
+Dialogue: 0,0:00:39.35,0:00:41.75,ZH,,0,0,0,,{\fad(140,140)}冥狗！！就此了结吧！
+Dialogue: 0,0:00:39.35,0:00:41.75,JA,,0,0,0,,{\fad(140,140)}冥狗！！これで終わりじゃ！
+Dialogue: 0,0:00:50.10,0:00:54.25,ZH,,0,0,0,,{\fad(140,140)}唉……这下真是输给你了。
+Dialogue: 0,0:00:50.10,0:00:54.25,JA,,0,0,0,,{\fad(140,140)}ええ…こりゃ参ったなあ。
+Dialogue: 0,0:00:54.55,0:00:59.60,ZH,,0,0,0,,{\fad(140,140)}……如今我也在按自己的心意活着。
+Dialogue: 0,0:00:54.55,0:00:59.60,JA,,0,0,0,,{\fad(140,140)}……俺も今、やりてェように生きてんだ。

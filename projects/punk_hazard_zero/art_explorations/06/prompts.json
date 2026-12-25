@@ -1,0 +1,2238 @@
+{
+  "title": "庞克哈萨德 · 美术扩展",
+  "art_revision": 8,
+  "entries": [
+    {
+      "code": "X01",
+      "title": "正面压低眉眼",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "R2",
+        "U2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 U2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Kuzan wears mint quilted sleep mask up on forehead, Sakazuki wears white Marine cap. Both wear white capes with gold fringed epaulettes over suits. Rusty pipe arches on an intact industrial wharf, golden early morning backlight over cool viridian water. Character sheet ONLY Kuzan as the SINGLE subject per panel. Ignore every other person and the lettering of U2. His collared purple shirt, pale yellow necktie, high white lapels, forehead green quilted sleep mask, curly black hair and long nose remain invariant. Simple cold marine blue backgrounds.\nTOP LEFT only: Very low frontal camera 50mm studying the tall admiral's shoulders silhouetted against iron-grey cloud. Eyes lowered, white greatcoat looming.\nTOP RIGHT only: 90 degree profile facing left, fine backlight separates each curl, breath turning to spindrift. No weapon.\nBOTTOM LEFT only: Steep 3/4 view from above, long fingers lift rim of his green sleeping mask, revealing only one tired eye.\nBOTTOM RIGHT only: Reverse from behind the gold shoulder, his hand in his pocket, turns back enough to reveal his distinct profile. Cool sunset edge.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-822a9901-3ae2-4ece-994a-c96c5cf7fca7.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:44:25+00:00",
+      "note": "仰视正面 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "description": "仰视正面 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X01_人物造型.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "青雉 · 角度",
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "phase": "仰视正面",
+      "board_order": 1,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A01a.png",
+        "sha256": "8ed5591d690148497dcdde7cea38d03a9d10ba7a29ef7cc9e82e3a80f68d3eb1",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "f83d3dd3854e909545eeaebe3690b967eb45888f5ed2472f89f366c36df6db60",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X02",
+      "title": "左侧吐息",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "R2",
+        "U2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 U2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Kuzan wears mint quilted sleep mask up on forehead, Sakazuki wears white Marine cap. Both wear white capes with gold fringed epaulettes over suits. Rusty pipe arches on an intact industrial wharf, golden early morning backlight over cool viridian water. Character sheet ONLY Kuzan as the SINGLE subject per panel. Ignore every other person and the lettering of U2. His collared purple shirt, pale yellow necktie, high white lapels, forehead green quilted sleep mask, curly black hair and long nose remain invariant. Simple cold marine blue backgrounds.\nTOP LEFT only: Very low frontal camera 50mm studying the tall admiral's shoulders silhouetted against iron-grey cloud. Eyes lowered, white greatcoat looming.\nTOP RIGHT only: 90 degree profile facing left, fine backlight separates each curl, breath turning to spindrift. No weapon.\nBOTTOM LEFT only: Steep 3/4 view from above, long fingers lift rim of his green sleeping mask, revealing only one tired eye.\nBOTTOM RIGHT only: Reverse from behind the gold shoulder, his hand in his pocket, turns back enough to reveal his distinct profile. Cool sunset edge.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-822a9901-3ae2-4ece-994a-c96c5cf7fca7.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:44:25+00:00",
+      "note": "侧逆光 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "description": "侧逆光 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X02_人物造型.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "青雉 · 角度",
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "phase": "侧逆光",
+      "board_order": 2,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A01a.png",
+        "sha256": "8ed5591d690148497dcdde7cea38d03a9d10ba7a29ef7cc9e82e3a80f68d3eb1",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "586acedd5763faa9fa586ee92d8da93fcfd063761717f663254e6fcb80f53894",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X03",
+      "title": "抬起眼罩",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "R2",
+        "U2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 U2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Kuzan wears mint quilted sleep mask up on forehead, Sakazuki wears white Marine cap. Both wear white capes with gold fringed epaulettes over suits. Rusty pipe arches on an intact industrial wharf, golden early morning backlight over cool viridian water. Character sheet ONLY Kuzan as the SINGLE subject per panel. Ignore every other person and the lettering of U2. His collared purple shirt, pale yellow necktie, high white lapels, forehead green quilted sleep mask, curly black hair and long nose remain invariant. Simple cold marine blue backgrounds.\nTOP LEFT only: Very low frontal camera 50mm studying the tall admiral's shoulders silhouetted against iron-grey cloud. Eyes lowered, white greatcoat looming.\nTOP RIGHT only: 90 degree profile facing left, fine backlight separates each curl, breath turning to spindrift. No weapon.\nBOTTOM LEFT only: Steep 3/4 view from above, long fingers lift rim of his green sleeping mask, revealing only one tired eye.\nBOTTOM RIGHT only: Reverse from behind the gold shoulder, his hand in his pocket, turns back enough to reveal his distinct profile. Cool sunset edge.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-822a9901-3ae2-4ece-994a-c96c5cf7fca7.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:44:25+00:00",
+      "note": "俯视近景 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "description": "俯视近景 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X03_人物造型.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "青雉 · 角度",
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "phase": "俯视近景",
+      "board_order": 3,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A01a.png",
+        "sha256": "8ed5591d690148497dcdde7cea38d03a9d10ba7a29ef7cc9e82e3a80f68d3eb1",
+        "index": 3,
+        "rect": [
+          0,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "ab290a2e2326ec5f5c68e0e63ed90e02c0aa82b749fe2801daf65313229705cb",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X04",
+      "title": "肩后回望",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "R2",
+        "U2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 U2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Kuzan wears mint quilted sleep mask up on forehead, Sakazuki wears white Marine cap. Both wear white capes with gold fringed epaulettes over suits. Rusty pipe arches on an intact industrial wharf, golden early morning backlight over cool viridian water. Character sheet ONLY Kuzan as the SINGLE subject per panel. Ignore every other person and the lettering of U2. His collared purple shirt, pale yellow necktie, high white lapels, forehead green quilted sleep mask, curly black hair and long nose remain invariant. Simple cold marine blue backgrounds.\nTOP LEFT only: Very low frontal camera 50mm studying the tall admiral's shoulders silhouetted against iron-grey cloud. Eyes lowered, white greatcoat looming.\nTOP RIGHT only: 90 degree profile facing left, fine backlight separates each curl, breath turning to spindrift. No weapon.\nBOTTOM LEFT only: Steep 3/4 view from above, long fingers lift rim of his green sleeping mask, revealing only one tired eye.\nBOTTOM RIGHT only: Reverse from behind the gold shoulder, his hand in his pocket, turns back enough to reveal his distinct profile. Cool sunset edge.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-822a9901-3ae2-4ece-994a-c96c5cf7fca7.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:44:25+00:00",
+      "note": "背面中景 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "description": "背面中景 · 青雉 · 角度。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X04_人物造型.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "青雉 · 角度",
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "phase": "背面中景",
+      "board_order": 4,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A01a.png",
+        "sha256": "8ed5591d690148497dcdde7cea38d03a9d10ba7a29ef7cc9e82e3a80f68d3eb1",
+        "index": 4,
+        "rect": [
+          842,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "5aaed0a8258d8f0ff929979ea21c018d642281f869f271de78f898e0cee2cfbb",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X05",
+      "title": "单膝探海",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "R2",
+        "U2",
+        "V2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 U2 V2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Character motion study of Kuzan alone. Absolutely no second character, no lettering. No hat or coat. Bare curled hair. Crisp blue light through ice, lilac skylight, strong anatomical poses.\nTOP LEFT only: Full figure in a sprinter's low crouch, weight supported on one arm, long other hand fingertips skimming sea. Fine frost fans out.\nTOP RIGHT only: Extreme foreshortening, ice grows in the palm toward the camera, Kuzan's concentrated face behind an imperfect crystal.\nBOTTOM LEFT only: Tracking side silhouette with extended back leg, torso low almost parallel to smooth mirror ice, hair swept behind, holding the blade backward.\nBOTTOM RIGHT only: From above a white sea cliff, inverted one handed handstand at tip of an ice spike, feet scissored diagonally.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-5bf0cc49-4e70-46db-bf37-42207dde9dbf.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:46:03+00:00",
+      "note": "蹲姿全身 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "description": "蹲姿全身 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X05_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "青雉 · 动作",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "蹲姿全身",
+      "board_order": 5,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A02a.png",
+        "sha256": "ad3b013fce016a8bbfa7f2d88151f3483f7f78197b25cb0a81574bae93f3d52d",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "44214d7e027f34abb86100a02845a901946468a75451425cb85333dc32b90538",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X06",
+      "title": "掌中凝刃",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "R2",
+        "U2",
+        "V2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 U2 V2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Character motion study of Kuzan alone. Absolutely no second character, no lettering. No hat or coat. Bare curled hair. Crisp blue light through ice, lilac skylight, strong anatomical poses.\nTOP LEFT only: Full figure in a sprinter's low crouch, weight supported on one arm, long other hand fingertips skimming sea. Fine frost fans out.\nTOP RIGHT only: Extreme foreshortening, ice grows in the palm toward the camera, Kuzan's concentrated face behind an imperfect crystal.\nBOTTOM LEFT only: Tracking side silhouette with extended back leg, torso low almost parallel to smooth mirror ice, hair swept behind, holding the blade backward.\nBOTTOM RIGHT only: From above a white sea cliff, inverted one handed handstand at tip of an ice spike, feet scissored diagonally.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-5bf0cc49-4e70-46db-bf37-42207dde9dbf.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:46:03+00:00",
+      "note": "广角近景 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "description": "广角近景 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X06_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "青雉 · 动作",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "广角近景",
+      "board_order": 6,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A02a.png",
+        "sha256": "ad3b013fce016a8bbfa7f2d88151f3483f7f78197b25cb0a81574bae93f3d52d",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "0b7cad789869cf22236c216c844fa27e69652f2c3659b8c3a608c5a6628a8c39",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X07",
+      "title": "横移低闪",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "R2",
+        "U2",
+        "V2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 U2 V2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Character motion study of Kuzan alone. Absolutely no second character, no lettering. No hat or coat. Bare curled hair. Crisp blue light through ice, lilac skylight, strong anatomical poses.\nTOP LEFT only: Full figure in a sprinter's low crouch, weight supported on one arm, long other hand fingertips skimming sea. Fine frost fans out.\nTOP RIGHT only: Extreme foreshortening, ice grows in the palm toward the camera, Kuzan's concentrated face behind an imperfect crystal.\nBOTTOM LEFT only: Tracking side silhouette with extended back leg, torso low almost parallel to smooth mirror ice, hair swept behind, holding the blade backward.\nBOTTOM RIGHT only: From above a white sea cliff, inverted one handed handstand at tip of an ice spike, feet scissored diagonally.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-5bf0cc49-4e70-46db-bf37-42207dde9dbf.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:46:03+00:00",
+      "note": "侧面全景 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "description": "侧面全景 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X07_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "青雉 · 动作",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "侧面全景",
+      "board_order": 7,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A02a.png",
+        "sha256": "ad3b013fce016a8bbfa7f2d88151f3483f7f78197b25cb0a81574bae93f3d52d",
+        "index": 3,
+        "rect": [
+          0,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "45b7dcc98257c9fa918734893439d5bfc500350e78784add30ae7522c3dd3e33",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X08",
+      "title": "单手转体",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "R2",
+        "U2",
+        "V2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 U2 V2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Character motion study of Kuzan alone. Absolutely no second character, no lettering. No hat or coat. Bare curled hair. Crisp blue light through ice, lilac skylight, strong anatomical poses.\nTOP LEFT only: Full figure in a sprinter's low crouch, weight supported on one arm, long other hand fingertips skimming sea. Fine frost fans out.\nTOP RIGHT only: Extreme foreshortening, ice grows in the palm toward the camera, Kuzan's concentrated face behind an imperfect crystal.\nBOTTOM LEFT only: Tracking side silhouette with extended back leg, torso low almost parallel to smooth mirror ice, hair swept behind, holding the blade backward.\nBOTTOM RIGHT only: From above a white sea cliff, inverted one handed handstand at tip of an ice spike, feet scissored diagonally.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-5bf0cc49-4e70-46db-bf37-42207dde9dbf.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:46:03+00:00",
+      "note": "鸟瞰全身 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "description": "鸟瞰全身 · 青雉 · 动作。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X08_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "青雉 · 动作",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "鸟瞰全身",
+      "board_order": 8,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A02a.png",
+        "sha256": "ad3b013fce016a8bbfa7f2d88151f3483f7f78197b25cb0a81574bae93f3d52d",
+        "index": 4,
+        "rect": [
+          842,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "13f79a40c41e742dc9bc49308528939a33de49c381b761fa311efdb3b31a2f8a",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X09",
+      "title": "帽檐下的眼睛",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "S2",
+        "U2"
+      ],
+      "input_sha256": [
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: S2 U2. Kuzan wears mint quilted sleep mask up on forehead, Sakazuki wears white Marine cap. Both wear white capes with gold fringed epaulettes over suits. Rusty pipe arches on an intact industrial wharf, golden early morning backlight over cool viridian water. Only Sakazuki/Akainu, the same ONE man seen from four angles, never show the other fighter. White cap with teal insignia above dark cropped hair, gold fringes, floral collar, pink rose. No powers. Map crimson against quiet sapphire daybreak.\nTOP LEFT only: Close-up level, looking directly through camera. White cap casts decisive triangular shadow on stern face. Broad jaw.\nTOP RIGHT only: Right profile; lens at collar level, the orange hibiscus collar curves toward an angular cheekbone. Harsh dawn rim.\nBOTTOM LEFT only: From high behind, broad shoulders and cape catching a gust, his head pivots to the side. Unmarked white back.\nBOTTOM RIGHT only: Full figure, brief rest seated on enormous rusty bollard, dark gloved fingers interlocked, forearms on knees, eyes fixed on horizon.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-d3c8e61e-552d-42e7-9a21-ae90bc076731.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:45:12+00:00",
+      "note": "正面近景 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "description": "正面近景 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X09_人物造型.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "赤犬 · 角度",
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "phase": "正面近景",
+      "board_order": 9,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A03a.png",
+        "sha256": "090cd6a798a59395dd7dc8d96d84565856fc7020dd0ee1a108a04f6f082ffdbb",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "05b4906fa5ef2eb582022299ba0ce8dee2836ebb49d764ac53e497cac3172857",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X10",
+      "title": "侧面与花领",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "S2",
+        "U2"
+      ],
+      "input_sha256": [
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: S2 U2. Kuzan wears mint quilted sleep mask up on forehead, Sakazuki wears white Marine cap. Both wear white capes with gold fringed epaulettes over suits. Rusty pipe arches on an intact industrial wharf, golden early morning backlight over cool viridian water. Only Sakazuki/Akainu, the same ONE man seen from four angles, never show the other fighter. White cap with teal insignia above dark cropped hair, gold fringes, floral collar, pink rose. No powers. Map crimson against quiet sapphire daybreak.\nTOP LEFT only: Close-up level, looking directly through camera. White cap casts decisive triangular shadow on stern face. Broad jaw.\nTOP RIGHT only: Right profile; lens at collar level, the orange hibiscus collar curves toward an angular cheekbone. Harsh dawn rim.\nBOTTOM LEFT only: From high behind, broad shoulders and cape catching a gust, his head pivots to the side. Unmarked white back.\nBOTTOM RIGHT only: Full figure, brief rest seated on enormous rusty bollard, dark gloved fingers interlocked, forearms on knees, eyes fixed on horizon.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-d3c8e61e-552d-42e7-9a21-ae90bc076731.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:45:12+00:00",
+      "note": "右侧低角度 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "description": "右侧低角度 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X10_人物造型.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "赤犬 · 角度",
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "phase": "右侧低角度",
+      "board_order": 10,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A03a.png",
+        "sha256": "090cd6a798a59395dd7dc8d96d84565856fc7020dd0ee1a108a04f6f082ffdbb",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "5d27f2db518d94f7b9ede959d80e26445b5b388d254ef9c5c31c46273653b3a9",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X11",
+      "title": "白披风转身",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "S2",
+        "U2"
+      ],
+      "input_sha256": [
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: S2 U2. Kuzan wears mint quilted sleep mask up on forehead, Sakazuki wears white Marine cap. Both wear white capes with gold fringed epaulettes over suits. Rusty pipe arches on an intact industrial wharf, golden early morning backlight over cool viridian water. Only Sakazuki/Akainu, the same ONE man seen from four angles, never show the other fighter. White cap with teal insignia above dark cropped hair, gold fringes, floral collar, pink rose. No powers. Map crimson against quiet sapphire daybreak.\nTOP LEFT only: Close-up level, looking directly through camera. White cap casts decisive triangular shadow on stern face. Broad jaw.\nTOP RIGHT only: Right profile; lens at collar level, the orange hibiscus collar curves toward an angular cheekbone. Harsh dawn rim.\nBOTTOM LEFT only: From high behind, broad shoulders and cape catching a gust, his head pivots to the side. Unmarked white back.\nBOTTOM RIGHT only: Full figure, brief rest seated on enormous rusty bollard, dark gloved fingers interlocked, forearms on knees, eyes fixed on horizon.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-d3c8e61e-552d-42e7-9a21-ae90bc076731.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:45:12+00:00",
+      "note": "背面中景 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "description": "背面中景 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X11_人物造型.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "赤犬 · 角度",
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "phase": "背面中景",
+      "board_order": 11,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A03a.png",
+        "sha256": "090cd6a798a59395dd7dc8d96d84565856fc7020dd0ee1a108a04f6f082ffdbb",
+        "index": 3,
+        "rect": [
+          0,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "63e89e0e314ce136e5113f3f16b2f1bbe1f3a57a5099853451be0eef6b63a226",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X12",
+      "title": "坐在系缆桩上",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "S2",
+        "U2"
+      ],
+      "input_sha256": [
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: S2 U2. Kuzan wears mint quilted sleep mask up on forehead, Sakazuki wears white Marine cap. Both wear white capes with gold fringed epaulettes over suits. Rusty pipe arches on an intact industrial wharf, golden early morning backlight over cool viridian water. Only Sakazuki/Akainu, the same ONE man seen from four angles, never show the other fighter. White cap with teal insignia above dark cropped hair, gold fringes, floral collar, pink rose. No powers. Map crimson against quiet sapphire daybreak.\nTOP LEFT only: Close-up level, looking directly through camera. White cap casts decisive triangular shadow on stern face. Broad jaw.\nTOP RIGHT only: Right profile; lens at collar level, the orange hibiscus collar curves toward an angular cheekbone. Harsh dawn rim.\nBOTTOM LEFT only: From high behind, broad shoulders and cape catching a gust, his head pivots to the side. Unmarked white back.\nBOTTOM RIGHT only: Full figure, brief rest seated on enormous rusty bollard, dark gloved fingers interlocked, forearms on knees, eyes fixed on horizon.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-d3c8e61e-552d-42e7-9a21-ae90bc076731.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:45:12+00:00",
+      "note": "坐姿全身 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "description": "坐姿全身 · 赤犬 · 角度。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X12_人物造型.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "赤犬 · 角度",
+      "asset_category": "人物",
+      "asset_kind": "人物造型",
+      "phase": "坐姿全身",
+      "board_order": 12,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A03a.png",
+        "sha256": "090cd6a798a59395dd7dc8d96d84565856fc7020dd0ee1a108a04f6f082ffdbb",
+        "index": 4,
+        "rect": [
+          842,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "ce1a472cc290feb3973813671d5f5c14aa1e4e44c7e90dd0de890532cc35fb3a",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X13",
+      "title": "伏低蓄势",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "S2",
+        "U2",
+        "V2"
+      ],
+      "input_sha256": [
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: S2 U2 V2. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Only Sakazuki, athletic character pose sheet in his deep red suit, white cap, floral collar, no greatcoat. Ignore other fighter. One pose per shot. Deep wine shadows, orange fire inside cracks in dense black basalt, believable weight.\nTOP LEFT only: Straight down view of the huge man coiled like a spring in a low lunge, left palm flat on steel, right elbow cocked behind.\nTOP RIGHT only: Side profile punching mechanics before release, hunched shoulder drops and ember cracks run from wrist up to forearm under the sleeve.\nBOTTOM LEFT only: From directly below at deck level, towering arcing right uppercut toward sky. Extreme foreshortening of knuckles and trailing black smoke, solid readable silhouette.\nBOTTOM RIGHT only: Close-up of gloved hand opening, dark rock shell cooling, brittle pieces falling into rain puddle with tiny steam puffs.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-68842418-7bb3-445e-88cf-759041caf8d4.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:45:18+00:00",
+      "note": "俯拍全身 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "description": "俯拍全身 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X13_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "赤犬 · 动作",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "俯拍全身",
+      "board_order": 13,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A04a.png",
+        "sha256": "716408f09d04d311e6794099aba51105d5bae2f454b8d030264d34d4df321f56",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "59d3fe21a2f3542a60df8e6b3f0a0a9c1e6b25937a9ba11df40a7a8401476323",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X14",
+      "title": "肩沉肘收",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "S2",
+        "U2",
+        "V2"
+      ],
+      "input_sha256": [
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: S2 U2 V2. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Only Sakazuki, athletic character pose sheet in his deep red suit, white cap, floral collar, no greatcoat. Ignore other fighter. One pose per shot. Deep wine shadows, orange fire inside cracks in dense black basalt, believable weight.\nTOP LEFT only: Straight down view of the huge man coiled like a spring in a low lunge, left palm flat on steel, right elbow cocked behind.\nTOP RIGHT only: Side profile punching mechanics before release, hunched shoulder drops and ember cracks run from wrist up to forearm under the sleeve.\nBOTTOM LEFT only: From directly below at deck level, towering arcing right uppercut toward sky. Extreme foreshortening of knuckles and trailing black smoke, solid readable silhouette.\nBOTTOM RIGHT only: Close-up of gloved hand opening, dark rock shell cooling, brittle pieces falling into rain puddle with tiny steam puffs.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-68842418-7bb3-445e-88cf-759041caf8d4.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:45:18+00:00",
+      "note": "正侧中景 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "description": "正侧中景 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X14_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "赤犬 · 动作",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "正侧中景",
+      "board_order": 14,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A04a.png",
+        "sha256": "716408f09d04d311e6794099aba51105d5bae2f454b8d030264d34d4df321f56",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "d924b8a242b564df1c7ea3669ad0e7adb70fd0fdb0d5e2d671ebb5e770551fb0",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X15",
+      "title": "向上兜拳",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "S2",
+        "U2",
+        "V2"
+      ],
+      "input_sha256": [
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: S2 U2 V2. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Only Sakazuki, athletic character pose sheet in his deep red suit, white cap, floral collar, no greatcoat. Ignore other fighter. One pose per shot. Deep wine shadows, orange fire inside cracks in dense black basalt, believable weight.\nTOP LEFT only: Straight down view of the huge man coiled like a spring in a low lunge, left palm flat on steel, right elbow cocked behind.\nTOP RIGHT only: Side profile punching mechanics before release, hunched shoulder drops and ember cracks run from wrist up to forearm under the sleeve.\nBOTTOM LEFT only: From directly below at deck level, towering arcing right uppercut toward sky. Extreme foreshortening of knuckles and trailing black smoke, solid readable silhouette.\nBOTTOM RIGHT only: Close-up of gloved hand opening, dark rock shell cooling, brittle pieces falling into rain puddle with tiny steam puffs.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-68842418-7bb3-445e-88cf-759041caf8d4.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:45:18+00:00",
+      "note": "超广角 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "description": "超广角 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X15_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "赤犬 · 动作",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "超广角",
+      "board_order": 15,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A04a.png",
+        "sha256": "716408f09d04d311e6794099aba51105d5bae2f454b8d030264d34d4df321f56",
+        "index": 3,
+        "rect": [
+          0,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "1b2c12601bff2013a71857e2a2821f2813de740fff096f3f157151c679d66744",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X16",
+      "title": "收掌冷却",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "S2",
+        "U2",
+        "V2"
+      ],
+      "input_sha256": [
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: S2 U2 V2. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Only Sakazuki, athletic character pose sheet in his deep red suit, white cap, floral collar, no greatcoat. Ignore other fighter. One pose per shot. Deep wine shadows, orange fire inside cracks in dense black basalt, believable weight.\nTOP LEFT only: Straight down view of the huge man coiled like a spring in a low lunge, left palm flat on steel, right elbow cocked behind.\nTOP RIGHT only: Side profile punching mechanics before release, hunched shoulder drops and ember cracks run from wrist up to forearm under the sleeve.\nBOTTOM LEFT only: From directly below at deck level, towering arcing right uppercut toward sky. Extreme foreshortening of knuckles and trailing black smoke, solid readable silhouette.\nBOTTOM RIGHT only: Close-up of gloved hand opening, dark rock shell cooling, brittle pieces falling into rain puddle with tiny steam puffs.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-68842418-7bb3-445e-88cf-759041caf8d4.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:45:18+00:00",
+      "note": "微距 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "description": "微距 · 赤犬 · 动作。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X16_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "赤犬 · 动作",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "微距",
+      "board_order": 16,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A04a.png",
+        "sha256": "716408f09d04d311e6794099aba51105d5bae2f454b8d030264d34d4df321f56",
+        "index": 4,
+        "rect": [
+          842,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "9e3bc5c702b97288810f233f7ad132804821ebef0ebe3b58af4a4a1a48681934",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X17",
+      "title": "外港俯瞰",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "refs": [
+        "T2",
+        "W2"
+      ],
+      "input_sha256": [
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: T2 W2. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Environment only, NO people or clothes. Four different locations of Punk Hazard research harbor designed from T2, before the duel. Visually connect the orange ochre volcanic cone, teal pipe arches, corroded rivets and seawalls. No letters. Bold industrial marine architecture.\nTOP LEFT only: Very high bird's eye, marine vessels line a crescent breakwater; an elevated iron link connecting the island to a research outpost stretches the length of the bay.\nTOP RIGHT only: From land just outside the enormous riveted gates of a round laboratory with rusting vapor stacks; deep avenue of arch-pipes runs to horizon.\nBOTTOM LEFT only: Under the industrial causeway, blue sea through latticework to right, shafts of light, twisting pipes, huge rusty girders with peeling paint in foreground.\nBOTTOM RIGHT only: From a lighthouse looking back along the stone breakwater, rusty cranes and a single trailing ship disappearing behind a concrete barrier.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-c33a2fb3-1b46-41ab-986a-9d179fa0f3a8.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:46:06+00:00",
+      "note": "空中远景 · 研究所与外港。仅供造型、光色和空间参考。",
+      "description": "空中远景 · 研究所与外港。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X17_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "研究所与外港",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "空中远景",
+      "board_order": 17,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A05a.png",
+        "sha256": "95cc8a8a20e9debf03ee11fff578034f9f2fadf1a2004dca72cb9c2366e722e9",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "b6bcdefe11797593c8230fefdd4b8ba0f6c9b2e14123d8d623979fd44248b590",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X18",
+      "title": "研究所入口",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "refs": [
+        "T2",
+        "W2"
+      ],
+      "input_sha256": [
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: T2 W2. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Environment only, NO people or clothes. Four different locations of Punk Hazard research harbor designed from T2, before the duel. Visually connect the orange ochre volcanic cone, teal pipe arches, corroded rivets and seawalls. No letters. Bold industrial marine architecture.\nTOP LEFT only: Very high bird's eye, marine vessels line a crescent breakwater; an elevated iron link connecting the island to a research outpost stretches the length of the bay.\nTOP RIGHT only: From land just outside the enormous riveted gates of a round laboratory with rusting vapor stacks; deep avenue of arch-pipes runs to horizon.\nBOTTOM LEFT only: Under the industrial causeway, blue sea through latticework to right, shafts of light, twisting pipes, huge rusty girders with peeling paint in foreground.\nBOTTOM RIGHT only: From a lighthouse looking back along the stone breakwater, rusty cranes and a single trailing ship disappearing behind a concrete barrier.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-c33a2fb3-1b46-41ab-986a-9d179fa0f3a8.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:46:06+00:00",
+      "note": "平视广角 · 研究所与外港。仅供造型、光色和空间参考。",
+      "description": "平视广角 · 研究所与外港。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X18_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "研究所与外港",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "平视广角",
+      "board_order": 18,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A05a.png",
+        "sha256": "95cc8a8a20e9debf03ee11fff578034f9f2fadf1a2004dca72cb9c2366e722e9",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "063278557c30ef0ee34cb228648d1b981cfbd0ac77063dabd8e3f1f40c5581a7",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X19",
+      "title": "桥下铁梁",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "refs": [
+        "T2",
+        "W2"
+      ],
+      "input_sha256": [
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: T2 W2. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Environment only, NO people or clothes. Four different locations of Punk Hazard research harbor designed from T2, before the duel. Visually connect the orange ochre volcanic cone, teal pipe arches, corroded rivets and seawalls. No letters. Bold industrial marine architecture.\nTOP LEFT only: Very high bird's eye, marine vessels line a crescent breakwater; an elevated iron link connecting the island to a research outpost stretches the length of the bay.\nTOP RIGHT only: From land just outside the enormous riveted gates of a round laboratory with rusting vapor stacks; deep avenue of arch-pipes runs to horizon.\nBOTTOM LEFT only: Under the industrial causeway, blue sea through latticework to right, shafts of light, twisting pipes, huge rusty girders with peeling paint in foreground.\nBOTTOM RIGHT only: From a lighthouse looking back along the stone breakwater, rusty cranes and a single trailing ship disappearing behind a concrete barrier.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-c33a2fb3-1b46-41ab-986a-9d179fa0f3a8.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:46:06+00:00",
+      "note": "低角度 · 研究所与外港。仅供造型、光色和空间参考。",
+      "description": "低角度 · 研究所与外港。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X19_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "研究所与外港",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "低角度",
+      "board_order": 19,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A05a.png",
+        "sha256": "95cc8a8a20e9debf03ee11fff578034f9f2fadf1a2004dca72cb9c2366e722e9",
+        "index": 3,
+        "rect": [
+          0,
+          476,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "a712d8f3cdf7a96a3d84c01723f227422d035e4b21b7349b393b0785e65146e2",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X20",
+      "title": "防波堤尽头",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "refs": [
+        "T2",
+        "W2"
+      ],
+      "input_sha256": [
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: T2 W2. No capes any more. Early sun on wet industrial pier amid oxidized iron arches. Environment only, NO people or clothes. Four different locations of Punk Hazard research harbor designed from T2, before the duel. Visually connect the orange ochre volcanic cone, teal pipe arches, corroded rivets and seawalls. No letters. Bold industrial marine architecture.\nTOP LEFT only: Very high bird's eye, marine vessels line a crescent breakwater; an elevated iron link connecting the island to a research outpost stretches the length of the bay.\nTOP RIGHT only: From land just outside the enormous riveted gates of a round laboratory with rusting vapor stacks; deep avenue of arch-pipes runs to horizon.\nBOTTOM LEFT only: Under the industrial causeway, blue sea through latticework to right, shafts of light, twisting pipes, huge rusty girders with peeling paint in foreground.\nBOTTOM RIGHT only: From a lighthouse looking back along the stone breakwater, rusty cranes and a single trailing ship disappearing behind a concrete barrier.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-c33a2fb3-1b46-41ab-986a-9d179fa0f3a8.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:46:06+00:00",
+      "note": "长焦远景 · 研究所与外港。仅供造型、光色和空间参考。",
+      "description": "长焦远景 · 研究所与外港。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X20_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "研究所与外港",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "长焦远景",
+      "board_order": 20,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A05a.png",
+        "sha256": "95cc8a8a20e9debf03ee11fff578034f9f2fadf1a2004dca72cb9c2366e722e9",
+        "index": 4,
+        "rect": [
+          842,
+          476,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "30f9e69c43e91f1db6bdf37259eafd74137700e12f134efdb3d36a87fd5cb983",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X21",
+      "title": "冰崖潮洞",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png"
+      ],
+      "refs": [
+        "W2",
+        "T2"
+      ],
+      "input_sha256": [
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: W2 T2. Day ten at low tide after the island has split. Seagreen shallow surf over black sand, broken bridge and low ice cliffs. No caps, goggles or capes; battle-worn men, Kuzan's purple right sleeve torn away. Sakazuki's collar frosted on one side. Tangible exhaustion, chipped ice and white salt. Low sun right carves thin edges. No blood or gore. Environment study. Only landscapes of Punk Hazard after catastrophic climate change, strictly empty of people or clothes. Fine reflected light over sea. Build four dramatically different coastal zones.\nTOP LEFT only: Vast translucent cyan iceberg cave like a cathedral. Low black sand shelf under water, tunnel opens to glinting daylight. Camera half a meter above tide.\nTOP RIGHT only: Orange evening sky behind jagged volcanic headland. Tiny fiery lava falls arriving at the cold black sand beach, pillars of white steam, huge waves.\nBOTTOM LEFT only: Direct overhead where a mountain of ice and hot basalt meet the ocean, dramatic curving S of white foam and boiling vapor on intensely blue shallows.\nBOTTOM RIGHT only: Shallow glistening tidal pool foreground, broken bolt, rusted railing fragment reflected in a tide ripple, delicate ice blossoms in charred gravel.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-2095281e-10a1-469b-941d-256edeb60498.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:42+00:00",
+      "note": "贴海广角 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "description": "贴海广角 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X21_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "庞克哈萨德海岸",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "贴海广角",
+      "board_order": 21,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A06a.png",
+        "sha256": "b9c306890e1806b2215e725885e5e7c3436b10acf6de7ddef6612088538a1268",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "328631f960b2e3f5f707f59f7eb11e47a2c3d823b9a1c1fbdda1be668b95f864",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X22",
+      "title": "火山黑沙滩",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png"
+      ],
+      "refs": [
+        "W2",
+        "T2"
+      ],
+      "input_sha256": [
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: W2 T2. Day ten at low tide after the island has split. Seagreen shallow surf over black sand, broken bridge and low ice cliffs. No caps, goggles or capes; battle-worn men, Kuzan's purple right sleeve torn away. Sakazuki's collar frosted on one side. Tangible exhaustion, chipped ice and white salt. Low sun right carves thin edges. No blood or gore. Environment study. Only landscapes of Punk Hazard after catastrophic climate change, strictly empty of people or clothes. Fine reflected light over sea. Build four dramatically different coastal zones.\nTOP LEFT only: Vast translucent cyan iceberg cave like a cathedral. Low black sand shelf under water, tunnel opens to glinting daylight. Camera half a meter above tide.\nTOP RIGHT only: Orange evening sky behind jagged volcanic headland. Tiny fiery lava falls arriving at the cold black sand beach, pillars of white steam, huge waves.\nBOTTOM LEFT only: Direct overhead where a mountain of ice and hot basalt meet the ocean, dramatic curving S of white foam and boiling vapor on intensely blue shallows.\nBOTTOM RIGHT only: Shallow glistening tidal pool foreground, broken bolt, rusted railing fragment reflected in a tide ripple, delicate ice blossoms in charred gravel.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-2095281e-10a1-469b-941d-256edeb60498.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:42+00:00",
+      "note": "远景 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "description": "远景 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X22_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "庞克哈萨德海岸",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "远景",
+      "board_order": 22,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A06a.png",
+        "sha256": "b9c306890e1806b2215e725885e5e7c3436b10acf6de7ddef6612088538a1268",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "a23686e4d1e18e0b43a73b426197762a267922d654269a2f2c920e80dd2613e9",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X23",
+      "title": "冰火潮界",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png"
+      ],
+      "refs": [
+        "W2",
+        "T2"
+      ],
+      "input_sha256": [
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: W2 T2. Day ten at low tide after the island has split. Seagreen shallow surf over black sand, broken bridge and low ice cliffs. No caps, goggles or capes; battle-worn men, Kuzan's purple right sleeve torn away. Sakazuki's collar frosted on one side. Tangible exhaustion, chipped ice and white salt. Low sun right carves thin edges. No blood or gore. Environment study. Only landscapes of Punk Hazard after catastrophic climate change, strictly empty of people or clothes. Fine reflected light over sea. Build four dramatically different coastal zones.\nTOP LEFT only: Vast translucent cyan iceberg cave like a cathedral. Low black sand shelf under water, tunnel opens to glinting daylight. Camera half a meter above tide.\nTOP RIGHT only: Orange evening sky behind jagged volcanic headland. Tiny fiery lava falls arriving at the cold black sand beach, pillars of white steam, huge waves.\nBOTTOM LEFT only: Direct overhead where a mountain of ice and hot basalt meet the ocean, dramatic curving S of white foam and boiling vapor on intensely blue shallows.\nBOTTOM RIGHT only: Shallow glistening tidal pool foreground, broken bolt, rusted railing fragment reflected in a tide ripple, delicate ice blossoms in charred gravel.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-2095281e-10a1-469b-941d-256edeb60498.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:42+00:00",
+      "note": "航拍 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "description": "航拍 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X23_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "庞克哈萨德海岸",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "航拍",
+      "board_order": 23,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A06a.png",
+        "sha256": "b9c306890e1806b2215e725885e5e7c3436b10acf6de7ddef6612088538a1268",
+        "index": 3,
+        "rect": [
+          0,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "8707d68aeeb9cf33046e9cd7bb2df03387a1ca33599cfcc0690d7b6f2b65e365",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X24",
+      "title": "潮线上的残骸",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png",
+        "canvas_media/PH_art04_T2_跨海研究所_场景氛围.png"
+      ],
+      "refs": [
+        "W2",
+        "T2"
+      ],
+      "input_sha256": [
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9",
+        "397b104814eb9582eb6df135c8e675d7a9083a959380439ece8fa152b363942a"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: W2 T2. Day ten at low tide after the island has split. Seagreen shallow surf over black sand, broken bridge and low ice cliffs. No caps, goggles or capes; battle-worn men, Kuzan's purple right sleeve torn away. Sakazuki's collar frosted on one side. Tangible exhaustion, chipped ice and white salt. Low sun right carves thin edges. No blood or gore. Environment study. Only landscapes of Punk Hazard after catastrophic climate change, strictly empty of people or clothes. Fine reflected light over sea. Build four dramatically different coastal zones.\nTOP LEFT only: Vast translucent cyan iceberg cave like a cathedral. Low black sand shelf under water, tunnel opens to glinting daylight. Camera half a meter above tide.\nTOP RIGHT only: Orange evening sky behind jagged volcanic headland. Tiny fiery lava falls arriving at the cold black sand beach, pillars of white steam, huge waves.\nBOTTOM LEFT only: Direct overhead where a mountain of ice and hot basalt meet the ocean, dramatic curving S of white foam and boiling vapor on intensely blue shallows.\nBOTTOM RIGHT only: Shallow glistening tidal pool foreground, broken bolt, rusted railing fragment reflected in a tide ripple, delicate ice blossoms in charred gravel.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-2095281e-10a1-469b-941d-256edeb60498.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:42+00:00",
+      "note": "近景 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "description": "近景 · 庞克哈萨德海岸。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X24_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "庞克哈萨德海岸",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "近景",
+      "board_order": 24,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A06a.png",
+        "sha256": "b9c306890e1806b2215e725885e5e7c3436b10acf6de7ddef6612088538a1268",
+        "index": 4,
+        "rect": [
+          842,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "520b1a4e052e7f3fefa9ea41bd40976c5389d93500839aae4804d233878f2a45",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X25",
+      "title": "截住右肘",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "U2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 U2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Both men hatless without goggles, no coats, clothes becoming frayed. Industrial bridge crumbling into angry sea of turquoise ice and orange sparks. Two opponents only. Very different close-quarters sparring pose explorations without effects. Lean Kuzan and stocky red-suited Sakazuki show readable contact and believable planted feet. No caps or coats. White-hot daylight on wet steel.\nTOP LEFT only: Close lateral angle, Sakazuki hooks to the jaw and Kuzan catches the attacking elbow with his forearm, muscles bunch.\nTOP RIGHT only: Downward sharply angled camera shows their four feet crossing on tiny steel beam; Kuzan slips inside his opponent's reach as Sakazuki shifts stance.\nBOTTOM LEFT only: From just above Sakazuki's shoulder see a glasslike blunt ice blade halted against his protective dark forearm. Kuzan's eyes visible through a smoky glint.\nBOTTOM RIGHT only: Strong side silhouette of both fighters just past one another back to back sliding, red jacket tails snap, white shoes trail cold mist.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-5f62df2e-3864-4088-a63c-170d53ed3f3e.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:04+00:00",
+      "note": "贴身侧视 · 近身交锋。仅供造型、光色和空间参考。",
+      "description": "贴身侧视 · 近身交锋。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X25_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "近身交锋",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "贴身侧视",
+      "board_order": 25,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A07a.png",
+        "sha256": "0d35fbe1f077a6fc13cbcd46b907317789b82884a594aeec0b9ab22650b63cc5",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "532200035473b3e1fe114d4d9c82fd0c111ec32495c4c141d1417a8077cd1847",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X26",
+      "title": "前脚争位",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "U2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 U2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Both men hatless without goggles, no coats, clothes becoming frayed. Industrial bridge crumbling into angry sea of turquoise ice and orange sparks. Two opponents only. Very different close-quarters sparring pose explorations without effects. Lean Kuzan and stocky red-suited Sakazuki show readable contact and believable planted feet. No caps or coats. White-hot daylight on wet steel.\nTOP LEFT only: Close lateral angle, Sakazuki hooks to the jaw and Kuzan catches the attacking elbow with his forearm, muscles bunch.\nTOP RIGHT only: Downward sharply angled camera shows their four feet crossing on tiny steel beam; Kuzan slips inside his opponent's reach as Sakazuki shifts stance.\nBOTTOM LEFT only: From just above Sakazuki's shoulder see a glasslike blunt ice blade halted against his protective dark forearm. Kuzan's eyes visible through a smoky glint.\nBOTTOM RIGHT only: Strong side silhouette of both fighters just past one another back to back sliding, red jacket tails snap, white shoes trail cold mist.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-5f62df2e-3864-4088-a63c-170d53ed3f3e.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:04+00:00",
+      "note": "斜俯拍 · 近身交锋。仅供造型、光色和空间参考。",
+      "description": "斜俯拍 · 近身交锋。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X26_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "近身交锋",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "斜俯拍",
+      "board_order": 26,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A07a.png",
+        "sha256": "0d35fbe1f077a6fc13cbcd46b907317789b82884a594aeec0b9ab22650b63cc5",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "173d8bcde5a28cdcc8d5f7aef91f7abddefbb0523a5b150e54d86e9feb008519",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X27",
+      "title": "刀背与护臂",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "U2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 U2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Both men hatless without goggles, no coats, clothes becoming frayed. Industrial bridge crumbling into angry sea of turquoise ice and orange sparks. Two opponents only. Very different close-quarters sparring pose explorations without effects. Lean Kuzan and stocky red-suited Sakazuki show readable contact and believable planted feet. No caps or coats. White-hot daylight on wet steel.\nTOP LEFT only: Close lateral angle, Sakazuki hooks to the jaw and Kuzan catches the attacking elbow with his forearm, muscles bunch.\nTOP RIGHT only: Downward sharply angled camera shows their four feet crossing on tiny steel beam; Kuzan slips inside his opponent's reach as Sakazuki shifts stance.\nBOTTOM LEFT only: From just above Sakazuki's shoulder see a glasslike blunt ice blade halted against his protective dark forearm. Kuzan's eyes visible through a smoky glint.\nBOTTOM RIGHT only: Strong side silhouette of both fighters just past one another back to back sliding, red jacket tails snap, white shoes trail cold mist.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-5f62df2e-3864-4088-a63c-170d53ed3f3e.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:04+00:00",
+      "note": "越肩近景 · 近身交锋。仅供造型、光色和空间参考。",
+      "description": "越肩近景 · 近身交锋。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X27_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "近身交锋",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "越肩近景",
+      "board_order": 27,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A07a.png",
+        "sha256": "0d35fbe1f077a6fc13cbcd46b907317789b82884a594aeec0b9ab22650b63cc5",
+        "index": 3,
+        "rect": [
+          0,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "31e15903ffbe893103e58b86de2c68c36e54775aabeca106710142457269045f",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X28",
+      "title": "错步分离",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "U2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 U2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Both men hatless without goggles, no coats, clothes becoming frayed. Industrial bridge crumbling into angry sea of turquoise ice and orange sparks. Two opponents only. Very different close-quarters sparring pose explorations without effects. Lean Kuzan and stocky red-suited Sakazuki show readable contact and believable planted feet. No caps or coats. White-hot daylight on wet steel.\nTOP LEFT only: Close lateral angle, Sakazuki hooks to the jaw and Kuzan catches the attacking elbow with his forearm, muscles bunch.\nTOP RIGHT only: Downward sharply angled camera shows their four feet crossing on tiny steel beam; Kuzan slips inside his opponent's reach as Sakazuki shifts stance.\nBOTTOM LEFT only: From just above Sakazuki's shoulder see a glasslike blunt ice blade halted against his protective dark forearm. Kuzan's eyes visible through a smoky glint.\nBOTTOM RIGHT only: Strong side silhouette of both fighters just past one another back to back sliding, red jacket tails snap, white shoes trail cold mist.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-5f62df2e-3864-4088-a63c-170d53ed3f3e.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:04+00:00",
+      "note": "侧面全身 · 近身交锋。仅供造型、光色和空间参考。",
+      "description": "侧面全身 · 近身交锋。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X28_打斗节奏.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "近身交锋",
+      "asset_category": "动作",
+      "asset_kind": "打斗节奏",
+      "phase": "侧面全身",
+      "board_order": 28,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A07a.png",
+        "sha256": "0d35fbe1f077a6fc13cbcd46b907317789b82884a594aeec0b9ab22650b63cc5",
+        "index": 4,
+        "rect": [
+          842,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "9df3a4277c007a020ee1892898993512bf5a56fe57a0e5ff6c8276b6944aab41",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X29",
+      "title": "相撞前一毫米",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "V2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 V2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Both men hatless without goggles, no coats, clothes becoming frayed. Industrial bridge crumbling into angry sea of turquoise ice and orange sparks. Study four different scales of collision between ice and magma. One pale translucent ice blade from left, ONE dark volcanic red fist from right, no weapon swaps. Beautiful graphic variation, clean abstract shapes and clarity.\nTOP LEFT only: No faces. Tight on a faceted ice point and a rolling incandescent knuckle separated by a single suspended droplet refracting both colors. Black background.\nTOP RIGHT only: Impact moment. High-key white ring at point of contact, cracked black lava crust scattering orange-gold globules and splinters of blue ice erupting in opposite directions.\nBOTTOM LEFT only: Through collapsing steam ring the two faces are inches apart with narrow light blade and fist between them. Recognition and strain in eyes.\nBOTTOM RIGHT only: High overhead wide, two small fighters at epicenter of circular blast, white rings racing over frozen ocean and leaking bright orange from fractures.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-d2180901-71ce-462f-b75f-410eb989f1f3.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:57+00:00",
+      "note": "微距 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "description": "微距 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X29_能力特效.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "冰与岩浆",
+      "asset_category": "动作",
+      "asset_kind": "能力特效",
+      "phase": "微距",
+      "board_order": 29,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A08a.png",
+        "sha256": "92d6a8f0b93136b7a7150c35e8b26878e8d76643a0a9e562388c6dffa284daa6",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "c52d9339d6e786c16931b0a83f0b4e5336f86c596bc2ceba3d66c276da23d0b0",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X30",
+      "title": "触点爆白",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "V2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 V2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Both men hatless without goggles, no coats, clothes becoming frayed. Industrial bridge crumbling into angry sea of turquoise ice and orange sparks. Study four different scales of collision between ice and magma. One pale translucent ice blade from left, ONE dark volcanic red fist from right, no weapon swaps. Beautiful graphic variation, clean abstract shapes and clarity.\nTOP LEFT only: No faces. Tight on a faceted ice point and a rolling incandescent knuckle separated by a single suspended droplet refracting both colors. Black background.\nTOP RIGHT only: Impact moment. High-key white ring at point of contact, cracked black lava crust scattering orange-gold globules and splinters of blue ice erupting in opposite directions.\nBOTTOM LEFT only: Through collapsing steam ring the two faces are inches apart with narrow light blade and fist between them. Recognition and strain in eyes.\nBOTTOM RIGHT only: High overhead wide, two small fighters at epicenter of circular blast, white rings racing over frozen ocean and leaking bright orange from fractures.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-d2180901-71ce-462f-b75f-410eb989f1f3.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:57+00:00",
+      "note": "微距 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "description": "微距 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X30_能力特效.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "冰与岩浆",
+      "asset_category": "动作",
+      "asset_kind": "能力特效",
+      "phase": "微距",
+      "board_order": 30,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A08a.png",
+        "sha256": "92d6a8f0b93136b7a7150c35e8b26878e8d76643a0a9e562388c6dffa284daa6",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "17b2769a8a384be53fae4fe902acafe27d82b31e05fc58dc2ca3b8bf67806414",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X31",
+      "title": "蒸汽割开视线",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "V2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 V2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Both men hatless without goggles, no coats, clothes becoming frayed. Industrial bridge crumbling into angry sea of turquoise ice and orange sparks. Study four different scales of collision between ice and magma. One pale translucent ice blade from left, ONE dark volcanic red fist from right, no weapon swaps. Beautiful graphic variation, clean abstract shapes and clarity.\nTOP LEFT only: No faces. Tight on a faceted ice point and a rolling incandescent knuckle separated by a single suspended droplet refracting both colors. Black background.\nTOP RIGHT only: Impact moment. High-key white ring at point of contact, cracked black lava crust scattering orange-gold globules and splinters of blue ice erupting in opposite directions.\nBOTTOM LEFT only: Through collapsing steam ring the two faces are inches apart with narrow light blade and fist between them. Recognition and strain in eyes.\nBOTTOM RIGHT only: High overhead wide, two small fighters at epicenter of circular blast, white rings racing over frozen ocean and leaking bright orange from fractures.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-d2180901-71ce-462f-b75f-410eb989f1f3.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:57+00:00",
+      "note": "近景 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "description": "近景 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X31_能力特效.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "冰与岩浆",
+      "asset_category": "动作",
+      "asset_kind": "能力特效",
+      "phase": "近景",
+      "board_order": 31,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A08a.png",
+        "sha256": "92d6a8f0b93136b7a7150c35e8b26878e8d76643a0a9e562388c6dffa284daa6",
+        "index": 3,
+        "rect": [
+          0,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "84fd72ae642d3e791d5f72adf16f0d2e14a6d731613fa648c2b25e7c1e648cbf",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X32",
+      "title": "冰面冲击环",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_V2_冰焰咬合_道具细节.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "V2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c8a691a6e2f8ac3240f4d10c7c35c42e768fcf4156947777231198984c1db0bb"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 V2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Both men hatless without goggles, no coats, clothes becoming frayed. Industrial bridge crumbling into angry sea of turquoise ice and orange sparks. Study four different scales of collision between ice and magma. One pale translucent ice blade from left, ONE dark volcanic red fist from right, no weapon swaps. Beautiful graphic variation, clean abstract shapes and clarity.\nTOP LEFT only: No faces. Tight on a faceted ice point and a rolling incandescent knuckle separated by a single suspended droplet refracting both colors. Black background.\nTOP RIGHT only: Impact moment. High-key white ring at point of contact, cracked black lava crust scattering orange-gold globules and splinters of blue ice erupting in opposite directions.\nBOTTOM LEFT only: Through collapsing steam ring the two faces are inches apart with narrow light blade and fist between them. Recognition and strain in eyes.\nBOTTOM RIGHT only: High overhead wide, two small fighters at epicenter of circular blast, white rings racing over frozen ocean and leaking bright orange from fractures.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-d2180901-71ce-462f-b75f-410eb989f1f3.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:48:57+00:00",
+      "note": "高位全景 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "description": "高位全景 · 冰与岩浆。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X32_能力特效.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "冰与岩浆",
+      "asset_category": "动作",
+      "asset_kind": "能力特效",
+      "phase": "高位全景",
+      "board_order": 32,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A08a.png",
+        "sha256": "92d6a8f0b93136b7a7150c35e8b26878e8d76643a0a9e562388c6dffa284daa6",
+        "index": 4,
+        "rect": [
+          842,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "13c312f81d9e189621bc669d793f8415fd6056fb8158527bedcb21abf9a9df7f",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X33",
+      "title": "断桥两端",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "U2",
+        "W2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 U2 W2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Day nine evening. No hats or long coats. Torn, salt-crusted waistcoat and red suit. Rusty collapsed pier in a shore of snow and steaming rocks split between deep blue and blazing amber. Wide dramatic dueling landscapes on island shore. Clothing as specified on fighters, NO capes. No floating garments. Environment dwarfs two tiny but individually colored human shapes; clear action contours, cinematic staging.\nTOP LEFT only: Two very small figures in white and red poised on opposite sides of a snapped steel bridge, long distance to violent sea below. Sunset shafts.\nTOP RIGHT only: From sea surface, white figure surfing down an awesomely tall curling glassy ice wave chased high above by a diving streak of red against near-black sky.\nBOTTOM LEFT only: Blue night with crescent moon; two color-coded streaks meeting inside an enormous veil of sea vapor between tilting distant ice spires.\nBOTTOM RIGHT only: Both combatants bent almost double in exhaustion before mirror-still shallow water, tiny full body reflections, dawn breaking into last blue-violet shadows.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-6213713e-44bd-4aba-9478-bdfc912efe23.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:50:07+00:00",
+      "note": "远景 · 海上远景。仅供造型、光色和空间参考。",
+      "description": "远景 · 海上远景。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X33_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "海上远景",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "远景",
+      "board_order": 33,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A09a.png",
+        "sha256": "9749b57e330d00fa70aa445d6d5fea7d4900e42a237b2d352457ee03949a0f4b",
+        "index": 1,
+        "rect": [
+          0,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "af5b2eee4a6a074721d76436f53c80b453d7ad9c6ad9ab660d817577020804eb",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X34",
+      "title": "浪墙追击",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "U2",
+        "W2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 U2 W2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Day nine evening. No hats or long coats. Torn, salt-crusted waistcoat and red suit. Rusty collapsed pier in a shore of snow and steaming rocks split between deep blue and blazing amber. Wide dramatic dueling landscapes on island shore. Clothing as specified on fighters, NO capes. No floating garments. Environment dwarfs two tiny but individually colored human shapes; clear action contours, cinematic staging.\nTOP LEFT only: Two very small figures in white and red poised on opposite sides of a snapped steel bridge, long distance to violent sea below. Sunset shafts.\nTOP RIGHT only: From sea surface, white figure surfing down an awesomely tall curling glassy ice wave chased high above by a diving streak of red against near-black sky.\nBOTTOM LEFT only: Blue night with crescent moon; two color-coded streaks meeting inside an enormous veil of sea vapor between tilting distant ice spires.\nBOTTOM RIGHT only: Both combatants bent almost double in exhaustion before mirror-still shallow water, tiny full body reflections, dawn breaking into last blue-violet shadows.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-6213713e-44bd-4aba-9478-bdfc912efe23.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:50:07+00:00",
+      "note": "水线仰拍 · 海上远景。仅供造型、光色和空间参考。",
+      "description": "水线仰拍 · 海上远景。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X34_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "海上远景",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "水线仰拍",
+      "board_order": 34,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A09a.png",
+        "sha256": "9749b57e330d00fa70aa445d6d5fea7d4900e42a237b2d352457ee03949a0f4b",
+        "index": 2,
+        "rect": [
+          842,
+          0,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "846ddb273b166ed2c9dd9d06ea89fb572adc7078347681dcee80c6f65489bd53",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X35",
+      "title": "月下撞雾",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "U2",
+        "W2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 U2 W2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Day nine evening. No hats or long coats. Torn, salt-crusted waistcoat and red suit. Rusty collapsed pier in a shore of snow and steaming rocks split between deep blue and blazing amber. Wide dramatic dueling landscapes on island shore. Clothing as specified on fighters, NO capes. No floating garments. Environment dwarfs two tiny but individually colored human shapes; clear action contours, cinematic staging.\nTOP LEFT only: Two very small figures in white and red poised on opposite sides of a snapped steel bridge, long distance to violent sea below. Sunset shafts.\nTOP RIGHT only: From sea surface, white figure surfing down an awesomely tall curling glassy ice wave chased high above by a diving streak of red against near-black sky.\nBOTTOM LEFT only: Blue night with crescent moon; two color-coded streaks meeting inside an enormous veil of sea vapor between tilting distant ice spires.\nBOTTOM RIGHT only: Both combatants bent almost double in exhaustion before mirror-still shallow water, tiny full body reflections, dawn breaking into last blue-violet shadows.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-6213713e-44bd-4aba-9478-bdfc912efe23.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:50:07+00:00",
+      "note": "超远景 · 海上远景。仅供造型、光色和空间参考。",
+      "description": "超远景 · 海上远景。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X35_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "海上远景",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "超远景",
+      "board_order": 35,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A09a.png",
+        "sha256": "9749b57e330d00fa70aa445d6d5fea7d4900e42a237b2d352457ee03949a0f4b",
+        "index": 3,
+        "rect": [
+          0,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "038f93d5c459544e33b255e1fede99196923c7aefbef39af39ed5d098613f282",
+      "size": [
+        830,
+        464
+      ]
+    },
+    {
+      "code": "X36",
+      "title": "余光里的对峙",
+      "kind": "generated",
+      "engine": "imagegen",
+      "label": "内置 ImageGen",
+      "provider": "OpenAI",
+      "api": "image_gen.imagegen",
+      "model": null,
+      "params": {
+        "transparent_background": false
+      },
+      "inputs": [
+        "canvas_media/PH_art04_R2_冰刃照眼_人物造型.png",
+        "canvas_media/PH_art04_S2_岩拳将落_人物造型.png",
+        "canvas_media/PH_art04_U2_背向而过_打斗节奏.png",
+        "canvas_media/PH_art04_W2_十日后的白昼_色彩氛围.png"
+      ],
+      "refs": [
+        "R2",
+        "S2",
+        "U2",
+        "W2"
+      ],
+      "input_sha256": [
+        "fb0e0b53f6b985e688dcb39d0e817b827fc56db0a41ff5393fcd7a41a6cba2ab",
+        "901dcbf53be04136673bd11188ef0ff3c6a8ce3d94d807c37fd7cfce004db25c",
+        "c35ce1e3b55dc2391086c1120725ac99f571271b4c490d2d46ceaf027c8f85ab",
+        "5d7252566e2c888b2e757197dc315666404ede35085a68917259ea66c55370e9"
+      ],
+      "prompt": "Create ONE wide, full colour Japanese feature-film storyboard sheet for a production art department, four independent alternative development paintings of angles, action or environments. Strict 2 by 2 grid, landscape 16:9 canvas. Precisely FOUR identically sized 16:9 landscape shots, full bleed, hard straight seams at exact 50% width and 50% height. No gutters, no margins, no framing, no lettering, no captions, no watermarks, never any text or speech balloons. No object may cross a panel boundary. Each quadrant is a new self-contained still composition with a differently placed camera. Do NOT make a collage or inset. Numbering and directions below are production instructions never printed on the page. High-end One Piece Punk Hazard theatrical hand-inked cels, large readable characters, tapered variable black contours, selective pen hatching, angular two-tone cel shadows, rich hand-painted atmospheric environments, evocative use of negative space, optically clear perspective. No plastic CG, no photorealism. Focus on faces, subtext, cause and effect; clearly show changes between panels. Input images supply character design, detail and palette ONLY. Follow the described original screenplay. References in order: R2 S2 U2 W2. Kuzan/Aokiji (R2) tall lean tan long face, black curly afro, purple shirt, yellow necktie and white vest, ivory pants. Sakazuki/Akainu (S2) muscular, hard square jaw, close cropped black hair, dark crimson double breasted suit, orange floral collar, rose. Day nine evening. No hats or long coats. Torn, salt-crusted waistcoat and red suit. Rusty collapsed pier in a shore of snow and steaming rocks split between deep blue and blazing amber. Wide dramatic dueling landscapes on island shore. Clothing as specified on fighters, NO capes. No floating garments. Environment dwarfs two tiny but individually colored human shapes; clear action contours, cinematic staging.\nTOP LEFT only: Two very small figures in white and red poised on opposite sides of a snapped steel bridge, long distance to violent sea below. Sunset shafts.\nTOP RIGHT only: From sea surface, white figure surfing down an awesomely tall curling glassy ice wave chased high above by a diving streak of red against near-black sky.\nBOTTOM LEFT only: Blue night with crescent moon; two color-coded streaks meeting inside an enormous veil of sea vapor between tilting distant ice spires.\nBOTTOM RIGHT only: Both combatants bent almost double in exhaustion before mirror-still shallow water, tiny full body reflections, dawn breaking into last blue-violet shadows.\nCheck before finishing: FOUR different widescreen shots in a perfectly even two-by-two grid. No writing, no titles, no dividers, no extra panels.",
+      "original": "exec-6213713e-44bd-4aba-9478-bdfc912efe23.png",
+      "status": "ready",
+      "completed": "2026-12-22T07:50:07+00:00",
+      "note": "中远景 · 海上远景。仅供造型、光色和空间参考。",
+      "description": "中远景 · 海上远景。仅供造型、光色和空间参考。",
+      "output": "canvas_media/PH_art06_X36_场景氛围.png",
+      "collection": "art_explorations/06/index.html",
+      "art_revision": 8,
+      "group": "海上远景",
+      "asset_category": "场景",
+      "asset_kind": "场景氛围",
+      "phase": "中远景",
+      "board_order": 36,
+      "collection_title": "人物与海岸",
+      "sheet": {
+        "file": "art_explorations/06/boards/A09a.png",
+        "sha256": "9749b57e330d00fa70aa445d6d5fea7d4900e42a237b2d352457ee03949a0f4b",
+        "index": 4,
+        "rect": [
+          842,
+          477,
+          830,
+          464
+        ],
+        "layout": [
+          2,
+          2
+        ]
+      },
+      "sha256": "0af3bf66c4c3a110d592c0056b0cea56aa939443c379663741f3846658a82fdd",
+      "size": [
+        830,
+        464
+      ]
+    }
+  ]
+}

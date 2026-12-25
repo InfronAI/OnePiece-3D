@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>冰与火之海　／　庞克哈萨德作品集</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162830;--sea:#07586c;--red:#9b3525;--line:#bfc6c2;--paper:#f7f6f0}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB",system-ui,sans-serif;font-size:16px;-webkit-font-smoothing:antialiased}
+main{width:min(1200px,92vw);margin:0 auto;padding:clamp(12px,3vw,40px) 0 34px}
+header,footer,.row,.mark{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:2px solid var(--ink);padding:0 0 15px}
+.brand{font:700 21px "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.12em}
+.bar{display:inline-block;background:linear-gradient(90deg,var(--sea) 47%,transparent 47%,transparent 53%,var(--red) 53%);width:36px;height:15px;margin-right:14px}
+.small{font-size:13px;color:#47606a}
+.grid{display:grid;grid-template-columns:1.22fr 1fr;gap:clamp(26px,4.9vw,78px);margin:34px 0 38px}
+section{min-width:0}
+.mark{border-bottom:1px solid var(--line);font-size:13px;font-weight:650;color:var(--sea);letter-spacing:.09em;padding-bottom:10px}
+.mark em{font:600 12px/1.4 ui-monospace,monospace;color:#47606a;letter-spacing:.02em}
+#film .mark{color:var(--red)}
+.intro{display:grid;grid-template-columns:.91fr 1fr;gap:clamp(18px,2.3vw,36px);align-items:start;margin-top:23px}
+.picture{display:block;position:relative;background:#19343e;outline-offset:3px}
+img{width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+a:focus-visible{outline:3px solid #b25a22;outline-offset:4px}
+.cover{box-shadow:0 5px 18px #1827341c}
+h1,h2{margin:0;font-family:"Songti SC","Noto Serif CJK SC","STSong",serif;letter-spacing:.1em;line-height:1.16}
+h1{font-size:clamp(42px,5.4vw,76px)}h2{font-size:clamp(36px,3.8vw,50px)}
+.lead{font-size:clamp(17px,1.6vw,21px);font-weight:650;display:block;margin:10px 0 15px;letter-spacing:.02em}
+p{line-height:1.8;margin:8px 0;font-size:15px}
+.sub{color:#415763;font-size:14px}
+.quote{font-family:"Songti SC","Noto Serif CJK SC",serif;font-size:clamp(17px,1.56vw,22px);line-height:1.67;margin:20px 0 24px;text-wrap:pretty}
+.cta{display:flex;align-items:center;justify-content:space-between;color:#fff;background:var(--sea);font-size:16px;font-weight:600;text-decoration:none;padding:13px 17px;gap:12px}
+.cta:hover{color:white;background:#14313f}
+.cta span{font-size:21px;line-height:.8}
+#film .cta{background:var(--red)}
+#film .cta:hover{background:#78291b}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);margin:23px 0 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chapters a{font-size:14px;text-decoration:none;position:relative;line-height:2.2;padding:10px 0}
+.chapters a+a{text-align:center}.chapters a:last-child{text-align:right}
+.chapters b{font:600 12px ui-monospace,monospace;color:var(--sea);margin-right:7px}
+.sample{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:14px;flex-wrap:wrap;margin-top:16px}
+.sample audio{flex:1;min-width:213px;height:40px}
+.links{display:flex;gap:12px 19px;align-items:center;flex-wrap:wrap;margin-top:15px;color:var(--sea);font-size:14px}
+#film .links{color:var(--red)}
+.caption{margin-top:19px;border-top:1px solid var(--line);padding-top:14px}
+.poster{margin:23px 0 21px;aspect-ratio:1902/1080}
+.poster img{height:100%;object-fit:cover}
+.play{position:absolute;inset:0;margin:auto;border-radius:50%;background:#0c2126b3;border:2px solid white;width:64px;height:64px;display:grid;place-content:center}
+.play:before{content:"";display:block;border:11px solid transparent;border-right:0;border-left:17px solid white;margin-left:5px}
+.row .sub{white-space:nowrap}
+#film .row{flex-wrap:wrap}
+#film .row h2{font-size:clamp(24px,2.25vw,32px);line-height:1.35;letter-spacing:.03em;text-wrap:balance}
+#film .row .sub{white-space:normal}
+.filmnote{margin:13px 0 18px}
+.warning{font-size:13px;font-weight:600;color:#8c3524}
+footer{border-top:2px solid var(--ink);padding:16px 0 0;flex-wrap:wrap}
+.pilot{display:flex;gap:22px;align-items:center;border-bottom:1px solid var(--line);padding:19px 0;flex-wrap:wrap}
+.pilot .picture{width:190px;aspect-ratio:16/9;flex:none}
+.pilot .picture img{object-fit:cover;height:100%}
+.pilot-info{flex:1;min-width:240px}
+.pilot-info .lead{margin:0 0 4px}
+.pilot .cta{gap:20px}
+.pilot-info .links{margin-top:5px}
+@media(max-width:660px){.pilot{gap:14px}.pilot .picture,.pilot .cta{width:100%}}
+@media(max-width:1020px){.grid{grid-template-columns:1fr;gap:48px}main{max-width:700px}.intro{grid-template-columns:.8fr 1fr}h1{font-size:62px}}
+@media(max-width:556px){.brand{font-size:18px}.bar{margin-right:9px;width:24px}.grid{margin:23px 0;gap:35px}.intro{gap:16px;grid-template-columns:39% 1fr;margin-top:16px}.mark,.sub,.small,.links{font-size:13px}
+h1{font-size:39px}.lead{font-size:16px;margin:6px 0}.quote{font-size:16px;margin:9px 0 13px;line-height:1.53}.cta{font-size:15px;padding:10px 12px}.chapters a{font-size:13px}
+.chapters b{display:block;margin-bottom:1px;margin-right:0}.chapters a+a{text-align:left;padding-left:12px}
+.chapters a:last-child{text-align:right}.sample audio{min-width:200px}.poster{margin-top:17px}.row{gap:5px;flex-wrap:wrap}.row .sub{white-space:normal}}
+@media(max-width:376px){.sample audio{min-width:100%}.intro{display:block}.cover{width:47%;float:left;margin:0 14px 14px 0}.cta{clear:both}.chapters a{font-size:12px}.chapters a+a{padding-left:5px}header .small{display:none}}
+</style>
+<main>
+<header><div class="brand"><span class="bar"></span>冰与火之海</div><div class="small">本地作品集　／　三部作品</div></header>
+<section class="pilot" id="punk-hazard-zero" aria-label="暗黑 3D 电影版样片">
+ <a class="picture" href="projects/punk_hazard_zero/10_deliverables/PunkHazard_3DCG_Pilot_v2_DarkCinema_24fps.mp4" aria-label="播放暗黑 3D 电影版样片，含快速闪光"><img src="projects/punk_hazard_zero/06_panels/S05_ice_vs_magma_clash.png" alt="海岸上的冰与熔岩对撞"></a>
+ <div class="pilot-info">
+  <span class="lead">庞克哈萨德 · 青雉 vs 赤犬（0→1 暗黑 3D 电影版）</span>
+  <div class="sub">样片 v2　／　63.68 秒　／　1080p · 24 fps　<span class="warning">含快速闪光</span></div>
+  <div class="links"><a href="http://127.0.0.1:8787/media/projects/punk_hazard_zero/art_explorations/official/index.html">官方原图 · 18 张</a><a href="http://127.0.0.1:8787/media/projects/punk_hazard_zero/art_explorations/03/index.html">第三轮 · 24 张</a><a href="http://127.0.0.1:8787/media/projects/punk_hazard_zero/art_explorations/02/index.html">第二轮 · 12 张</a><a href="http://127.0.0.1:8787/media/projects/punk_hazard_zero/art_explorations/01/index.html">五组美术初选</a><a href="http://127.0.0.1:8787/?project=punk_hazard_zero">自由画布</a><a href="http://127.0.0.1:8787/?project=punk_hazard_zero&amp;panel=art-archive-03">三轮画布快照</a><a href="http://127.0.0.1:8787/?project=punk_hazard_zero&amp;panel=assets">项目资产库</a><a href="http://127.0.0.1:8787/?project=punk_hazard_zero&amp;step=project_charter">美术参考板</a><span class="small">工作台需运行 make studio</span></div>
+ </div>
+ <a class="cta" href="projects/punk_hazard_zero/10_deliverables/PunkHazard_3DCG_Pilot_v2_DarkCinema_24fps.mp4">播放暗黑 3D 样片<span aria-hidden="true">↗</span></a>
+</section>
+<div class="grid">
+<section id="book">
+ <div class="mark">同人漫画与广播剧<em>24 页　03′56″</em></div>
+ <div class="intro">
+  <a class="picture cover" href="out/HalfStep.html" aria-label="打开《半步》有声漫画"><img src="manga/press/web/00-Cover.jpg" width="1024" height="1536" alt="《半步》封面，青雉与赤犬身下的海面被冰与熔岩分开"></a>
+  <div><h1>半步</h1><span class="lead">庞克哈萨德的十日</span>
+    <p class="quote">军舰离港时，船上给两个人留了位置。十天后，船回来了。</p>
+    <a href="out/HalfStep.html" class="cta">打开有声漫画<span aria-hidden="true">↗</span></a>
+    <p class="sub">分格从右往左读。手动翻页，可听单句或整页。</p>
+  </div>
+ </div>
+ <nav class="chapters" aria-label="选读章节">
+  <a href="out/HalfStep.html#p02"><b>02</b>脚跟抬起</a>
+  <a href="out/HalfStep.html#p14"><b>14</b>冰雉与红莲</a>
+  <a href="out/HalfStep.html#p23"><b>23</b>空椅子</a>
+ </nav>
+ <div class="sample"><label for="sample">试听 55 秒</label><audio controls preload="none" id="sample" src="out/HalfStep_Cut.mp3"></audio></div>
+ <div class="links">
+  <a href="out/HalfStep_Voices.mp3">完整广播剧</a>
+  <a href="manga/output/pdf/HalfStep_Cast.pdf">印刷版 PDF</a>
+  <a href="manga/dialogue/HalfStep_Cast.csv" download>台词与出处</a>
+ </div>
+ <p class="sub caption">非官方新绘故事。默认原句版把节目和动画中的 23 句对白剪入剧情，另有 8 句来自参考片的喊招。演员没有为本篇录音，参考片的配音署名未核实。</p>
+</section>
+<section id="film">
+ <div class="mark">庞克哈萨德 · 十日死斗 完整剧场版（Jump 动态漫画版）<em>60 FPS　03′00.00″</em></div>
+ <a class="picture poster" href="out/Strait_OP_Extended_JP.mp4?v=2" aria-label="播放《庞克哈萨德 · 十日死斗 完整剧场版》，含快速闪光"><img src="out/strait-op-ext-poster.jpg?v=2" width="1902" height="1080" alt="尾田黑白精选点色 Jump 动态漫画：青雉寒冰与赤犬岩浆破框对撞"><span class="play" aria-hidden="true"></span></a>
+ <div class="row"><h2>庞克哈萨德 · 十日死斗（完整剧场版）</h2><span class="sub">Jump 动态漫画 × 定版正片　／　1902 × 1080</span></div>
+ <p class="filmnote">全片 10,800 帧（3 分 00 秒，60 fps）采用官方 Jump PV 动态漫画叙事结构，将序幕与终局统一为纯正尾田荣一郎黑白 G 笔网点漫画＋冰蓝/熔红精选点色，零 AI 畸变与错位口型，画面内直烧中文剧情旁白框与双语对白字幕：第一幕【战国辞任·政府推举·乘舰赴岛与破框入战】；第二幕【100% 锁定定版的 71.9 秒无水印 4× 超采样彩色高燃正片与官方原声母带】；第三、四幕【十日裂岛·斜分镜对话·冥狗决胜反色冲击帧·青雉断左腿惜败·赤犬「正義」大衣收手·寒冰义肢与踏浪独行】。</p>
+ <p class="warning">影片含快速闪光和反色。</p>
+ <a class="cta" href="out/Strait_OP_Extended_JP.mp4?v=2">播放完整剧场版（3分00秒）<span aria-hidden="true">↗</span></a>
+ <div class="links">
+  <a href="out/Strait_OP_Extended_JP_HEVC.mp4?v=2" download>剧场版 HEVC 小体积版</a>
+  <a href="out/Strait_OP_JP.mp4?v=9">原片高燃精修版（75.85 秒·定版）</a>
+  <a href="out/Strait_OP_JP_HEVC.mp4?v=9" download>精修版 HEVC</a>
+  <a href="index.html?compare=reference&view=pair&sub=zh">分镜放映室（并排对照参考片）</a>
+  <a href="out/Strait_JP_v3.mp4">旧版原创角色存档</a>
+ </div>
+ <p class="sub caption">剧场版内封两路 48 kHz 音轨（官方原声剧场版 -14.8 LUFS / 无对白配乐音效）及 42 条中日双语软字幕，内含子安武人与立木文彦 18 句真实官方原声对白。</p>
+</section>
+</div>
+<footer class="small"><span>本地离线阅读与放映</span><span>《半步》原句版　／　《裂海 · 青雉对赤犬》官方原声版</span></footer>
+</main>
+</html>

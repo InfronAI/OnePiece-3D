@@ -1,0 +1,8 @@
+{
+  "model": "kling/kling-4.5-preview/image-to-video",
+  "duration": 45,
+  "resolution": "480p",
+  "watermark": false,
+  "start_image_url": "06_panels/storyboard_v05_03/F01a1_D01.png",
+  "end_image_url": "06_panels/storyboard_v05_03/F03a3_D03.png"
+}
